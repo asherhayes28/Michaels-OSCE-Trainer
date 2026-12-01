@@ -1,0 +1,22 @@
+{
+  "id": "ecg_approach",
+  "name": "ECG systematic approach (7-step)",
+  "type": "structured",
+  "trigger_keywords": [
+    "ecg",
+    "ekg",
+    "electrocardiogram",
+    "rhythm strip",
+    "12-lead"
+  ],
+  "items": [
+    "Patient details, date, and calibration/speed check",
+    "Rate — count and classify (bradycardia/normal/tachycardia)",
+    "Rhythm — regular vs irregular, sinus vs non-sinus",
+    "Axis — normal, left, or right deviation",
+    "P waves — present, morphology, relationship to QRS (one P per QRS?)",
+    "PR interval — measure and classify (short/normal/prolonged, AV block pattern)",
+    "QRS complex — width and morphology (bundle branch block, ventricular origin)",
+    "ST segment and T waves — elevation/depression by territory, T wave inversion, QT interval"
+  ]
+}

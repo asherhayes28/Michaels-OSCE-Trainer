@@ -1,0 +1,43 @@
+{
+  "id": "headsss",
+  "name": "HEADSSS — adolescent psychosocial history",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "teen",
+    "adolescent",
+    "paediatric",
+    "paeds",
+    "child",
+    "youth"
+  ],
+  "items": [
+    {
+      "letter": "H",
+      "label": "Home — who lives at home, relationships, stability"
+    },
+    {
+      "letter": "E",
+      "label": "Education/Employment — school, grades, work"
+    },
+    {
+      "letter": "A",
+      "label": "Activities — friends, hobbies, exercise, screen time"
+    },
+    {
+      "letter": "D",
+      "label": "Drugs — tobacco, alcohol, other substances"
+    },
+    {
+      "letter": "S",
+      "label": "Sexuality — relationships, orientation, sexual activity, contraception"
+    },
+    {
+      "letter": "S",
+      "label": "Suicide/depression — mood, self-harm, suicidal ideation"
+    },
+    {
+      "letter": "S",
+      "label": "Safety — abuse, bullying, home/road safety, firearms"
+    }
+  ]
+}

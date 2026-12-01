@@ -1,0 +1,16 @@
+{
+  "id": "triple_assessment",
+  "name": "Triple assessment — breast lump",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "breast lump",
+    "breast cancer",
+    "breast mass",
+    "breast"
+  ],
+  "items": [
+    "Clinical examination",
+    "Imaging (mammogram ± ultrasound)",
+    "Biopsy (core needle)"
+  ]
+}

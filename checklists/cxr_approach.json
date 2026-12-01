@@ -1,0 +1,19 @@
+{
+  "id": "cxr_approach",
+  "name": "CXR systematic approach",
+  "type": "structured",
+  "trigger_keywords": [
+    "cxr",
+    "chest x-ray",
+    "chest xray",
+    "x-ray interpretation"
+  ],
+  "items": [
+    "Patient details, date, and technical adequacy (RIPE: Rotation, Inspiration, Projection, Exposure)",
+    "Airway — trachea central, no deviation",
+    "Breathing — lung fields for consolidation, effusion, pneumothorax, masses",
+    "Cardiac — heart size and borders, cardiothoracic ratio",
+    "Diaphragm — costophrenic angles, free air under diaphragm",
+    "Everything else — bones, soft tissues, lines/tubes, review areas (apices, behind heart, below diaphragm)"
+  ]
+}

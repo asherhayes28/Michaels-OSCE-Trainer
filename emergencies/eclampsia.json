@@ -1,0 +1,129 @@
+{
+  "id": "emergency_eclampsia",
+  "key": "eclampsia",
+  "name": "Eclampsia",
+  "type": "structured",
+  "group": "Women's health",
+  "stems": [
+    "You are the intern in birth suite. Sarah, 27, G1P0 at 36 weeks, has just had a 90-second generalised tonic-clonic seizure. Before it she complained of headache and flashing lights. She is now post-ictal with GCS 11, BP 172/114, HR 108, RR 22 and SpO2 92% on room air. She has 3+ protein on urinalysis. Assess and manage her using an A–E approach.",
+    "You are the ED registrar. A 31-year-old woman, 4 days after a normal vaginal birth, is brought in after a witnessed seizure at home. She has a severe frontal headache, BP 166/112, HR 100, RR 18, SpO2 95%, GCS 13, temperature 36.9 °C and brisk reflexes with clonus. Assess and manage her using an A–E approach.",
+    "You are the obstetric resident on the antenatal ward. Priya, 24, is 32 weeks pregnant and was admitted with pre-eclampsia. She becomes drowsy and then has a generalised seizure. Afterwards her BP is 180/118, HR 112, SpO2 90% and BGL 5.6 mmol/L. Assess and manage her using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is eclampsia, an obstetric emergency",
+        "Press the emergency bell for an obstetric MET call",
+        "Call the senior obstetrician, anaesthetist and midwife",
+        "Continuous SpO2, ECG and BP every 5 minutes"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Protect her from injury without restraining her",
+        "Turn her into the left lateral position",
+        "Suction the airway if needed",
+        "Anaesthetist to intubate if she cannot protect her airway"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "High-flow oxygen 10 L/min via mask",
+        "Respiratory rate and SpO2",
+        "Auscultate the chest for pulmonary oedema"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "Repeat BP; severe if 160/110 or higher",
+        "Two large-bore IV cannulas",
+        "Bloods: FBC, UEC, LFTs, coags, group and hold",
+        "Indwelling catheter for hourly urine output",
+        "Restrict IV fluids and keep a strict fluid balance"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "GCS and pupils",
+        "Bedside BGL",
+        "Magnesium sulfate 4 g IV loading dose",
+        "If the seizure is prolonged, consider an IV benzodiazepine",
+        "If atypical or refractory, CT brain"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Abdomen: uterine tenderness or tone (abruption)",
+        "Check for vaginal bleeding",
+        "Continuous CTG once the mother is stabilised"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Magnesium sulfate 1 g/hour IV maintenance infusion",
+        "Recurrent seizure: magnesium sulfate 2 g IV over 5 minutes",
+        "Check reflexes, RR and urine output hourly for magnesium toxicity",
+        "Toxicity: calcium gluconate 10% 10 mL IV slowly",
+        "BP 160/110 or higher: IV labetalol, IV hydralazine or oral nifedipine",
+        "Deliver the baby once the mother is stabilised"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "Birth suite HDU or ICU with close monitoring",
+        "Continue magnesium for 24 h after birth or the last seizure",
+        "Senior paediatrician to attend the birth",
+        "Postnatal BP monitoring and follow-up for future risk"
+      ]
+    }
+  ],
+  "pearls": [
+    "Stabilise the mother first, then deliver: don't rush to theatre while she is still seizing or her BP is uncontrolled.",
+    "Magnesium sulfate, not a benzodiazepine, is the anticonvulsant of choice. Give 4 g IV to load, then 1 g/h for 24 h after birth or the last seizure.",
+    "Check for toxicity every hour: lost patellar reflexes, RR ≤12 or low urine output. Stop the infusion and give calcium gluconate 10% 10 mL IV.",
+    "Eclampsia can occur postpartum. A seizure in a pregnant or recently delivered woman is eclampsia until proven otherwise."
+  ],
+  "sources": [
+    {
+      "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0029/146387/f-hdp-eclampsia.pdf",
+      "title": "Queensland Clinical Guidelines – Flowchart: Management of eclampsia",
+      "quote": "4 g IV over 20 minutes via controlled infusion device"
+    },
+    {
+      "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/aa782c004ee49dd483df8fd150ce4f37/Hypertensive+Disorders+in+Pregnancy_PPG_V5_2.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-aa782c004ee49dd483df8fd150ce4f37-ocQEdJI",
+      "title": "South Australian Perinatal Practice Guideline – Hypertensive Disorders in Pregnancy",
+      "quote": "Magnesium sulfate 4 g IV bolus over 5 minutes"
+    },
+    {
+      "url": "https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/maternity/hypertension-in-pregnancy",
+      "title": "Safer Care Victoria – Hypertension in pregnancy",
+      "quote": "Protect the woman from harm and move her to a left lateral position to decrease risk of aspiration."
+    },
+    {
+      "url": "https://www.safercare.vic.gov.au/sites/default/files/2018-11/eclampsia-.pdf",
+      "title": "Safer Care Victoria – Eclampsia flowchart",
+      "quote": "When woman is stable – deliver the baby"
+    },
+    {
+      "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0034/139948/g-hdp.pdf",
+      "title": "Queensland Clinical Guideline – Hypertension and pregnancy",
+      "quote": "Labetalol 20–40 mg IV bolus over 2 minutes"
+    },
+    {
+      "url": "https://www.mja.com.au/journal/2024/220/11/summary-2023-society-obstetric-medicine-australia-and-new-zealand-somanz",
+      "title": "MJA summary of the 2023 SOMANZ hypertension in pregnancy guideline",
+      "quote": "IV loading dose of 4g followed by maintenance at 1g/h for 24h"
+    }
+  ],
+  "version_note": "I followed SOMANZ Hypertension in Pregnancy Guideline 2023 (MJA 2024 summary), the SA Health Perinatal Practice Guideline Hypertensive Disorders in Pregnancy v5.2, the Queensland Clinical Guideline Hypertension and pregnancy (eclampsia flowchart F26.13-1-V9-R31) and Safer Care Victoria Hypertension in pregnancy (Oct 2024). The guidelines differ on how fast to give the 4 g loading dose: SA Health says a bolus over 5 minutes for eclampsia, while Qld and Vic say over 20 minutes. For a recurrent seizure, Qld gives 2 g IV, and PIPER gives 2–4 g depending on weight. Calcium gluconate is the same dose throughout: SA and Vic give 10% 10 mL IV, and Qld writes it as 2.2 mmol in 10 mL. Follow your local protocol.",
+  "searches": 14,
+  "dropped_citations": []
+}

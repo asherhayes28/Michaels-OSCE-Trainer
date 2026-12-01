@@ -1,0 +1,4147 @@
+{
+  "group": "Acute care & emergencies",
+  "cards": [
+    {
+      "id": "acute-coronary-syndrome--acs-initial-drug-management",
+      "group": "Acute care & emergencies",
+      "cluster": "Acute coronary syndrome",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What is the initial drug management of a patient presenting with suspected acute coronary syndrome?",
+      "items": [
+        {
+          "short": "Aspirin 300 mg",
+          "detail": "Chewed or dispersible, given immediately unless true allergy or active bleeding.",
+          "accept": [
+            "300 mg of aspirin",
+            "aspirin 300 milligrams",
+            "chewed aspirin 300",
+            "loading dose of aspirin 300 mg"
+          ]
+        },
+        {
+          "short": "Sublingual GTN",
+          "detail": "300–600 microgram tablet or 400 microgram spray, repeat every 5 min if SBP ≥90 mmHg.",
+          "accept": [
+            "GTN spray",
+            "glyceryl trinitrate under the tongue",
+            "sublingual nitrate",
+            "nitroglycerin",
+            "GTN tablet"
+          ]
+        },
+        {
+          "short": "IV opioid analgesia",
+          "detail": "Titrated fentanyl or morphine for pain not relieved by GTN; add an antiemetic if needed.",
+          "accept": [
+            "IV morphine",
+            "IV fentanyl",
+            "titrated morphine or fentanyl",
+            "intravenous opioids",
+            "IV opioids for pain"
+          ]
+        },
+        {
+          "short": "Oxygen only if hypoxic",
+          "detail": "Titrate if SpO2 <93%; routine oxygen in normoxic patients is not recommended.",
+          "accept": [
+            "oxygen if sats below 93%",
+            "no routine oxygen",
+            "oxygen only if desaturating",
+            "oxygen only if hypoxaemic"
+          ]
+        },
+        {
+          "short": "P2Y12 inhibitor",
+          "detail": "Ticagrelor (or prasugrel at PCI) loading; clopidogrel if fibrinolysis or high bleeding risk.",
+          "accept": [
+            "ticagrelor",
+            "clopidogrel",
+            "prasugrel",
+            "second antiplatelet",
+            "ticagrelor loading dose"
+          ]
+        },
+        {
+          "short": "Parenteral anticoagulant",
+          "detail": "Unfractionated heparin or enoxaparin, chosen to fit the reperfusion strategy.",
+          "accept": [
+            "heparin",
+            "enoxaparin",
+            "unfractionated heparin",
+            "low molecular weight heparin",
+            "anticoagulation with heparin or clexane"
+          ]
+        }
+      ],
+      "explanation": "Give aspirin early, relieve pain with GTN then opioid, use oxygen only for hypoxia, and add dual antiplatelet plus anticoagulant therapy. Avoid routine oxygen because hyperoxia gives no benefit.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "anaphylaxis--adrenaline-dosing",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "How do you give adrenaline for anaphylaxis: preparation, dose, site, repeat dosing and escalation?",
+      "items": [
+        {
+          "short": "IM adrenaline 1 mg/mL (1:1000)",
+          "detail": "First-line for all anaphylaxis; give immediately. No absolute contraindications.",
+          "accept": [
+            "intramuscular adrenaline 1 in 1000",
+            "1 in 1000 adrenaline IM",
+            "IM adrenaline 1 milligram per mL",
+            "IM epinephrine 1:1000"
+          ]
+        },
+        {
+          "short": "0.01 mg/kg, max 0.5 mg",
+          "detail": "Adult 0.5 mg (0.5 mL of 1 mg/mL). Children weight-based, or autoinjector by weight.",
+          "accept": [
+            "10 micrograms per kilo up to 500 micrograms",
+            "0.01 milligrams per kilogram, maximum 0.5 mg",
+            "0.5 mg for an adult, weight-based in children",
+            "0.5 mL of 1 in 1000 in adults"
+          ]
+        },
+        {
+          "short": "Anterolateral mid-thigh",
+          "detail": "Faster, more reliable absorption than deltoid or subcutaneous injection.",
+          "accept": [
+            "outer thigh",
+            "lateral thigh",
+            "vastus lateralis",
+            "middle of the outer thigh"
+          ]
+        },
+        {
+          "short": "Repeat every 5 minutes",
+          "detail": "Repeat if there is no response or deterioration. There is no maximum number of IM doses.",
+          "accept": [
+            "repeat after 5 minutes if no response",
+            "five-minutely doses",
+            "repeat dose every five minutes as needed",
+            "repeat at 5 minutes"
+          ]
+        },
+        {
+          "short": "Adrenaline infusion if refractory",
+          "detail": "Use if inadequate response after 2–3 IM doses, with senior/ICU input. Avoid IV bolus outside arrest or expert settings.",
+          "accept": [
+            "IV adrenaline infusion",
+            "adrenaline drip",
+            "adrenaline infusion after 2 to 3 IM doses",
+            "epinephrine infusion"
+          ]
+        }
+      ],
+      "explanation": "Per ASCIA, IM adrenaline into the lateral thigh is the only first-line treatment. Give it early and repeat every 5 minutes. Escalate to an infusion, not IV boluses, when IM doses fail.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "anaphylaxis--anaphylaxis-adjuncts",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Apart from IM adrenaline, what are the immediate supportive measures and adjuncts in acute anaphylaxis?",
+      "items": [
+        {
+          "short": "Lie flat, don't stand",
+          "detail": "Standing or walking can cause fatal cardiovascular collapse. Sit up only if breathing is difficult; children can be held flat.",
+          "accept": [
+            "lay the patient flat",
+            "supine position",
+            "keep them lying down",
+            "don't let them stand or walk"
+          ]
+        },
+        {
+          "short": "Remove trigger, call for help",
+          "detail": "Stop the infusion or remove the sting. Call a MET or ambulance.",
+          "accept": [
+            "stop the infusion and call a MET",
+            "remove the allergen and call for help",
+            "remove the cause and call an ambulance",
+            "stop the trigger and call a code"
+          ]
+        },
+        {
+          "short": "High-flow oxygen",
+          "detail": "For respiratory compromise or shock; support the airway.",
+          "accept": [
+            "15 litres oxygen via non-rebreather",
+            "oxygen via non-rebreather mask",
+            "high-concentration oxygen",
+            "high flow O2"
+          ]
+        },
+        {
+          "short": "IV fluid bolus",
+          "detail": "0.9% saline 20 mL/kg rapidly for hypotension or shock, then repeat as needed.",
+          "accept": [
+            "20 mL/kg saline bolus",
+            "normal saline bolus",
+            "crystalloid bolus",
+            "fluid resuscitation",
+            "IV fluids"
+          ]
+        },
+        {
+          "short": "Salbutamol for wheeze",
+          "detail": "For persistent bronchospasm after adrenaline; not a substitute for adrenaline.",
+          "accept": [
+            "nebulised salbutamol",
+            "Ventolin for bronchospasm",
+            "salbutamol for bronchospasm",
+            "inhaled beta-agonist for wheeze"
+          ]
+        },
+        {
+          "short": "Nebulised adrenaline for stridor",
+          "detail": "Adjunct for upper airway oedema, given in addition to IM adrenaline.",
+          "accept": [
+            "adrenaline nebs",
+            "nebulised epinephrine for stridor",
+            "inhaled adrenaline for upper airway swelling",
+            "adrenaline nebuliser for laryngeal oedema"
+          ]
+        }
+      ],
+      "explanation": "Adrenaline first, then positioning, oxygen and fluids. Never let an anaphylactic patient stand or walk.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "anaphylaxis--drugs-not-first-line",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which drugs commonly given in anaphylaxis should NOT be relied on as first-line treatment, and why?",
+      "items": [
+        {
+          "short": "H1 antihistamines",
+          "detail": "Only relieve skin symptoms; no effect on airway or circulation. Use a non-sedating oral agent if needed.",
+          "accept": [
+            "antihistamines",
+            "oral antihistamines",
+            "H1 blockers",
+            "loratadine or cetirizine"
+          ]
+        },
+        {
+          "short": "IV/IM promethazine",
+          "detail": "Sedating antihistamines can worsen hypotension, cause tissue necrosis, and sedation masks deterioration.",
+          "accept": [
+            "Phenergan",
+            "parenteral promethazine",
+            "injected promethazine",
+            "sedating antihistamines"
+          ]
+        },
+        {
+          "short": "Corticosteroids",
+          "detail": "Slow onset; no proven benefit in preventing biphasic reactions. May help a concurrent asthma component.",
+          "accept": [
+            "steroids",
+            "hydrocortisone",
+            "prednisolone",
+            "glucocorticoids"
+          ]
+        }
+      ],
+      "explanation": "Antihistamines and steroids must never delay or replace adrenaline. ASCIA specifically advises against injectable promethazine.",
+      "provenance": "generated",
+      "sources": [
+        "Anaphylaxis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "anaphylaxis--observation-period",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "How long should a patient be observed after anaphylaxis treated with adrenaline, and who needs longer?",
+      "items": [
+        {
+          "short": "At least 4 hours",
+          "detail": "Counted from the last dose of adrenaline, because of biphasic reactions.",
+          "accept": [
+            "minimum 4 hours",
+            "four hours after the last adrenaline",
+            "4 hours observation",
+            "at least four hours from the last dose"
+          ]
+        },
+        {
+          "short": "Overnight if severe/protracted",
+          "detail": "For example, repeated adrenaline doses or IV fluids were needed.",
+          "accept": [
+            "admit overnight if severe",
+            "overnight if prolonged reaction",
+            "overnight if they needed multiple adrenaline doses",
+            "overnight if they needed IV fluids"
+          ]
+        },
+        {
+          "short": "Previous severe or biphasic reaction",
+          "detail": "Higher risk of recurrence warrants overnight observation.",
+          "accept": [
+            "history of biphasic anaphylaxis",
+            "past severe reaction",
+            "prior biphasic reaction"
+          ]
+        },
+        {
+          "short": "Severe asthma or respiratory involvement",
+          "detail": "Asthma is a major risk factor for fatal anaphylaxis.",
+          "accept": [
+            "history of severe asthma",
+            "significant respiratory involvement",
+            "respiratory features during the reaction"
+          ]
+        },
+        {
+          "short": "Ongoing allergen absorption",
+          "detail": "For example, an orally ingested drug or food may cause continued exposure.",
+          "accept": [
+            "ingested allergen",
+            "oral trigger still being absorbed",
+            "continued exposure to the allergen",
+            "swallowed food or drug trigger"
+          ]
+        },
+        {
+          "short": "Late presentation or poor access",
+          "detail": "Evening presentation, living alone or remote from emergency care.",
+          "accept": [
+            "presenting in the evening",
+            "lives alone",
+            "lives far from hospital",
+            "poor access to emergency care"
+          ]
+        }
+      ],
+      "explanation": "The minimum is 4 hours after the last adrenaline. Admit overnight if the reaction was severe, the patient is high-risk, or they couldn't get help quickly if symptoms recur.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "anaphylaxis--anaphylaxis-discharge",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What must be arranged before discharging a patient after anaphylaxis?",
+      "items": [
+        {
+          "short": "Adrenaline autoinjector prescription",
+          "detail": "150 mcg for 7.5–20 kg, 300 mcg for >20 kg (500 mcg option >50 kg). Train the patient in technique.",
+          "accept": [
+            "EpiPen",
+            "prescribe an EpiPen",
+            "Anapen",
+            "adrenaline pen",
+            "epinephrine autoinjector"
+          ]
+        },
+        {
+          "short": "ASCIA Action Plan",
+          "detail": "A written, personalised anaphylaxis action plan, kept with the autoinjector.",
+          "accept": [
+            "anaphylaxis action plan",
+            "written action plan",
+            "ASCIA plan",
+            "personalised emergency action plan"
+          ]
+        },
+        {
+          "short": "Allergy/immunology referral",
+          "detail": "To confirm the trigger and consider immunotherapy (e.g. venom).",
+          "accept": [
+            "refer to an allergist",
+            "immunology referral",
+            "allergy clinic referral",
+            "refer to a clinical immunologist"
+          ]
+        },
+        {
+          "short": "Allergen avoidance education",
+          "detail": "Identify the likely trigger; check food labels; record drug allergy in notes.",
+          "accept": [
+            "avoid the trigger",
+            "trigger avoidance",
+            "teach them to avoid the allergen",
+            "allergen avoidance advice"
+          ]
+        },
+        {
+          "short": "Medical alert identification",
+          "detail": "Bracelet or necklace stating the allergy.",
+          "accept": [
+            "MedicAlert bracelet",
+            "medical alert bracelet",
+            "medical ID necklace",
+            "medical alert jewellery"
+          ]
+        },
+        {
+          "short": "Optimise asthma control",
+          "detail": "Poorly controlled asthma increases the risk of fatal anaphylaxis.",
+          "accept": [
+            "control their asthma",
+            "make sure asthma is well controlled",
+            "review asthma management",
+            "asthma optimisation"
+          ]
+        }
+      ],
+      "explanation": "No one leaves without an autoinjector, an ASCIA Action Plan, training and a specialist referral.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "sepsis--sepsis-organ-dysfunction",
+      "group": "Acute care & emergencies",
+      "cluster": "Sepsis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In a patient with suspected infection, which clinical and laboratory findings indicate organ dysfunction (i.e. sepsis)?",
+      "items": [
+        {
+          "short": "Hypotension",
+          "detail": "SBP <90–100 mmHg or MAP <65 mmHg. SBP ≤100 is a qSOFA criterion.",
+          "accept": [
+            "low blood pressure",
+            "low BP",
+            "systolic under 100",
+            "MAP below 65"
+          ]
+        },
+        {
+          "short": "Altered mental state",
+          "detail": "New confusion, drowsiness or agitation. qSOFA criterion.",
+          "accept": [
+            "confusion",
+            "altered mental status",
+            "delirium",
+            "reduced GCS",
+            "new drowsiness or agitation"
+          ]
+        },
+        {
+          "short": "Tachypnoea or hypoxia",
+          "detail": "RR ≥22 (qSOFA criterion), or new oxygen requirement.",
+          "accept": [
+            "respiratory rate 22 or more",
+            "fast breathing",
+            "raised respiratory rate",
+            "low sats",
+            "new oxygen requirement"
+          ]
+        },
+        {
+          "short": "Lactate >2 mmol/L",
+          "detail": "Marker of tissue hypoperfusion.",
+          "accept": [
+            "raised lactate",
+            "lactate above 2",
+            "high lactate",
+            "elevated lactate"
+          ]
+        },
+        {
+          "short": "Oliguria",
+          "detail": "Urine output <0.5 mL/kg/h, or rising creatinine.",
+          "accept": [
+            "low urine output",
+            "reduced urine output",
+            "urine output under 0.5 mL per kg per hour",
+            "rising creatinine",
+            "acute kidney injury"
+          ]
+        },
+        {
+          "short": "Mottled skin, prolonged CRT",
+          "detail": "Signs of poor peripheral perfusion.",
+          "accept": [
+            "mottling",
+            "delayed capillary refill",
+            "slow cap refill",
+            "poor peripheral perfusion"
+          ]
+        },
+        {
+          "short": "Deranged bloods",
+          "detail": "Thrombocytopenia, coagulopathy, raised bilirubin.",
+          "accept": [
+            "low platelets",
+            "thrombocytopenia",
+            "coagulopathy",
+            "raised bilirubin",
+            "deranged coags or LFTs"
+          ]
+        }
+      ],
+      "explanation": "Sepsis is life-threatening organ dysfunction from a dysregulated response to infection. Look for failing organs, not just fever. Red-zone observations on adult deterioration charts should trigger a sepsis pathway.",
+      "provenance": "generated",
+      "sources": [
+        "Sepsis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "sepsis--sepsis-first-hour",
+      "group": "Acute care & emergencies",
+      "cluster": "Sepsis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What must be done within the first hour of recognising sepsis?",
+      "items": [
+        {
+          "short": "Blood cultures (2 sets)",
+          "detail": "Collect before antibiotics, but never delay antibiotics to get them.",
+          "accept": [
+            "two sets of blood cultures",
+            "take blood cultures",
+            "blood cultures before antibiotics",
+            "BCs"
+          ]
+        },
+        {
+          "short": "IV broad-spectrum antibiotics",
+          "detail": "Within 60 minutes of recognising septic shock or likely sepsis (ACSQHC Sepsis Clinical Care Standard).",
+          "accept": [
+            "IV antibiotics within the hour",
+            "empirical IV antibiotics",
+            "broad spectrum IV abx",
+            "start IV antibiotics"
+          ]
+        },
+        {
+          "short": "Serum lactate",
+          "detail": "Venous sample is fine. Stratifies severity and guides resuscitation.",
+          "accept": [
+            "lactate",
+            "check lactate",
+            "venous lactate",
+            "VBG for lactate"
+          ]
+        },
+        {
+          "short": "IV fluid bolus",
+          "detail": "Crystalloid for hypotension or hypoperfusion, reassessing after each bolus.",
+          "accept": [
+            "crystalloid bolus",
+            "fluid resuscitation",
+            "IV fluids",
+            "fluid bolus"
+          ]
+        },
+        {
+          "short": "Titrated oxygen",
+          "detail": "Target SpO2 92–96% (88–92% if at risk of hypercapnia).",
+          "accept": [
+            "oxygen to sats 92 to 96",
+            "oxygen to target saturations",
+            "supplemental oxygen",
+            "oxygen therapy"
+          ]
+        },
+        {
+          "short": "Monitor urine output",
+          "detail": "Consider a catheter and hourly measurement.",
+          "accept": [
+            "catheterise",
+            "IDC and hourly urine output",
+            "hourly urine output",
+            "fluid balance chart",
+            "strict input-output"
+          ]
+        },
+        {
+          "short": "Find and control source",
+          "detail": "Examine and image as needed; drain abscesses, remove infected lines.",
+          "accept": [
+            "source control",
+            "identify the source of infection",
+            "drain any abscess",
+            "remove infected lines"
+          ]
+        }
+      ],
+      "explanation": "This is the 'Sepsis Six' plus source control. Every hour of antibiotic delay in septic shock increases mortality, so cultures should never hold up treatment.",
+      "provenance": "generated",
+      "sources": [
+        "Sepsis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "sepsis--sepsis-fluids",
+      "group": "Acute care & emergencies",
+      "cluster": "Sepsis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "For a hypotensive adult with sepsis, state which fluid you give, the bolus volume and rate, what you do after each bolus, the initial total volume, and when you stop giving fluid.",
+      "items": [
+        {
+          "short": "Crystalloid",
+          "detail": "Balanced (Hartmann's, Plasma-Lyte) or 0.9% saline; Australian PLUS trial showed no mortality difference. Avoid starches.",
+          "accept": [
+            "Hartmann's",
+            "Plasma-Lyte",
+            "normal saline",
+            "balanced crystalloid",
+            "0.9% saline"
+          ]
+        },
+        {
+          "short": "Rapid bolus 500 mL–1 L",
+          "detail": "Approximately 20 mL/kg, given over minutes.",
+          "accept": [
+            "500 mL to 1 litre bolus",
+            "20 mL/kg bolus",
+            "500 mL stat",
+            "fast bolus of half to one litre"
+          ]
+        },
+        {
+          "short": "Reassess after each bolus",
+          "detail": "Check HR, BP/MAP, CRT, mental state, urine output, lactate and lung crackles.",
+          "accept": [
+            "review after each bolus",
+            "check response after every bolus",
+            "check BP and heart rate after each bolus",
+            "reassess haemodynamics after each bolus"
+          ]
+        },
+        {
+          "short": "Initial total ~30 mL/kg",
+          "detail": "Typically within the first 3 hours, adjusted to response and comorbidities.",
+          "accept": [
+            "30 mL per kilo",
+            "up to 30 mL/kg in the first 3 hours",
+            "about 30 mils per kg total"
+          ]
+        },
+        {
+          "short": "Stop if fluid overload",
+          "detail": "Rising oxygen requirement, crackles or raised JVP. Caution in heart failure or ESKD.",
+          "accept": [
+            "stop if crackles or raised JVP",
+            "stop if overloaded",
+            "watch for pulmonary oedema",
+            "beware fluid overload"
+          ]
+        }
+      ],
+      "explanation": "Give fluid in boluses with reassessment rather than a fixed volume. If MAP stays <65 despite adequate fluid, start noradrenaline; vasopressor need plus lactate >2 defines septic shock.",
+      "provenance": "generated",
+      "sources": [
+        "Sepsis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "sepsis--sepsis-lactate",
+      "group": "Acute care & emergencies",
+      "cluster": "Sepsis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In suspected sepsis, what lactate level is abnormal and what level marks high risk, how does lactate feature in the definition of septic shock, when should it be repeated, and what other causes of raised lactate should you consider?",
+      "items": [
+        {
+          "short": ">2 mmol/L abnormal",
+          "detail": "Indicates hypoperfusion or organ dysfunction and supports a diagnosis of sepsis.",
+          "accept": [
+            "lactate above 2 is raised",
+            "over 2 is abnormal",
+            "raised if over 2",
+            "elevated above 2 mmol/L"
+          ]
+        },
+        {
+          "short": "≥4 mmol/L high risk",
+          "detail": "High mortality; aggressive resuscitation and early ICU involvement, even if normotensive.",
+          "accept": [
+            "4 or more is high risk",
+            "lactate of 4 or above is severe",
+            "4 and above means high mortality",
+            "lactate 4 or more needs ICU"
+          ]
+        },
+        {
+          "short": "Part of septic shock definition",
+          "detail": "Vasopressors needed for MAP ≥65 plus lactate >2 despite adequate fluids.",
+          "accept": [
+            "septic shock is vasopressors plus lactate over 2",
+            "used to define septic shock",
+            "Sepsis-3 septic shock criteria",
+            "lactate over 2 despite fluids with pressors means shock"
+          ]
+        },
+        {
+          "short": "Repeat in 2–4 hours",
+          "detail": "Falling lactate (clearance) suggests effective resuscitation.",
+          "accept": [
+            "repeat lactate within 2 to 4 hours",
+            "serial lactates",
+            "lactate clearance",
+            "recheck lactate to monitor response"
+          ]
+        },
+        {
+          "short": "Other causes exist",
+          "detail": "Seizures, metformin, adrenaline/salbutamol, liver failure, mesenteric ischaemia.",
+          "accept": [
+            "not specific to sepsis",
+            "other causes of raised lactate",
+            "non-septic causes of high lactate",
+            "metformin or seizures can raise it"
+          ]
+        }
+      ],
+      "explanation": "Lactate is a severity marker and resuscitation guide, not a diagnosis. A high lactate with normal BP ('cryptic shock') still needs urgent escalation.",
+      "provenance": "generated",
+      "sources": [
+        "Sepsis",
+        "Lactate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "sepsis--sepsis-escalation",
+      "group": "Acute care & emergencies",
+      "cluster": "Sepsis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "Which features in a septic patient warrant ICU/MET escalation?",
+      "items": [
+        {
+          "short": "Hypotension despite fluids",
+          "detail": "MAP <65 after ~30 mL/kg means septic shock, needing noradrenaline (first-line vasopressor).",
+          "accept": [
+            "refractory hypotension",
+            "fluid-unresponsive hypotension",
+            "MAP under 65 after fluids",
+            "needs vasopressors",
+            "needs noradrenaline"
+          ]
+        },
+        {
+          "short": "Lactate ≥4 mmol/L",
+          "detail": "Or lactate failing to fall with resuscitation.",
+          "accept": [
+            "lactate 4 or above",
+            "lactate of 4 or more",
+            "lactate not clearing",
+            "lactate not falling"
+          ]
+        },
+        {
+          "short": "Decreased consciousness",
+          "detail": "Falling GCS or inability to protect the airway.",
+          "accept": [
+            "falling GCS",
+            "reduced GCS",
+            "reduced level of consciousness",
+            "can't protect their airway"
+          ]
+        },
+        {
+          "short": "Respiratory failure",
+          "detail": "Escalating oxygen requirement or need for ventilatory support.",
+          "accept": [
+            "increasing oxygen requirement",
+            "needs ventilatory support",
+            "needs NIV or intubation",
+            "worsening hypoxia"
+          ]
+        },
+        {
+          "short": "Oliguria/AKI",
+          "detail": "Persistent low urine output or rising creatinine despite resuscitation.",
+          "accept": [
+            "low urine output",
+            "acute kidney injury",
+            "rising creatinine",
+            "poor urine output despite fluids"
+          ]
+        },
+        {
+          "short": "Red-zone observations",
+          "detail": "Meeting MET or rapid-response criteria on adult deterioration charts.",
+          "accept": [
+            "MET criteria",
+            "meeting MET call criteria",
+            "red zone on the obs chart",
+            "rapid response criteria"
+          ]
+        }
+      ],
+      "explanation": "Escalate early. Septic shock requiring vasopressors needs ICU-level care, with arterial line and a MAP target of ≥65 mmHg.",
+      "provenance": "generated",
+      "sources": [
+        "Sepsis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hyperkalaemia--hyperk-ecg-changes",
+      "group": "Acute care & emergencies",
+      "cluster": "Hyperkalaemia",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What ECG changes occur with worsening hyperkalaemia?",
+      "items": [
+        {
+          "short": "Peaked (tented) T waves",
+          "detail": "Earliest change; tall, narrow-based T waves, best seen in precordial leads.",
+          "accept": [
+            "peaked T waves",
+            "tented T waves",
+            "tall T waves",
+            "tall tented T waves"
+          ]
+        },
+        {
+          "short": "Prolonged PR interval",
+          "detail": "Progressive conduction delay; may cause heart block.",
+          "accept": [
+            "long PR",
+            "lengthened PR interval",
+            "PR prolongation",
+            "first degree heart block"
+          ]
+        },
+        {
+          "short": "Flattened/absent P waves",
+          "detail": "Atrial standstill as potassium rises further.",
+          "accept": [
+            "loss of P waves",
+            "flat P waves",
+            "P waves disappear",
+            "atrial standstill"
+          ]
+        },
+        {
+          "short": "Widened QRS",
+          "detail": "Ominous sign; bizarre, broad complexes.",
+          "accept": [
+            "broad QRS",
+            "wide QRS complexes",
+            "QRS widening",
+            "broad complexes"
+          ]
+        },
+        {
+          "short": "Sine wave pattern",
+          "detail": "QRS merges with T wave; pre-arrest.",
+          "accept": [
+            "sinusoidal wave",
+            "sinusoidal pattern",
+            "sine wave ECG",
+            "QRS merging with the T wave"
+          ]
+        },
+        {
+          "short": "Bradyarrhythmias, VF or asystole",
+          "detail": "Terminal rhythms; PEA may also occur.",
+          "accept": [
+            "bradycardia, VF or asystole",
+            "ventricular fibrillation or asystole",
+            "arrest rhythms",
+            "cardiac arrest rhythms"
+          ]
+        }
+      ],
+      "explanation": "The sequence is peaked T, PR prolongation and P-wave loss, wide QRS, sine wave, then VF/asystole. ECG changes correlate poorly with potassium level, so any ECG change means immediate treatment.",
+      "provenance": "generated",
+      "sources": [
+        "Hyperkalaemia"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hyperkalaemia--hyperk-stepwise",
+      "group": "Acute care & emergencies",
+      "cluster": "Hyperkalaemia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What is the stepwise acute management of severe hyperkalaemia?",
+      "items": [
+        {
+          "short": "Confirm and monitor",
+          "detail": "Repeat or check VBG, exclude haemolysed sample, 12-lead ECG, continuous cardiac monitoring.",
+          "accept": [
+            "recheck the potassium, ECG and cardiac monitoring",
+            "exclude a haemolysed sample and do an ECG",
+            "confirm the result and put them on a monitor",
+            "repeat the gas, ECG and continuous monitoring"
+          ]
+        },
+        {
+          "short": "Stabilise myocardium",
+          "detail": "IV calcium if ECG changes, given first.",
+          "accept": [
+            "IV calcium first",
+            "calcium gluconate first",
+            "stabilise the cardiac membrane",
+            "cardioprotection with calcium"
+          ]
+        },
+        {
+          "short": "Shift potassium into cells",
+          "detail": "Insulin-dextrose, with or without nebulised salbutamol.",
+          "accept": [
+            "insulin and dextrose",
+            "insulin-dextrose with or without salbutamol",
+            "drive potassium intracellularly",
+            "intracellular shift"
+          ]
+        },
+        {
+          "short": "Remove potassium",
+          "detail": "Binders, loop diuretic or dialysis.",
+          "accept": [
+            "binders, diuretics or dialysis",
+            "eliminate potassium from the body",
+            "increase potassium excretion",
+            "get potassium out of the body"
+          ]
+        },
+        {
+          "short": "Stop causes",
+          "detail": "ACEi/ARB, spironolactone, potassium supplements, trimethoprim, NSAIDs; treat AKI.",
+          "accept": [
+            "stop potassium-raising drugs",
+            "stop the ACE inhibitor and other offending drugs",
+            "remove the cause",
+            "treat the underlying cause"
+          ]
+        },
+        {
+          "short": "Recheck potassium and glucose",
+          "detail": "Serial potassium (e.g. 1, 2, 4, 6 h) and BGL checks for hypoglycaemia.",
+          "accept": [
+            "Recheck K+ and BGL",
+            "serial potassium and BGLs",
+            "repeat potassium and blood sugar",
+            "recheck potassium and sugars"
+          ]
+        }
+      ],
+      "explanation": "The sequence is stabilise, shift, remove. Calcium and insulin buy time but don't reduce total body potassium.",
+      "provenance": "generated",
+      "sources": [
+        "Hyperkalaemia"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hyperkalaemia--hyperk-calcium",
+      "group": "Acute care & emergencies",
+      "cluster": "Hyperkalaemia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "For IV calcium in hyperkalaemia, state: when to give it, the preparation and dose, what it does and doesn't do, its onset and duration, the alternative preparation in cardiac arrest, and the key drug interaction caution.",
+      "items": [
+        {
+          "short": "Give if ECG changes",
+          "detail": "Also consider at K+ ≥6.5 mmol/L. Given before other treatments.",
+          "accept": [
+            "indicated if there are ECG changes",
+            "give first if there are hyperkalaemic ECG changes",
+            "for peaked T waves or widened QRS"
+          ]
+        },
+        {
+          "short": "10% calcium gluconate IV",
+          "detail": "10–30 mL over 2–10 minutes with cardiac monitoring.",
+          "accept": [
+            "IV calcium gluconate 10 percent",
+            "10 to 30 mL of calcium gluconate",
+            "calcium gluconate 10% intravenously"
+          ]
+        },
+        {
+          "short": "Doesn't lower potassium",
+          "detail": "Stabilises the cardiac membrane only; must be followed by shift and removal therapy.",
+          "accept": [
+            "doesn't reduce the potassium level",
+            "only stabilises the membrane",
+            "no effect on serum potassium",
+            "cardioprotective only"
+          ]
+        },
+        {
+          "short": "Onset minutes, lasts 30–60 min",
+          "detail": "Repeat if ECG changes persist.",
+          "accept": [
+            "works within minutes, lasts up to an hour",
+            "effect lasts 30 to 60 minutes",
+            "fast onset, wears off in about an hour"
+          ]
+        },
+        {
+          "short": "Calcium chloride in arrest",
+          "detail": "10% 10 mL IV; three times more calcium but irritant, so prefer a central line.",
+          "accept": [
+            "calcium chloride if in cardiac arrest",
+            "10 mL of 10% calcium chloride in arrest",
+            "CaCl in arrest"
+          ]
+        },
+        {
+          "short": "Caution with digoxin",
+          "detail": "Calcium may worsen digoxin cardiotoxicity; give slowly with senior advice.",
+          "accept": [
+            "care if on digoxin",
+            "calcium can worsen digoxin toxicity",
+            "careful in patients taking digoxin"
+          ]
+        }
+      ],
+      "explanation": "Calcium is the cardioprotective first step that works in minutes but wears off within an hour. Potassium is unchanged until you shift and remove it.",
+      "provenance": "generated",
+      "sources": [
+        "Hyperkalaemia",
+        "Calcium Gluconate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hyperkalaemia--hyperk-shift",
+      "group": "Acute care & emergencies",
+      "cluster": "Hyperkalaemia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which treatments shift potassium into cells in acute hyperkalaemia?",
+      "items": [
+        {
+          "short": "Insulin with glucose",
+          "detail": "10 units neutral insulin IV plus 50 mL 50% glucose. Onset 15–30 min; check BGL hourly for hypoglycaemia.",
+          "accept": [
+            "insulin-dextrose",
+            "insulin and dextrose",
+            "Actrapid with 50% glucose",
+            "insulin and glucose"
+          ]
+        },
+        {
+          "short": "Nebulised salbutamol",
+          "detail": "10–20 mg; additive to insulin. Causes tachycardia and tremor.",
+          "accept": [
+            "salbutamol nebs",
+            "Ventolin nebs",
+            "nebulised beta-agonist",
+            "inhaled salbutamol"
+          ]
+        },
+        {
+          "short": "Sodium bicarbonate",
+          "detail": "Only with significant metabolic acidosis; not routine.",
+          "accept": [
+            "bicarb",
+            "IV bicarbonate",
+            "sodium bicarb if acidotic"
+          ]
+        }
+      ],
+      "explanation": "Insulin-dextrose is the mainstay, lowering K+ by roughly 0.6–1 mmol/L for several hours. Hypoglycaemia is the classic complication, especially in renal failure, so monitor BGL for up to 6 hours.",
+      "provenance": "generated",
+      "sources": [
+        "Hyperkalaemia"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hyperkalaemia--hyperk-removal",
+      "group": "Acute care & emergencies",
+      "cluster": "Hyperkalaemia",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Which treatments remove potassium from the body in hyperkalaemia, and when is each one used?",
+      "items": [
+        {
+          "short": "Loop diuretic",
+          "detail": "IV furosemide if passing urine and not hypovolaemic; useful if fluid overloaded.",
+          "accept": [
+            "furosemide",
+            "frusemide",
+            "IV Lasix"
+          ]
+        },
+        {
+          "short": "Potassium binders",
+          "detail": "Resonium A (sodium polystyrene sulfonate) oral/PR, slow onset; sodium zirconium cyclosilicate is faster.",
+          "accept": [
+            "Resonium",
+            "sodium polystyrene sulfonate",
+            "Lokelma",
+            "sodium zirconium cyclosilicate",
+            "cation exchange resin"
+          ]
+        },
+        {
+          "short": "Dialysis",
+          "detail": "For refractory or recurrent hyperkalaemia, anuric AKI, ESKD, or severe acidosis or fluid overload.",
+          "accept": [
+            "haemodialysis",
+            "renal replacement therapy",
+            "RRT"
+          ]
+        }
+      ],
+      "explanation": "Only binders, diuretics and dialysis actually reduce total body potassium. Dialysis is definitive when the kidneys can't excrete it.",
+      "provenance": "generated",
+      "sources": [
+        "Hyperkalaemia"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "opioid-overdose--opioid-toxidrome",
+      "group": "Acute care & emergencies",
+      "cluster": "Opioid overdose",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the classic clinical features of opioid toxicity?",
+      "items": [
+        {
+          "short": "Respiratory depression",
+          "detail": "Low respiratory rate (often <10/min) and shallow breaths, causing hypoxia and hypercapnia; the main cause of death.",
+          "accept": [
+            "low respiratory rate",
+            "slow shallow breathing",
+            "bradypnoea",
+            "hypoventilation"
+          ]
+        },
+        {
+          "short": "Decreased level of consciousness",
+          "detail": "Ranges from drowsiness to coma; tolerance changes how much drowsiness a given dose causes.",
+          "accept": [
+            "reduced GCS",
+            "drowsiness",
+            "sedation",
+            "CNS depression",
+            "reduced conscious state"
+          ]
+        },
+        {
+          "short": "Miosis",
+          "detail": "Pinpoint pupils. They may be absent with co-ingestants, hypoxic brain injury or pethidine.",
+          "accept": [
+            "pinpoint pupils",
+            "constricted pupils",
+            "small pupils"
+          ]
+        }
+      ],
+      "explanation": "The triad is reduced GCS, respiratory depression and miosis. Respiratory depression is what kills, so ventilation is the treatment target, not pupil size or full wakefulness.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "opioid-overdose--naloxone-dosing",
+      "group": "Acute care & emergencies",
+      "cluster": "Opioid overdose",
+      "kind": "medication",
+      "yield": "high",
+      "question": "In an adult with opioid-induced respiratory depression, what do you do before giving naloxone, what naloxone dose and route do you use first, what is the alternative route and dose, and what endpoint do you titrate to?",
+      "items": [
+        {
+          "short": "Support airway and ventilation first",
+          "detail": "Bag-valve-mask with oxygen. This buys time and lowers the risk of a sudden violent arousal.",
+          "accept": [
+            "bag-valve-mask ventilation with oxygen",
+            "BVM first",
+            "manage the airway first",
+            "ventilate with bag and mask"
+          ]
+        },
+        {
+          "short": "IV 100 microgram boluses",
+          "detail": "Repeat every 2 minutes, titrating to adequate breathing. Use larger doses if apnoeic or not opioid-dependent.",
+          "accept": [
+            "100 mcg IV",
+            "0.1 mg IV boluses",
+            "small IV boluses of 100 micrograms every 2 minutes"
+          ]
+        },
+        {
+          "short": "IM 400 micrograms if no IV access",
+          "detail": "Can be repeated. Intranasal naloxone is used in the community and for take-home kits.",
+          "accept": [
+            "400 mcg IM",
+            "0.4 mg intramuscular",
+            "400 micrograms IM if no cannula"
+          ]
+        },
+        {
+          "short": "Titrate to breathing, not alertness",
+          "detail": "Aim for adequate rate and SpO2 without fully reversing. Over-reversal precipitates withdrawal, vomiting and aspiration.",
+          "accept": [
+            "don't fully reverse",
+            "aim for adequate respiration not full wakefulness",
+            "avoid over-reversal",
+            "titrate to respiratory rate and sats"
+          ]
+        }
+      ],
+      "explanation": "Ventilate first, then titrate small IV naloxone doses to respiratory effort. In dependent users, small doses avoid precipitating acute withdrawal.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "opioid-overdose--naloxone-resedation-risks",
+      "group": "Acute care & emergencies",
+      "cluster": "Opioid overdose",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which patients are at risk of re-sedation after naloxone reversal of an opioid overdose?",
+      "items": [
+        {
+          "short": "Long-acting opioid ingestion",
+          "detail": "Methadone has a very long half-life, so toxicity can recur for 24 hours or more.",
+          "accept": [
+            "methadone",
+            "long half-life opioids",
+            "long-acting opioids like methadone"
+          ]
+        },
+        {
+          "short": "Modified-release preparations",
+          "detail": "Slow-release oxycodone or morphine keep being absorbed after naloxone wears off.",
+          "accept": [
+            "slow-release opioids",
+            "sustained-release oxycodone or morphine",
+            "extended-release opioids",
+            "controlled-release preparations"
+          ]
+        },
+        {
+          "short": "Buprenorphine",
+          "detail": "High receptor affinity and long duration. Often needs larger or repeated naloxone doses.",
+          "accept": [
+            "Subutex",
+            "Suboxone",
+            "bupe"
+          ]
+        },
+        {
+          "short": "Large ingestions or body packers",
+          "detail": "Ongoing absorption from a gut depot outlasts each naloxone dose.",
+          "accept": [
+            "massive overdose",
+            "body packing",
+            "drug mules",
+            "swallowed drug packets"
+          ]
+        }
+      ],
+      "explanation": "Naloxone only lasts about 30–90 minutes, which is shorter than most opioids. Any long-acting, slow-release or ongoing source of opioid can re-sedate the patient once naloxone wears off.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "opioid-overdose--opioid-od-observation-disposition",
+      "group": "Acute care & emergencies",
+      "cluster": "Opioid overdose",
+      "kind": "medication",
+      "yield": "core",
+      "question": "After naloxone reversal of an opioid overdose, how long do you observe after a short-acting opioid, what do you do for long-acting opioids, what do you start if sedation recurs, what are the discharge criteria, and what do you provide or arrange at discharge?",
+      "items": [
+        {
+          "short": "Observe at least 4–6 hours",
+          "detail": "Count from the last naloxone dose for short-acting opioids such as heroin.",
+          "accept": [
+            "watch for 4 to 6 hours after the last dose",
+            "minimum 4 to 6 hour observation",
+            "monitor 4 to 6 hours after the last naloxone"
+          ]
+        },
+        {
+          "short": "Admit for long-acting opioids",
+          "detail": "Methadone, buprenorphine or slow-release ingestions need prolonged monitored observation, often 24 hours.",
+          "accept": [
+            "prolonged observation for methadone or buprenorphine",
+            "24-hour monitoring for slow-release opioids",
+            "admit if methadone, bupe or slow-release"
+          ]
+        },
+        {
+          "short": "Naloxone infusion if recurrent sedation",
+          "detail": "Give two-thirds of the effective reversal dose per hour, titrated, in a monitored area.",
+          "accept": [
+            "start a naloxone infusion if they re-sedate",
+            "two-thirds of the reversal dose per hour",
+            "naloxone infusion for recurrent toxicity"
+          ]
+        },
+        {
+          "short": "Discharge when alert, breathing normally",
+          "detail": "Normal respiratory rate and SpO2 on room air, ambulant, with a responsible adult present.",
+          "accept": [
+            "normal resp rate and sats on room air before discharge",
+            "home when awake, ambulant and breathing normally",
+            "discharge once alert with normal observations"
+          ]
+        },
+        {
+          "short": "Take-home naloxone and harm reduction",
+          "detail": "Supply naloxone and refer to drug and alcohol services. Screen for intentional overdose and do a mental state assessment.",
+          "accept": [
+            "give a naloxone kit",
+            "take-home naloxone",
+            "refer to drug and alcohol services",
+            "harm minimisation"
+          ]
+        }
+      ],
+      "explanation": "Observe long enough that the naloxone wears off while still under supervision. Treat recurrent sedation with an infusion, and use discharge as a chance for take-home naloxone and harm reduction.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "paracetamol-overdose--paracetamol-toxic-dose",
+      "group": "Acute care & emergencies",
+      "cluster": "Paracetamol overdose",
+      "kind": "medication",
+      "yield": "high",
+      "question": "In an adult with an acute paracetamol ingestion, what dose thresholds define (a) a potentially hepatotoxic ingestion and (b) a massive ingestion?",
+      "items": [
+        {
+          "short": "≥200 mg/kg or ≥10 g",
+          "detail": "Whichever is less, ingested over less than 8 hours. Needs a 4-hour paracetamol level.",
+          "accept": [
+            "200 milligrams per kilo or 10 grams",
+            "200 mg/kg or 10 g, whichever is less",
+            "at least 200 mg per kg or 10 grams"
+          ]
+        },
+        {
+          "short": "Massive ingestion ≥30 g",
+          "detail": "Or ≥500 mg/kg. Needs a higher acetylcysteine dose, charcoal consideration and toxicology advice.",
+          "accept": [
+            "30 grams or more",
+            "500 mg/kg or more",
+            "massive overdose over 30 g"
+          ]
+        }
+      ],
+      "explanation": "The Australian risk threshold is 200 mg/kg or 10 g, whichever is less. Below it, a reliable single acute ingestion is low risk, although a level is still usually checked in deliberate self-poisoning; massive ingestions change management.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "paracetamol-overdose--paracetamol-4h-level-nomogram",
+      "group": "Acute care & emergencies",
+      "cluster": "Paracetamol overdose",
+      "kind": "medication",
+      "yield": "high",
+      "question": "After a single acute paracetamol ingestion at a known time, when do you take the level, how do you interpret it and decide on treatment, what do you do if the result isn't available by 8 hours, and what other blood test do you send with it?",
+      "items": [
+        {
+          "short": "Take level at 4 hours",
+          "detail": "Absorption is incomplete before 4 hours, so earlier levels can't be interpreted on the nomogram.",
+          "accept": [
+            "4-hour paracetamol level",
+            "level 4 hours post-ingestion",
+            "wait until 4 hours to take the level"
+          ]
+        },
+        {
+          "short": "Plot on the nomogram",
+          "detail": "The single Australian treatment line starts at 150 mg/L (1000 micromol/L) at 4 hours and runs to 24 hours.",
+          "accept": [
+            "use the treatment nomogram",
+            "plot it against the treatment line",
+            "compare with the nomogram line"
+          ]
+        },
+        {
+          "short": "Treat if on or above the line",
+          "detail": "Start acetylcysteine. Below the line, no treatment is needed for an uncomplicated single acute ingestion.",
+          "accept": [
+            "start NAC if above the treatment line",
+            "acetylcysteine if on or over the line",
+            "treat if above the nomogram line"
+          ]
+        },
+        {
+          "short": "Start acetylcysteine if result unavailable by 8 hours",
+          "detail": "Acetylcysteine is nearly 100% protective if started within 8 hours of ingestion.",
+          "accept": [
+            "start NAC if the level won't be back by 8 hours",
+            "don't wait past 8 hours to start acetylcysteine",
+            "start NAC empirically if no result by 8 hours"
+          ]
+        },
+        {
+          "short": "Check ALT with the level",
+          "detail": "A raised ALT suggests established hepatotoxicity and changes management whatever the level.",
+          "accept": [
+            "send LFTs with the level",
+            "check liver function tests",
+            "check transaminases with the level"
+          ]
+        }
+      ],
+      "explanation": "The nomogram is valid only for a single acute ingestion at a known time, with the level taken 4–24 hours after ingestion. Never let waiting for a level push acetylcysteine past 8 hours.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "paracetamol-overdose--paracetamol-nomogram-not-valid",
+      "group": "Acute care & emergencies",
+      "cluster": "Paracetamol overdose",
+      "kind": "medication",
+      "yield": "high",
+      "question": "In which paracetamol overdose situations can the nomogram NOT be used to guide treatment?",
+      "items": [
+        {
+          "short": "Unknown time of ingestion",
+          "detail": "Treat as high risk. Start acetylcysteine if the ingestion was potentially toxic, then check level and ALT.",
+          "accept": [
+            "time of ingestion unknown",
+            "uncertain timing of ingestion",
+            "don't know when they took it"
+          ]
+        },
+        {
+          "short": "Repeated supratherapeutic ingestion",
+          "detail": "Excess intake spread over more than 8 hours. Decide on paracetamol level and ALT instead.",
+          "accept": [
+            "staggered overdose",
+            "staggered ingestion",
+            "repeated excessive dosing over more than 8 hours"
+          ]
+        },
+        {
+          "short": "Modified-release paracetamol",
+          "detail": "Absorption is delayed, so take two levels 4 hours apart. Start acetylcysteine if ≥200 mg/kg or 10 g.",
+          "accept": [
+            "slow-release paracetamol",
+            "Panadol Osteo",
+            "extended-release paracetamol",
+            "MR paracetamol"
+          ]
+        },
+        {
+          "short": "Presentation beyond 24 hours",
+          "detail": "Outside the nomogram's range. Treat if paracetamol is detectable or ALT is raised.",
+          "accept": [
+            "more than 24 hours after ingestion",
+            "late presentation after 24 hours",
+            "presents after 24 hours"
+          ]
+        },
+        {
+          "short": "Level taken before 4 hours",
+          "detail": "Absorption is incomplete, so a low early level is falsely reassuring.",
+          "accept": [
+            "level within 4 hours of ingestion",
+            "early level under 4 hours",
+            "level less than 4 hours post-ingestion"
+          ]
+        }
+      ],
+      "explanation": "The nomogram assumes one acute ingestion at a known time with standard absorption. When that assumption fails, decide on ingested dose, detectable paracetamol and ALT, with a low threshold to treat.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "paracetamol-overdose--acetylcysteine-indications",
+      "group": "Acute care & emergencies",
+      "cluster": "Paracetamol overdose",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the indications for acetylcysteine in paracetamol overdose?",
+      "items": [
+        {
+          "short": "Level on or above nomogram line",
+          "detail": "After a single acute ingestion at a known time, with the level taken 4–24 hours post ingestion.",
+          "accept": [
+            "level above the treatment line",
+            "paracetamol level over the nomogram line",
+            "on or above the line"
+          ]
+        },
+        {
+          "short": "Toxic dose, level unavailable by 8 hours",
+          "detail": "Ingestion ≥200 mg/kg or 10 g. Start immediately rather than wait for the result.",
+          "accept": [
+            "toxic ingestion and the level won't be back within 8 hours",
+            "200 mg/kg or 10 g with no result by 8 hours",
+            "potentially toxic dose and can't get a level by 8 hours"
+          ]
+        },
+        {
+          "short": "Toxic dose after 8 hours or unknown time",
+          "detail": "Start straight away, then reassess once the paracetamol level and ALT are back.",
+          "accept": [
+            "toxic dose presenting more than 8 hours after ingestion",
+            "late presentation over 8 hours or unknown timing",
+            "potentially toxic ingestion at an unknown time"
+          ]
+        },
+        {
+          "short": "Repeated supratherapeutic ingestion",
+          "detail": "If paracetamol is detectable (>20 mg/L) or ALT is raised (>50 U/L).",
+          "accept": [
+            "staggered overdose with detectable level or raised ALT",
+            "repeated excessive dosing with detectable paracetamol or raised ALT",
+            "staggered ingestion"
+          ]
+        },
+        {
+          "short": "Evidence of hepatotoxicity",
+          "detail": "Raised ALT with any history of paracetamol overdose, even if paracetamol is undetectable.",
+          "accept": [
+            "raised ALT",
+            "deranged LFTs",
+            "elevated transaminases",
+            "liver injury"
+          ]
+        },
+        {
+          "short": "Modified-release toxic ingestion",
+          "detail": "≥200 mg/kg or 10 g. Start and continue guided by serial levels.",
+          "accept": [
+            "slow-release paracetamol overdose",
+            "toxic dose of Panadol Osteo",
+            "toxic dose of MR paracetamol"
+          ]
+        }
+      ],
+      "explanation": "Acetylcysteine is safe and most effective within 8 hours, so treat whenever the risk is uncertain. These are the cases where the nomogram can't reassure you.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "paracetamol-overdose--acetylcysteine-regimen",
+      "group": "Acute care & emergencies",
+      "cluster": "Paracetamol overdose",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What doses and infusion durations make up the standard Australian acetylcysteine regimen for paracetamol overdose, and how is it modified for a very high paracetamol level?",
+      "items": [
+        {
+          "short": "Bag 1: 200 mg/kg over 4 hours",
+          "detail": "The two-bag regimen has fewer anaphylactoid reactions than the old three-bag regimen.",
+          "accept": [
+            "200 milligrams per kilo over four hours",
+            "first bag 200 per kilo over 4 hours",
+            "200 mg/kg in the first 4 hours",
+            "first infusion of 200 mg per kg over 4 hours"
+          ]
+        },
+        {
+          "short": "Bag 2: 100 mg/kg over 16 hours",
+          "detail": "Total 20-hour infusion. Check paracetamol and ALT before stopping, and continue if still abnormal.",
+          "accept": [
+            "100 milligrams per kilo over sixteen hours",
+            "second bag 100 per kilo over 16 hours",
+            "then 100 mg/kg over the next 16 hours",
+            "second infusion of 100 mg per kg over 16 hours"
+          ]
+        },
+        {
+          "short": "Double bag 2 if high level",
+          "detail": "Use 200 mg/kg over 16 hours if the level is ≥ double the nomogram line. Seek toxicology advice.",
+          "accept": [
+            "double the second bag if the level is twice the nomogram line",
+            "second bag 200 mg/kg over 16 hours if level is double the treatment line",
+            "increase the second bag to 200 per kilo for a very high paracetamol level",
+            "double-dose second infusion if level over twice the nomogram"
+          ]
+        }
+      ],
+      "explanation": "The current Australian regimen is two bags over 20 hours, with the second bag intensified when the paracetamol level is very high. Stopping is guided by end-of-infusion paracetamol and ALT.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "upper-gi-bleed--glasgow-blatchford-components",
+      "group": "Acute care & emergencies",
+      "cluster": "Upper GI bleed",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the components of the Glasgow-Blatchford score?",
+      "items": [
+        {
+          "short": "Blood urea",
+          "detail": "Rises with digested blood protein and hypovolaemia. Higher urea scores more points.",
+          "accept": [
+            "urea",
+            "serum urea",
+            "BUN",
+            "blood urea nitrogen"
+          ]
+        },
+        {
+          "short": "Haemoglobin",
+          "detail": "Thresholds differ by sex. Lower Hb scores more.",
+          "accept": [
+            "Hb",
+            "haemoglobin level",
+            "hemoglobin"
+          ]
+        },
+        {
+          "short": "Systolic blood pressure",
+          "detail": "Points start below 110 mmHg.",
+          "accept": [
+            "systolic BP",
+            "SBP",
+            "systolic pressure",
+            "systolic"
+          ]
+        },
+        {
+          "short": "Heart rate ≥100",
+          "detail": "Tachycardia is an early sign of significant blood loss.",
+          "accept": [
+            "heart rate",
+            "pulse rate",
+            "tachycardia",
+            "pulse of 100 or more",
+            "heart rate over 100"
+          ]
+        },
+        {
+          "short": "Melaena",
+          "detail": "Black tarry stool indicates a significant upper GI bleed.",
+          "accept": [
+            "black tarry stools",
+            "melena",
+            "black stools",
+            "malaena"
+          ]
+        },
+        {
+          "short": "Syncope",
+          "detail": "Suggests haemodynamically significant blood loss.",
+          "accept": [
+            "fainting",
+            "passing out",
+            "syncopal episode",
+            "blackout"
+          ]
+        },
+        {
+          "short": "Hepatic disease",
+          "detail": "Known liver disease or cirrhosis raises the risk, including variceal bleeding.",
+          "accept": [
+            "liver disease",
+            "cirrhosis",
+            "chronic liver disease",
+            "hepatic failure"
+          ]
+        },
+        {
+          "short": "Cardiac failure",
+          "detail": "Known heart failure reduces tolerance of blood loss.",
+          "accept": [
+            "heart failure",
+            "CCF",
+            "congestive heart failure",
+            "HF"
+          ]
+        }
+      ],
+      "explanation": "The Glasgow-Blatchford score predicts the need for intervention (transfusion, endoscopic therapy or surgery) before endoscopy. A score of 0–1 identifies low-risk patients suitable for outpatient management.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "upper-gi-bleed--ugib-resuscitation",
+      "group": "Acute care & emergencies",
+      "cluster": "Upper GI bleed",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the initial resuscitation of a patient with an acute upper GI bleed?",
+      "items": [
+        {
+          "short": "ABCDE and airway protection",
+          "detail": "Intubate if massive haematemesis or reduced GCS, especially before endoscopy.",
+          "accept": [
+            "A to E assessment and protect the airway",
+            "airway, breathing, circulation and secure the airway",
+            "ABC approach and intubate to protect the airway",
+            "DRSABCDE with airway protection"
+          ]
+        },
+        {
+          "short": "Two large-bore IV cannulae",
+          "detail": "At least 16G, in the antecubital fossae, for rapid fluid and blood.",
+          "accept": [
+            "two large-bore cannulas",
+            "two wide-bore IV lines",
+            "bilateral large-bore cannulae",
+            "two 16 gauge cannulas",
+            "2 big IV cannulas"
+          ]
+        },
+        {
+          "short": "Bloods including group and crossmatch",
+          "detail": "FBC, UEC (urea), LFTs, coagulation profile, and a venous gas for lactate and Hb.",
+          "accept": [
+            "bloods and crossmatch",
+            "type and crossmatch",
+            "group and crossmatch",
+            "crossmatch blood with routine bloods"
+          ]
+        },
+        {
+          "short": "Restrictive transfusion",
+          "detail": "Target Hb 70–90 g/L, or about 80 if cardiovascular disease. Activate massive transfusion protocol if exsanguinating.",
+          "accept": [
+            "restrictive transfusion threshold",
+            "transfuse if Hb below 70",
+            "target Hb 70 to 90",
+            "transfuse to a target haemoglobin of 70–90"
+          ]
+        },
+        {
+          "short": "Correct coagulopathy and stop anticoagulants",
+          "detail": "Reverse warfarin with prothrombinex and vitamin K. Idarucizumab for dabigatran. Platelets if severely low.",
+          "accept": [
+            "reverse anticoagulation",
+            "correct clotting and withhold anticoagulants",
+            "reverse the anticoagulant and fix any coagulopathy",
+            "stop blood thinners and correct clotting"
+          ]
+        },
+        {
+          "short": "Nil by mouth and IDC",
+          "detail": "Prepare for endoscopy. Monitor urine output as a guide to perfusion.",
+          "accept": [
+            "NBM and catheter",
+            "keep fasted and insert a urinary catheter",
+            "NPO and indwelling catheter",
+            "fasting and IDC for urine output"
+          ]
+        }
+      ],
+      "explanation": "Resuscitate before scoping. Restrictive transfusion improves outcomes, particularly in variceal bleeding, where over-transfusion raises portal pressure.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "upper-gi-bleed--ugib-endoscopy-timing",
+      "group": "Acute care & emergencies",
+      "cluster": "Upper GI bleed",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In acute upper GI bleeding, how soon should endoscopy be performed for: most admitted patients, patients unstable despite resuscitation, suspected variceal bleeding, and very low-risk patients on the Glasgow-Blatchford score?",
+      "items": [
+        {
+          "short": "Within 24 hours for most",
+          "detail": "Applies to all admitted patients, once adequately resuscitated.",
+          "accept": [
+            "endoscopy within 24 hours",
+            "scope within a day of admission",
+            "early endoscopy within 24 hours once resuscitated"
+          ]
+        },
+        {
+          "short": "Urgent if unstable despite resuscitation",
+          "detail": "Persistent haemodynamic instability or ongoing bleeding needs immediate endoscopy after resuscitation.",
+          "accept": [
+            "immediate endoscopy if haemodynamically unstable despite resus",
+            "emergency scope if still unstable after resuscitation",
+            "urgent endoscopy for ongoing bleeding or instability"
+          ]
+        },
+        {
+          "short": "Within 12 hours if suspected variceal",
+          "detail": "For example, known cirrhosis or stigmata of chronic liver disease. Start vasoactive drugs beforehand.",
+          "accept": [
+            "suspected variceal bleed within 12 hours",
+            "scope within 12 hours for suspected varices",
+            "endoscopy within 12 hours if varices suspected"
+          ]
+        },
+        {
+          "short": "Outpatient if Blatchford 0–1",
+          "detail": "Very low-risk patients can be discharged for elective outpatient endoscopy.",
+          "accept": [
+            "Glasgow-Blatchford score 0 or 1 can have outpatient endoscopy",
+            "GBS of 1 or less, discharge for outpatient scope",
+            "Blatchford score of 1 or less managed as outpatient"
+          ]
+        }
+      ],
+      "explanation": "Endoscopy is both diagnostic and therapeutic but should follow resuscitation. If endoscopic haemostasis fails, the next step is interventional radiology embolisation or surgery.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "upper-gi-bleed--ugib-ulcer-post-endoscopy",
+      "group": "Acute care & emergencies",
+      "cluster": "Upper GI bleed",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What is the ongoing management after endoscopic haemostasis of a bleeding peptic ulcer?",
+      "items": [
+        {
+          "short": "High-dose IV PPI for 72 hours then oral PPI",
+          "detail": "Includes: High-dose IV PPI for 72 hours; Then oral PPI (Continue for about 8 weeks to heal the ulcer, longer if NSAIDs or antiplatelets continue.)",
+          "accept": [
+            "High-dose IV PPI for 72 hours",
+            "IV pantoprazole infusion for 3 days",
+            "PPI infusion for 72 hours",
+            "high-dose intravenous proton pump inhibitor for three days",
+            "80 mg pantoprazole bolus then 8 mg an hour for 72 hours",
+            "Then oral PPI"
+          ]
+        },
+        {
+          "short": "Test and eradicate H. pylori",
+          "detail": "Biopsy or urea breath test. Confirm eradication afterwards; a false negative is possible during an acute bleed or on PPI.",
+          "accept": [
+            "H pylori testing and eradication",
+            "test for Helicobacter and treat it",
+            "check for H. pylori and give eradication therapy",
+            "Helicobacter eradication"
+          ]
+        },
+        {
+          "short": "Stop NSAIDs",
+          "detail": "Review aspirin and anticoagulants. Restart aspirin early if indicated for secondary prevention.",
+          "accept": [
+            "cease anti-inflammatories",
+            "stop non-steroidals",
+            "avoid NSAIDs",
+            "withdraw NSAIDs like ibuprofen"
+          ]
+        }
+      ],
+      "explanation": "High-dose PPI keeps gastric pH high so the clot stays stable. Long-term prevention depends on eradicating H. pylori and removing NSAIDs.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "upper-gi-bleed--ugib-variceal-specific",
+      "group": "Acute care & emergencies",
+      "cluster": "Upper GI bleed",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In a suspected variceal upper GI bleed, what additional drug treatments and endoscopic therapy are required, and what are the options if bleeding is uncontrolled or recurs?",
+      "items": [
+        {
+          "short": "Terlipressin or octreotide",
+          "detail": "Start before endoscopy to reduce portal pressure. Terlipressin 2 mg IV 4-hourly; continue for 2–5 days.",
+          "accept": [
+            "terlipressin",
+            "octreotide",
+            "vasoactive therapy like terlipressin",
+            "somatostatin analogue"
+          ]
+        },
+        {
+          "short": "Prophylactic IV antibiotics",
+          "detail": "Ceftriaxone 1 g IV daily, up to 7 days. Reduces infection, rebleeding and mortality in cirrhosis.",
+          "accept": [
+            "IV ceftriaxone",
+            "antibiotic prophylaxis",
+            "prophylactic ceftriaxone",
+            "IV antibiotics"
+          ]
+        },
+        {
+          "short": "Endoscopic band ligation",
+          "detail": "First-line endoscopic therapy for oesophageal varices. Gastric varices may need cyanoacrylate glue.",
+          "accept": [
+            "banding",
+            "variceal banding",
+            "EVL",
+            "band ligation"
+          ]
+        },
+        {
+          "short": "Balloon tamponade",
+          "detail": "Sengstaken-Blakemore or Minnesota tube as a temporary bridge for uncontrolled bleeding.",
+          "accept": [
+            "Sengstaken-Blakemore tube",
+            "Sengstaken tube",
+            "Minnesota tube",
+            "SB tube"
+          ]
+        },
+        {
+          "short": "TIPS",
+          "detail": "For refractory or recurrent bleeding despite endoscopic and pharmacological therapy.",
+          "accept": [
+            "transjugular intrahepatic portosystemic shunt",
+            "TIPSS",
+            "TIPS procedure"
+          ]
+        }
+      ],
+      "explanation": "Variceal bleeds need vasoactive drugs and antibiotics from presentation, then band ligation. Tamponade and TIPS are rescue options. Secondary prophylaxis is a non-selective beta-blocker plus repeat banding.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "head-injury--gcs-components",
+      "group": "Acute care & emergencies",
+      "cluster": "Head injury",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the three components of the Glasgow Coma Scale and the score range for each?",
+      "items": [
+        {
+          "short": "Eye opening 1–4",
+          "detail": "4 spontaneous, 3 to voice, 2 to pressure, 1 none.",
+          "accept": [
+            "eyes out of 4",
+            "eye response scored 1 to 4",
+            "eye opening out of four",
+            "E out of 4"
+          ]
+        },
+        {
+          "short": "Verbal response 1–5",
+          "detail": "5 oriented, 4 confused, 3 inappropriate words, 2 sounds, 1 none.",
+          "accept": [
+            "verbal out of 5",
+            "verbal score 1 to 5",
+            "V out of five",
+            "best verbal response out of 5"
+          ]
+        },
+        {
+          "short": "Motor response 1–6",
+          "detail": "6 obeys, 5 localises, 4 normal flexion, 3 abnormal flexion, 2 extension, 1 none.",
+          "accept": [
+            "motor out of 6",
+            "best motor response 1 to 6",
+            "M out of six",
+            "motor score out of 6"
+          ]
+        }
+      ],
+      "explanation": "GCS ranges from 3 to 15. Severity is mild 13–15, moderate 9–12 and severe ≤8, and GCS ≤8 generally means the airway needs securing. Report the best response in each component, e.g. E3V4M6.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "head-injury--ct-head-indications-adult",
+      "group": "Acute care & emergencies",
+      "cluster": "Head injury",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In an adult with a minor head injury, what are the indications for a CT head?",
+      "items": [
+        {
+          "short": "GCS <15 at 2 hours",
+          "detail": "Persistent reduced consciousness after injury. GCS <13 on initial assessment warrants immediate CT.",
+          "accept": [
+            "GCS less than 15 two hours after injury",
+            "not back to GCS 15 by 2 hours",
+            "GCS under 15 at two hours"
+          ]
+        },
+        {
+          "short": "Suspected skull fracture",
+          "detail": "Open/depressed fracture, or basal signs: periorbital bruising, Battle sign, haemotympanum, CSF leak.",
+          "accept": [
+            "possible skull fracture",
+            "suspected open or depressed skull fracture",
+            "signs of a basal skull fracture",
+            "clinical signs of skull fracture"
+          ]
+        },
+        {
+          "short": "Seizure or focal neurological deficit",
+          "detail": "Post-traumatic seizure or new focal signs suggest intracranial injury.",
+          "accept": [
+            "post-traumatic seizure or focal neurology",
+            "fit or new focal neurological signs",
+            "seizure or focal neuro deficit"
+          ]
+        },
+        {
+          "short": "Vomiting ≥2 episodes",
+          "detail": "Repeated vomiting suggests intracranial injury or raised intracranial pressure.",
+          "accept": [
+            "vomiting twice or more",
+            "more than one episode of vomiting",
+            "repeated vomiting",
+            "two or more vomits"
+          ]
+        },
+        {
+          "short": "Age ≥65",
+          "detail": "Higher risk of intracranial bleeding, especially subdural.",
+          "accept": [
+            "65 or older",
+            "over 65",
+            "aged 65 and above"
+          ]
+        },
+        {
+          "short": "Anticoagulation or coagulopathy",
+          "detail": "Includes warfarin, DOACs and bleeding disorders. CT even if GCS is 15.",
+          "accept": [
+            "on blood thinners or a bleeding disorder",
+            "anticoagulated",
+            "on warfarin or a DOAC",
+            "bleeding tendency or anticoagulants"
+          ]
+        },
+        {
+          "short": "Amnesia >30 minutes",
+          "detail": "Retrograde amnesia for events more than 30 minutes before impact.",
+          "accept": [
+            "more than 30 minutes of retrograde amnesia",
+            "retrograde amnesia over half an hour",
+            "can't remember events more than 30 minutes before the injury"
+          ]
+        },
+        {
+          "short": "Dangerous mechanism",
+          "detail": "Pedestrian struck, ejection from vehicle, fall >1 m or 5 stairs.",
+          "accept": [
+            "high-risk mechanism",
+            "dangerous mechanism of injury",
+            "high-risk mechanism like pedestrian struck or fall from over a metre"
+          ]
+        }
+      ],
+      "explanation": "Most of these come from the Canadian CT Head Rule, which underpins Australian ED minor head injury guidelines. Australian practice adds anticoagulation, post-traumatic seizure and focal neurological deficit as indications.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "head-injury--extradural-vs-subdural",
+      "group": "Acute care & emergencies",
+      "cluster": "Head injury",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Compare an extradural haematoma with a subdural haematoma by source vessel, CT shape, clinical course and typical patient.",
+      "items": [
+        {
+          "short": "Source vessel",
+          "detail": "Extradural: middle meningeal artery. Subdural: torn bridging veins.",
+          "accept": [
+            "middle meningeal artery versus bridging veins",
+            "extradural is arterial, subdural is venous",
+            "arterial versus venous bleed"
+          ]
+        },
+        {
+          "short": "CT shape",
+          "detail": "Extradural: biconvex/lentiform, does not cross sutures. Subdural: crescentic, crosses sutures but not midline.",
+          "accept": [
+            "lens-shaped versus crescent-shaped",
+            "biconvex versus crescentic on CT",
+            "lentiform extradural, crescent subdural",
+            "extradural doesn't cross sutures, subdural does"
+          ]
+        },
+        {
+          "short": "Clinical course",
+          "detail": "Extradural: lucid interval then rapid deterioration. Subdural: gradual, fluctuating confusion (chronic).",
+          "accept": [
+            "lucid interval in extradural",
+            "extradural has a lucid interval then rapid decline, subdural is gradual",
+            "rapid versus gradual deterioration",
+            "subdural causes fluctuating confusion"
+          ]
+        },
+        {
+          "short": "Typical patient",
+          "detail": "Extradural: young, temporal bone fracture. Subdural: elderly, alcohol use, anticoagulated, minor trauma.",
+          "accept": [
+            "young versus elderly patients",
+            "extradural in young people with temporal fracture, subdural in the elderly",
+            "subdural in elderly alcoholics or anticoagulated patients"
+          ]
+        }
+      ],
+      "explanation": "Extradural haematoma is an arterial bleed that can kill quickly after a lucid interval and needs urgent neurosurgical evacuation. Subdural haematoma is venous, often chronic, and classically affects atrophic brains in the elderly.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "head-injury--basal-skull-fracture-signs",
+      "group": "Acute care & emergencies",
+      "cluster": "Head injury",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the clinical signs of a basal skull fracture?",
+      "items": [
+        {
+          "short": "Periorbital ecchymosis",
+          "detail": "'Raccoon eyes', bilateral and sparing the tarsal plate.",
+          "accept": [
+            "raccoon eyes",
+            "panda eyes",
+            "periorbital bruising",
+            "bilateral black eyes"
+          ]
+        },
+        {
+          "short": "Battle sign",
+          "detail": "Mastoid bruising, often delayed 24–48 hours.",
+          "accept": [
+            "Battle's sign",
+            "mastoid bruising",
+            "bruising behind the ear",
+            "retroauricular ecchymosis"
+          ]
+        },
+        {
+          "short": "Haemotympanum",
+          "detail": "Blood behind the tympanic membrane on otoscopy.",
+          "accept": [
+            "blood behind the eardrum",
+            "hemotympanum",
+            "blood in the middle ear"
+          ]
+        },
+        {
+          "short": "CSF rhinorrhoea or otorrhoea",
+          "detail": "Clear fluid from the nose or ear. Positive for beta-2 transferrin.",
+          "accept": [
+            "CSF leak from the nose or ear",
+            "clear fluid from the nose or ears",
+            "CSF leak",
+            "cerebrospinal fluid leaking from nose or ears"
+          ]
+        }
+      ],
+      "explanation": "Any sign of basal skull fracture mandates CT head. Avoid nasogastric tubes and nasal airways because of the risk of intracranial placement.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "head-injury--cushings-triad",
+      "group": "Acute care & emergencies",
+      "cluster": "Head injury",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is Cushing's triad?",
+      "items": [
+        {
+          "short": "Hypertension",
+          "detail": "Rising systolic BP with widening pulse pressure to maintain cerebral perfusion.",
+          "accept": [
+            "high blood pressure",
+            "rising blood pressure",
+            "raised BP",
+            "hypertensive"
+          ]
+        },
+        {
+          "short": "Bradycardia",
+          "detail": "Reflex response to the rising blood pressure.",
+          "accept": [
+            "slow heart rate",
+            "slow pulse",
+            "low heart rate",
+            "bradycardic"
+          ]
+        },
+        {
+          "short": "Irregular respiration",
+          "detail": "Abnormal breathing pattern from brainstem compression, e.g. Cheyne–Stokes or apnoea.",
+          "accept": [
+            "irregular breathing",
+            "abnormal breathing pattern",
+            "irregular respirations",
+            "Cheyne-Stokes breathing"
+          ]
+        }
+      ],
+      "explanation": "Cushing's triad is a late, pre-terminal sign of raised intracranial pressure with impending herniation. Management is emergency neuroprotective measures and urgent neurosurgical input.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bradyarrhythmias--atropine-unstable-bradycardia",
+      "group": "Acute care & emergencies",
+      "cluster": "Bradyarrhythmias",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What is the first-line drug for bradycardia with adverse features? Give its dose, route, repeat interval and maximum dose.",
+      "items": [
+        {
+          "short": "Atropine",
+          "detail": "0.5–0.6 mg IV bolus, repeated every 3–5 minutes to a maximum of 3 mg.",
+          "accept": [
+            "IV atropine",
+            "atropine sulfate",
+            "atropine 600 micrograms IV",
+            "atropine 0.5 mg IV bolus"
+          ]
+        }
+      ],
+      "explanation": "Atropine is a muscarinic antagonist that blocks vagal tone at the SA and AV nodes. It works best for sinus bradycardia and AV nodal block. Doses below 0.5 mg can paradoxically worsen bradycardia.",
+      "provenance": "generated",
+      "sources": [
+        "Atropine"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bradyarrhythmias--bradycardia-adverse-features",
+      "group": "Acute care & emergencies",
+      "cluster": "Bradyarrhythmias",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Which adverse features in a bradycardic patient mandate treatment?",
+      "items": [
+        {
+          "short": "Shock",
+          "detail": "Hypotension (e.g. SBP <90), pallor, sweating, cold peripheries, reduced consciousness.",
+          "accept": [
+            "hypotension",
+            "low blood pressure",
+            "systolic below 90",
+            "signs of shock",
+            "poor peripheral perfusion"
+          ]
+        },
+        {
+          "short": "Syncope",
+          "detail": "Transient loss of consciousness from cerebral hypoperfusion.",
+          "accept": [
+            "fainting",
+            "blackouts",
+            "transient loss of consciousness",
+            "passing out"
+          ]
+        },
+        {
+          "short": "Myocardial ischaemia",
+          "detail": "Chest pain or ischaemic ECG changes.",
+          "accept": [
+            "chest pain",
+            "cardiac ischaemia",
+            "ischaemic chest pain",
+            "ischaemic ECG changes",
+            "angina"
+          ]
+        },
+        {
+          "short": "Heart failure",
+          "detail": "Pulmonary oedema or raised JVP.",
+          "accept": [
+            "pulmonary oedema",
+            "raised JVP",
+            "cardiac failure",
+            "left ventricular failure"
+          ]
+        }
+      ],
+      "explanation": "Any adverse feature means immediate treatment, starting with atropine and escalating to pacing or a catecholamine infusion. Without adverse features, assess the risk of asystole instead.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bradyarrhythmias--atropine-refractory-bradycardia",
+      "group": "Acute care & emergencies",
+      "cluster": "Bradyarrhythmias",
+      "kind": "medication",
+      "yield": "high",
+      "question": "If unstable bradycardia does not respond to atropine, what are the next treatment options?",
+      "items": [
+        {
+          "short": "Transcutaneous pacing",
+          "detail": "Pads anterior–posterior, with sedation and analgesia. Confirm mechanical capture with a palpable pulse.",
+          "accept": [
+            "external pacing",
+            "pacing through the pads",
+            "percutaneous pacing",
+            "TCP"
+          ]
+        },
+        {
+          "short": "Adrenaline infusion",
+          "detail": "Titrated, e.g. 2–10 microg/min IV, as a bridge to pacing.",
+          "accept": [
+            "epinephrine infusion",
+            "adrenaline drip",
+            "IV adrenaline infusion"
+          ]
+        },
+        {
+          "short": "Isoprenaline infusion",
+          "detail": "Beta agonist that increases rate. Useful in heart block or post-transplant.",
+          "accept": [
+            "isoproterenol infusion",
+            "isoprenaline drip",
+            "IV isoprenaline"
+          ]
+        },
+        {
+          "short": "Transvenous pacing",
+          "detail": "Definitive temporary pacing arranged by cardiology/ICU, followed by a permanent pacemaker if indicated.",
+          "accept": [
+            "temporary pacing wire",
+            "temporary transvenous pacemaker",
+            "pacing wire",
+            "TVP"
+          ]
+        },
+        {
+          "short": "Specific antidotes",
+          "detail": "For example glucagon for beta-blocker toxicity, calcium for calcium channel blocker toxicity, digoxin Fab for digoxin toxicity.",
+          "accept": [
+            "antidotes for drug toxicity",
+            "glucagon for beta-blocker overdose",
+            "calcium for calcium channel blocker overdose",
+            "Digibind for digoxin toxicity",
+            "digoxin-specific antibody fragments"
+          ]
+        }
+      ],
+      "explanation": "Atropine buys time but often fails in infranodal block. Pacing or a chronotropic infusion bridges the patient to transvenous and then permanent pacing. Always look for a reversible cause such as drugs, hyperkalaemia or ischaemia.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bradyarrhythmias--asystole-risk-bradycardia",
+      "group": "Acute care & emergencies",
+      "cluster": "Bradyarrhythmias",
+      "kind": "condition",
+      "yield": "core",
+      "question": "Which bradyarrhythmia findings indicate a high risk of asystole requiring pacing, even if the patient currently looks stable?",
+      "items": [
+        {
+          "short": "Mobitz II block",
+          "detail": "Infranodal disease that can progress suddenly to complete heart block.",
+          "accept": [
+            "Mobitz type 2",
+            "second degree heart block Mobitz type II",
+            "type 2 second degree AV block"
+          ]
+        },
+        {
+          "short": "Complete heart block, broad QRS",
+          "detail": "Unreliable ventricular escape rhythm that responds poorly to atropine.",
+          "accept": [
+            "third degree heart block with broad complexes",
+            "complete heart block with a wide QRS",
+            "CHB with a broad escape rhythm",
+            "complete heart block with ventricular escape"
+          ]
+        },
+        {
+          "short": "Recent asystole",
+          "detail": "An episode of asystole indicates a high risk of recurrence.",
+          "accept": [
+            "previous episode of asystole",
+            "recent asystolic episode",
+            "has already had asystole"
+          ]
+        },
+        {
+          "short": "Ventricular pauses >3 seconds",
+          "detail": "Long pauses predict asystole.",
+          "accept": [
+            "pauses over 3 seconds",
+            "pauses longer than three seconds",
+            "ventricular standstill over 3 seconds"
+          ]
+        }
+      ],
+      "explanation": "Atropine works at the AV node, so it is often ineffective in infranodal block. These patients need pacing arranged early. In denervated heart transplant patients, atropine is ineffective and may cause paradoxical block.",
+      "provenance": "generated",
+      "sources": [
+        "Atropine"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bradyarrhythmias--complete-heart-block-causes",
+      "group": "Acute care & emergencies",
+      "cluster": "Bradyarrhythmias",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the causes of complete heart block?",
+      "items": [
+        {
+          "short": "Inferior MI",
+          "detail": "RCA supplies the AV node. Usually narrow escape rhythm and often transient.",
+          "accept": [
+            "inferior STEMI",
+            "inferior myocardial infarction",
+            "right coronary artery infarct",
+            "RCA occlusion"
+          ]
+        },
+        {
+          "short": "Anterior MI",
+          "detail": "Septal infarction gives a broad escape rhythm with poor prognosis. Usually needs pacing.",
+          "accept": [
+            "anterior STEMI",
+            "anterior myocardial infarction",
+            "septal infarction",
+            "LAD infarct"
+          ]
+        },
+        {
+          "short": "AV nodal blocking drugs",
+          "detail": "Beta-blockers, verapamil, diltiazem, digoxin, amiodarone.",
+          "accept": [
+            "drug-induced",
+            "rate-limiting drugs",
+            "beta-blockers, calcium channel blockers or digoxin",
+            "AV node blockers"
+          ]
+        },
+        {
+          "short": "Degenerative conduction fibrosis",
+          "detail": "Idiopathic age-related fibrosis. The commonest cause in the elderly.",
+          "accept": [
+            "idiopathic fibrosis",
+            "age-related fibrosis of the conducting system",
+            "degeneration of the conduction system",
+            "Lenègre's disease",
+            "Lev's disease"
+          ]
+        },
+        {
+          "short": "Hyperkalaemia",
+          "detail": "Reversible metabolic cause. Check K+ urgently.",
+          "accept": [
+            "high potassium",
+            "raised potassium",
+            "high K"
+          ]
+        },
+        {
+          "short": "Infiltrative disease",
+          "detail": "Sarcoidosis, amyloidosis.",
+          "accept": [
+            "sarcoidosis",
+            "amyloidosis",
+            "cardiac sarcoid",
+            "infiltrative cardiomyopathy"
+          ]
+        },
+        {
+          "short": "Infection",
+          "detail": "Lyme disease, endocarditis with aortic root abscess, rheumatic fever.",
+          "accept": [
+            "infective causes",
+            "Lyme disease",
+            "endocarditis with aortic root abscess",
+            "rheumatic fever"
+          ]
+        },
+        {
+          "short": "Post cardiac procedure",
+          "detail": "Aortic valve surgery, TAVI, septal ablation.",
+          "accept": [
+            "after cardiac surgery",
+            "after aortic valve replacement",
+            "post TAVI",
+            "after septal ablation",
+            "iatrogenic"
+          ]
+        }
+      ],
+      "explanation": "Separate reversible causes (ischaemia, drugs, hyperkalaemia) from structural ones needing a permanent pacemaker. A narrow escape rhythm suggests nodal block and a broad one infranodal block. Congenital complete heart block is linked to maternal anti-Ro antibodies.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bradyarrhythmias--atropine-adverse-effects",
+      "group": "Acute care & emergencies",
+      "cluster": "Bradyarrhythmias",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are the adverse effects of atropine?",
+      "items": [
+        {
+          "short": "Tachycardia",
+          "detail": "Can worsen myocardial ischaemia in acute coronary syndrome.",
+          "accept": [
+            "fast heart rate",
+            "sinus tachycardia",
+            "raised heart rate"
+          ]
+        },
+        {
+          "short": "Dry mouth",
+          "detail": "Reduced salivary secretion.",
+          "accept": [
+            "xerostomia",
+            "reduced saliva",
+            "reduced salivation"
+          ]
+        },
+        {
+          "short": "Urinary retention",
+          "detail": "Especially in older men with prostatic hypertrophy.",
+          "accept": [
+            "retention of urine",
+            "unable to pass urine",
+            "can't pee"
+          ]
+        },
+        {
+          "short": "Blurred vision, mydriasis",
+          "detail": "Can precipitate acute angle-closure glaucoma.",
+          "accept": [
+            "blurred vision",
+            "dilated pupils",
+            "pupil dilation",
+            "blurry vision"
+          ]
+        },
+        {
+          "short": "Delirium",
+          "detail": "Central anticholinergic effects, more common in the elderly.",
+          "accept": [
+            "confusion",
+            "acute confusional state",
+            "central anticholinergic syndrome"
+          ]
+        },
+        {
+          "short": "Hyperthermia",
+          "detail": "Reduced sweating, especially with large doses as in organophosphate poisoning.",
+          "accept": [
+            "high temperature",
+            "raised body temperature",
+            "overheating",
+            "pyrexia"
+          ]
+        }
+      ],
+      "explanation": "These are the anticholinergic toxidrome: 'hot as a hare, dry as a bone, blind as a bat, mad as a hatter, full as a flask'. In organophosphate poisoning, drying of secretions is the endpoint for titration.",
+      "provenance": "generated",
+      "sources": [
+        "Atropine"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "unstable-tachyarrhythmias--tachyarrhythmia-adverse-features",
+      "group": "Acute care & emergencies",
+      "cluster": "Unstable tachyarrhythmias",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What adverse features make a tachyarrhythmia 'unstable'?",
+      "items": [
+        {
+          "short": "Shock",
+          "detail": "Hypotension (e.g. SBP <90), pallor, sweating, cool peripheries.",
+          "accept": [
+            "hypotension",
+            "low blood pressure",
+            "systolic below 90",
+            "signs of shock",
+            "poor peripheral perfusion"
+          ]
+        },
+        {
+          "short": "Syncope or altered consciousness",
+          "detail": "Cerebral hypoperfusion.",
+          "accept": [
+            "fainting",
+            "blackouts",
+            "loss of consciousness",
+            "reduced consciousness",
+            "reduced GCS"
+          ]
+        },
+        {
+          "short": "Myocardial ischaemia",
+          "detail": "Ischaemic chest pain or ECG changes.",
+          "accept": [
+            "chest pain",
+            "cardiac ischaemia",
+            "ischaemic chest pain",
+            "ischaemic ECG changes",
+            "angina"
+          ]
+        },
+        {
+          "short": "Heart failure",
+          "detail": "Pulmonary oedema or raised JVP.",
+          "accept": [
+            "pulmonary oedema",
+            "raised JVP",
+            "cardiac failure",
+            "left ventricular failure"
+          ]
+        }
+      ],
+      "explanation": "Any adverse feature attributable to the arrhythmia means electrical rather than pharmacological treatment. The usual treatment is synchronised DC cardioversion. Rates below 150 rarely cause instability on their own, so consider another cause.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "unstable-tachyarrhythmias--unstable-tachy-management",
+      "group": "Acute care & emergencies",
+      "cluster": "Unstable tachyarrhythmias",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In a tachyarrhythmia with a pulse and adverse features, what is the immediate treatment and how is it delivered (including what the conscious patient needs), what drug do you give if it fails, and what else must you address?",
+      "items": [
+        {
+          "short": "Synchronised DC cardioversion, up to three shocks",
+          "detail": "Includes: Synchronised DC cardioversion; Up to three shocks (Increase energy (up to maximum) if unsuccessful.)",
+          "accept": [
+            "Synchronised DC cardioversion",
+            "synchronised cardioversion",
+            "synchronised shock",
+            "DC cardioversion",
+            "electrical cardioversion",
+            "Up to three shocks"
+          ]
+        },
+        {
+          "short": "Procedural sedation",
+          "detail": "Conscious patients need sedation or anaesthesia by a skilled airway operator.",
+          "accept": [
+            "sedation",
+            "sedate the patient",
+            "general anaesthetic",
+            "anaesthesia"
+          ]
+        },
+        {
+          "short": "Amiodarone",
+          "detail": "300 mg (about 5 mg/kg) IV over 10–20 minutes if cardioversion fails, then repeat shock and infuse 900 mg over 24 hours.",
+          "accept": [
+            "IV amiodarone",
+            "amiodarone 300 mg",
+            "amiodarone loading dose"
+          ]
+        },
+        {
+          "short": "Correct reversible causes",
+          "detail": "Potassium, magnesium, hypoxia, ischaemia, sepsis, hypovolaemia.",
+          "accept": [
+            "treat reversible causes",
+            "treat the underlying cause",
+            "correct electrolytes",
+            "correct potassium and magnesium"
+          ]
+        }
+      ],
+      "explanation": "Unstable patients with a pulse get synchronised cardioversion, following the ANZCOR acute dysrhythmia algorithm. Drugs are second-line, mainly amiodarone.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "unstable-tachyarrhythmias--unsynchronised-defibrillation-indications",
+      "group": "Acute care & emergencies",
+      "cluster": "Unstable tachyarrhythmias",
+      "kind": "condition",
+      "yield": "core",
+      "question": "When should you use unsynchronised defibrillation rather than synchronised cardioversion?",
+      "items": [
+        {
+          "short": "Ventricular fibrillation",
+          "detail": "No organised QRS to synchronise to.",
+          "accept": [
+            "VF",
+            "v fib"
+          ]
+        },
+        {
+          "short": "Pulseless VT",
+          "detail": "A cardiac arrest rhythm, managed on the ALS algorithm.",
+          "accept": [
+            "pulseless ventricular tachycardia",
+            "VT without a pulse",
+            "VT arrest"
+          ]
+        },
+        {
+          "short": "Polymorphic VT",
+          "detail": "The defibrillator cannot reliably detect R waves. Treat as VF if unstable.",
+          "accept": [
+            "polymorphic ventricular tachycardia",
+            "torsades de pointes",
+            "torsades"
+          ]
+        }
+      ],
+      "explanation": "Synchronisation avoids delivering a shock on the T wave, which can induce VF. When there is no reliable QRS, or the patient is in arrest, delay is dangerous, so shock unsynchronised.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "unstable-tachyarrhythmias--stable-svt-management",
+      "group": "Acute care & emergencies",
+      "cluster": "Unstable tachyarrhythmias",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the stepwise management of a haemodynamically stable regular narrow-complex SVT?",
+      "items": [
+        {
+          "short": "Vagal manoeuvres",
+          "detail": "Modified Valsalva: strain 15 seconds semi-recumbent, then lie flat with legs raised.",
+          "accept": [
+            "Valsalva manoeuvre",
+            "modified Valsalva",
+            "carotid sinus massage",
+            "vagal manoeuvre"
+          ]
+        },
+        {
+          "short": "Adenosine 6 mg + Adenosine 12 mg",
+          "detail": "Includes: Adenosine 6 mg; Adenosine 12 mg (If no response, give 12 mg, then a further 12 mg.)",
+          "accept": [
+            "Adenosine 6 mg",
+            "6 mg adenosine",
+            "adenosine six milligrams",
+            "6 mg rapid IV bolus of adenosine",
+            "Adenosine 12 mg",
+            "12 mg adenosine"
+          ]
+        },
+        {
+          "short": "Verapamil",
+          "detail": "IV alternative if adenosine is contraindicated (e.g. asthma). Avoid in broad complex tachycardia.",
+          "accept": [
+            "IV verapamil",
+            "verapamil if adenosine is contraindicated"
+          ]
+        },
+        {
+          "short": "Synchronised cardioversion",
+          "detail": "If drugs fail or the patient becomes unstable.",
+          "accept": [
+            "DC cardioversion",
+            "electrical cardioversion",
+            "synchronised DC shock"
+          ]
+        }
+      ],
+      "explanation": "Adenosine's half-life is seconds, so give it fast and proximal. Warn the patient about transient chest tightness, flushing and a sense of impending doom. Record a rhythm strip, since it can unmask flutter waves.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "unstable-tachyarrhythmias--adenosine-contraindications",
+      "group": "Acute care & emergencies",
+      "cluster": "Unstable tachyarrhythmias",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the contraindications and cautions for adenosine?",
+      "items": [
+        {
+          "short": "Asthma",
+          "detail": "Can cause severe bronchospasm. Use verapamil instead.",
+          "accept": [
+            "asthmatic patients",
+            "history of asthma",
+            "risk of bronchospasm in asthma"
+          ]
+        },
+        {
+          "short": "Pre-excited AF (WPW)",
+          "detail": "Blocking the AV node may accelerate conduction down the accessory pathway, leading to VF.",
+          "accept": [
+            "pre-excited atrial fibrillation",
+            "AF in Wolff-Parkinson-White",
+            "AF with an accessory pathway",
+            "WPW with AF"
+          ]
+        },
+        {
+          "short": "2nd/3rd degree block or sick sinus",
+          "detail": "Risk of prolonged asystole without a pacemaker.",
+          "accept": [
+            "second or third degree heart block",
+            "high-grade AV block",
+            "complete heart block",
+            "sick sinus syndrome",
+            "sinus node disease"
+          ]
+        },
+        {
+          "short": "Heart transplant",
+          "detail": "Denervated heart is hypersensitive. Use a reduced dose.",
+          "accept": [
+            "transplanted heart",
+            "denervated heart",
+            "post cardiac transplant"
+          ]
+        },
+        {
+          "short": "Dipyridamole or carbamazepine",
+          "detail": "Potentiate the effect. Reduce the dose.",
+          "accept": [
+            "dipyridamole",
+            "carbamazepine",
+            "patients on dipyridamole"
+          ]
+        },
+        {
+          "short": "Theophylline or caffeine",
+          "detail": "Antagonise adenosine, so higher doses may be needed.",
+          "accept": [
+            "theophylline",
+            "aminophylline",
+            "caffeine",
+            "methylxanthines"
+          ]
+        }
+      ],
+      "explanation": "The big ones are asthma and irregular broad-complex tachycardia, which suggests pre-excited AF. Have a defibrillator ready whenever adenosine is given.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-severe-asthma--severe-asthma-features",
+      "group": "Acute care & emergencies",
+      "cluster": "Acute severe asthma",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What clinical features classify an acute asthma attack in an adult as severe (but not life-threatening)?",
+      "items": [
+        {
+          "short": "Speaks only a few words",
+          "detail": "Cannot complete more than a few words in one breath.",
+          "accept": [
+            "can't complete sentences",
+            "unable to complete sentences in one breath",
+            "can't finish sentences",
+            "talking in short phrases"
+          ]
+        },
+        {
+          "short": "Accessory muscle use",
+          "detail": "Neck accessory muscles, tracheal tug or subcostal/intercostal recession.",
+          "accept": [
+            "using accessory muscles",
+            "tracheal tug",
+            "intercostal recession",
+            "subcostal recession"
+          ]
+        },
+        {
+          "short": "Obvious respiratory distress",
+          "detail": "Marked work of breathing; often tachycardic and tachypnoeic.",
+          "accept": [
+            "increased work of breathing",
+            "struggling to breathe",
+            "visibly distressed",
+            "severe breathlessness"
+          ]
+        },
+        {
+          "short": "SpO2 90–94%",
+          "detail": "On room air. Below 90% moves the attack into life-threatening.",
+          "accept": [
+            "sats 90 to 94",
+            "oxygen saturations between 90 and 94 percent",
+            "saturations 90–94% on air"
+          ]
+        }
+      ],
+      "explanation": "The Australian Asthma Handbook grades severity on any one feature. Severe means words only, accessory muscles, distress or SpO2 90–94%. Never be reassured by a quiet wheeze.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-severe-asthma--life-threatening-asthma-features",
+      "group": "Acute care & emergencies",
+      "cluster": "Acute severe asthma",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What features indicate life-threatening acute asthma?",
+      "items": [
+        {
+          "short": "Drowsiness or collapse",
+          "detail": "Reduced level of consciousness signals hypercapnia and impending arrest.",
+          "accept": [
+            "reduced consciousness",
+            "altered conscious level",
+            "low GCS",
+            "drowsy",
+            "obtunded"
+          ]
+        },
+        {
+          "short": "Exhaustion / poor respiratory effort",
+          "detail": "Tiring patient; respiratory rate may fall paradoxically.",
+          "accept": [
+            "exhaustion",
+            "tiring",
+            "poor respiratory effort",
+            "weak respiratory effort",
+            "fatigue"
+          ]
+        },
+        {
+          "short": "Silent chest",
+          "detail": "Soft or absent breath sounds from minimal air movement.",
+          "accept": [
+            "quiet chest",
+            "absent breath sounds",
+            "minimal air entry"
+          ]
+        },
+        {
+          "short": "Cyanosis",
+          "detail": "Central cyanosis indicates severe hypoxaemia.",
+          "accept": [
+            "central cyanosis",
+            "blue lips",
+            "looking blue"
+          ]
+        },
+        {
+          "short": "SpO2 <90%",
+          "detail": "Despite oxygen, or on room air.",
+          "accept": [
+            "sats below 90",
+            "saturations under 90 percent",
+            "oxygen saturation less than 90"
+          ]
+        },
+        {
+          "short": "Unable to speak",
+          "detail": "Too breathless to say any words.",
+          "accept": [
+            "can't talk",
+            "too breathless to speak",
+            "can't say any words"
+          ]
+        },
+        {
+          "short": "Normal or rising PaCO2",
+          "detail": "On blood gas this indicates fatigue. Expected finding is hypocapnia.",
+          "accept": [
+            "normal CO2",
+            "raised CO2",
+            "rising carbon dioxide",
+            "hypercapnia",
+            "CO2 retention"
+          ]
+        },
+        {
+          "short": "Bradycardia / hypotension",
+          "detail": "Pre-arrest signs needing immediate ICU and airway support.",
+          "accept": [
+            "bradycardia",
+            "hypotension",
+            "slow heart rate",
+            "low blood pressure"
+          ]
+        }
+      ],
+      "explanation": "Any one feature means life-threatening asthma. It needs continuous bronchodilators, early ICU involvement and preparation for ventilation. A 'normal' CO2 in an asthmatic is a red flag.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-severe-asthma--asthma-initial-management",
+      "group": "Acute care & emergencies",
+      "cluster": "Acute severe asthma",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the initial emergency management sequence for an adult with severe or life-threatening acute asthma?",
+      "items": [
+        {
+          "short": "Titrated oxygen",
+          "detail": "Target SpO2 92–95%. Avoid hyperoxia.",
+          "accept": [
+            "controlled oxygen",
+            "oxygen to target sats 92 to 95",
+            "oxygen aiming for saturations 92-95%",
+            "titrated O2"
+          ]
+        },
+        {
+          "short": "Continuous nebulised salbutamol",
+          "detail": "Two 5 mg nebules, oxygen-driven, continuous if life-threatening. If severe: 12 puffs via pMDI and spacer every 20 min.",
+          "accept": [
+            "back-to-back salbutamol nebs",
+            "continuous salbutamol nebs",
+            "oxygen-driven salbutamol nebulisers",
+            "nebulised salbutamol"
+          ]
+        },
+        {
+          "short": "Ipratropium bromide",
+          "detail": "500 microg nebulised (or 8 puffs) every 20 minutes for the first hour.",
+          "accept": [
+            "ipratropium",
+            "ipratropium nebs",
+            "nebulised ipratropium",
+            "Atrovent"
+          ]
+        },
+        {
+          "short": "Systemic corticosteroids",
+          "detail": "Prednisolone 37.5–50 mg orally, or IV hydrocortisone/methylprednisolone if unable to swallow. Give within the first hour.",
+          "accept": [
+            "systemic steroids",
+            "oral prednisolone",
+            "IV hydrocortisone",
+            "pred"
+          ]
+        },
+        {
+          "short": "Senior/ICU review early",
+          "detail": "Call for help immediately in life-threatening asthma.",
+          "accept": [
+            "early senior help",
+            "call for senior help",
+            "involve ICU early",
+            "escalate to intensive care early"
+          ]
+        }
+      ],
+      "explanation": "Start oxygen and give continuous salbutamol plus ipratropium and early steroids. Then reassess frequently. Steroids take hours to work, so give them early rather than waiting to see the bronchodilator response.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-severe-asthma--asthma-escalation",
+      "group": "Acute care & emergencies",
+      "cluster": "Acute severe asthma",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the escalation options for acute severe asthma not responding to initial bronchodilators and steroids?",
+      "items": [
+        {
+          "short": "IV magnesium sulfate",
+          "detail": "10 mmol (2.5 g) IV over 20 minutes in adults.",
+          "accept": [
+            "IV magnesium",
+            "IV mag",
+            "magnesium sulphate",
+            "intravenous magnesium"
+          ]
+        },
+        {
+          "short": "IV salbutamol infusion",
+          "detail": "Specialist/ICU setting. Monitor potassium and lactate.",
+          "accept": [
+            "IV salbutamol",
+            "intravenous salbutamol",
+            "salbutamol infusion"
+          ]
+        },
+        {
+          "short": "IV/IM adrenaline",
+          "detail": "Consider if peri-arrest, or if anaphylaxis is possible.",
+          "accept": [
+            "adrenaline",
+            "epinephrine",
+            "IM adrenaline",
+            "IV adrenaline"
+          ]
+        },
+        {
+          "short": "Ventilatory support",
+          "detail": "Intubation by a senior with low rate and long expiratory time. NIV only in selected cases under ICU.",
+          "accept": [
+            "intubation and ventilation",
+            "intubate",
+            "mechanical ventilation",
+            "RSI and ventilate"
+          ]
+        }
+      ],
+      "explanation": "IV magnesium is the key next step after maximal inhaled therapy. Refractory patients need ICU for IV bronchodilators and possible intubation, ventilated with permissive hypercapnia to avoid breath stacking. Get a chest X-ray to exclude pneumothorax if not improving.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hyponatraemia--hyponatraemia-symptoms",
+      "group": "Acute care & emergencies",
+      "cluster": "Hyponatraemia",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the symptoms of hyponatraemia, from mild to severe?",
+      "items": [
+        {
+          "short": "Nausea and malaise",
+          "detail": "Early, non-specific symptoms, typically when Na falls below ~130 mmol/L.",
+          "accept": [
+            "nausea",
+            "feeling sick and unwell",
+            "feeling generally unwell"
+          ]
+        },
+        {
+          "short": "Headache",
+          "detail": "Reflects early cerebral oedema.",
+          "accept": [
+            "headaches"
+          ]
+        },
+        {
+          "short": "Confusion / lethargy",
+          "detail": "Common presentation in the elderly; also unsteadiness and falls.",
+          "accept": [
+            "confusion",
+            "lethargy",
+            "disorientation",
+            "tiredness"
+          ]
+        },
+        {
+          "short": "Vomiting",
+          "detail": "Classed as a severe symptom; nausea without vomiting is moderately severe.",
+          "accept": [
+            "being sick",
+            "emesis"
+          ]
+        },
+        {
+          "short": "Seizures",
+          "detail": "Severe symptom requiring urgent hypertonic saline.",
+          "accept": [
+            "fits",
+            "convulsions"
+          ]
+        },
+        {
+          "short": "Reduced consciousness / coma",
+          "detail": "Can progress to brainstem herniation and respiratory arrest.",
+          "accept": [
+            "coma",
+            "low GCS",
+            "decreased level of consciousness",
+            "unresponsive"
+          ]
+        }
+      ],
+      "explanation": "Symptoms reflect cerebral oedema and depend more on how fast sodium fell than on the absolute level. Acute falls (<48 h) are the most dangerous. Vomiting, seizures or reduced GCS mean severe symptomatic hyponatraemia.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hyponatraemia--hyponatraemia-causes",
+      "group": "Acute care & emergencies",
+      "cluster": "Hyponatraemia",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the causes of hypotonic hyponatraemia, classified by volume status?",
+      "items": [
+        {
+          "short": "Hypovolaemic: GI losses",
+          "detail": "Vomiting and diarrhoea. Low urine Na (<30) if extrarenal.",
+          "accept": [
+            "vomiting and diarrhoea",
+            "D and V",
+            "gastrointestinal losses"
+          ]
+        },
+        {
+          "short": "Hypovolaemic: renal losses",
+          "detail": "Diuretics (especially thiazides), primary adrenal insufficiency, salt-wasting nephropathy; urine Na >30.",
+          "accept": [
+            "renal sodium losses",
+            "diuretics",
+            "thiazide diuretics",
+            "losing salt through the kidneys"
+          ]
+        },
+        {
+          "short": "Euvolaemic: SIADH",
+          "detail": "Drugs (SSRIs, carbamazepine), lung disease, CNS pathology, malignancy, pain/postoperative.",
+          "accept": [
+            "syndrome of inappropriate ADH",
+            "inappropriate ADH secretion",
+            "SIAD"
+          ]
+        },
+        {
+          "short": "Euvolaemic: hypothyroidism, hypocortisolism",
+          "detail": "Must exclude both before diagnosing SIADH.",
+          "accept": [
+            "hypothyroidism and adrenal insufficiency",
+            "low thyroid and low cortisol",
+            "hypothyroid and glucocorticoid deficiency"
+          ]
+        },
+        {
+          "short": "Euvolaemic: low solute / polydipsia",
+          "detail": "Primary polydipsia, beer potomania, 'tea and toast' diet.",
+          "accept": [
+            "primary polydipsia",
+            "psychogenic polydipsia",
+            "beer potomania",
+            "tea and toast diet",
+            "low solute intake"
+          ]
+        },
+        {
+          "short": "Hypervolaemic: heart failure, cirrhosis",
+          "detail": "Also nephrotic syndrome and advanced kidney failure.",
+          "accept": [
+            "heart failure and cirrhosis",
+            "cardiac failure and liver cirrhosis",
+            "fluid overload states like heart failure and cirrhosis"
+          ]
+        }
+      ],
+      "explanation": "First confirm the sodium is truly hypotonic (serum osmolality low; exclude hyperglycaemia and pseudohyponatraemia). Then assess volume status and urine osmolality and sodium. SIADH is a diagnosis of exclusion.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hyponatraemia--hyponatraemia-severe-management",
+      "group": "Acute care & emergencies",
+      "cluster": "Hyponatraemia",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the immediate management of hyponatraemia with severe symptoms such as seizures or reduced GCS? Give the treatment, how it is repeated and to what target rise, where the patient should be monitored, and what else must be addressed.",
+      "items": [
+        {
+          "short": "3% hypertonic saline bolus, recheck sodium after each bolus, target initial rise 4–6 mmol/L",
+          "detail": "Includes: 3% hypertonic saline bolus (~150 mL (or 2 mL/kg) IV over 10–20 minutes.); Recheck sodium after each bolus (Repeat boluses (up to ~3) until symptoms improve.); Target initial rise 4–6 mmol/L (This is enough to reverse cerebral oedema. Then stop boluses.)",
+          "accept": [
+            "3% hypertonic saline bolus",
+            "hypertonic saline",
+            "3% saline",
+            "150 mL of 3% saline",
+            "bolus of hypertonic saline",
+            "Recheck sodium after each bolus"
+          ]
+        },
+        {
+          "short": "HDU/ICU monitoring",
+          "detail": "Frequent sodium checks (2–4 hourly) and urine output; watch for aquaresis.",
+          "accept": [
+            "admit to HDU",
+            "high dependency care",
+            "intensive care monitoring",
+            "level 2 care"
+          ]
+        },
+        {
+          "short": "Treat underlying cause",
+          "detail": "Stop offending drugs, manage seizures, correct hypovolaemia or hormone deficiency.",
+          "accept": [
+            "treat the cause",
+            "address the underlying cause",
+            "stop causative drugs"
+          ]
+        }
+      ],
+      "explanation": "Severe symptoms are an emergency: a small rapid rise of 4–6 mmol/L with 3% saline stops cerebral oedema. Correction must still stay within the 24-hour limit.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hyponatraemia--hyponatraemia-correction-rate",
+      "group": "Acute care & emergencies",
+      "cluster": "Hyponatraemia",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In chronic hyponatraemia, what is the target rate of sodium correction per 24 h, and what is the maximum rise in 24 h for standard-risk patients and for high-risk patients?",
+      "items": [
+        {
+          "short": "Aim 4–6 mmol/L per 24 h",
+          "detail": "This target reverses symptoms with a safety margin.",
+          "accept": [
+            "target 4 to 6 per day",
+            "aim for 4-6 mmol/L a day",
+            "raise by 4 to 6 in 24 hours"
+          ]
+        },
+        {
+          "short": "Maximum 10 mmol/L in 24 h",
+          "detail": "Absolute limit for standard-risk patients.",
+          "accept": [
+            "no more than 10 in 24 hours",
+            "limit of 10 mmol/L per day",
+            "don't exceed 10 a day"
+          ]
+        },
+        {
+          "short": "Maximum 8 mmol/L if high risk",
+          "detail": "High risk: Na ≤105, alcohol use disorder, malnutrition, hypokalaemia, advanced liver disease.",
+          "accept": [
+            "no more than 8 in 24 hours if high risk",
+            "8 mmol/L limit in high-risk patients",
+            "8 a day in alcoholics or malnourished patients"
+          ]
+        }
+      ],
+      "explanation": "Chronic (>48 h or unknown duration) hyponatraemia must be corrected slowly because brain cells have adapted; overcorrection risks osmotic demyelination. Beware sudden aquaresis once the cause is removed. If the limit is exceeded, re-lower with 5% glucose ± desmopressin under specialist guidance.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hyponatraemia--osmotic-demyelination-features",
+      "group": "Acute care & emergencies",
+      "cluster": "Hyponatraemia",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the clinical features of osmotic demyelination syndrome?",
+      "items": [
+        {
+          "short": "Delayed onset 2–6 days",
+          "detail": "Often biphasic: initial improvement in sodium-related symptoms, then neurological deterioration.",
+          "accept": [
+            "occurs 2 to 6 days after correction",
+            "biphasic course",
+            "delayed deterioration after initial improvement"
+          ]
+        },
+        {
+          "short": "Dysarthria and dysphagia",
+          "detail": "Pseudobulbar palsy from central pontine involvement.",
+          "accept": [
+            "slurred speech and swallowing difficulty",
+            "pseudobulbar palsy",
+            "speech and swallowing problems"
+          ]
+        },
+        {
+          "short": "Spastic quadriparesis",
+          "detail": "Corticospinal tract demyelination in the pons.",
+          "accept": [
+            "spastic tetraparesis",
+            "quadriplegia",
+            "tetraplegia",
+            "spastic weakness of all four limbs"
+          ]
+        },
+        {
+          "short": "Behavioural change / confusion",
+          "detail": "Extrapontine involvement; may include movement disorders.",
+          "accept": [
+            "confusion",
+            "altered behaviour",
+            "personality change",
+            "psychiatric changes"
+          ]
+        },
+        {
+          "short": "Locked-in syndrome",
+          "detail": "Most severe form; can lead to coma and death.",
+          "accept": [
+            "locked-in state",
+            "locked in"
+          ]
+        }
+      ],
+      "explanation": "ODS is an iatrogenic, often irreversible complication of overly rapid sodium correction. It is best confirmed on MRI, which may lag symptoms. Prevention by respecting correction limits is the only real treatment.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "major-trauma--trauma-primary-survey",
+      "group": "Acute care & emergencies",
+      "cluster": "Major trauma",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the components of the primary survey in major trauma, in order?",
+      "items": [
+        {
+          "short": "Catastrophic haemorrhage",
+          "detail": "<C>: control exsanguinating external bleeding first with pressure or tourniquet.",
+          "accept": [
+            "catastrophic bleeding",
+            "massive external bleeding",
+            "control catastrophic bleeding first",
+            "C-ABCDE"
+          ]
+        },
+        {
+          "short": "Airway with C-spine protection",
+          "detail": "Assess patency, use jaw thrust or adjuncts; manual in-line stabilisation.",
+          "accept": [
+            "airway and cervical spine",
+            "airway with C-spine control",
+            "airway with in-line stabilisation",
+            "airway with spinal immobilisation"
+          ]
+        },
+        {
+          "short": "Breathing",
+          "detail": "Identify and treat tension or open pneumothorax, massive haemothorax and flail chest.",
+          "accept": [
+            "breathing and ventilation",
+            "assess breathing"
+          ]
+        },
+        {
+          "short": "Circulation",
+          "detail": "Two large-bore IVs, bloods and crossmatch; find the bleeding (chest, abdomen, pelvis, long bones, floor).",
+          "accept": [
+            "circulation with haemorrhage control",
+            "circulation and bleeding"
+          ]
+        },
+        {
+          "short": "Disability",
+          "detail": "GCS, pupils, glucose, gross limb movement.",
+          "accept": [
+            "neurological assessment",
+            "neuro status",
+            "GCS and pupils"
+          ]
+        },
+        {
+          "short": "Exposure",
+          "detail": "Full exposure and log roll, then prevent hypothermia.",
+          "accept": [
+            "exposure and environment",
+            "expose the patient",
+            "exposure and temperature control"
+          ]
+        }
+      ],
+      "explanation": "Australian EMST/ATLS uses <C>ABCDE. Treat each life threat as found before moving on, and reassess after any intervention or deterioration. Adjuncts include eFAST and chest/pelvic X-rays.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "major-trauma--trauma-haemorrhage-control",
+      "group": "Acute care & emergencies",
+      "cluster": "Major trauma",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What measures are used to control haemorrhage in a bleeding major trauma patient?",
+      "items": [
+        {
+          "short": "Direct pressure / tourniquet",
+          "detail": "Tourniquet for uncontrolled limb bleeding; note the time applied.",
+          "accept": [
+            "direct pressure",
+            "tourniquet",
+            "pressure on the wound"
+          ]
+        },
+        {
+          "short": "Pelvic binder",
+          "detail": "For suspected pelvic fracture with shock.",
+          "accept": [
+            "pelvic sling",
+            "binding the pelvis",
+            "pelvic splint"
+          ]
+        },
+        {
+          "short": "Splint long-bone fractures",
+          "detail": "Traction splint for femoral fractures reduces blood loss.",
+          "accept": [
+            "traction splint",
+            "splinting fractures",
+            "Thomas splint",
+            "splint the femur"
+          ]
+        },
+        {
+          "short": "Massive transfusion protocol",
+          "detail": "Balanced ratio of RBC, FFP and platelets (~1:1:1); minimise crystalloid.",
+          "accept": [
+            "major haemorrhage protocol",
+            "massive transfusion",
+            "MTP",
+            "1 to 1 to 1 blood products"
+          ]
+        },
+        {
+          "short": "Tranexamic acid",
+          "detail": "Within 3 hours of injury.",
+          "accept": [
+            "TXA",
+            "tranexamic",
+            "Cyklokapron"
+          ]
+        },
+        {
+          "short": "Permissive hypotension",
+          "detail": "Target SBP ~80–90 mmHg until haemorrhage controlled; not in traumatic brain injury.",
+          "accept": [
+            "hypotensive resuscitation",
+            "target systolic 80 to 90",
+            "accept a low blood pressure until bleeding controlled"
+          ]
+        },
+        {
+          "short": "Definitive control",
+          "detail": "Damage control surgery or angioembolisation.",
+          "accept": [
+            "damage control surgery",
+            "surgery or embolisation",
+            "interventional radiology embolisation",
+            "definitive haemorrhage control"
+          ]
+        }
+      ],
+      "explanation": "Damage control resuscitation means stopping the bleeding, transfusing blood products rather than crystalloid, and avoiding the lethal triad of hypothermia, acidosis and coagulopathy. Definitive control is surgical or interventional radiology.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "major-trauma--trauma-txa",
+      "group": "Acute care & emergencies",
+      "cluster": "Major trauma",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In major trauma, when should tranexamic acid be started, and what are its loading and maintenance doses?",
+      "items": [
+        {
+          "short": "Within 3 hours of injury",
+          "detail": "Earlier is better, ideally within 1 hour. Starting after 3 hours increases bleeding deaths.",
+          "accept": [
+            "within three hours",
+            "less than 3 hours from injury",
+            "as early as possible and within 3 hours"
+          ]
+        },
+        {
+          "short": "1 g IV over 10 minutes",
+          "detail": "Loading dose, often given prehospital.",
+          "accept": [
+            "1 gram loading dose over 10 minutes",
+            "1 g IV loading dose",
+            "1 gram bolus over 10 minutes"
+          ]
+        },
+        {
+          "short": "Then 1 g IV over 8 hours",
+          "detail": "Maintenance infusion.",
+          "accept": [
+            "1 gram infusion over 8 hours",
+            "maintenance 1 g over 8 hours",
+            "second gram over 8 hours"
+          ]
+        }
+      ],
+      "explanation": "CRASH-2 showed TXA reduces bleeding mortality in trauma when given early. It is an antifibrinolytic that blocks plasminogen binding to fibrin. Benefit is time-critical, so never start it beyond 3 hours.",
+      "provenance": "generated",
+      "sources": [
+        "Tranexamic Acid"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "major-trauma--trauma-pelvic-binder",
+      "group": "Acute care & emergencies",
+      "cluster": "Major trauma",
+      "kind": "condition",
+      "yield": "core",
+      "question": "For a pelvic binder in suspected pelvic fracture, state when to apply it, where to position it, what to do with the legs, what examination to avoid, and what to check afterwards.",
+      "items": [
+        {
+          "short": "Centred over greater trochanters",
+          "detail": "Not over the iliac crests; a high binder is ineffective and can widen the fracture.",
+          "accept": [
+            "at the level of the greater trochanters",
+            "around the trochanters",
+            "over the trochanters not the iliac crests"
+          ]
+        },
+        {
+          "short": "Apply early, before imaging",
+          "detail": "Indicated when the mechanism or shock suggests pelvic fracture. Don't wait for X-ray.",
+          "accept": [
+            "don't wait for X-ray",
+            "apply before imaging",
+            "apply on clinical suspicion"
+          ]
+        },
+        {
+          "short": "Don't spring the pelvis",
+          "detail": "Avoid repeated pelvic compression testing, which dislodges clot.",
+          "accept": [
+            "avoid springing the pelvis",
+            "don't repeatedly compress the pelvis",
+            "no repeated pelvic compression testing"
+          ]
+        },
+        {
+          "short": "Bind knees and ankles together",
+          "detail": "Internal rotation helps close the pelvic volume.",
+          "accept": [
+            "tie the legs together",
+            "strap the knees and feet together",
+            "internally rotate and bind the legs"
+          ]
+        },
+        {
+          "short": "Check skin and position",
+          "detail": "Confirm on X-ray; risk of pressure injury, so review and remove early once definitively managed.",
+          "accept": [
+            "check position on X-ray",
+            "check skin for pressure damage",
+            "monitor for pressure sores"
+          ]
+        }
+      ],
+      "explanation": "A binder reduces pelvic volume and tamponades venous bleeding from unstable pelvic fractures. Correct trochanteric placement is the most-tested point. It is a temporising measure before embolisation or fixation.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "met-call-criteria--sa-mer-vital-signs",
+      "group": "Acute care & emergencies",
+      "cluster": "MET call criteria",
+      "kind": "condition",
+      "yield": "high",
+      "question": "SA Health adult observation chart (MR59A): which observations put a patient in the purple zone, needing a Medical Emergency Response (MER/MET) call? Give the threshold for each.",
+      "items": [
+        {
+          "short": "RR ≤7 or ≥31",
+          "detail": "Purple rows: ≤7 and 31–35/≥36 breaths/min (26–30 is red, MDT review).",
+          "accept": [
+            "resp rate under 8 or over 30",
+            "respiratory rate 7 or less or 31 or more",
+            "RR below 8 or above 30"
+          ]
+        },
+        {
+          "short": "SpO2 ≤88%",
+          "detail": "89–91% is red (MDT review); 92–94% yellow.",
+          "accept": [
+            "sats 88 or below",
+            "oxygen saturation 88% or less",
+            "sats under 89"
+          ]
+        },
+        {
+          "short": "O2 flow >8 L/min",
+          "detail": "7–8 L/min is red; 5–6 L/min yellow.",
+          "accept": [
+            "oxygen requirement over 8 litres",
+            "more than 8 L of oxygen"
+          ]
+        },
+        {
+          "short": "SBP ≥200 or <90",
+          "detail": "Purple from the 80s row down (<90) and ≥200; the 90s row is red. '<80' is the common mistake and is wrong.",
+          "accept": [
+            "systolic 200 or more or under 90",
+            "systolic below 90 or at least 200",
+            "systolic 89 or less or 200 or more"
+          ]
+        },
+        {
+          "short": "HR ≥140 or <40",
+          "detail": "Purple: 140s and the bottom row below the 40s (labelled 'write ≤30'); 40s and 120s–130s are red.",
+          "accept": [
+            "heart rate 140 or more or under 40",
+            "pulse below 40 or above 139"
+          ]
+        },
+        {
+          "short": "Sedation score 3",
+          "detail": "Sedation score 2 is red (MDT review).",
+          "accept": [
+            "sedation 3",
+            "difficult to rouse"
+          ]
+        }
+      ],
+      "explanation": "Purple = MER call now; on this chart systolic in the 90s is only red, so the MER threshold is <90, not ≤80.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/ff3a769a-e8f0-45db-970e-12281b2891b2/MR59A%2B-%2BAdult%2BObservation%2BChart%2B-%2BEXAMPLE+%281%29.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-ff3a769a-e8f0-45db-970e-12281b2891b2-p-HE2v6",
+          "title": "SA Health — Rapid Detection and Response Adult Observation Chart (MR59A), rev. Nov 2020",
+          "quote": "MEDICAL EMERGENCY RESPONSE (MER) CALL — RESPONSE CRITERIA – If one or more observations are in the purple zone"
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "met-call-criteria--sa-mer-other-criteria",
+      "group": "Acute care & emergencies",
+      "cluster": "MET call criteria",
+      "kind": "condition",
+      "yield": "high",
+      "question": "SA Health MR59A: apart from purple-zone observations, which situations require a Medical Emergency Response (MER/MET) call?",
+      "items": [
+        {
+          "short": "Respiratory or cardiac arrest",
+          "detail": "",
+          "accept": [
+            "arrest",
+            "cardiac arrest",
+            "respiratory arrest"
+          ]
+        },
+        {
+          "short": "Threatened airway",
+          "detail": "",
+          "accept": [
+            "airway compromise",
+            "airway obstruction"
+          ]
+        },
+        {
+          "short": "Significant bleeding",
+          "detail": "",
+          "accept": [
+            "major haemorrhage",
+            "critical bleed"
+          ]
+        },
+        {
+          "short": "Unexpected or uncontrolled seizure",
+          "detail": "",
+          "accept": [
+            "seizure",
+            "fitting"
+          ]
+        },
+        {
+          "short": "Delayed MDT review (>30 min)",
+          "detail": "A red-zone patient not reviewed by the MDT within 30 minutes escalates to MER.",
+          "accept": [
+            "MDT review not done within 30 minutes",
+            "review delayed over half an hour"
+          ]
+        },
+        {
+          "short": "Staff worried about the patient",
+          "detail": "",
+          "accept": [
+            "you are worried",
+            "clinician concern",
+            "staff concern"
+          ]
+        },
+        {
+          "short": "Patient or consumer worried",
+          "detail": "Patient, family or carer concern can trigger a MER call.",
+          "accept": [
+            "family concern",
+            "patient concern",
+            "carer worried"
+          ]
+        }
+      ],
+      "explanation": "Worry — yours or the patient's/family's — is a criterion in its own right.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/ff3a769a-e8f0-45db-970e-12281b2891b2/MR59A%2B-%2BAdult%2BObservation%2BChart%2B-%2BEXAMPLE+%281%29.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-ff3a769a-e8f0-45db-970e-12281b2891b2-p-HE2v6",
+          "title": "SA Health — Rapid Detection and Response Adult Observation Chart (MR59A), rev. Nov 2020",
+          "quote": "Respiratory or cardiac arrest • Threatened airway • Significant bleeding • Unexpected or uncontrolled seizure • Delayed MDT review (> 30 minutes) • You are worried about the patient • A patient or consumer is worried"
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "met-call-criteria--sa-red-zone-escalation",
+      "group": "Acute care & emergencies",
+      "cluster": "MET call criteria",
+      "kind": "condition",
+      "yield": "high",
+      "question": "SA Health MR59A: a patient has red-zone observations (MDT review). What timeframe applies to the review, and when must it be escalated to a MER call?",
+      "items": [
+        {
+          "short": "MDT review within 30 minutes",
+          "detail": "Otherwise escalate to a MER call (country hospitals: local guidelines).",
+          "accept": [
+            "review within half an hour",
+            "medical review within 30 min"
+          ]
+        },
+        {
+          "short": "3 or more red-zone observations → MER call",
+          "detail": "Similarly, 3 or more yellow-zone observations escalate to MDT review.",
+          "accept": [
+            "three red observations",
+            "three or more in the red zone"
+          ]
+        }
+      ],
+      "explanation": "Single red = MDT review within 30 min; three reds, or a missed 30-minute window, = MER call.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/ff3a769a-e8f0-45db-970e-12281b2891b2/MR59A%2B-%2BAdult%2BObservation%2BChart%2B-%2BEXAMPLE+%281%29.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-ff3a769a-e8f0-45db-970e-12281b2891b2-p-HE2v6",
+          "title": "SA Health — Rapid Detection and Response Adult Observation Chart (MR59A), rev. Nov 2020",
+          "quote": "MDT review must occur within 30 minutes (Country Hospitals refer to local guidelines) or escalate to MER call"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/ff3a769a-e8f0-45db-970e-12281b2891b2/MR59A%2B-%2BAdult%2BObservation%2BChart%2B-%2BEXAMPLE+%281%29.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-ff3a769a-e8f0-45db-970e-12281b2891b2-p-HE2v6",
+          "title": "SA Health — Rapid Detection and Response Adult Observation Chart (MR59A), rev. Nov 2020",
+          "quote": "Escalate to MER call if there are 3 or more observations in red zone."
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "met-call-criteria--sa-red-zone-vital-signs",
+      "group": "Acute care & emergencies",
+      "cluster": "MET call criteria",
+      "kind": "condition",
+      "yield": "high",
+      "question": "SA Health MR59A: which observations put an adult in the red zone (MDT review within 30 minutes)? Give the threshold for each.",
+      "items": [
+        {
+          "short": "RR 26–30",
+          "detail": "≥31 is purple; 21–25 yellow.",
+          "accept": [
+            "resp rate 26 to 30"
+          ]
+        },
+        {
+          "short": "SpO2 89–91%",
+          "detail": "≤88% is purple.",
+          "accept": [
+            "sats 89 to 91"
+          ]
+        },
+        {
+          "short": "O2 flow 7–8 L/min",
+          "detail": ">8 L/min is purple.",
+          "accept": [
+            "7 to 8 litres of oxygen"
+          ]
+        },
+        {
+          "short": "SBP 180–199 or 90–99",
+          "detail": "Red rows 180s–190s and 90s; ≥200 and <90 are purple; 170s yellow.",
+          "accept": [
+            "systolic 180s to 190s or 90s",
+            "systolic 90 to 99 or 180 to 199"
+          ]
+        },
+        {
+          "short": "HR 120–139 or 40–49",
+          "detail": "Red rows 120s–130s and 40s; 100s–110s and 50s are yellow.",
+          "accept": [
+            "heart rate 120s to 130s or 40s"
+          ]
+        },
+        {
+          "short": "Temp ≥38.6 or ≤35.0 °C",
+          "detail": "Temperature has no purple zone on this chart; 38.1–38.5 and 35.1–35.5 are yellow.",
+          "accept": [
+            "temperature 38.6 or higher or 35 or lower"
+          ]
+        },
+        {
+          "short": "Sedation score 2",
+          "detail": "Score 3 is purple.",
+          "accept": [
+            "sedation 2"
+          ]
+        }
+      ],
+      "explanation": "Red = MDT review within 30 minutes; temperature alone never reaches purple on MR59A.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/ff3a769a-e8f0-45db-970e-12281b2891b2/MR59A%2B-%2BAdult%2BObservation%2BChart%2B-%2BEXAMPLE+%281%29.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-ff3a769a-e8f0-45db-970e-12281b2891b2-p-HE2v6",
+          "title": "SA Health — Rapid Detection and Response Adult Observation Chart (MR59A), rev. Nov 2020",
+          "quote": "MULTI DISCIPLINARY TEAM (MDT) REVIEW — RESPONSE CRITERIA – If one or more observations are in the red zone"
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "met-call-criteria--sa-red-zone-other-criteria",
+      "group": "Acute care & emergencies",
+      "cluster": "MET call criteria",
+      "kind": "condition",
+      "yield": "high",
+      "question": "SA Health MR59A: apart from red-zone observations, which situations require an MDT review?",
+      "items": [
+        {
+          "short": "Unrelieved chest pain",
+          "detail": "",
+          "accept": [
+            "ongoing chest pain",
+            "chest pain not relieved"
+          ]
+        },
+        {
+          "short": "Low urine output",
+          "detail": "<30 mL/hr over 4 hours with an IDC, or not voided for over 12 hours (unless intra-dialysis).",
+          "accept": [
+            "oliguria",
+            "urine output under 30 mL an hour",
+            "not passed urine in 12 hours"
+          ]
+        },
+        {
+          "short": "Delayed RN review (>30 min)",
+          "detail": "A yellow-zone patient not reviewed by the RN/RM within 30 minutes.",
+          "accept": [
+            "nurse review delayed"
+          ]
+        },
+        {
+          "short": "Staff, patient or family worried",
+          "detail": "",
+          "accept": [
+            "concern",
+            "you are worried",
+            "family worried"
+          ]
+        }
+      ],
+      "explanation": "Urine output is an escalation criterion even with normal vital signs.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/ff3a769a-e8f0-45db-970e-12281b2891b2/MR59A%2B-%2BAdult%2BObservation%2BChart%2B-%2BEXAMPLE+%281%29.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-ff3a769a-e8f0-45db-970e-12281b2891b2-p-HE2v6",
+          "title": "SA Health — Rapid Detection and Response Adult Observation Chart (MR59A), rev. Nov 2020",
+          "quote": "Unrelieved chest pain • Urine output < 30mL/hr over 4 hours from patient with IDC, or patient has not voided for over 12 hours (unless intra-dialysis)"
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "id": "met-call-criteria--nsw-btf-red-zone",
+      "group": "Acute care & emergencies",
+      "cluster": "MET call criteria",
+      "kind": "condition",
+      "yield": "high",
+      "question": "NSW Between the Flags (adult): what are the red-zone criteria that mandate a Rapid Response (MET) call? Give the threshold for each.",
+      "items": [
+        {
+          "short": "RR ≤5 or ≥30",
+          "detail": "Yellow 6–10 or 25–30.",
+          "accept": [
+            "resp rate 5 or less or 30 or more"
+          ]
+        },
+        {
+          "short": "SpO2 ≤90%",
+          "detail": "Yellow 91–95%.",
+          "accept": [
+            "sats 90 or below"
+          ]
+        },
+        {
+          "short": "Increasing O2 ≥5 L/min",
+          "detail": "Yellow: new oxygen requirement ≤4 L/min.",
+          "accept": [
+            "oxygen 5 litres or more",
+            "rising oxygen requirement"
+          ]
+        },
+        {
+          "short": "SBP ≤90 or ≥200",
+          "detail": "Yellow 90–100 or 180–200.",
+          "accept": [
+            "systolic 90 or less or 200 or more"
+          ]
+        },
+        {
+          "short": "HR ≤40 or ≥140",
+          "detail": "Yellow 40–50 or 120–140.",
+          "accept": [
+            "heart rate 40 or less or 140 or more"
+          ]
+        },
+        {
+          "short": "Responds only to pain, or stroke symptoms",
+          "detail": "AVPU = P, or new loss of function of face, arms or speech.",
+          "accept": [
+            "P on AVPU",
+            "new stroke signs",
+            "decreased conscious level"
+          ]
+        },
+        {
+          "short": "BGL ≤4 or ≥20 with ↓LOC",
+          "detail": "Without a decrease in consciousness it's yellow.",
+          "accept": [
+            "glucose under 4 or over 20 with reduced consciousness"
+          ]
+        },
+        {
+          "short": "Urine output <200 mL over 8 h",
+          "detail": "Or <0.5 mL/kg/hr via an IDC for 8 hours; 4 hours is yellow.",
+          "accept": [
+            "low urine output for 8 hours"
+          ]
+        }
+      ],
+      "explanation": "NSW red zone: no temperature criterion; staff concern and any rapid change in observations also qualify.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Prince_of_Wales_Hospital/Medical%20education/Medical%20Officer%20Orientation%20Uploads/RegistrarOrientationBetweentheFlags2025.pdf",
+          "title": "NSW Health Between the Flags — Adult Calling Criteria (SESLHD registrar orientation 2025)",
+          "quote": "Red Zone Criteria — Mandatory Activation ... Respiratory Rate ≤5 or ≥30 · Oxygen Saturation ≤ 90% · Increasing oxygen requirements (≥5L/min) · Systolic Blood Pressure ≤90 or ≥200 · Heart Rate ≤40 or ≥140"
+        }
+      ],
+      "reviewed": false
+    }
+  ]
+}

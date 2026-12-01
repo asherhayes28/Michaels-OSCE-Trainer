@@ -1,0 +1,157 @@
+{
+  "id": "physicalexam_abdominal",
+  "name": "Physical Examination — Abdominal",
+  "type": "structured",
+  "trigger_keywords": [
+    "abdominal exam",
+    "abdomen examination",
+    "gastrointestinal exam",
+    "abdominal pain",
+    "hepatomegaly",
+    "splenomegaly",
+    "ascites",
+    "liver disease",
+    "jaundice",
+    "gi bleed",
+    "renal exam"
+  ],
+  "items": [
+    {
+      "label": "Initiates the exam",
+      "letter": "I",
+      "items": [
+        "Introduction",
+        "Obtains consent",
+        "Performs hand hygiene"
+      ]
+    },
+    {
+      "label": "General observations",
+      "letter": "O",
+      "items": [
+        "Looks well / unwell and comments on any apparent patient discomfort"
+      ]
+    },
+    {
+      "label": "Vital signs",
+      "letter": "V",
+      "items": [
+        "Pulse Rate and Blood Pressure",
+        "Oxygen Saturation & Respiratory Rate; any supplemental oxygen",
+        "Temperature"
+      ]
+    },
+    {
+      "label": "Peripheries",
+      "letter": "P",
+      "items": [
+        "Hands - clubbing, palmar erythema",
+        "Fluid status and haemodynamics - capillary refill and radial pulse character",
+        "Hepatic flap",
+        "Inspection of arms for bruising, petechiae, spider naevi",
+        "Eyes - conjunctival pallor, jaundiced sclera",
+        "Face - enlarged parotid glands",
+        "Mouth - angular stomatitis, health of teeth and gums",
+        "Tongue - leucoplakia, glossitis, macroglossia"
+      ]
+    },
+    {
+      "label": "Neck and chest",
+      "letter": "N&C",
+      "items": [
+        "Exposes chest with specific consent",
+        "Lymph nodes - supraclavicular",
+        "Skin - bruising, petechiae and spider naevi",
+        "Men: inspection for gynaecomastia"
+      ]
+    },
+    {
+      "label": "Abdomen",
+      "letter": "A",
+      "items": [
+        "Appropriate position (lying supine)",
+        "Adequate exposure with specific consent",
+        {
+          "label": "Inspection",
+          "letter": "A",
+          "items": [
+            "Scars",
+            "Abdominal distension",
+            "Venous distension (e.g. 'caput medusae')"
+          ]
+        },
+        {
+          "label": "Palpation: Light",
+          "letter": "P:L",
+          "items": [
+            "Asks patient if there is pain; palpates any painful region(s) last",
+            "Works systematically across 9 regions, names each of the regions, monitors patient for pain during palpation",
+            "Demonstrates assessment for 'rebound tenderness'",
+            "Palpates flanks bilaterally and renal angles bilaterally for tenderness"
+          ]
+        },
+        {
+          "label": "Palpation: Deep",
+          "letter": "P:D",
+          "items": [
+            "Works systematically across 9 regions",
+            "Monitors patient for pain during palpation",
+            "For any mass discovered: site, size and boundary, surface and edge, consistency and tenderness, mobility and pulsatility"
+          ]
+        },
+        {
+          "label": "Palpation: Liver",
+          "letter": "P:L",
+          "items": [
+            "Palpates starting in right iliac fossa moving towards right hypochondrium",
+            "Appropriate technique",
+            "Percusses right anterior thorax and measures liver span in mid-clavicular line"
+          ]
+        },
+        {
+          "label": "Palpation: Spleen",
+          "letter": "P:S",
+          "items": [
+            "Palpates starting in right iliac fossa moving towards left hypochondrium",
+            "Repositions patient in right lateral position, and palpates again"
+          ]
+        },
+        {
+          "label": "Palpation: Kidneys",
+          "letter": "P:K",
+          "items": [
+            "Repositions patient in supine position",
+            "Ballots kidneys with appropriate technique"
+          ]
+        },
+        {
+          "label": "Percussion",
+          "letter": "P",
+          "items": [
+            "Superior border of bladder",
+            "Examines for shifting dullness"
+          ]
+        },
+        {
+          "label": "Auscultation",
+          "letter": "A",
+          "items": [
+            "Bowel sounds",
+            "Renal bruits"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Concluding the examination",
+      "letter": "C",
+      "items": [
+        "Mentions groin exam for hernias",
+        "Mentions consideration to DRE if concern re PR bleed or altered bowel habit or other appropriate indication",
+        "Thanks patient",
+        "Hand hygiene",
+        "Examiner may ask student additional questions"
+      ]
+    }
+  ]
+}

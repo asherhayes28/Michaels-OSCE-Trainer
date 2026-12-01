@@ -1,0 +1,129 @@
+{
+  "id": "emergency_paedsepsis",
+  "key": "paedsepsis",
+  "name": "Sepsis in a febrile child",
+  "type": "structured",
+  "group": "Paediatrics & adolescents",
+  "stems": [
+    "A 3-year-old boy is brought to a metropolitan ED with 2 days of fever. He is now drowsy. HR 175, RR 40, BP 75/40, central capillary refill 4 s, cool mottled legs, SpO2 93% on room air, temp 39.6 °C. He has a few non-blanching spots on his legs. Assess and manage him using an A–E approach.",
+    "An 8-month-old girl presents to a regional South Australian ED with fever, poor feeding and fewer wet nappies. She is floppy and only responds to pain. HR 190, RR 50, capillary refill 5 s, SpO2 95%, temp 38.9 °C, BGL 2.6 mmol/L. The first two cannula attempts have failed. Assess and manage her using an A–E approach.",
+    "A 6-year-old girl on the paediatric ward has a febrile UTI and has become confused. HR 165, BP 70/30, bounding pulses, flash capillary refill, warm peripheries, RR 34, SpO2 94%, temp 40.1 °C. Assess and manage her using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This child has sepsis: a medical emergency",
+        "Call a paediatric MET call",
+        "Call the senior ED or paediatric consultant",
+        "Start the paediatric sepsis pathway and note the time",
+        "Cardiac monitor, SpO2 and cycling BP"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Check the airway is open: talking or crying?",
+        "Airway adjuncts and anaesthetics if obtunded"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "Check respiratory rate, work of breathing and SpO2",
+        "High-flow oxygen, target SpO2 at least 92%",
+        "Listen for crackles from pneumonia or fluid overload"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "Check heart rate, central capillary refill and BP",
+        "Warm or cold peripheries: warm or cold shock",
+        "IV access; intraosseous after two failed attempts",
+        "Blood cultures before antibiotics, without delaying them",
+        "Venous blood gas with lactate",
+        "Fluid bolus 10–20 mL/kg 0.9% saline, pushed"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "Check GCS or AVPU and pupils",
+        "Bedside blood glucose level",
+        "If BGL under 3: 10% glucose 2 mL/kg IV",
+        "Look for meningism; no LP while unstable"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Check the temperature",
+        "Check all skin for a petechial or purpuric rash",
+        "Look for the source, including any central line"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "IV antibiotics within 60 minutes of recognition",
+        "Cefotaxime 50 mg/kg or ceftriaxone 100 mg/kg IV",
+        "Plus vancomycin IV, never IM",
+        "Reassess heart rate, perfusion and mentation after each bolus",
+        "Repeat boluses up to 40–60 mL/kg; stop if overloaded",
+        "Fluid-refractory: start inotrope within 60 minutes, peripheral or IO"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "MedSTAR Kids retrieval or PICU consult",
+        "Admit to PICU if on inotropes",
+        "Urinary catheter; urine output at least 1 mL/kg/h",
+        "Repeat lactate and narrow antibiotics once cultures return",
+        "If meningococcal: notify public health and give contact prophylaxis"
+      ]
+    }
+  ],
+  "pearls": [
+    "Never let urine tests, an LP or failed cannulation delay antibiotics. Go to IO after two attempts; IM ceftriaxone is a last resort because it is poorly absorbed in shock.",
+    "Give boluses of 10–20 mL/kg pushed by syringe, not a pump. Reassess after every one and look for hepatomegaly and crackles.",
+    "Check the BGL in every septic child. If it is under 3 mmol/L, give 2 mL/kg of 10% glucose.",
+    "Inotropes can run through a peripheral line or IO. Use adrenaline for cold shock and noradrenaline for warm shock, started within 60 minutes."
+  ],
+  "sources": [
+    {
+      "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/eb8e02a3-8d56-4902-859e-3e913cf7727d/Sepsis+in+Children_Paed_V1_0.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-eb8e02a3-8d56-4902-859e-3e913cf7727d-nGoW-x9",
+      "title": "South Australian Paediatric Clinical Practice Guidelines: Sepsis in Children",
+      "quote": "Maintain oxygen saturations ≥92% and administer oxygen as required."
+    },
+    {
+      "url": "https://www.rch.org.au/uploadedFiles/Main/Content/clinicalguide/guideline_index/Sepsis%20flow%20chart%20final.pdf",
+      "title": "RCH Assessment and early management of sepsis flowchart",
+      "quote": "Noradrenaline for warm shock"
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/ecat/paediatric/sepsis",
+      "title": "NSW ACI ECAT: Sepsis (suspected), paediatric",
+      "quote": "Attempt blood cultures and sampling prior to giving antibiotics, but do not delay treatment."
+    },
+    {
+      "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0008/343475/Paediatric-Sepsis-Pathway.pdf",
+      "title": "NSW CEC Paediatric Sepsis Pathway",
+      "quote": "If BGL < 3 mmol/L give 2 mL/kg glucose 10%"
+    },
+    {
+      "url": "https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/sepsis",
+      "title": "Children's Health Queensland: Sepsis – Recognition and emergency management in children",
+      "quote": "IM dosing of antibiotics often fails to deliver adequate coverage due to poor perfusion"
+    },
+    {
+      "url": "https://pch.health.wa.gov.au/For-health-professionals/Emergency-Department-Guidelines/Sepsis-recognition-and-management",
+      "title": "Perth Children's Hospital: Sepsis recognition and management",
+      "quote": "Adrenaline (epinephrine) or noradrenaline (noradrenaline) are appropriate first line options for most patients."
+    }
+  ],
+  "version_note": "This checklist mainly follows SA Health's Sepsis in Children Paediatric Clinical Practice Guideline (V1.0). That covers the 92% oxygen target, IO after two attempts, antibiotics within 30–60 minutes, cefotaxime 50 mg/kg or ceftriaxone 100 mg/kg (max 4 g) plus vancomycin, adding gentamicin if critically ill, 10–20 mL/kg 0.9% saline boluses decided by a senior, inotropes within 60 minutes and MedSTAR Kids. Other sources checked: the RCH Sepsis CPG and flowchart (last updated March 2020), NSW CEC Paediatric Sepsis Pathway, NSW ACI ECAT, Children's Health Queensland's sepsis guideline and pathway, and Perth Children's Hospital. Three differences between them: (1) RCH and NSW give ceftriaxone 50 mg/kg (max 2 g); SA's 100 mg/kg (max 4 g) is shown here. (2) RCH adds flucloxacillin; WA adds vancomycin only if shocked and NSW only for MRSA risk or a central line. (3) The oxygen target is 95% in NSW. The 'notify public health and give contact prophylaxis' step is standard practice, not from these sources. Use your own state's pathway in the exam.",
+  "searches": 14,
+  "dropped_citations": []
+}

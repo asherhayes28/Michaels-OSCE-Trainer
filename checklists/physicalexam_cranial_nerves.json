@@ -1,0 +1,186 @@
+{
+  "id": "physicalexam_cranial_nerves",
+  "name": "Physical Examination — Cranial Nerves",
+  "type": "structured",
+  "trigger_keywords": [
+    "cranial nerves",
+    "cranial nerve exam",
+    "facial droop",
+    "diplopia",
+    "visual disturbance",
+    "dysphagia",
+    "hearing loss",
+    "tongue deviation",
+    "ptosis",
+    "vertigo/dizziness"
+  ],
+  "items": [
+    {
+      "label": "Initiating the examination",
+      "items": [
+        "Introduces self and identifies patient name and age",
+        "Obtains consent",
+        "Hand hygiene",
+        "Positions patient and ensures adequate exposure for examination"
+      ]
+    },
+    {
+      "label": "I. Olfactory",
+      "letter": "I",
+      "items": [
+        "Asks about recent change in sense of smell",
+        "If recent change or patient unsure can test with alcohol swab (left and right)"
+      ]
+    },
+    {
+      "label": "II. Optic",
+      "letter": "II",
+      "items": [
+        {
+          "label": "Visual Acuity",
+          "items": [
+            "Uses Snellen chart — each eye, then both; reports appropriately"
+          ]
+        },
+        {
+          "label": "Visual Fields",
+          "items": [
+            "Tests all 4 quadrants on each side unilaterally"
+          ]
+        },
+        {
+          "label": "Visual Sensory Inattention",
+          "items": [
+            "Tests for visual sensory inattention"
+          ]
+        },
+        {
+          "label": "Pupillary Response (II and III)",
+          "items": [
+            "Inspects pupils for size and symmetry, and presence of ptosis",
+            "Light reflexes - direct and consensual (L&R)"
+          ]
+        },
+        {
+          "label": "Relative Afferent Pupillary Deficit",
+          "items": [
+            "Performs appropriately with swinging torch (test for relative afferent pupillary deficit)"
+          ]
+        },
+        {
+          "label": "Accommodation",
+          "items": [
+            "Assessing for convergence and pupillary constriction if appreciable"
+          ]
+        },
+        "Mentions Fundoscopy"
+      ]
+    },
+    {
+      "label": "III, IV & VI. Oculomotor, Trochlear and Abducens",
+      "letter": "III, IV, VI",
+      "items": [
+        {
+          "label": "Extraocular movements",
+          "items": [
+            "Voluntary movements",
+            "Following 'H' and asking pre-emptively if any double vision"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "V. Trigeminal",
+      "letter": "V",
+      "items": [
+        {
+          "label": "Motor",
+          "items": [
+            "Clench teeth, palpate for masseters (L&R)",
+            "Resisted jaw opening for lateral pterygoid"
+          ]
+        },
+        {
+          "label": "Sensation",
+          "items": [
+            "Facial sensation in all 3 divisions: ophthalmic, maxillary and mandibular (L&R)",
+            "Use cotton wool ball. Calibrate at sternum"
+          ]
+        },
+        "Mentions Corneal Reflex"
+      ]
+    },
+    {
+      "label": "VII. Facial nerve",
+      "letter": "VII",
+      "items": [
+        {
+          "label": "Inspection",
+          "items": [
+            "Observes for facial symmetry / evidence of droop"
+          ]
+        },
+        {
+          "label": "Movements",
+          "items": [
+            "Frontalis: wrinkle forehead",
+            "Orbicularis Oculi: close eyes tightly",
+            "Buccinator: puff out cheeks",
+            "Orbicularis oris: show teeth"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "VIII. Vestibulocochlear",
+      "letter": "VIII",
+      "items": [
+        {
+          "label": "Hearing",
+          "items": [
+            "Rinne test for air conductive deficit (tuning fork)",
+            "Weber test for sensorineural deficit (tuning fork)"
+          ]
+        },
+        {
+          "label": "Vestibular",
+          "items": [
+            "Tests for horizontal and vertical nystagmus",
+            "Test of skew"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "IX & X. Glossopharyngeal and Vagus",
+      "letter": "IX, X",
+      "items": [
+        "Assesses for symmetric soft palate rise",
+        "Mentions cough assessment",
+        "Mentions gag reflex"
+      ]
+    },
+    {
+      "label": "XI. Accessory",
+      "letter": "XI",
+      "items": [
+        "Assesses power at sternocleidomastoids bilaterally",
+        "Assesses power at trapezius muscles bilaterally"
+      ]
+    },
+    {
+      "label": "XII. Hypoglossal",
+      "letter": "XII",
+      "items": [
+        "Assesses for midline tongue protrusion"
+      ]
+    },
+    {
+      "label": "Concluding the examination",
+      "items": [
+        "Thank patient. Be sensitive to patient exposure",
+        "Hand hygiene"
+      ]
+    }
+  ]
+}

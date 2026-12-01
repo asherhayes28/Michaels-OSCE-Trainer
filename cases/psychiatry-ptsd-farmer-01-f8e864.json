@@ -1,0 +1,426 @@
+{
+  "id": "psychiatry-ptsd-farmer-01-f8e864",
+  "domain": "psychiatry",
+  "station_type": "physical_exam",
+  "door_stem": "You are a medical student on placement in a rural general practice. Mr Craig Sutherland, a 52-year-old sheep and cattle farmer, has booked a routine appointment but the GP receptionist notes he has seemed 'not himself' for months. He was involved in a severe bushfire on his property eight months ago in which he lost significant livestock and nearly lost his home while defending it alone. He has not sought help before today. Nil documented PMHx.",
+  "reading_time_sec": 150,
+  "station_time_sec": 600,
+  "hidden_brief": {
+    "patient_facts": [
+      "Bushfire occurred 8 months ago; he stayed to defend the property alone while his wife and kids evacuated, fire came within metres of the house",
+      "Lost approximately 200 head of livestock; found many charred carcasses himself in the days after",
+      "Recurrent intrusive memories/nightmares of the fire roughly 4-5 nights a week, wakes drenched in sweat",
+      "Marked hyperarousal: exaggerated startle to loud noises (tractor backfiring, generator), constantly checking the horizon for smoke, sleeps poorly (2-4hrs/night)",
+      "Avoidance: refuses to drive past the burnt paddocks, avoids watching news or talking about the fire, has stopped attending the local fire brigade meetings he used to enjoy",
+      "Negative alterations in mood/cognition: feels emotionally numb, describes 'I just don't feel like myself anymore', has lost interest in fishing which he used to love, feels detached from his wife and kids, some guilt he 'should have saved more animals'",
+      "Symptoms have persisted and worsened over the 8 months, significant functional impairment - struggling to keep up with farm work, financial strain from restocking",
+      "Increased alcohol intake since the fire - now drinking most nights, 4-6 standard drinks, up from occasional weekend beers before",
+      "No previous psychiatric history, no prior trauma of this magnitude",
+      "Denies current suicidal ideation when asked directly but admits to passive thoughts of 'what's the point of going on some days', denies plan or intent",
+      "Has access to firearms on the property for pest control - kept locked in a gun safe",
+      "PMHx: nil significant, hypertension diagnosed 2 years ago, takes amlodipine 5mg daily",
+      "Medications: amlodipine 5mg daily only, no other regular medications, occasional paracetamol for back pain",
+      "Allergies: nil known drug allergies",
+      "Social history: married with two teenage children, financial stress from fire damage and restocking costs, limited social supports as he has withdrawn from mates and community groups since the fire",
+      "ICE: worried he is 'going mad' or 'weak', concerned this will never go away, hoping doctor can just give him something to help him sleep, hasn't told his wife the full extent of how bad his nightmares are",
+      "If asked about flashbacks specifically: yes, occasionally during the day triggered by smoke smell or sirens, feels like he's back there for a few seconds"
+    ],
+    "examiner_notes": "If the candidate has not asked about PMHx, current medications (including doses/frequency), and allergies by minute 4, examiner should prompt: 'Is there anything else you'd like to know about his background health?' If ICE has not been explored by the end of task 1, examiner should prompt: 'What do you think is worrying him most about coming in today?' If suicide/self-harm risk and firearm access have not been directly asked about, examiner must prompt: 'Have you asked about his safety?' before allowing progression to task 2. Award critical item for direct, non-leading suicide risk enquiry and follow-up on means/access (firearms)."
+  },
+  "checklist": [
+    {
+      "id": "t1-intro",
+      "task": "Task 1 - Focused history",
+      "section": "Intro & rapport",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t1-intro-1",
+          "item": "Introduces self and role",
+          "detection": "Candidate states their name and role (e.g. medical student) at the start of the consultation",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-intro-2",
+          "item": "Establishes rapport and explains purpose of consultation",
+          "detection": "Candidate makes an opening statement explaining they would like to talk about how he has been since the fire or similar, and checks he is comfortable to proceed",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-intro-3",
+          "item": "Uses open-ended question to begin history",
+          "detection": "Candidate asks an open question such as 'How have things been for you since the fire?' or 'What brings you in today?' before narrowing focus",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-trauma-event",
+      "task": "Task 1 - Focused history",
+      "section": "Index trauma and timeline",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-trauma-1",
+          "item": "Establishes nature and timing of the traumatic event",
+          "detection": "Candidate asks about and elicits details of the bushfire event approximately 8 months ago, including that he stayed to defend the property alone",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-trauma-2",
+          "item": "Establishes severity/threat to life and losses sustained",
+          "detection": "Candidate asks about what happened during the fire and elicits the near-loss of the house and loss of approximately 200 livestock",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-reexperiencing",
+      "task": "Task 1 - Focused history",
+      "section": "Re-experiencing symptoms",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-reexp-1",
+          "item": "Asks about intrusive memories or nightmares",
+          "detection": "Candidate specifically asks about recurrent distressing memories, nightmares, or dreams related to the fire and elicits nightmares ~4-5 nights/week",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-reexp-2",
+          "item": "Asks about flashbacks or dissociative re-experiencing",
+          "detection": "Candidate asks whether he ever feels like he is reliving the event or has flashbacks, eliciting daytime flashbacks triggered by smoke smell or sirens",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-reexp-3",
+          "item": "Asks about triggers for distress",
+          "detection": "Candidate asks what situations or cues bring on distress, eliciting triggers such as smoke, sirens, or driving past burnt paddocks",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-avoidance-arousal",
+      "task": "Task 1 - Focused history",
+      "section": "Avoidance and hyperarousal",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-avoid-1",
+          "item": "Asks about avoidance behaviours",
+          "detection": "Candidate asks about avoidance of reminders and elicits avoidance of burnt paddocks, news, talking about the fire, and withdrawal from fire brigade meetings",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-arousal-1",
+          "item": "Asks about hyperarousal symptoms",
+          "detection": "Candidate asks about being on edge, exaggerated startle, or hypervigilance and elicits startle to loud noises and checking horizon for smoke",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-arousal-2",
+          "item": "Asks about sleep disturbance",
+          "detection": "Candidate asks specifically about sleep and elicits poor sleep (2-4 hours/night) with nightmares",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-mood-cognition",
+      "task": "Task 1 - Focused history",
+      "section": "Mood and negative cognitions",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-mood-1",
+          "item": "Asks about mood and emotional numbing",
+          "detection": "Candidate asks about his mood/emotional state and elicits feeling numb, detached, or not himself since the fire",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-mood-2",
+          "item": "Asks about anhedonia/loss of interest",
+          "detection": "Candidate asks about interest or enjoyment in activities and elicits loss of interest in fishing",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-mood-3",
+          "item": "Asks about guilt or self-blame related to the event",
+          "detection": "Candidate asks whether he blames himself or feels guilty about the event and elicits guilt about not saving more animals",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-mood-4",
+          "item": "Explores functional impact on work, family and relationships",
+          "detection": "Candidate asks how symptoms have affected his farm work, marriage or family relationships and elicits detachment from wife/kids and difficulty keeping up with farm work",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-risk",
+      "task": "Task 1 - Focused history",
+      "section": "Risk assessment",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-risk-1",
+          "item": "Directly and sensitively asks about suicidal ideation",
+          "detection": "Candidate directly asks whether he has had thoughts of harming himself or that life is not worth living, without excessive hedging, and elicits passive thoughts of 'what's the point'",
+          "weight": 2,
+          "critical": true
+        },
+        {
+          "id": "t1-risk-2",
+          "item": "Follows up on plan, intent, and means/access to firearms",
+          "detection": "Candidate asks about any plan or intent to end his life and specifically asks about access to firearms, eliciting that guns are kept locked in a safe",
+          "weight": 2,
+          "critical": true
+        },
+        {
+          "id": "t1-risk-3",
+          "item": "Asks about alcohol or substance use as a coping mechanism",
+          "detection": "Candidate asks about alcohol or drug use and elicits increased drinking to 4-6 standard drinks most nights since the fire",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-background",
+      "task": "Task 1 - Focused history",
+      "section": "Background history (PMHx, meds, allergies, social)",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-bg-1",
+          "item": "Asks about past psychiatric and medical history",
+          "detection": "Candidate asks about prior mental health history and past medical history, eliciting nil prior psychiatric history and hypertension diagnosed 2 years ago",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-bg-2",
+          "item": "Asks about current medications including doses and frequency",
+          "detection": "Candidate asks what medications he is currently taking and elicits amlodipine 5mg daily, including confirming dose and frequency",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-bg-3",
+          "item": "Asks about allergies",
+          "detection": "Candidate asks about drug allergies and elicits nil known drug allergies",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-bg-4",
+          "item": "Explores social history including supports and financial stress",
+          "detection": "Candidate asks about home situation, family, and financial impact, eliciting family details, social withdrawal, and financial strain from restocking",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-ice",
+      "task": "Task 1 - Focused history",
+      "section": "ICE",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t1-ice-1",
+          "item": "Explores patient's own ideas about what is wrong",
+          "detection": "Candidate asks what he thinks might be going on or what he makes of his symptoms, eliciting concern he is 'going mad' or 'weak'",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-ice-2",
+          "item": "Explores concerns and expectations for the consultation",
+          "detection": "Candidate asks what he is hoping to get out of today's visit or what worries him most, eliciting his hope for help with sleep and fear symptoms won't improve",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t2-formulation",
+      "task": "Task 2 - Diagnosis and differentials",
+      "section": "Diagnostic formulation",
+      "domain": "problem_formation",
+      "items": [
+        {
+          "id": "t2-form-1",
+          "item": "States post-traumatic stress disorder (PTSD) as the leading diagnosis",
+          "detection": "Candidate explicitly states PTSD as the most likely/leading diagnosis when presenting to the examiner",
+          "weight": 2,
+          "critical": true
+        },
+        {
+          "id": "t2-form-2",
+          "item": "Justifies diagnosis with reference to symptom clusters and duration",
+          "detection": "Candidate justifies the diagnosis by referencing re-experiencing, avoidance, hyperarousal, and negative mood/cognition symptoms persisting beyond one month following the traumatic event",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-form-3",
+          "item": "Considers comorbid alcohol use as a differential/comorbidity",
+          "detection": "Candidate mentions alcohol use disorder or hazardous drinking as a comorbid issue to address",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-form-4",
+          "item": "Considers major depressive disorder as a differential",
+          "detection": "Candidate mentions major depressive disorder as a differential diagnosis given low mood and anhedonia, with reasoning to distinguish from PTSD",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-form-5",
+          "item": "Considers adjustment disorder as a differential",
+          "detection": "Candidate mentions adjustment disorder as a differential and gives reasoning why PTSD is favoured given full symptom criteria and duration",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-form-6",
+          "item": "Identifies acute risk factors requiring urgent attention",
+          "detection": "Candidate explicitly flags passive suicidal ideation and firearm access as risk factors requiring safety planning",
+          "weight": 1,
+          "critical": true
+        }
+      ]
+    },
+    {
+      "id": "t3-communication",
+      "task": "Task 3 - Communicate impression and next steps",
+      "section": "Explaining diagnosis",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t3-comm-1",
+          "item": "Explains the likely diagnosis in plain language",
+          "detection": "Candidate tells the patient in non-jargon terms that his symptoms are consistent with post-traumatic stress disorder, a recognised condition following a life-threatening event",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-comm-2",
+          "item": "Normalises his experience without minimising it",
+          "detection": "Candidate reassures him that this is a common and treatable reaction to a severe trauma, not a sign of weakness or 'going mad'",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-comm-3",
+          "item": "Checks understanding and invites questions",
+          "detection": "Candidate asks the patient if this makes sense or if he has any questions after explaining the diagnosis",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t3-nextsteps",
+      "task": "Task 3 - Communicate impression and next steps",
+      "section": "Next steps and safety-netting",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t3-next-1",
+          "item": "Outlines referral for psychological therapy (e.g. trauma-focused CBT)",
+          "detection": "Candidate mentions referral to a psychologist or psychiatrist and mentions trauma-focused therapy such as trauma-focused CBT or EMDR as an appropriate treatment option",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-next-2",
+          "item": "Mentions possible role of medication if indicated",
+          "detection": "Candidate mentions that medication such as an SSRI may be considered as part of treatment, particularly if symptoms are severe or not improving with therapy alone",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-next-3",
+          "item": "Addresses alcohol use as part of the management plan",
+          "detection": "Candidate raises his increased alcohol use and suggests this needs to be addressed as part of ongoing care",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-next-4",
+          "item": "Provides safety-netting regarding suicidal thoughts and firearm access",
+          "detection": "Candidate gives explicit safety-netting advice, such as discussing temporarily securing/restricting firearm access or who to contact (crisis line, GP, ED) if thoughts worsen",
+          "weight": 2,
+          "critical": true
+        },
+        {
+          "id": "t3-next-5",
+          "item": "Arranges appropriate follow-up",
+          "detection": "Candidate arranges a follow-up appointment or review timeframe with the GP or specialist service",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    }
+  ],
+  "persona": "52yo male farmer, stoic and guarded, minimises symptoms initially ('just tired, just the drought'), reluctant to discuss emotional content directly, becomes more forthcoming with a calm, non-judgemental, patient interviewer. Speaks in short, practical sentences. Some irritability if pushed too fast on trauma detail.",
+  "discipline": "mental_health",
+  "exam_domains": [
+    "communication",
+    "problem_formation",
+    "history_taking"
+  ],
+  "tasks": [
+    {
+      "label": "Take a focused history from Mr Sutherland exploring his symptoms since the bushfire, including a mental state assessment via history (mood, sleep, hyperarousal, avoidance, intrusive symptoms, risk)",
+      "recommended_minutes": 6
+    },
+    {
+      "label": "Formulate your leading diagnosis and differentials, and briefly justify your reasoning to the examiner",
+      "recommended_minutes": 2
+    },
+    {
+      "label": "Communicate your initial impression to Mr Sutherland and outline the next steps he can expect, including safety-netting",
+      "recommended_minutes": 2
+    }
+  ],
+  "media": [],
+  "checklist_refs": [
+    {
+      "id": "generalhistoryapproach",
+      "relevant_labels": []
+    },
+    {
+      "id": "sssss",
+      "relevant_labels": []
+    },
+    {
+      "id": "physicalexam_mse",
+      "relevant_labels": []
+    },
+    {
+      "id": "sigecaps",
+      "relevant_labels": []
+    }
+  ]
+}

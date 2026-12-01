@@ -1,0 +1,39 @@
+{
+  "id": "splatt",
+  "name": "SPLATT — falls history",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "falls",
+    "fall",
+    "elderly",
+    "older person",
+    "syncope",
+    "frailty"
+  ],
+  "items": [
+    {
+      "letter": "S",
+      "label": "Symptoms before/during the fall (dizziness, palpitations, chest pain, LOC)"
+    },
+    {
+      "letter": "P",
+      "label": "Previous falls"
+    },
+    {
+      "letter": "L",
+      "label": "Location of the fall"
+    },
+    {
+      "letter": "A",
+      "label": "Activity at the time"
+    },
+    {
+      "letter": "T",
+      "label": "Time of the fall (and how long on the floor)"
+    },
+    {
+      "letter": "T",
+      "label": "Trauma — injuries sustained"
+    }
+  ]
+}

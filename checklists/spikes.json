@@ -1,0 +1,77 @@
+{
+  "id": "spikes",
+  "name": "SPIKES — breaking bad news",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "breaking bad news",
+    "bad news",
+    "diagnosis disclosure",
+    "palliative",
+    "terminal diagnosis",
+    "cancer diagnosis",
+    "prognosis discussion",
+    "end of life"
+  ],
+  "items": [
+    {
+      "letter": "S",
+      "label": "Setting",
+      "items": [
+        "Private, quiet setting with minimal interruptions (phone/pager off)",
+        "Sit down, at eye level with the patient",
+        "Invite a support person if the patient wishes",
+        "Allow adequate, unhurried time",
+        "Introduction and confirm patient identity"
+      ]
+    },
+    {
+      "letter": "P",
+      "label": "Perception",
+      "items": [
+        "Ask what the patient already knows or understands about their situation",
+        "e.g. \"What have you been told so far?\" / \"What's your understanding of why we did this test?\"",
+        "Corrects any misunderstanding before proceeding"
+      ]
+    },
+    {
+      "letter": "I",
+      "label": "Invitation",
+      "items": [
+        "Asks how much detail/information the patient wants to know",
+        "Gauges readiness to receive the information now",
+        "e.g. \"Would you like me to go through the full details, or the key points first?\""
+      ]
+    },
+    {
+      "letter": "K",
+      "label": "Knowledge",
+      "items": [
+        "Gives a warning shot before the news (e.g. \"I'm afraid I have some serious news\")",
+        "Delivers information in small chunks, plain language, no jargon",
+        "Pauses frequently and checks understanding as they go",
+        "Avoids excessive bluntness and avoids false reassurance"
+      ]
+    },
+    {
+      "letter": "E",
+      "label": "Emotions / Empathy",
+      "items": [
+        "Identifies and names the emotion observed (e.g. \"I can see this is very distressing\")",
+        "Allows silence and space for the reaction",
+        "Responds empathetically — NURSE: Name, Understand, Respect, Support, Explore",
+        "Uses appropriate non-verbal support (tone, posture, not rushing)"
+      ]
+    },
+    {
+      "letter": "S",
+      "label": "Strategy / Summary",
+      "items": [
+        "Summarises what has been discussed",
+        "Discusses next steps and management plan",
+        "Checks the patient's support systems at home",
+        "Safety-nets and arranges follow-up",
+        "Offers written information/resources and a further opportunity to ask questions"
+      ]
+    }
+  ]
+}

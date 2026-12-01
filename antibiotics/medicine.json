@@ -1,0 +1,672 @@
+{
+  "group": "Medicine",
+  "cards": [
+    {
+      "id": "cns-sepsis--sepsis-unknown-source-community",
+      "group": "Medicine",
+      "cluster": "Sepsis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 60-year-old man from home in septic shock, no obvious source, no MRSA risk factors, no penicillin allergy: empirical antibiotics?",
+      "items": [
+        {
+          "short": "Flucloxacillin",
+          "detail": "2 g IV 4-hourly, within the first hour after blood cultures",
+          "accept": [
+            "Fluclox"
+          ],
+          "dose": {
+            "text": "2 g IV 4-hourly",
+            "quote": "2 g IV 4-hourly",
+            "accept": [
+              "2 grams IV every 4 hours",
+              "2 g intravenously 4-hourly"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Gentamicin",
+          "detail": "7 mg/kg IV single dose in septic shock (4–5 mg/kg if no shock); further doses guided by renal function",
+          "accept": [
+            "Gent",
+            "Aminoglycoside"
+          ],
+          "dose": {
+            "text": "7 mg/kg IV, single dose",
+            "quote": "7 mg/kg IV single dose in septic shock",
+            "accept": [
+              "7 mg per kg IV once",
+              "7 mg/kg intravenously single dose"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Add vancomycin if MRSA risk, and switch to meningitic-dose ceftriaxone if meningitis cannot be excluded; don't delay antibiotics for imaging.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safercare.vic.gov.au/sites/default/files/2025-02/Victorian%20Adult%20Sepsis%20Pathway%20%E2%80%93%20Safer%20Care%20Victoria.pdf",
+          "title": "Victorian Adult Sepsis Pathway – Safer Care Victoria",
+          "quote": "UNKNOWN SOURCE OF INFECTION gentamicin IV (see dosing table) PLUS ... flucloxacillin 2 g IV 4-hourly"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0036/1357569/ed-adult-sepsis-pathway-rural-high-mrsa.pdf",
+          "title": "ed-adult-sepsis-pathway-rural-high-mrsa.pdf",
+          "quote": "All other infection sources causing septic shock Gentamicin 7mg/kg IBW/AdjBW IV, max 700mg"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "cns-sepsis",
+      "format": "scenario"
+    },
+    {
+      "id": "cns-sepsis--febrile-neutropenia-empirical",
+      "group": "Medicine",
+      "cluster": "Febrile neutropenia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A woman on chemotherapy with temperature 38.5°C and neutrophils 0.3, haemodynamically stable, no penicillin allergy: empirical antibiotic?",
+      "items": [
+        {
+          "short": "Piperacillin-tazobactam",
+          "detail": "4 g + 0.5 g IV 6-hourly, ideally within 30-60 minutes of triage; don't wait for the neutrophil count",
+          "accept": [
+            "Pip-tazo",
+            "Piperacillin with tazobactam"
+          ],
+          "dose": {
+            "text": "4 g + 0.5 g IV 6-hourly",
+            "quote": "4 g + 0.5 g IV 6-hourly",
+            "accept": [
+              "4 g/0.5 g IV every 6 hours"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If septic shock add gentamicin and vancomycin; the trap is delaying antibiotics while awaiting the neutrophil count.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Medical-management-of-Neutropenic-Sepsis---Febrile-Neutropenia-in-adult-Oncology---Haematology.pdf?thn=0",
+          "title": "Initial Medical Management of Neutropenic Sepsis / Febrile Neutropenia",
+          "quote": "First line therapy (ensure patient is not penicillin allergic) o Piperacillin / Tazobactam 4g / 500mg IV 6 hourly"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/b0a90700432af416a6def68cd21c605e/Febrile+Neutropenia+Management+(Adults)_v1.0_30102017.pdf?MOD=AJPERES",
+          "title": "SA Health Febrile Neutropenia Management (Adults) Clinical Guideline",
+          "quote": "Piperacillin/tazobactam is an appropriate choice in patients with no documented penicillin allergy"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "cns-sepsis",
+      "format": "scenario"
+    },
+    {
+      "id": "cns-sepsis--meningitis-under-50-with-adjunct",
+      "group": "Medicine",
+      "cluster": "Bacterial meningitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 25-year-old woman with fever, neck stiffness and photophobia, immunocompetent, suspected bacterial meningitis: empirical antibiotic and adjunct?",
+      "items": [
+        {
+          "short": "Dexamethasone",
+          "detail": "10 mg IV 6-hourly for 4 days, start before or with the first antibiotic dose",
+          "accept": [
+            "Dex",
+            "IV dexamethasone",
+            "Corticosteroid"
+          ],
+          "dose": {
+            "text": "10 mg IV 6-hourly for 4 days",
+            "quote": "10 mg IV 6-hourly for 4 days",
+            "accept": [
+              "10 mg IV every 6 hours for 4 days",
+              "10 mg intravenously 6-hourly for 4 days"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Ceftriaxone",
+          "detail": "2 g IV 12-hourly (or 4 g IV daily)",
+          "accept": [
+            "Third-generation cephalosporin"
+          ],
+          "dose": {
+            "text": "2 g IV 12-hourly",
+            "quote": "2 g IV 12-hourly (or 4 g IV daily)",
+            "accept": [
+              "2 grams IV every 12 hours",
+              "4 g IV daily",
+              "4 g IV once daily"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Cefotaxime",
+              "accept": [],
+              "dose": {
+                "text": "2 g IV 6-hourly",
+                "quote": "Cefotaxime* 2g (child: 50mg/kg up to 2g) IV, every 6 hours",
+                "accept": []
+              }
+            }
+          ]
+        }
+      ],
+      "explanation": "Add vancomycin if Gram-positive diplococci on Gram stain; never delay antibiotics for CT or LP, and stop dexamethasone if not pneumococcal/Hib.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0033/1383963/SW1283-v2.pdf",
+          "title": "Queensland Health adult sepsis pathway SW1283 v2.00",
+          "quote": "Dexamethasone 10mg IV, 6 hourly. PLUS Ceftriaxone 2g IV, 12 hourly."
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/adult/meningitis-or-encephalitis",
+          "title": "Meningitis or encephalitis (suspected)",
+          "quote": "Give dexamethasone 10 mg IV once only, just before giving the first dose of antibiotics"
+        },
+        {
+          "url": "https://www.tga.gov.au/sites/default/files/alerts-medicine-benpen-110928.pdf",
+          "title": "Clinical advice concerning the shortage of benzylpenicillin",
+          "quote": "Ceftriaxone 2g (child: 50mg/kg up to 2g) IV, every 12 hours OR Cefotaxime* 2g (child: 50mg/kg up to 2g) IV, every 6 hours"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "cns-sepsis",
+      "format": "scenario"
+    },
+    {
+      "id": "cns-sepsis--meningitis-listeria-cover",
+      "group": "Medicine",
+      "cluster": "Bacterial meningitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 72-year-old man with suspected bacterial meningitis, no penicillin allergy: empirical antibiotics?",
+      "items": [
+        {
+          "short": "Ceftriaxone",
+          "detail": "2 g IV 12-hourly (or 4 g IV daily)",
+          "accept": [
+            "Third-generation cephalosporin"
+          ],
+          "dose": {
+            "text": "2 g IV 12-hourly",
+            "quote": "2 g IV 12-hourly (or 4 g IV daily)",
+            "accept": [
+              "2 grams IV every 12 hours",
+              "4 g IV daily",
+              "4 g IV once daily"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Cefotaxime",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        },
+        {
+          "short": "Benzylpenicillin",
+          "detail": "2.4 g IV 4-hourly for Listeria cover",
+          "accept": [
+            "Penicillin G"
+          ],
+          "dose": {
+            "text": "2.4 g IV 4-hourly",
+            "quote": "2.4 g IV 4-hourly",
+            "accept": [
+              "2.4 grams IV every 4 hours",
+              "2.4 g intravenously 4-hourly"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Amoxicillin",
+              "accept": [],
+              "dose": null
+            },
+            {
+              "name": "Ampicillin",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Cephalosporins don't cover Listeria, so age over 50, pregnancy, immunosuppression or alcoholism need added benzylpenicillin (trimethoprim-sulfamethoxazole if severe penicillin allergy); give dexamethasone before or with the first dose.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.tga.gov.au/sites/default/files/alerts-medicine-benpen-110928.pdf",
+          "title": "Clinical advice concerning the shortage of benzylpenicillin",
+          "quote": "Patients at risk from Listeria infection include: immunocompromised, adults more than 50 years of age"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0033/1383963/SW1283-v2.pdf",
+          "title": "Queensland Health adult sepsis pathway SW1283 v2.00",
+          "quote": "PLUS Ceftriaxone 2g IV, 12 hourly. If at risk of Listeria"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "cns-sepsis",
+      "format": "scenario"
+    },
+    {
+      "id": "cns-sepsis--meningococcal-contact-pregnant",
+      "group": "Medicine",
+      "cluster": "Invasive meningococcal disease",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A pregnant woman whose partner was admitted overnight with invasive meningococcal disease: first-line clearance antibiotic?",
+      "items": [
+        {
+          "short": "Ceftriaxone",
+          "detail": "250 mg IM single dose (can be given IV)",
+          "accept": [
+            "IM ceftriaxone",
+            "Single-dose ceftriaxone"
+          ],
+          "dose": {
+            "text": "250 mg IM, single dose",
+            "quote": "250 mg IM single dose (can be given IV)",
+            "accept": [
+              "250 mg intramuscularly once",
+              "250 mg IM or IV single dose",
+              "250 mg IV single dose"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Ciprofloxacin 500 mg orally once is first-line for non-pregnant adults; avoid rifampicin in pregnancy, and notify public health.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.tas.gov.au/publications/meningococcal-disease-invasive-clinicians-fact-sheet",
+          "title": "Meningococcal Disease (Invasive) - clinicians fact sheet",
+          "quote": "Ceftriaxone 250 mg (child one month or older: 125 mg) IM, as a single dose (preferred option for pregnant women)."
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Meningococcal_prophylaxis/",
+          "title": "Clinical Practice Guidelines : Contact prophylaxis for invasive meningococcal or Hib disease",
+          "quote": "Ceftriaxone is preferred in pregnancy."
+        },
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2011-8054.pdf",
+          "title": "Invasive Meningococcal Disease - Infection Prevention Control Management",
+          "quote": "Ciprofloxacin is contraindicated in pregnancy and in children less than 1 month of age."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "cns-sepsis",
+      "format": "scenario"
+    },
+    {
+      "id": "cns-sepsis--endocarditis-native-valve-empirical",
+      "group": "Medicine",
+      "cluster": "Infective endocarditis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 65-year-old man with a native valve, subacute fevers, new murmur, three blood culture sets taken, no IV drug use, no penicillin allergy: empirical antibiotics?",
+      "items": [
+        {
+          "short": "Benzylpenicillin",
+          "detail": "High-dose IV 4-hourly",
+          "accept": [
+            "Penicillin G",
+            "IV benzylpenicillin"
+          ],
+          "dose": {
+            "text": "High-dose IV 4-hourly",
+            "quote": "High-dose IV 4-hourly",
+            "accept": [
+              "high dose IV every 4 hours",
+              "high-dose intravenously 4-hourly"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Flucloxacillin",
+          "detail": "2 g IV 4-hourly",
+          "accept": [
+            "Fluclox"
+          ],
+          "dose": {
+            "text": "2 g IV 4-hourly",
+            "quote": "2 g IV 4-hourly",
+            "accept": [
+              "2 grams IV every 4 hours",
+              "2 g intravenously 4-hourly"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Gentamicin",
+          "detail": "IV, dose by weight and renal function; monitor levels from the first dose",
+          "accept": [
+            "Gent"
+          ],
+          "dose": {
+            "text": "IV, dosed by weight and renal function",
+            "quote": "IV, dose by weight and renal function",
+            "accept": [
+              "IV, weight-based and renally adjusted",
+              "intravenous, dose by weight and kidney function"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Prosthetic valve, MRSA risk or severe penicillin allergy switches to vancomycin plus gentamicin; take cultures before the first dose if stable.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0037/176878/Antibiocard.pdf",
+          "title": "Guideline Paediatric Antibiocard: Empirical Antibiotic Guidelines Document ID",
+          "quote": "PLUS Flucloxacillin IV 50 mg/kg/dose every 4 hours (maximum 2 g/dose)"
+        },
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2012-7004.pdf",
+          "title": "Policy No: 2012-7004 v4 Policy: Empiric Antibiotic Guidelines - SCH",
+          "quote": "benzylpenicillin IV 60 mg/kg (1.8g) 4-hourly"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0019/713323/aminoglycoside-guidelines.pdf",
+          "title": "Aminoglycoside dosing and monitoring - Guideline 1 Aminoglycoside dosing and",
+          "quote": "Gentamicin is the preferred aminoglycoside for empirical therapy of infective endocarditis"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "cns-sepsis",
+      "format": "scenario"
+    },
+    {
+      "id": "cns-sepsis--ie-prophylaxis-prosthetic-dental",
+      "group": "Medicine",
+      "cluster": "Infective endocarditis prophylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A woman with a mechanical mitral valve booked for a tooth extraction tomorrow, no drug allergies: first-line prophylactic antibiotic?",
+      "items": [
+        {
+          "short": "Amoxicillin",
+          "detail": "2 g orally 60 minutes before the procedure (child 50 mg/kg, max 2 g)",
+          "accept": [
+            "Oral amoxicillin",
+            "Amoxycillin"
+          ],
+          "dose": {
+            "text": "2 g orally 60 minutes before the procedure",
+            "quote": "2 g orally 60 minutes before the procedure",
+            "accept": [
+              "2 g PO 60 minutes pre-procedure"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Non-severe penicillin allergy: cefalexin 2 g orally; severe immediate allergy: clindamycin 600 mg orally; routine dental scaling in normal valves needs none.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/b9c2c252-82b3-4451-9b70-1e0195db9409/Appendix+2+-+Endocarditis_v3.0_2021_.pdf?MOD=AJPERES",
+          "title": "YES Antibiotic prophylaxis for endocarditis MAY BE required. See Box 2.",
+          "quote": "Oral antibiotics should be given 60 minutes (for amoxicillin, cefalexin) or 60 to 120 minutes (for clindamycin) prior to the procedure."
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/6bb523804358edbd883b9ef2cadc00ab/Surgical+Antimicrobial+Prophylaxis+Clinical+Guideline_v2.0_14112017.pdf?MOD=AJPERES",
+          "title": "Surgical Antimicrobial Prophylaxis Prescribing Guideline Version No: 3.0",
+          "quote": "amoxicillin 2g orally (child: 50mg/kg up to 2g)"
+        },
+        {
+          "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0036/176895/gdl-01064.pdf",
+          "title": "Guideline Paediatric surgical antibiotic prophylaxis Document ID",
+          "quote": "Prosthetic cardiac valve or prosthetic valve material"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "cns-sepsis",
+      "format": "scenario"
+    },
+    {
+      "id": "cns-sepsis--arf-secondary-prophylaxis",
+      "group": "Medicine",
+      "cluster": "Acute rheumatic fever",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 12-year-old Aboriginal girl recovering from a first episode of acute rheumatic fever, no penicillin allergy: first-line secondary prophylaxis?",
+      "items": [
+        {
+          "short": "Benzathine benzylpenicillin",
+          "detail": "1.2 million units (900 mg) deep IM every 21–28 days (600,000 units if under 20 kg)",
+          "accept": [
+            "Benzathine penicillin G",
+            "BPG",
+            "Long-acting IM penicillin",
+            "LAB"
+          ],
+          "dose": {
+            "text": "1.2 million units (900 mg) deep IM every 21–28 days",
+            "quote": "1.2 million units (900 mg) deep IM every 21–28 days",
+            "accept": [
+              "1.2 million units IM every 21 to 28 days",
+              "1.2 million units deep intramuscular every 21–28 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Oral phenoxymethylpenicillin is a less effective fallback if injections are refused; without RHD, continue at least 5 years after the last episode or to age 21 (whichever is longer), longer if RHD.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.ccm.health.qld.gov.au/management-of-diagnosed-conditions/rheumatic-heart-disease",
+          "title": "Rheumatic heart disease",
+          "quote": "≥ 20 kg 1.2 million units; < 20 kg 600,000 units by deep IM injection every 21–28 days"
+        },
+        {
+          "url": "https://www.health.nsw.gov.au/Infectious/controlguideline/Pages/rheumatic-heart-disease.aspx",
+          "title": "Control guidelines - Acute rheumatic fever and rheumatic heart disease control guideline",
+          "quote": "900mg ( >=20kg)=1,200,000 units 450 mg (<20kg) =600,000 units"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "cns-sepsis",
+      "format": "scenario"
+    },
+    {
+      "id": "cns-sepsis--early-onset-neonatal-sepsis-empirical",
+      "group": "Medicine",
+      "cluster": "Neonatal sepsis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 1-day-old term neonate is lethargic and feeding poorly, and his mother was GBS-positive with intrapartum fever. Meningitis is not suspected. Empirical antibiotics for early-onset sepsis?",
+      "items": [
+        {
+          "short": "Benzylpenicillin",
+          "detail": "60 mg/kg IV 12-hourly in the first week of life; take blood cultures first.",
+          "accept": [
+            "Penicillin G",
+            "IV penicillin",
+            "Benzylpenicillin IV"
+          ],
+          "dose": {
+            "text": "60 mg/kg IV 12-hourly",
+            "quote": "60 mg/kg IV 12-hourly in the first week of life",
+            "accept": [
+              "60 mg/kg IV every 12 hours",
+              "60 mg/kg IV twice daily",
+              "60 mg per kg IV 12-hourly in the first week"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Gentamicin",
+          "detail": "5 mg/kg IV; interval set by gestational and postnatal age (term: 24-hourly); monitor levels.",
+          "accept": [
+            "Gentamicin IV",
+            "Aminoglycoside (gentamicin)"
+          ],
+          "dose": {
+            "text": "5 mg/kg IV, 24-hourly at term",
+            "quote": "5 mg/kg IV; interval set by gestational and postnatal age (term: 24-hourly)",
+            "accept": [
+              "5 mg/kg IV once daily at term",
+              "5 mg/kg IV every 24 hours",
+              "5 mg per kg IV daily"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If meningitis is suspected or confirmed, switch to amoxicillin/ampicillin plus cefotaxime; avoid ceftriaxone in neonates because of bilirubin displacement and calcium precipitation.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Neonatal_antimicrobial_guidelines/",
+          "title": "Clinical Practice Guidelines : Neonatal antimicrobial guidelines",
+          "quote": "Benzylpenicillin and Gentamicin Cease after 36 hours if no growth on cultures and patient well."
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/Benzylpenicillin_ANMFv6.0_20240307.pdf",
+          "title": "Benzylpenicillin Newborn use only 2024 ANMF consensus group Benzylpenicillin",
+          "quote": "Sepsis: (excluding meningitis and congenital syphilis): 60 mg/kg/dose."
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0023/945320/nmq-gentamicin.pdf",
+          "title": "Neonatal medicine: Gentamicin",
+          "quote": "Empiric treatment of suspected early onset sepsis (in combination)"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "cns-sepsis",
+      "format": "scenario"
+    },
+    {
+      "id": "cns-sepsis--paediatric-sepsis-no-source-empirical",
+      "group": "Medicine",
+      "cluster": "Paediatric sepsis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A previously well 4-year-old has sepsis with no obvious source. She is not in septic shock and has no MRSA risk. Empirical IV antibiotic?",
+      "items": [
+        {
+          "short": "Ceftriaxone",
+          "detail": "50 mg/kg (max 2 g) IV daily; use 100 mg/kg (max 4 g) if meningitis can't be excluded; culture first.",
+          "accept": [
+            "Third-generation cephalosporin",
+            "IV ceftriaxone"
+          ],
+          "dose": {
+            "text": "50 mg/kg (max 2 g) IV daily",
+            "quote": "50 mg/kg (max 2 g) IV daily",
+            "accept": [
+              "50 mg/kg IV once daily, max 2 g",
+              "50 mg per kg IV daily up to 2 g"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Cefotaxime",
+              "accept": [],
+              "dose": {
+                "text": "50 mg/kg IV/IO/IM, max 2 g",
+                "quote": "Cefotaxime 50 mg/kg IV/IO/IM (max 2 g).",
+                "accept": []
+              }
+            }
+          ]
+        }
+      ],
+      "explanation": "For septic shock, add vancomycin and gentamicin (add vancomycin alone for MRSA risk); infants under 2 months instead get cefotaxime plus amoxicillin to cover Listeria and enterococcus.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://pch.health.wa.gov.au/For-health-professionals/Emergency-Department-Guidelines/Sepsis-recognition-and-management",
+          "title": "Sepsis recognition and management - Perth Children's Hospital",
+          "quote": "ceftriaxone 50 mg/kg/dose (to a maximum of 2 grams) 12 hourly IF SHOCKED, ADD IV/Intraosseous gentamicin"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Antibiotics/",
+          "title": "Clinical Practice Guidelines : Antimicrobial guidelines",
+          "quote": "Ceftriaxone: standard dose 50 mg/kg (2 g) IV daily"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/eb8e02a3-8d56-4902-859e-3e913cf7727d/Sepsis+in+Children_Paed_V1_0.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-eb8e02a3-8d56-4902-859e-3e913cf7727d-nGoW-x9",
+          "title": "South Australian Paediatric Clinical Practice Guidelines Sepsis in Children",
+          "quote": "Amoxicillin 50 mg/kg (max 2 g) IV/IO/IM PLUS Cefotaxime 50 mg/kg IV/IO/IM (max 2 g)."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "cns-sepsis",
+      "format": "scenario"
+    },
+    {
+      "id": "cns-sepsis--surgical-prophylaxis-cholecystectomy",
+      "group": "Medicine",
+      "cluster": "Surgical antibiotic prophylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 72-year-old woman is having an open cholecystectomy (a clean-contaminated procedure) and has no penicillin allergy. Surgical antibiotic prophylaxis?",
+      "items": [
+        {
+          "short": "Cefazolin",
+          "detail": "2 g IV (3 g if ≥120 kg) as a single dose within 60 minutes before incision.",
+          "accept": [
+            "Cephazolin",
+            "IV cefazolin",
+            "First-generation cephalosporin (cefazolin)"
+          ],
+          "dose": {
+            "text": "2 g IV single dose within 60 minutes before incision",
+            "quote": "2 g IV (3 g if ≥120 kg) as a single dose within 60 minutes before incision",
+            "accept": [
+              "2 g IV once, within an hour before incision",
+              "2 g IV single dose pre-incision",
+              "2 grams IV within 60 minutes of incision"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "The classic trap is continuing prophylaxis after surgery, since a single pre-incision dose is enough; also, elective low-risk laparoscopic cholecystectomy doesn't routinely need prophylaxis.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/6bb523804358edbd883b9ef2cadc00ab/Surgical+Antimicrobial+Prophylaxis+Clinical+Guideline_v2.0_14112017.pdf?MOD=AJPERES",
+          "title": "Surgical Antimicrobial Prophylaxis Prescribing Guideline Version No: 3.0",
+          "quote": "IV cefazolin can be given over 5 minutes and should be administered no more than 60 minutes before skin incision."
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/93ae107d-994c-42ff-bfb3-ea1ebd7179cd/Appendix+11_Spinal_&_Orthopaedic_Surgery_3.0_2021_.pdf?MOD=AJPERES",
+          "title": "Surgical Antimicrobial Prophylaxis Guidelines (adult)",
+          "quote": "Cefazolin: Consider increased dose of cefazolin (3g) for adult patients weighing more than 120kg."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "cns-sepsis",
+      "format": "scenario"
+    }
+  ]
+}

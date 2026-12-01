@@ -1,0 +1,126 @@
+{
+  "id": "emergency_hypo",
+  "key": "hypo",
+  "name": "Severe hypoglycaemia",
+  "type": "structured",
+  "group": "Abdominal & endocrine",
+  "stems": [
+    "A 72-year-old man with type 2 diabetes on gliclazide has been eating poorly for 3 days with a UTI. The ward nurse finds him drowsy and confused. GCS 11, HR 104, BP 138/80, RR 18, SpO2 96% on room air, T 37.9 °C, capillary BGL 1.8 mmol/L. Assess and manage him using an A–E approach.",
+    "A 24-year-old woman with type 1 diabetes is brought to ED by friends after a night of heavy drinking. She cannot be roused and has no IV access yet. GCS 8, HR 110, BP 105/65, RR 14, SpO2 95% on room air, capillary BGL 1.5 mmol/L. Assess and manage her using an A–E approach.",
+    "A 48-year-old thin, malnourished man with alcohol use disorder is found confused and sweaty at home. In ED: GCS 12, HR 98, BP 120/70, RR 16, SpO2 97%, T 36.1 °C, capillary BGL 2.1 mmol/L, and he cannot swallow safely. Assess and manage him using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is severe hypoglycaemia, a medical emergency",
+        "Call MET or senior help now",
+        "Attach monitoring: SpO2, ECG, BP"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Assess patency: snoring, gurgling, GCS 8 or less",
+        "Recovery position if unconscious",
+        "Nil by mouth until fully alert"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "RR and SpO2; listen for aspiration",
+        "Oxygen titrated to SpO2 92–96%"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "HR, BP, capillary refill",
+        "IV cannula into an antecubital vein",
+        "Bloods: formal glucose, UEC, FBC",
+        "No known diabetes: insulin and C-peptide on the low sample",
+        "Sodium chloride 0.9% 250 mL bolus if shocked"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "GCS and pupils",
+        "Capillary BGL: below 4 mmol/L confirms",
+        "Look for seizures and focal deficits"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Temperature; look for a sepsis source",
+        "Check for insulin pump, injection sites, MedicAlert",
+        "Look for empty packets: insulin or sulfonylurea overdose?"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Thiamine 300 mg IV before glucose if alcohol or malnourished",
+        "Glucose 10% 200 mL IV over 15 minutes",
+        "No IV access: glucagon 1 mg IM",
+        "Recheck BGL at 15 minutes",
+        "Once alert: long-acting carbohydrate orally",
+        "Sulfonylurea: octreotide SC or IV"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "Hourly BGL once stabilised",
+        "Find the cause: dose error, missed meal, alcohol, renal",
+        "Sulfonylurea: admit for prolonged observation",
+        "Overdose: HDU and toxicology advice",
+        "Diabetes team: review regimen and hypo education",
+        "Train carers to use a glucagon kit"
+      ]
+    }
+  ],
+  "pearls": [
+    "Give thiamine 300 mg before glucose if there's alcohol use or malnutrition, because glucose can trigger Wernicke's.",
+    "The first-line IV treatment is glucose 10% 200 mL over 15 minutes. Glucose 50% 50 mL slow IV is only for the unconscious or peri-arrest patient because it's a vesicant.",
+    "Sulfonylurea hypoglycaemia comes back: repeated glucose boluses cause a rebound, so admit the patient and start octreotide.",
+    "Correct the low BGL, then feed: recheck the BGL at 15 minutes and give long-acting carbohydrate once the patient is alert."
+  ],
+  "sources": [
+    {
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/hypoglycaemia",
+      "title": "ACI ECAT Adult – Hypoglycaemia",
+      "quote": "If hypoglycaemic: thiamine should be given before glucose, or as soon as possible."
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/substance-withdrawal",
+      "title": "ACI ECAT Adult – Substance withdrawal (suspected)",
+      "quote": "give 10% glucose 200 mL by IV infusion over 15 minutes, once only"
+    },
+    {
+      "url": "https://www.anzcor.org/assets/generated-anzcor-guideline-pdfs/guideline-9-2-9-first-aid-management-of-a-diabetic-emergency-270.pdf?v=1790644388",
+      "title": "ANZCOR Guideline 9.2.9 – First Aid Management of a Diabetic Emergency",
+      "quote": "The usual dose for adults and children who weigh more than 25 kg is 1 mg (1 mL)."
+    },
+    {
+      "url": "https://www.health.nsw.gov.au/sabs/Documents/2023-sn-020.pdf",
+      "title": "NSW Health Safety Notice 020/23",
+      "quote": "must be used with extreme caution given its vesicant properties and the potential for extravasation"
+    },
+    {
+      "url": "https://www.poisonsinfo.health.qld.gov.au/for-health-professionals/antidote-stocking-recommendations/octreotide",
+      "title": "Queensland Poisons Information Centre – Octreotide",
+      "quote": "Treatment of hypoglycaemia (BSL< 4.0 mmol/L) due to sulfonylurea overdose; following the initial correction with glucose."
+    },
+    {
+      "url": "https://pch.health.wa.gov.au/For-health-professionals/Emergency-Department-Guidelines/Poisoning-Hypoglycaemic-agent",
+      "title": "Perth Children's Hospital ED Guideline – Poisoning: Hypoglycaemic agent",
+      "quote": "recurrent administration of glucose 10% boluses stimulates endogenous insulin release and leads to rebound hypoglycaemia"
+    }
+  ],
+  "version_note": "The main source is the current online NSW ACI ECAT Adult Hypoglycaemia protocol (age 16 and over, BGL below 4 mmol/L). It sets the glucose 10% 200 mL, glucagon 1 mg IM, thiamine 300 mg before glucose, 15-minute recheck, long-acting carbohydrate and hourly BGL steps. Other sources: NSW Health Safety Notice 020/23 (2023) on glucose 50% caution and antecubital access; ANZCOR Guideline 9.2.9 for the glucagon dose; Queensland Poisons Information Centre antidote guidance for octreotide; and the Perth Children's Hospital hypoglycaemic agent poisoning guideline (a paediatric ED guideline) for sulfonylurea rebound and high-dependency admission. I couldn't find an SA Health adult acute hypoglycaemia protocol; the only SA Health adult page found was an outpatient referral guide. I couldn't access eTG directly, so check your local SA LHN protocol and eTG before the exam.",
+  "searches": 14,
+  "dropped_citations": []
+}

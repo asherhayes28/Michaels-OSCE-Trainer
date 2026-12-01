@@ -1,0 +1,3473 @@
+{
+  "group": "Acute care & emergencies",
+  "cards": [
+    {
+      "id": "anaphylaxis--anaphylaxis-adult-first-line",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Adult with anaphylaxis (stridor, hypotension): first-line drug?",
+      "items": [
+        {
+          "short": "IM adrenaline",
+          "detail": "0.5 mg (0.5 mL of 1:1000) IM anterolateral thigh; repeat every 5 minutes if needed.",
+          "accept": [
+            "Adrenaline",
+            "Intramuscular adrenaline",
+            "Epinephrine IM",
+            "Adrenaline autoinjector"
+          ],
+          "dose": {
+            "text": "0.5 mg IM into the anterolateral thigh, repeat every 5 minutes if needed",
+            "quote": "0.5 mg (0.5 mL of 1:1000) IM anterolateral thigh; repeat every 5 minutes if needed",
+            "accept": [
+              "0.5 mL of 1:1000 IM thigh",
+              "0.5 mg IM every 5 minutes as needed"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Antihistamines and steroids are not first-line; if there is no response after 2–3 IM doses, start an IV adrenaline infusion and give large-volume fluids.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://immunisationhandbook.health.gov.au/resources/tables/table-recognition-and-treatment-of-anaphylaxis",
+          "title": "Table. Recognition and treatment of anaphylaxis",
+          "quote": "up to a maximum of 0.5 mL or 0.5 mg, given by deep intramuscular injection into the anterolateral thigh"
+        },
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/acute-management-in-pregnancy-guidelines",
+          "title": "ASCIA Guidelines: Acute Management of Anaphylaxis in Pregnancy - Australasian Society of Clinical Immunology and Allergy (ASCIA)",
+          "quote": "This dose can be repeated every 5 minutes."
+        },
+        {
+          "url": "https://allergy.org.au/images/ASCIA_Guidelines_Acute_Management_Anaphylaxis_2019.pdf",
+          "title": "1 Acute management of anaphylaxis",
+          "quote": "If multiple doses are required for a severe reaction (e.g. 2-3 doses administered at 5 minute  intervals), consider adrenaline infusion"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "hyperkalaemia--hyperkalaemia-ecg-changes-stabilise",
+      "group": "Acute care & emergencies",
+      "cluster": "Hyperkalaemia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Adult with severe hyperkalaemia and ECG changes: first drug to protect the myocardium?",
+      "items": [
+        {
+          "short": "IV calcium gluconate",
+          "detail": "10% calcium gluconate 10 mL (2.2 mmol) IV over 2–5 minutes, ECG monitoring; repeat if ECG not normalised.",
+          "accept": [
+            "Calcium gluconate",
+            "IV calcium"
+          ],
+          "dose": {
+            "text": "10 mL of 10% calcium gluconate IV over 2–5 minutes",
+            "quote": "10% calcium gluconate 10 mL (2.2 mmol) IV over 2–5 minutes",
+            "accept": [
+              "10 mL 10% calcium gluconate IV",
+              "2.2 mmol calcium gluconate IV over 2 to 5 minutes"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Calcium chloride",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Calcium does not lower potassium; follow with insulin-dextrose (with or without salbutamol) to shift K+ into cells, then arrange removal.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/clinical-practice/guidelines-procedures/medicines/safety/electrolyte-disturbances/hyper",
+          "title": "HYPER-electrolyte disturbances",
+          "quote": "If ECG abnormalities are present – calcium gluconate one ampoule (2.2 mmol of calcium) IV via a central vein or slowly over 2 to 3 minutes into a large vein."
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/ManagementofHyperkalaemiainAdults.pdf",
+          "title": "Royal Hospital for Women (RHW) BUSINESS RULE COVER SHEET Ref: T25/49339",
+          "quote": "administer 10 mL of Calcium gluconate 0.22mmol/ml  (previously called calcium gluconate 10%) IV over 2 to 3 minutes into a  large vein with ECG monitoring"
+        },
+        {
+          "url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Critical-Care-Medication-Administration-for-Adults-Guideline.pdf?thn=0",
+          "title": "Critical Care Medication Administration for Adults Guideline",
+          "quote": "IV: 1 g 10 mL (undiluted)^ (11) -Give over at least 5 minutes into a large"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "opioid-overdose--opioid-overdose-resp-depression",
+      "group": "Acute care & emergencies",
+      "cluster": "Opioid overdose",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Opioid overdose with respiratory depression, breathing but RR 6: first-line drug?",
+      "items": [
+        {
+          "short": "Naloxone",
+          "detail": "100 microgram IV, titrated every 2 minutes to adequate breathing, or 400 microgram IM; support airway and give O2.",
+          "accept": [
+            "IV naloxone",
+            "IM naloxone",
+            "Opioid antagonist naloxone"
+          ],
+          "dose": {
+            "text": "100 micrograms IV titrated every 2 minutes, or 400 micrograms IM",
+            "quote": "100 microgram IV, titrated every 2 minutes to adequate breathing, or 400 microgram IM",
+            "accept": [
+              "100 mcg IV titrated, or 400 mcg IM"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Naloxone is shorter-acting than most opioids, so observe for re-sedation and consider an infusion; titrate to breathing, not full wakefulness, to avoid precipitated withdrawal.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/SESLHDMG142%20-%20Medicine%20Guideline%20-%20Naloxone%20for%20treatment%20of%20opioid%20induced%20over-sedation%20and%20respiratory%20depression.PDF",
+          "title": "SESLHDMG/142 Medicine Guideline Naloxone for treatment of opioid induced over-",
+          "quote": "100 – 200 micrograms, repeated every 2 to 3 minutes to a maximum 400  micrograms, if required."
+        },
+        {
+          "url": "https://www.poisonsinfo.health.qld.gov.au/for-health-professionals/antidote-stocking-recommendations/naloxone",
+          "title": "Naloxone",
+          "quote": "Management of opioid toxicity with respiratory depression and coma."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "paracetamol-overdose--paracetamol-od-above-nomogram",
+      "group": "Acute care & emergencies",
+      "cluster": "Paracetamol overdose",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Acute paracetamol overdose, 4-hour level above the nomogram line: first-line treatment?",
+      "items": [
+        {
+          "short": "IV acetylcysteine",
+          "detail": "Two-bag regimen: 200 mg/kg over 4 h, then 100 mg/kg over 16 h.",
+          "accept": [
+            "Acetylcysteine",
+            "N-acetylcysteine",
+            "NAC"
+          ],
+          "dose": {
+            "text": "200 mg/kg over 4 hours, then 100 mg/kg over 16 hours",
+            "quote": "200 mg/kg over 4 h, then 100 mg/kg over 16 h",
+            "accept": [
+              "Two-bag regimen: 200 mg/kg over 4 h then 100 mg/kg over 16 h",
+              "200 mg/kg IV over 4 hours then 100 mg/kg over 16 hours"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Classic trap: if the patient presents more than 8 hours after ingestion of 200 mg/kg (or 10 g) or more, or the timing is unknown, start acetylcysteine immediately without waiting for the level.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/paracetamol_poisoning/",
+          "title": "Clinical Practice Guidelines : Paracetamol poisoning",
+          "quote": "200 mg/kg over 4 hours in crystalloid solution 7 mL/kg (up to 500 mL) intravenously. 100 mg/kg over the next 16 hours"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0005/558527/MJA-Guidelines-management-paracetamol-poisoning.pdf",
+          "title": "Full guidelines for management of paracetamol poisoning",
+          "quote": "If paracetamol concentration will not be available until ≥ 8 h post ingestion, commence acetylcy"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/paracetamol",
+          "title": "Management of paracetamol overdose",
+          "quote": "100 mg/kg (max 11 g) in 1000 mL (glucose 5% or sodium chloride 0.9%) over 16 hours"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "ventricular-tachycardia--stable-monomorphic-vt-drug",
+      "group": "Acute care & emergencies",
+      "cluster": "Ventricular tachycardia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Conscious, haemodynamically stable monomorphic VT with no adverse features: first-line drug?",
+      "items": [
+        {
+          "short": "IV amiodarone",
+          "detail": "300 mg (5 mg/kg) IV over 20–60 minutes via central or large vein, with cardiac monitoring.",
+          "accept": [
+            "Amiodarone"
+          ],
+          "dose": {
+            "text": "300 mg IV over 20–60 minutes",
+            "quote": "300 mg (5 mg/kg) IV over 20–60 minutes",
+            "accept": [
+              "5 mg/kg IV over 20 to 60 minutes",
+              "300 mg IV over 20 to 60 minutes"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If adverse features develop (shock, syncope, ischaemia, heart failure), proceed to synchronised DC cardioversion under sedation; pulseless VT follows the cardiac arrest algorithm.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/getattachment/ec0f9a8f-09cd-48e7-b91f-b1fd32f99ceb/attachment.aspx",
+          "title": "516 Reprinted from Australian Family Physician Vol. 37, No. 7, July 2008",
+          "quote": "otherwise amiodarone is the drug of choice."
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/SESLHDMG%20108%20-%20Amiodarone%20Intravenous%20Medicine%20Guideline_0.pdf",
+          "title": "SESLHDMG/108 Medicine Guideline Amiodarone Intravenous Version: 2",
+          "quote": "Loading dose: 300 mg over 30 – 60 minutes"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "bradyarrhythmias--symptomatic-bradycardia-first-drug",
+      "group": "Acute care & emergencies",
+      "cluster": "Bradyarrhythmias",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Bradycardia with hypotension and adverse features: first-line drug?",
+      "items": [
+        {
+          "short": "IV atropine",
+          "detail": "600 microgram IV, repeat to a maximum of 3 mg.",
+          "accept": [
+            "Atropine"
+          ],
+          "dose": {
+            "text": "600 micrograms IV, repeat to a maximum of 3 mg",
+            "quote": "600 microgram IV, repeat to a maximum of 3 mg",
+            "accept": [
+              "600 mcg IV, max 3 mg"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Complete heart block is often atropine-resistant; move to an adrenaline or isoprenaline infusion and transcutaneous pacing, then transvenous pacing.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/adult/compromising-bradycardia",
+          "title": "Compromising bradycardia (suspected)",
+          "quote": "Give atropine 0.6 mg IV/intraosseous every 3–5 minutes, titrated to maintain heart rate over 60 bpm and SBP over 90 mmHg. Maximum total dose 3 mg"
+        },
+        {
+          "url": "https://www.pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/MedicationMonographs/Isoprenaline.pdf",
+          "title": "ISOPRENALINE",
+          "quote": "Severe bradycardia (which is unresponsive to atropine)"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "upper-gi-bleed--variceal-bleed-vasoactive",
+      "group": "Acute care & emergencies",
+      "cluster": "Upper GI bleed",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Suspected variceal upper GI bleed in cirrhosis, pre-endoscopy: first-line vasoactive drug?",
+      "items": [
+        {
+          "short": "Terlipressin",
+          "detail": "2 mg IV every 4 hours; reduce to 1 mg every 4 hours once bleeding is controlled.",
+          "accept": [
+            "IV terlipressin"
+          ],
+          "dose": {
+            "text": "2 mg IV every 4 hours",
+            "quote": "2 mg IV every 4 hours",
+            "accept": [
+              "2 mg IV 4-hourly"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Octreotide",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Also give prophylactic IV antibiotics (e.g. ceftriaxone) and use a restrictive transfusion target (Hb about 70–80 g/L); endoscopic band ligation within 12 hours is definitive.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/upper-gastrointestinal-bleeding",
+          "title": "Upper gastrointestinal bleeding clinical tool",
+          "quote": "Early vasoactive therapy - Terlipressin (Australian Medicines Handbook) - Octreotide (Australian Medicines Handbook)"
+        },
+        {
+          "url": "https://www.tga.gov.au/sites/default/files/auspar-terlipressin-acetate-121126-pi.pdf",
+          "title": "auspar-terlipressin-acetate-121126-pi.pdf",
+          "quote": "Initially an i.v. injection of 1.7 mg terlipressin (2 mg terlipressin acetate) is given every 4 hours."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "svt--stable-svt-vagal-failed",
+      "group": "Acute care & emergencies",
+      "cluster": "SVT",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Stable narrow-complex SVT, vagal manoeuvres failed: first-line drug?",
+      "items": [
+        {
+          "short": "Adenosine",
+          "detail": "6 mg rapid IV push into a large proximal vein with saline flush; 12 mg if unsuccessful.",
+          "accept": [
+            "IV adenosine"
+          ],
+          "dose": {
+            "text": "6 mg rapid IV push with saline flush, then 12 mg if unsuccessful",
+            "quote": "6 mg rapid IV push into a large proximal vein with saline flush; 12 mg if unsuccessful",
+            "accept": [
+              "6 then 12 mg rapid IV",
+              "6 mg IV bolus, then 12 mg"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Warn the patient about transient chest tightness and a sense of doom; avoid adenosine in severe asthma and use verapamil instead.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/getattachment/ec0f9a8f-09cd-48e7-b91f-b1fd32f99ceb/attachment.aspx",
+          "title": "516 Reprinted from Australian Family Physician Vol. 37, No. 7, July 2008",
+          "quote": "The initial dose is 6 mg; this can be followed by 12 mg if the initial dose is unsuccessful."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "sepsis--septic-shock-vasopressor",
+      "group": "Acute care & emergencies",
+      "cluster": "Sepsis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Adult septic shock, MAP still below 65 despite adequate fluid boluses: first-line vasopressor?",
+      "items": [
+        {
+          "short": "Noradrenaline",
+          "detail": "IV infusion titrated to MAP ≥65 mmHg; central line preferred, peripheral acceptable short-term. Escalate to ICU.",
+          "accept": [
+            "Norepinephrine",
+            "Noradrenaline infusion"
+          ],
+          "dose": {
+            "text": "IV infusion titrated to MAP ≥65 mmHg",
+            "quote": "IV infusion titrated to MAP ≥65 mmHg",
+            "accept": [
+              "IV infusion titrated to a MAP of at least 65",
+              "Infusion titrated to MAP 65 or more"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Vasopressors must not delay antibiotics within the first hour; involve ICU early, and vasopressin is added only after noradrenaline in refractory shock.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safercare.vic.gov.au/sites/default/files/2018-12/Noradrenaline_Emergency%20guideline_0.pdf",
+          "title": "Noradrenaline (Norepinephrine) – Safer Care Victoria emergency guideline",
+          "quote": "Noradrenaline is the vasopressor of choice for managing septic shock."
+        },
+        {
+          "url": "https://www.swslhd.health.nsw.gov.au/btf/pdfs/Education/Sepsis/Sepsis_Pathway.pdf",
+          "title": "sepsis pathway",
+          "quote": "commence vasopressors (as per local protocol). to achieve a MAP of ≥ 65mmHg in consultation with Doctor-in-Charge"
+        },
+        {
+          "url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Peripheral-Vasopressor-Infusion-Guideline---Adults.pdf?thn=0",
+          "title": "Peripheral Vasopressor Infusion Guideline - ADULTS",
+          "quote": "The use of peripheral agents such as Noradrenaline, Dopamine or Adrenaline has been trialled and in recent times been found to be safe for short durations."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "hyperkalaemia--hyperkalaemia-shift-insulin",
+      "group": "Acute care & emergencies",
+      "cluster": "Hyperkalaemia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Severe hyperkalaemia, myocardium already protected with calcium: first-line treatment to shift potassium into cells?",
+      "items": [
+        {
+          "short": "Insulin and glucose",
+          "detail": "10 units short-acting insulin IV with 50 mL 50% glucose (5 units if <50 kg or CKD); hourly BGL.",
+          "accept": [
+            "Insulin-dextrose",
+            "Actrapid and dextrose",
+            "IV insulin with glucose"
+          ],
+          "dose": {
+            "text": "10 units short-acting insulin IV with 50 mL of 50% glucose",
+            "quote": "10 units short-acting insulin IV with 50 mL 50% glucose",
+            "accept": [
+              "10 units actrapid IV with 50 mL 50% dextrose",
+              "10 units insulin IV plus 50 mL 50% glucose"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Shifting only buys time, so you still need potassium removal (sodium polystyrene sulfonate, dialysis) and must treat the cause, and the classic trap is delayed hypoglycaemia hours after the insulin.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/clinical-practice/guidelines-procedures/medicines/safety/electrolyte-disturbances/hyper",
+          "title": "HYPER-electrolyte disturbances",
+          "quote": "Glucose and insulin – glucose 50% 50 mL with 5–10 units of insulin (e.g. Actrapid® or NovoRapid®) IV over 5 minutes."
+        },
+        {
+          "url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Critical-Care-Medication-Administration-for-Adults-Guideline.pdf?thn=0",
+          "title": "Critical Care Medication Administration for Adults Guideline",
+          "quote": "Add 10 units Actrapid® insulin to 50 mL. glucose 50% and give over 15 minutes."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "acute-severe-asthma--acute-severe-asthma-adult-bronchodilator",
+      "group": "Acute care & emergencies",
+      "cluster": "Acute severe asthma",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Adult with acute severe asthma in ED: first-line bronchodilator?",
+      "items": [
+        {
+          "short": "Salbutamol",
+          "detail": "12 puffs (100 mcg each) via pMDI and spacer; continuous nebulised salbutamol if life-threatening. Give oxygen to SpO2 92–96%.",
+          "accept": [
+            "Inhaled salbutamol",
+            "Nebulised salbutamol",
+            "Short-acting beta-agonist"
+          ],
+          "dose": {
+            "text": "12 puffs (100 mcg each) via pMDI and spacer",
+            "quote": "12 puffs (100 mcg each) via pMDI and spacer",
+            "accept": [
+              "12 puffs of 100 micrograms via spacer"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Add ipratropium and systemic corticosteroid early, then IV magnesium if response is poor, and remember that a quiet chest or rising CO2 means the patient is tiring and needs ICU.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/adult/shortness-of-breath-asthma",
+          "title": "Shortness of breath with a history of asthma",
+          "quote": "Give: 12 puffs salbutamol 100 microg/puff MDI via spacer, every 20 minutes, for 3 doses"
+        },
+        {
+          "url": "https://www.asthmahandbook.org.au/acute-asthma/adults-and-adolescents/managing-acute-asthma-in-adults-and-adolescents-in-the-ed",
+          "title": "Australian Asthma Handbook",
+          "quote": "salbutamol delivered via a pMDI with spacer is at least as effective as salbutamol delivered via nebuliser in adults"
+        },
+        {
+          "url": "https://www.asthmahandbook.org.au/acute-asthma/adults-and-adolescents/managing-acute-asthma-in-adults-and-adolescents-in-primary-care",
+          "title": "Australian Asthma Handbook",
+          "quote": "titrated to a target SpO2 range of 92–96% using pulse oximetry"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "acute-coronary-syndrome--acs-first-antiplatelet",
+      "group": "Acute care & emergencies",
+      "cluster": "Acute coronary syndrome",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Suspected acute coronary syndrome, no contraindications: first-line antiplatelet to give immediately?",
+      "items": [
+        {
+          "short": "Aspirin",
+          "detail": "300 mg orally, chewed or dissolved, as soon as possible.",
+          "accept": [
+            "Aspirin 300 mg",
+            "Acetylsalicylic acid"
+          ],
+          "dose": {
+            "text": "300 mg orally, chewed or dissolved",
+            "quote": "300 mg orally, chewed or dissolved",
+            "accept": [
+              "300 mg chewed",
+              "300 mg PO stat"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "For STEMI, get the ECG within 10 minutes and aim for primary PCI within 90 minutes, and give oxygen only if SpO2 is below 90% (2025 Heart Foundation/CSANZ guideline).",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.csanz.edu.au/Common/Uploaded%20files/Smart%20Suite/Smart%20Library/fcb5a889-fb1b-49e1-bf83-9078a2c6cef6/0225_HF_ACS_Summary_of_recommendations.pdf",
+          "title": "Australian clinical guideline for diagnosing and managing acute coronary syndromes – Summary of recommendations",
+          "quote": "In all people with suspected or confirmed ACS, give aspirin (300 mg orally, dissolved or chewed) unless contraindicated."
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/adult/chest-pain",
+          "title": "Chest pain",
+          "quote": "Give aspirin 300 mg, orally (chew or dissolve in water) once only, unless already given or contraindicated"
+        },
+        {
+          "url": "https://www.csanz.edu.au/Common/Uploaded%20files/Smart%20Suite/Smart%20Library/27eaa826-3ee2-4eae-a5a4-1da05ca08eed/NHFA-CSANZ-Comprehensive%20Australian%20Clinical%20Guideline%20for%20Diagnosing-Managing%20Acute%20Coronary%20Syndromes%202025%20(April%202025).pdf",
+          "title": "NHFA-CSANZ Comprehensive Australian Clinical Guideline for Diagnosing and Managing Acute Coronary Syndromes 2025",
+          "quote": "In people with suspected or confirmed ACS receiving oxygen therapy, SpO2 should not exceed 96%."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "major-trauma--trauma-haemorrhage-txa",
+      "group": "Acute care & emergencies",
+      "cluster": "Major trauma",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Major trauma with haemorrhagic shock, within 3 hours of injury: first-line antifibrinolytic?",
+      "items": [
+        {
+          "short": "Tranexamic acid",
+          "detail": "1 g IV over 10 minutes, then 1 g IV infusion over 8 hours.",
+          "accept": [
+            "TXA"
+          ],
+          "dose": {
+            "text": "1 g IV over 10 minutes, then 1 g IV infusion over 8 hours",
+            "quote": "1 g IV over 10 minutes, then 1 g IV infusion over 8 hours",
+            "accept": [
+              "1 g IV bolus then 1 g over 8 hours",
+              "1 gram over 10 min then 1 gram over 8 h IV"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Benefit is lost, and harm is possible, beyond 3 hours, and TXA goes alongside a pelvic binder, massive transfusion protocol and definitive haemorrhage control.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/uploadedFiles/Main/Content/bloodtrans/NBA%20Module%201%20Critical%20Bleeding%20Guideline.pdf",
+          "title": "Module 1 - Critical Bleeding Massive Transfusion",
+          "quote": "tranexamic acid (loading dose 1 g over 10 minutes, followed by infusion of 1 g over 8 hours) should be considered"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/trauma/resources/traumatic-haemorrhagic-shock",
+          "title": "Management of traumatic haemorrhagic shock: Quick reference guide",
+          "quote": "Administer tranexamic acid (TXA) if < 3 hours of injury"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "hyponatraemia--severe-symptomatic-hyponatraemia",
+      "group": "Acute care & emergencies",
+      "cluster": "Hyponatraemia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Severe hyponatraemia with seizures or reduced GCS: first-line treatment?",
+      "items": [
+        {
+          "short": "Hypertonic saline",
+          "detail": "3% NaCl 100–150 mL IV over 10–20 min, repeat up to 2–3 times aiming for a 4–6 mmol/L rise.",
+          "accept": [
+            "3% saline",
+            "3% sodium chloride",
+            "Hypertonic sodium chloride"
+          ],
+          "dose": {
+            "text": "3% NaCl 100–150 mL IV over 10–20 minutes, repeat up to 2–3 times",
+            "quote": "3% NaCl 100–150 mL IV over 10–20 min, repeat up to 2–3 times",
+            "accept": [
+              "100 to 150 mL of 3% saline IV over 10 to 20 minutes, repeated up to 2 to 3 times",
+              "3% saline 100–150 mL bolus IV"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Limit the rise to 8–10 mmol/L in 24 hours to avoid osmotic demyelination, and do not use hypertonic saline for asymptomatic chronic hyponatraemia.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/RHW-CLIN134-HyponatremiaAdultManagementofIncludingHypertonicSaline.pdf",
+          "title": "Management of Including Hypertonic Saline",
+          "quote": "Aim to acutely raise the serum sodium concentration by 4-6 mmol/L to prevent neurological damage"
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/Hyponatremiaadultmanageadminnov2021.pdf",
+          "title": "Hyponatremia - management of including hypertonic saliine",
+          "quote": "Administer 3% sodium chloride (hypertonic saline) 150 mL IV over"
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/hyponatremia16.pdf",
+          "title": "Hyponatremia - management of including hypertonic saline",
+          "quote": "Acute: severe symptomatic hyponatraemia generally needs treatment with intravenous sodium. chloride 3%."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "unstable-tachyarrhythmias--unstable-tachyarrhythmia-shock",
+      "group": "Acute care & emergencies",
+      "cluster": "Unstable tachyarrhythmias",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Broad- or narrow-complex tachycardia with shock and confusion (adverse features), pulse present: first-line management?",
+      "items": [
+        {
+          "short": "Synchronised DC cardioversion",
+          "detail": "Under procedural sedation; synchronised shock (e.g. 50–100 J for SVT), escalating energy if unsuccessful.",
+          "accept": [
+            "Synchronised cardioversion",
+            "Electrical cardioversion",
+            "DC cardioversion"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "If cardioversion fails, consider amiodarone and repeat the shock with expert help, and if the patient becomes pulseless, switch to unsynchronised defibrillation per ALS.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/supraventricular-tachycardia",
+          "title": "Supraventricular tachycardia clinical tool",
+          "quote": "In unstable patients cardioversion may be the most appropriate management. Give a synchronised shock at 50-100J."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/21e6afba-1457-4044-8604-030e145541ed/attachment.aspx",
+          "title": "Emergency management of acute cardiac arrhythmias",
+          "quote": "If the patient is not well perfused, cardioversion is preferable to drug therapy."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "paediatric-seizure--paeds-prolonged-seizure-no-iv",
+      "group": "Acute care & emergencies",
+      "cluster": "Paediatric seizure",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Child with a febrile seizure still going after 5 minutes, no IV access: first-line drug?",
+      "items": [
+        {
+          "short": "Midazolam",
+          "detail": "0.3 mg/kg buccal or intranasal (max 10 mg), or 0.2 mg/kg IM (max 10 mg).",
+          "accept": [
+            "Buccal midazolam",
+            "Intranasal midazolam",
+            "IM midazolam"
+          ],
+          "dose": {
+            "text": "0.3 mg/kg buccal or intranasal (max 10 mg), or 0.2 mg/kg IM (max 10 mg)",
+            "quote": "0.3 mg/kg buccal or intranasal (max 10 mg), or 0.2 mg/kg IM (max 10 mg)",
+            "accept": [
+              "0.3 mg/kg buccal, max 10 mg",
+              "0.3 mg/kg intranasal or 0.2 mg/kg IM, max 10 mg"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Repeat the benzodiazepine once after 5–10 minutes if the seizure continues, then move to second-line levetiracetam or phenytoin, and watch for respiratory depression.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0021/174180/status-epilepticus-flowchart-and-medications.pdf",
+          "title": "Status epilepticus",
+          "quote": "Buccal/intranasal | 0.3 mg/kg (maximum 10 mg) | IM | 0.2 mg/kg (maximum 10 mg)"
+        },
+        {
+          "url": "https://www.rch.org.au/afebrile_seizures/",
+          "title": "Clinical Practice Guidelines : Seizures - acute management",
+          "quote": "0.3 mg/kg buccal/IN (max 10 mg)"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/paediatric/seizures",
+          "title": "Seizures",
+          "quote": "midazolam 0.3 mg/kg intranasal/buccal, maximum single dose 10 mg. Repeat once after 5 minutes if seizure continues."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "upper-gi-bleed--nonvariceal-ugib-ppi",
+      "group": "Acute care & emergencies",
+      "cluster": "Upper GI bleed",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Suspected non-variceal (peptic ulcer) upper GI bleed, resuscitated and awaiting endoscopy: first-line drug?",
+      "items": [
+        {
+          "short": "IV pantoprazole",
+          "detail": "80 mg IV bolus, then 8 mg/hour infusion (or 80 mg IV twice daily); continue after endoscopic therapy.",
+          "accept": [
+            "IV PPI",
+            "Intravenous proton pump inhibitor",
+            "Pantoprazole"
+          ],
+          "dose": {
+            "text": "80 mg IV bolus, then 8 mg/hour infusion",
+            "quote": "80 mg IV bolus, then 8 mg/hour infusion (or 80 mg IV twice daily)",
+            "accept": [
+              "80 mg IV then 8 mg per hour",
+              "80 mg IV twice daily",
+              "80 mg bolus then 8 mg/h IV infusion"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Esomeprazole",
+              "accept": [
+                "IV esomeprazole"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "A PPI does not replace endoscopy within 24 hours. Also test and treat H. pylori, and stop NSAIDs.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/395131/ACI-ECI-Emergency-management-upper-gastrointestinal-haemorrhage-flowchart.pdf",
+          "title": "Emergency Management of Upper Gastrointestinal Haemorrhage",
+          "quote": "Commence PPI: Pantoprazole 80 mg IV Bolus, then 8mg/hour infusion (or 80mg IV BD)"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/adult/gastrointestinal-bleeding",
+          "title": "Gastrointestinal bleeding (suspected)",
+          "quote": "Give pantoprazole 80 mg IV once only."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "anaphylaxis--refractory-anaphylaxis-iv-adrenaline",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Adult anaphylaxis still hypotensive after two IM adrenaline doses and IV fluid bolus: next drug?",
+      "items": [
+        {
+          "short": "IV adrenaline infusion",
+          "detail": "Via infusion pump with continuous cardiac monitoring per ASCIA protocol (1 mg in 100 mL saline), titrated to response.",
+          "accept": [
+            "Adrenaline infusion",
+            "Intravenous adrenaline infusion",
+            "Epinephrine infusion"
+          ],
+          "dose": {
+            "text": "IV infusion of 1 mg in 100 mL saline via pump, titrated to response",
+            "quote": "Via infusion pump with continuous cardiac monitoring per ASCIA protocol (1 mg in 100 mL saline), titrated to response",
+            "accept": [
+              "1 mg in 100 mL saline infusion titrated to response",
+              "1 mg/100 mL IV infusion, titrated"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Antihistamines and steroids are adjuncts only and never replace adrenaline. Call for senior/ICU help early.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/images/stories/pospapers/ASCIA_Guidelines_Acute_Management_Anaphylaxis_2019.pdf",
+          "title": "Acute Management of Anaphylaxis",
+          "quote": "The protocol for 100 mL normal saline is as follows: Mix 1 mL of 1:1000 adrenaline in 100 mL normal saline."
+        },
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2015-9066.pdf",
+          "title": "Anaphylaxis and Generalised Allergic Reaction (GAR)",
+          "quote": "should be used if inadequate response to IMI adrenaline after ≥2 doses"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "stemi--stemi-primary-pci",
+      "group": "Acute care & emergencies",
+      "cluster": "STEMI",
+      "kind": "condition",
+      "yield": "high",
+      "question": "STEMI, symptom onset 3 hours ago, PCI achievable within 90 minutes of first medical contact: first-line reperfusion?",
+      "items": [
+        {
+          "short": "Primary PCI",
+          "detail": "Target <60 min from first medical contact at PCI centre (<90 min if transferred); aspirin, P2Y12 inhibitor, anticoagulation meanwhile.",
+          "accept": [
+            "Percutaneous coronary intervention",
+            "PCI",
+            "Primary angioplasty",
+            "Emergency coronary angioplasty"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "If primary PCI can't be delivered within 120 minutes of first medical contact, give fibrinolysis (e.g. tenecteplase) within 30 minutes of first medical contact, if no contraindications.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.csanz.edu.au/Common/Uploaded%20files/Smart%20Suite/Smart%20Library/27eaa826-3ee2-4eae-a5a4-1da05ca08eed/NHFA-CSANZ-Comprehensive%20Australian%20Clinical%20Guideline%20for%20Diagnosing-Managing%20Acute%20Coronary%20Syndromes%202025%20(April%202025).pdf",
+          "title": "Australian Clinical Guideline for Diagnosing and Managing Acute Coronary Syndromes 2025",
+          "quote": "primary PCI is the preferred reperfusion strategy over fibrinolysis, if it can be performed within 120 minutes of first medical contact"
+        },
+        {
+          "url": "https://www.heartfoundation.org.au/for-professionals/acs-guideline-overview",
+          "title": "New acute coronary syndromes (ACS) clinical guideline 2025",
+          "quote": "<60 minutes from first medical contact at PCI-capable centres"
+        },
+        {
+          "url": "https://www.heartfoundation.org.au/for-professionals/acs-guideline?tab=3",
+          "title": "ACS Guideline",
+          "quote": "Fibrinolysis should be considered when primary PCI is delayed by more than 120 minutes and there are no absolute contraindications."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "atrial-fibrillation--fast-af-rate-control",
+      "group": "Acute care & emergencies",
+      "cluster": "Atrial fibrillation",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Haemodynamically stable AF with fast ventricular rate, no heart failure: first-line drug for rate control?",
+      "items": [
+        {
+          "short": "Metoprolol",
+          "detail": "Oral, or careful IV aliquots (caution when given IV); avoid diltiazem/verapamil if LVEF <40%.",
+          "accept": [
+            "Beta-blocker",
+            "Oral metoprolol"
+          ],
+          "dose": null,
+          "alternatives": [
+            {
+              "name": "Diltiazem",
+              "accept": [],
+              "dose": null
+            },
+            {
+              "name": "Verapamil",
+              "accept": [],
+              "dose": null
+            },
+            {
+              "name": "Non-dihydropyridine calcium channel blocker",
+              "accept": [
+                "Non-dihydropyridine calcium channel blocker"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Unstable AF needs synchronised DC cardioversion, not drugs. Check potassium/magnesium and assess anticoagulation with CHA2DS2-VA.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://csanz.edu.au/Common/Uploaded%20files/Smart%20Suite/Smart%20Library/2fce1bd1-ba62-4138-9e9a-6ac4358b5932/NHFA_CSANZ%20Australian%20Clinical%20Guidelines%20for%20the%20Diagnosis%20and%20Management%20of%20Atrial%20Fibrillation%20(2018).pdf",
+          "title": "NHFA/CSANZ Australian Clinical Guidelines for the Diagnosis and Management of Atrial Fibrillation 2018",
+          "quote": "Beta adrenoceptor antagonists or non-dihydropyridine calcium channel antagonists are recommended for acute control of the ventricular rate in haemodynamically stable patients"
+        },
+        {
+          "url": "https://www.nps.org.au/australian-prescriber/articles/atrial-fibrillation-an-update-on-management",
+          "title": "Atrial fibrillation: an update on management - Australian Prescriber",
+          "quote": "Treatment options for acute rate control are beta blockers, non-dihydropyridine calcium channel antagonists and amiodarone."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "major-trauma--pelvic-fracture-binder",
+      "group": "Acute care & emergencies",
+      "cluster": "Major trauma",
+      "kind": "condition",
+      "yield": "high",
+      "question": "MVA patient, hypotensive, suspected unstable pelvic fracture on primary survey: first immediate intervention for the pelvis?",
+      "items": [
+        {
+          "short": "Pelvic binder",
+          "detail": "Apply at the level of the greater trochanters (not iliac crests) to close the pelvic volume.",
+          "accept": [
+            "Pelvic splint",
+            "Pelvic compression binder",
+            "Sheet pelvic binder"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Do not spring the pelvis, and avoid urethral catheterisation if blood is at the meatus. Ongoing bleeding needs angioembolisation or preperitoneal packing.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/appendices/pelvic-binder",
+          "title": "Pelvic binder",
+          "quote": "The primary role of a pelvic binder is to control bleeding in shocked patients with suspected or known pelvic injury."
+        },
+        {
+          "url": "https://www.rch.org.au/uploadedFiles/Main/Content/trauma-service/RCH%20Trauma%20Service%20%20Management%20of%20Major%20Pelvic%20Injury%20-%20Sept%202022(1).pdf",
+          "title": "RCH Trauma Guideline - Management of Major Pelvic Injury",
+          "quote": "If unstable pelvic fracture is suspected, commence manual stabilisation of pelvis whilst a pelvic binder is placed as a matter of urgency"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "subdural-haematoma--warfarin-ich-reversal",
+      "group": "Acute care & emergencies",
+      "cluster": "Subdural haematoma",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Acute subdural haematoma in a patient on warfarin with elevated INR: first-line reversal?",
+      "items": [
+        {
+          "short": "Prothrombin complex concentrate",
+          "detail": "4-factor PCC (Beriplex) 25–50 IU/kg IV (Qld: 50 units/kg, max 5000 units).",
+          "accept": [
+            "PCC",
+            "Beriplex",
+            "Prothrombinex-VF",
+            "Prothrombinex"
+          ],
+          "dose": {
+            "text": "25–50 IU/kg IV",
+            "quote": "25–50 IU/kg IV (Qld: 50 units/kg, max 5000 units)",
+            "accept": [
+              "50 units/kg IV, max 5000 units",
+              "25 to 50 units per kg IV"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Vitamin K",
+          "detail": "Vitamin K 5–10 mg IV, given alongside PCC.",
+          "accept": [
+            "Phytomenadione",
+            "IV vitamin K"
+          ],
+          "dose": {
+            "text": "5–10 mg IV",
+            "quote": "Vitamin K 5–10 mg IV",
+            "accept": [
+              "5 to 10 mg IV",
+              "5–10 mg IV phytomenadione"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Vitamin K alone is too slow (IV onset 6–8 hours). FFP isn't needed with 4-factor PCC. Stop warfarin and refer urgently to neurosurgery.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0025/443806/warfarin-guideline.pdf",
+          "title": "Guideline for Warfarin Management in the Community - Last minor update",
+          "quote": "Give phytomenadione (vitamin K#) 5 to 10 mg IV and Beriplex® 50 units/kg IV up to a maximum dose of 5,000 units"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/83fd8158-695c-453d-b976-52de0fc35c9b/BERIPLEX4-Factor-PCC-Quick-Reference-Guide-with-Dosing-Infusion-July-2024.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-83fd8158-695c-453d-b976-52de0fc35c9b-p6.WF3M",
+          "title": "Beriplex 4 Factor PCC Quick Reference Guide with Dosing ...",
+          "quote": "FFP is not required for reversal of the warfarin effect as Beriplex contains all 4 vitamin K-dependent clotting factors."
+        },
+        {
+          "url": "https://www.health.vic.gov.au/Api/downloadmedia/%7B3AFB3225-A4E8-4583-87BD-00F5BE39B537%7D",
+          "title": "Warfarin associated bleeding and high INR: Management in ED and preventing",
+          "quote": "Vitamin K 5 – 10 mg IV, and Prothrombinex-VF 50 units/kg IV"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "necrotising-fasciitis--nec-fasc-debridement",
+      "group": "Acute care & emergencies",
+      "cluster": "Necrotising fasciitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Suspected necrotising fasciitis with septic shock, IV antibiotics started: definitive first-line management?",
+      "items": [
+        {
+          "short": "Urgent surgical debridement",
+          "detail": "Emergency surgical exploration and debridement of all necrotic tissue; often repeated within 24–48 hours.",
+          "accept": [
+            "Surgical debridement",
+            "Emergency debridement",
+            "Surgical exploration and debridement"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Antibiotics alone fail. The classic trap is delaying surgery for imaging when pain is out of proportion to the signs.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0030/1446627/adult-sepsis-antimicrobial-prescribing-guideline.pdf",
+          "title": "Adult sepsis antimicrobial guidelines digital downtime form",
+          "quote": "Necrotising Fasciitis. Empirical antibiotic regimen. Arrange immediate surgical consultation regarding debridement."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "acute-severe-asthma--asthma-magnesium",
+      "group": "Acute care & emergencies",
+      "cluster": "Acute severe asthma",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Adult life-threatening asthma, poor response to continuous salbutamol, ipratropium and steroids: next drug?",
+      "items": [
+        {
+          "short": "IV magnesium sulfate",
+          "detail": "10 mmol (about 2.5 g) IV over 20 minutes.",
+          "accept": [
+            "Magnesium sulfate",
+            "Magnesium",
+            "IV magnesium"
+          ],
+          "dose": {
+            "text": "10 mmol IV over 20 minutes",
+            "quote": "10 mmol (about 2.5 g) IV over 20 minutes",
+            "accept": [
+              "2.5 g IV over 20 minutes",
+              "10 mmol magnesium IV over 20 min"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If still deteriorating (rising CO2, exhaustion), call ICU for intubation; consider IV adrenaline infusion.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.asthmahandbook.org.au/acute-asthma/adults-and-adolescents/managing-acute-asthma-in-adults-and-adolescents-in-the-ed",
+          "title": "Australian Asthma Handbook",
+          "quote": "Adults and adolescents: 0.2 mmol/kg (maximum 10 mmol) diluted in a compatible solution as a single IV infusion over 20 minutes"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0017/341342/ACI-ECI-Crashing-asthmatic-flowchart.pdf",
+          "title": "Emergency Department Flowchart for the Management of Life Threatening Asthma",
+          "quote": "IV Magnesium Sulphate 10mmol in 100mL NaCl 0.9% over 20 minutes"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "acute-severe-asthma--acute-severe-asthma-systemic-steroid",
+      "group": "Acute care & emergencies",
+      "cluster": "Acute severe asthma",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Adult with acute severe asthma, able to swallow, salbutamol under way: first-line systemic corticosteroid?",
+      "items": [
+        {
+          "short": "Oral prednisolone",
+          "detail": "Prednisolone 37.5–50 mg orally once daily for 5–10 days; give within the first hour.",
+          "accept": [
+            "Prednisolone",
+            "Oral pred",
+            "Pred"
+          ],
+          "dose": {
+            "text": "37.5–50 mg orally once daily for 5–10 days",
+            "quote": "Prednisolone 37.5–50 mg orally once daily for 5–10 days",
+            "accept": [
+              "37.5 to 50 mg PO daily for 5 to 10 days",
+              "50 mg oral daily for 5–10 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If the patient is vomiting or cannot swallow, give IV hydrocortisone 100 mg 6-hourly instead; the classic trap is giving bronchodilators alone and delaying or forgetting the steroid.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.asthmahandbook.org.au/acute-asthma/adults-and-adolescents/managing-acute-asthma-in-adults-and-adolescents-in-the-ed",
+          "title": "Australian Asthma Handbook – Managing acute asthma in adults and adolescents in the ED",
+          "quote": "Oral prednisone/prednisolone 37.5–50 mg, then repeat each morning on second and subsequent days (total 5–10 days)"
+        },
+        {
+          "url": "https://files.nationalasthma.org.au/resources/NAC039-Asthma-in-Adults_Quick-Reference-Guide_Oct-2024_WEB.pdf",
+          "title": "Asthma in adults – A quick reference guide for primary care health professionals",
+          "quote": "corticosteroids within 1 hour of presentation (unless contraindicated), regardless of severity at initial assessment: starting dose prednisone/ prednisolone 37.5–50 mg"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "adenosine--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Adenosine",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Adenosine: what is it used for?",
+      "items": [
+        {
+          "short": "Stable narrow-complex SVT",
+          "detail": "First-line drug if vagal manoeuvres fail. Rapid IV bolus with flush, for terminating AVNRT or AVRT.",
+          "accept": [
+            "Supraventricular tachycardia",
+            "AVNRT",
+            "AVRT",
+            "Re-entrant tachycardia"
+          ]
+        },
+        {
+          "short": "Diagnosing regular narrow-complex tachycardia",
+          "detail": "Transient AV block can unmask atrial flutter or atrial tachycardia on the ECG.",
+          "accept": [
+            "Unmasking atrial flutter",
+            "Diagnostic AV block"
+          ]
+        },
+        {
+          "short": "Pharmacological cardiac stress testing",
+          "detail": "Vasodilator stress for myocardial perfusion imaging when the patient can't exercise.",
+          "accept": [
+            "Myocardial perfusion scan",
+            "Stress test",
+            "Pharmacological stress imaging"
+          ]
+        }
+      ],
+      "explanation": "Adenosine causes transient AV nodal block to terminate re-entrant SVT; warn the patient about brief chest tightness and a sense of doom, and avoid it in severe asthma.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/adenocor-injection",
+          "title": "Adenocor",
+          "quote": "Aid to diagnosis of broad or narrow QRS complex supraventricular tachycardias."
+        },
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2009-0058.pdf",
+          "title": "Supraventricular Tachycardia (SVT): ED Management",
+          "quote": "In a child that is clinically stable, consider using vagal manoeuvres before inserting an IVC and administering adenosine."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/2f55108b-96fe-4d75-a41f-a360e054527e/attachment.aspx",
+          "title": "Myocardial perfusion imaging",
+          "quote": "intravenous infusion of coronary vasodilators, either dipyridamole ('Persantin') or adenosine ('Adenoscan')."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Adenosine",
+      "source_checked": true
+    },
+    {
+      "id": "aspirin--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Aspirin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Aspirin: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Acute coronary syndrome",
+          "detail": "300 mg chewed immediately on suspicion, unless allergic or actively bleeding.",
+          "accept": [
+            "ACS",
+            "Heart attack",
+            "Myocardial infarction",
+            "Unstable angina"
+          ]
+        },
+        {
+          "short": "Acute ischaemic stroke",
+          "detail": "Give within 48 hours once CT excludes haemorrhage. Delay 24 hours if thrombolysed.",
+          "accept": [
+            "Ischaemic stroke",
+            "Acute stroke after CT excludes bleed"
+          ]
+        },
+        {
+          "short": "Secondary prevention of cardiovascular disease",
+          "detail": "Low-dose daily for established coronary disease, prior stroke/TIA or peripheral arterial disease.",
+          "accept": [
+            "Secondary prevention after MI or stroke",
+            "Stable coronary artery disease",
+            "Peripheral arterial disease"
+          ]
+        },
+        {
+          "short": "After coronary stenting",
+          "detail": "Part of dual antiplatelet therapy with a P2Y12 inhibitor after PCI, then continued lifelong.",
+          "accept": [
+            "Post-PCI",
+            "Dual antiplatelet therapy",
+            "DAPT after stent"
+          ]
+        },
+        {
+          "short": "Pre-eclampsia prevention",
+          "detail": "150 mg at night from 12–16 weeks until 36 weeks in high-risk pregnancy.",
+          "accept": [
+            "Pre-eclampsia prophylaxis",
+            "High-risk pregnancy prophylaxis"
+          ]
+        },
+        {
+          "short": "Kawasaki disease",
+          "detail": "Given with IVIG. One of the few paediatric uses, since aspirin is otherwise avoided in children (Reye syndrome).",
+          "accept": [
+            "Kawasaki",
+            "Mucocutaneous lymph node syndrome"
+          ]
+        }
+      ],
+      "explanation": "Give 300 mg chewed aspirin immediately in suspected ACS, but in stroke only after CT excludes haemorrhage.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.csanz.edu.au/Common/Uploaded%20files/Smart%20Suite/Smart%20Library/27eaa826-3ee2-4eae-a5a4-1da05ca08eed/NHFA-CSANZ-Comprehensive%20Australian%20Clinical%20Guideline%20for%20Diagnosing-Managing%20Acute%20Coronary%20Syndromes%202025%20(April%202025).pdf",
+          "title": "National Heart Foundation of Australia & CSANZ ACS Guideline 2025",
+          "quote": "In all people with suspected or confirmed ACS, give aspirin (300 mg orally, dissolved or chewed)."
+        },
+        {
+          "url": "https://informme.org.au/media/ghkh23cu/pharmacy-clinical-guidelines-summary_jun25.pdf",
+          "title": "Clinical Guidelines for Stroke Management",
+          "quote": "Acute antiplatelet therapy should not be given within 24 hours of thrombolysis administration"
+        },
+        {
+          "url": "https://www1.racgp.org.au/getattachment/9eb67301-5583-420d-8278-3ed40f4a005a/Early-preeclampsia-screening-and-prevention.aspx",
+          "title": "Early preeclampsia screening and prevention",
+          "quote": "should be started on 150 mg. of aspirin at night by 16 weeks of gestation. until 36 weeks of gestation"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Aspirin",
+      "source_checked": true
+    },
+    {
+      "id": "calcium-gluconate--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Calcium gluconate",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Calcium gluconate: what is it used for?",
+      "items": [
+        {
+          "short": "Hyperkalaemia with ECG changes",
+          "detail": "First drug to stabilise the myocardium within minutes. It does not lower potassium; repeat if ECG changes persist.",
+          "accept": [
+            "Cardioprotection in hyperkalaemia",
+            "Myocardial membrane stabilisation",
+            "Severe hyperkalaemia"
+          ]
+        },
+        {
+          "short": "Symptomatic hypocalcaemia",
+          "detail": "Tetany, seizures or prolonged QT, e.g. post-thyroidectomy. Peripheral IV is acceptable.",
+          "accept": [
+            "Hypocalcaemia",
+            "Low calcium",
+            "Tetany"
+          ]
+        },
+        {
+          "short": "Magnesium toxicity",
+          "detail": "Antidote to magnesium sulfate toxicity in pre-eclampsia (loss of reflexes, respiratory depression).",
+          "accept": [
+            "Hypermagnesaemia",
+            "Magnesium sulfate overdose"
+          ]
+        },
+        {
+          "short": "Calcium channel blocker overdose",
+          "detail": "Improves contractility and blood pressure in verapamil or diltiazem toxicity.",
+          "accept": [
+            "CCB toxicity",
+            "Verapamil overdose"
+          ]
+        },
+        {
+          "short": "Hydrofluoric acid burns",
+          "detail": "Topical gel, or local or intra-arterial infusion, binds fluoride ions to relieve pain.",
+          "accept": [
+            "HF acid burn",
+            "Fluoride burns"
+          ]
+        }
+      ],
+      "explanation": "Calcium gluconate is the usual first drug for hyperkalaemia with ECG changes because it can be given peripherally, but it buys time and does not lower potassium.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/documents/45790a0d-0bef-4504-9fe6-ae0400e411bb?cmiFormat=pdf",
+          "title": "Calcium Gluconate Injection - Consumer Medicine Information ...",
+          "quote": "Other reasons for treatment are high blood potassium levels, magnesium sulfate overdose (i.e. Epsom salts)"
+        },
+        {
+          "url": "https://www.poisonsinfo.health.qld.gov.au/for-health-professionals/antidote-stocking-recommendations/calcium-gluconate",
+          "title": "Calcium Gluconate",
+          "quote": "Consultation with a clinical toxicologist through the local toxicology service or Poisons Information Centre on 13 11 26 is advised with all symptomatic calcium channel blocker poisonings."
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/adult/burns",
+          "title": "Burns",
+          "quote": "After irrigating, apply calcium gluconate 2.5% gel into the affected area and massage into skin for 15–30 minutes."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Calcium gluconate",
+      "source_checked": true
+    },
+    {
+      "id": "diltiazem--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Diltiazem",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Diltiazem: what is it used for?",
+      "items": [
+        {
+          "short": "AF rate control",
+          "detail": "First-line option (with beta-blockers) in stable AF/flutter without heart failure, acutely and long-term. Avoid in reduced ejection fraction.",
+          "accept": [
+            "Atrial fibrillation rate control",
+            "Fast AF",
+            "Atrial flutter rate control"
+          ]
+        },
+        {
+          "short": "Stable angina",
+          "detail": "Prevents angina by reducing heart rate, afterload and myocardial oxygen demand.",
+          "accept": [
+            "Angina pectoris",
+            "Angina prevention",
+            "Chronic stable angina"
+          ]
+        },
+        {
+          "short": "Hypertension",
+          "detail": "Controlled-release (CD) once-daily formulations are used for blood pressure.",
+          "accept": [
+            "High blood pressure",
+            "HTN"
+          ]
+        },
+        {
+          "short": "Chronic anal fissure",
+          "detail": "Topical 2% diltiazem ointment relaxes the internal sphincter to promote healing.",
+          "accept": [
+            "Anal fissure",
+            "Fissure-in-ano"
+          ]
+        }
+      ],
+      "explanation": "Diltiazem is a rate-limiting (non-dihydropyridine) calcium channel blocker for AF rate control and angina; avoid in HFrEF and take care combining with beta-blockers (bradycardia, heart block).",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.healthdirect.gov.au/medicines/brand/amt,14301000168101/diltiazem-hydrochloride-cd-sandoz",
+          "title": "Diltiazem Hydrochloride CD (Sandoz)",
+          "quote": "DILTIAZEM SANDOZ CD is indicated for the treatment of hypertension. DILTIAZEM SANDOZ CD is also indicated for the management of chronic stable angina"
+        },
+        {
+          "url": "https://csanz.edu.au/Common/Uploaded%20files/Smart%20Suite/Smart%20Library/2fce1bd1-ba62-4138-9e9a-6ac4358b5932/NHFA_CSANZ%20Australian%20Clinical%20Guidelines%20for%20the%20Diagnosis%20and%20Management%20of%20Atrial%20Fibrillation%20(2018).pdf",
+          "title": "National Heart Foundation of Australia and the Cardiac Society of Australia and New Zealand: Australian Clinical Guidelines for the Diagnosis and Management of Atrial Fibrillation 2018",
+          "quote": "use of beta adrenoceptor antagonists, diltiazem or verapamil"
+        },
+        {
+          "url": "https://australianprescriber.tg.org.au/articles/anal-fissure.html",
+          "title": "Anal fissure - Australian Prescriber",
+          "quote": "topical diltiazem is the most predominantly studied and clinically used calcium channel blocker"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Diltiazem",
+      "source_checked": true
+    },
+    {
+      "id": "hypertonic-saline--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Hypertonic saline",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Hypertonic saline: what is it used for?",
+      "items": [
+        {
+          "short": "Severe symptomatic hyponatraemia",
+          "detail": "Seizures, reduced GCS. 3% NaCl 150 mL IV over 20 min, repeat as needed; limit rise to <8–10 mmol/L in 24 h.",
+          "accept": [
+            "Hyponatraemia with seizures",
+            "Symptomatic low sodium",
+            "Hyponatraemic encephalopathy"
+          ]
+        },
+        {
+          "short": "Raised intracranial pressure",
+          "detail": "Cerebral oedema, e.g. traumatic brain injury; osmotic alternative to mannitol.",
+          "accept": [
+            "Raised ICP",
+            "Cerebral oedema",
+            "Brain swelling"
+          ]
+        },
+        {
+          "short": "Airway clearance in cystic fibrosis",
+          "detail": "Nebulised 6% saline improves mucus clearance, usually with physio; bronchodilator first if prone to bronchospasm.",
+          "accept": [
+            "Nebulised saline in CF",
+            "Mucus clearance in CF"
+          ]
+        },
+        {
+          "short": "Sputum induction",
+          "detail": "Nebulised to obtain diagnostic sputum, e.g. TB or Pneumocystis testing.",
+          "accept": [
+            "Induced sputum",
+            "Diagnostic sputum collection"
+          ]
+        }
+      ],
+      "explanation": "3% saline is for hyponatraemia causing neurological symptoms (seizures, reduced GCS): raise sodium quickly by 4–6 mmol/L but less than 8–10 mmol/L in 24 h to avoid osmotic demyelination.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://pch.health.wa.gov.au/For-health-professionals/Emergency-Department-Guidelines/Hypertonic-saline-administration",
+          "title": "Hypertonic saline (Sodium Chloride 3%) administration",
+          "quote": "In ED, hypertonic saline is used for the correction of severe symptomatic hyponatraemia and raised intercranial pressure."
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/RHW-CLIN134-HyponatremiaAdultManagementofIncludingHypertonicSaline.pdf",
+          "title": "Management of Including Hypertonic Saline",
+          "quote": "Administer 3% sodium chloride (hypertonic saline) 150 mL IV over 20 minutes via infusion pump"
+        },
+        {
+          "url": "https://www.rch.org.au/uploadedFiles/Main/Content/pharmacy/Nebulised_hypertonic_saline.pdf",
+          "title": "Nebulised Hypertonic Saline",
+          "quote": "Hypertonic saline for inhalation is only available as a 6% solution."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Hypertonic saline",
+      "source_checked": true
+    },
+    {
+      "id": "magnesium-sulfate--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Magnesium sulfate",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Magnesium sulfate: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Eclampsia",
+          "detail": "First-line to treat and prevent recurrent eclamptic seizures. Give a 4 g IV load, then an infusion.",
+          "accept": [
+            "Eclamptic seizures",
+            "Fitting in pregnancy"
+          ]
+        },
+        {
+          "short": "Severe pre-eclampsia seizure prophylaxis",
+          "detail": "Prevents eclampsia in severe pre-eclampsia. Monitor reflexes, respiratory rate and urine output.",
+          "accept": [
+            "Pre-eclampsia",
+            "Seizure prevention in pre-eclampsia"
+          ]
+        },
+        {
+          "short": "Severe/life-threatening asthma",
+          "detail": "Single IV dose when response to salbutamol, ipratropium and steroids is poor.",
+          "accept": [
+            "Acute severe asthma",
+            "Refractory asthma"
+          ]
+        },
+        {
+          "short": "Fetal neuroprotection",
+          "detail": "For imminent preterm birth under 30 weeks, to reduce the risk of cerebral palsy.",
+          "accept": [
+            "Preterm neuroprotection",
+            "Cerebral palsy prevention"
+          ]
+        },
+        {
+          "short": "Torsades de pointes",
+          "detail": "IV magnesium is first-line, even if serum magnesium is normal.",
+          "accept": [
+            "Polymorphic VT with long QT",
+            "TdP"
+          ]
+        },
+        {
+          "short": "Hypomagnesaemia",
+          "detail": "IV replacement for severe or symptomatic deficiency. Low magnesium also causes refractory hypokalaemia.",
+          "accept": [
+            "Low magnesium",
+            "Magnesium deficiency"
+          ]
+        }
+      ],
+      "explanation": "IV magnesium is the drug for eclampsia, torsades and refractory severe asthma; watch for toxicity (loss of reflexes, then respiratory depression), reversed with calcium gluconate.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/magsuleclampsia2018.pdf",
+          "title": "Magnesium sulphate for eclampsia or eclampsia prophylaxis",
+          "quote": "Loading Dose: Infuse 4 g Magnesium Sulphate (100 mL premixed bag) over 20 minutes."
+        },
+        {
+          "url": "https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/maternity/hypertension-in-pregnancy",
+          "title": "Hypertension in pregnancy",
+          "quote": "The use of magnesium sulphate for fetal neuroprotection in women with preeclampsia at risk of preterm delivery <30 weeks"
+        },
+        {
+          "url": "https://pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/MedicationMonographs/Magnesium.pdf",
+          "title": "Perth Children's Hospital Medication Management Manual MONOGRAPH Magnesium",
+          "quote": "Hypomagnesaemia. • Severe acute asthma (use magnesium sulfate only)."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Magnesium sulfate",
+      "source_checked": true
+    },
+    {
+      "id": "esomeprazole--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Esomeprazole",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Esomeprazole: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "GORD / reflux oesophagitis",
+          "detail": "Healing and maintenance therapy; step down to the lowest effective dose once symptoms are controlled.",
+          "accept": [
+            "Gastro-oesophageal reflux",
+            "Heartburn",
+            "Reflux"
+          ]
+        },
+        {
+          "short": "Upper GI bleed (peptic ulcer)",
+          "detail": "High-dose IV PPI after endoscopic haemostasis to prevent rebleeding; often started before endoscopy.",
+          "accept": [
+            "Non-variceal upper GI bleed",
+            "Bleeding peptic ulcer",
+            "UGIB"
+          ]
+        },
+        {
+          "short": "Peptic ulcer disease",
+          "detail": "Heals gastric and duodenal ulcers; address H. pylori and NSAID use.",
+          "accept": [
+            "Gastric ulcer",
+            "Duodenal ulcer",
+            "PUD"
+          ]
+        },
+        {
+          "short": "H. pylori eradication",
+          "detail": "Triple therapy with amoxicillin and clarithromycin, all twice daily; 7–14 days (longer improves eradication).",
+          "accept": [
+            "Helicobacter pylori eradication",
+            "Triple therapy"
+          ]
+        },
+        {
+          "short": "NSAID gastroprotection",
+          "detail": "Prevents ulcers in high-risk patients on NSAIDs, aspirin or dual antiplatelets.",
+          "accept": [
+            "NSAID ulcer prevention",
+            "Gastroprotection"
+          ]
+        },
+        {
+          "short": "Zollinger-Ellison syndrome",
+          "detail": "Pathological gastric acid hypersecretion; high doses titrated to response.",
+          "accept": [
+            "ZES",
+            "Hypersecretory conditions",
+            "Gastrinoma"
+          ]
+        }
+      ],
+      "explanation": "Esomeprazole is a PPI used for acid-related disease, from GORD and ulcers to H. pylori triple therapy, and is given as high-dose IV in non-variceal upper GI bleeding.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/nexium-tablets",
+          "title": "Nexium",
+          "quote": "Nexium was used in combination with 1000 mg amoxicillin and 500 mg clarithromycin, both twice daily for 7 days."
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/medicines/brand/snomed/58951000168101/nexium-iv",
+          "title": "Nexium IV",
+          "quote": "Prevention of rebleeding in patients following therapeutic endoscopy for acute, bleeding gastric or duodenal ulcers."
+        },
+        {
+          "url": "https://www1.racgp.org.au/getattachment/ec84a867-8db9-4184-8759-1eeaf1e08a09/Helicobacter-pylori-Rise-of-the-resistance.aspx",
+          "title": "Helicobacter pylori: Rise of the resistance",
+          "quote": "14 days significantly increased the eradication rate compared to a seven-day regimen."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Esomeprazole",
+      "source_checked": true
+    },
+    {
+      "id": "non-dihydropyridine-calcium-channel-blockers--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Non-dihydropyridine calcium channel blockers",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Non-dihydropyridine calcium channel blockers: what are they used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "AF/flutter rate control",
+          "detail": "Diltiazem or verapamil if no heart failure; avoid in HFrEF and in pre-excited AF (WPW).",
+          "accept": [
+            "Atrial fibrillation rate control",
+            "Rapid AF",
+            "Atrial flutter"
+          ]
+        },
+        {
+          "short": "SVT termination",
+          "detail": "IV verapamil as an alternative to adenosine (for example in asthma) once vagal manoeuvres fail.",
+          "accept": [
+            "Supraventricular tachycardia",
+            "AVNRT",
+            "Re-entrant tachycardia"
+          ]
+        },
+        {
+          "short": "Stable angina",
+          "detail": "Used when beta-blockers are contraindicated or not tolerated; reduces heart rate and myocardial oxygen demand.",
+          "accept": [
+            "Chronic angina",
+            "Angina pectoris"
+          ]
+        },
+        {
+          "short": "Hypertension",
+          "detail": "Diltiazem or verapamil, often when rate control is also needed.",
+          "accept": [
+            "High blood pressure"
+          ]
+        },
+        {
+          "short": "Cluster headache prevention",
+          "detail": "Verapamil is the first-line preventive; check an ECG for PR prolongation at higher doses.",
+          "accept": [
+            "Cluster headache prophylaxis"
+          ]
+        },
+        {
+          "short": "Chronic anal fissure",
+          "detail": "Topical diltiazem relaxes the internal anal sphincter to promote healing.",
+          "accept": [
+            "Anal fissure",
+            "Topical diltiazem for fissure"
+          ]
+        }
+      ],
+      "explanation": "Verapamil and diltiazem slow AV-node conduction and are negatively inotropic, so avoid them in HFrEF; avoid verapamil with beta-blockers (and use diltiazem with them only cautiously) because of bradycardia and heart block.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0033/961467/heart-failure-guidelines-2018.pdf",
+          "title": "National Heart Foundation of Australia and Cardiac Society of Australia and",
+          "quote": "Diltiazem, verapamil, and moxonidine should be avoided in patients with HFrEF."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/ec0f9a8f-09cd-48e7-b91f-b1fd32f99ceb/attachment.aspx",
+          "title": "516 Reprinted from Australian Family Physician Vol. 37, No. 7, July 2008",
+          "quote": "Atenolol, metoprolol, diltiazem and verapamil are all effective."
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/amp/article/cluster-headache",
+          "title": "Cluster headache",
+          "quote": "verapamil or lithium to prevent cluster headaches"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Non-dihydropyridine calcium channel blockers",
+      "source_checked": true
+    },
+    {
+      "id": "noradrenaline--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Noradrenaline",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Noradrenaline: what is it used for?",
+      "items": [
+        {
+          "short": "Septic shock",
+          "detail": "First-line vasopressor when MAP stays below 65 despite fluid resuscitation; can start peripherally while central access is obtained.",
+          "accept": [
+            "Sepsis with hypotension",
+            "Vasopressor for septic shock"
+          ]
+        },
+        {
+          "short": "Other vasodilatory shock",
+          "detail": "Includes neurogenic shock and severe anaesthesia-related vasodilation.",
+          "accept": [
+            "Distributive shock",
+            "Neurogenic shock",
+            "Vasoplegia"
+          ]
+        },
+        {
+          "short": "Cardiogenic shock",
+          "detail": "Supports MAP and coronary perfusion, often with an inotrope such as dobutamine.",
+          "accept": [
+            "Shock from cardiac failure",
+            "Post-MI shock"
+          ]
+        },
+        {
+          "short": "Hypotension after cardiac arrest",
+          "detail": "Maintains perfusion pressure after return of spontaneous circulation (ROSC).",
+          "accept": [
+            "Post-ROSC hypotension",
+            "Post-resuscitation hypotension"
+          ]
+        }
+      ],
+      "explanation": "Noradrenaline is a mainly alpha-1 vasoconstrictor (with some beta-1 effect) given as a titrated infusion to a MAP target of 65 or higher; it works best once fluid deficits are corrected.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safercare.vic.gov.au/sites/default/files/2018-12/Noradrenaline_Emergency%20guideline_0.pdf",
+          "title": "Noradrenaline (Norepinephrine) APPLICABLE AREAS",
+          "quote": "Noradrenaline is the vasopressor of choice for managing septic shock."
+        },
+        {
+          "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/noradrenaline-kabi-fresenius-kabi-australia-pty-ltd",
+          "title": "NORADRENALINE KABI (Fresenius Kabi Australia Pty Ltd)",
+          "quote": "For the restoration of blood pressure in certain acute hypotensive states (e.g., phaeochromocytomectomy, sympathectomy, poliomyelitis, spinal anaesthesia, myocardial infarction, septicaemia"
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/Noradrenaline21.pdf",
+          "title": "CLINICAL NORADRENALINE DRUG PROTOCOL",
+          "quote": "Acute hypotension, especially in vasodilated states e.g. spinal or septic shock"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Noradrenaline",
+      "source_checked": true
+    },
+    {
+      "id": "midazolam--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Midazolam",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Midazolam: what is it used for?",
+      "items": [
+        {
+          "short": "Prolonged seizure / status epilepticus",
+          "detail": "Buccal, intranasal or IM when there is no IV access, for seizures lasting 5 minutes or more, including febrile seizures.",
+          "accept": [
+            "Status epilepticus",
+            "Seizure over 5 minutes",
+            "Febrile seizure over 5 minutes",
+            "Convulsions"
+          ]
+        },
+        {
+          "short": "Terminal restlessness",
+          "detail": "Subcutaneous bolus or infusion for distress or agitation in the dying patient once reversible causes are excluded.",
+          "accept": [
+            "Terminal agitation",
+            "End-of-life agitation",
+            "Palliative sedation"
+          ]
+        },
+        {
+          "short": "Procedural sedation",
+          "detail": "Short-acting IV sedation and amnesia, e.g. endoscopy or reduction of dislocations.",
+          "accept": [
+            "Conscious sedation",
+            "Sedation for procedures"
+          ]
+        },
+        {
+          "short": "Acute severe behavioural disturbance",
+          "detail": "IM or IV for severe agitation that is dangerous to the patient or others when de-escalation fails.",
+          "accept": [
+            "Severe agitation",
+            "Acute behavioural emergency",
+            "Chemical restraint"
+          ]
+        },
+        {
+          "short": "Anaesthesia premedication / induction",
+          "detail": "Anxiolysis before surgery and co-induction of general anaesthesia.",
+          "accept": [
+            "Premedication",
+            "Anaesthetic induction",
+            "Pre-op anxiolysis"
+          ]
+        }
+      ],
+      "explanation": "Midazolam is the go-to benzodiazepine for a seizure lasting 5 minutes or more without IV access (buccal, intranasal or IM), and subcutaneously for terminal restlessness.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/adult/seizures",
+          "title": "Seizures",
+          "quote": "midazolam 5 mg buccal/intranasal. If seizure continues, repeat once after 10 minutes."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/midazolam-injection",
+          "title": "Midazolam Injection",
+          "quote": "conscious sedation prior to short surgical, diagnostic, therapeutic or endoscopic procedures"
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/general%20documents/Palliative/Evidence_based_guidelines.pdf",
+          "title": "WA Cancer and Palliative Care Network Evidence based clinical guidelines",
+          "quote": "Terminal restlessness is an agitated delirium that occurs in some patients during the last."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Midazolam",
+      "source_checked": true
+    },
+    {
+      "id": "pantoprazole--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Pantoprazole",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Pantoprazole: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Non-variceal upper GI bleed",
+          "detail": "High-dose IV pre-endoscopy and continued after endoscopic haemostasis of bleeding peptic ulcer.",
+          "accept": [
+            "Bleeding peptic ulcer",
+            "Peptic ulcer bleed",
+            "UGIB"
+          ]
+        },
+        {
+          "short": "GORD",
+          "detail": "Heals reflux oesophagitis and controls symptoms; step down to lowest effective dose.",
+          "accept": [
+            "Reflux",
+            "Gastro-oesophageal reflux disease",
+            "Reflux oesophagitis",
+            "Heartburn"
+          ]
+        },
+        {
+          "short": "Peptic ulcer disease",
+          "detail": "Heals gastric and duodenal ulcers; test and treat H. pylori.",
+          "accept": [
+            "Gastric ulcer",
+            "Duodenal ulcer",
+            "PUD"
+          ]
+        },
+        {
+          "short": "H. pylori eradication",
+          "detail": "Combined with amoxicillin and clarithromycin as triple therapy for 14 days.",
+          "accept": [
+            "Helicobacter pylori",
+            "Triple therapy"
+          ]
+        },
+        {
+          "short": "NSAID gastroprotection",
+          "detail": "Prevents NSAID or antiplatelet-associated ulcers in high-risk patients (elderly, prior ulcer).",
+          "accept": [
+            "Prevention of NSAID ulcers",
+            "Gastroprotection"
+          ]
+        },
+        {
+          "short": "Zollinger-Ellison syndrome",
+          "detail": "High-dose PPI for gastrin-driven acid hypersecretion.",
+          "accept": [
+            "Gastrinoma",
+            "Hypersecretory states"
+          ]
+        }
+      ],
+      "explanation": "Pantoprazole is a PPI used for acid-related disease, and high-dose IV is the first-line drug for a suspected bleeding peptic ulcer before and after endoscopy.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/apx-pantoprazole-tablets",
+          "title": "APX-Pantoprazole Tablets",
+          "quote": "reflux oesophagitis or reflux disease, a rare condition called Zollinger-Ellison syndrome and to prevent ulcers associated with the use of non-steroidal anti-inflammatory drugs"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/adult/gastrointestinal-bleeding",
+          "title": "Gastrointestinal bleeding (suspected)",
+          "quote": "Give pantoprazole 80 mg IV once only."
+        },
+        {
+          "url": "https://ajgp.racgp.org.au/issues/october-2025/case-study-beware-a-rash-diagnosis",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "Duration of treatment should be 14 days with clarithromycin-based triple therapy in confirmed H. pylori infections."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Pantoprazole",
+      "source_checked": true
+    },
+    {
+      "id": "tranexamic-acid--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Tranexamic acid",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Tranexamic acid: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Major trauma haemorrhage",
+          "detail": "Within 3 h of injury: 1 g IV over 10 min, then 1 g over 8 h. Late use may cause harm.",
+          "accept": [
+            "Trauma with bleeding",
+            "Haemorrhagic shock in trauma",
+            "Trauma"
+          ]
+        },
+        {
+          "short": "Postpartum haemorrhage",
+          "detail": "1 g IV over 10 min early, ideally within 3 h of PPH onset; repeat 1 g if bleeding persists after 30 min.",
+          "accept": [
+            "PPH",
+            "Bleeding after birth"
+          ]
+        },
+        {
+          "short": "Heavy menstrual bleeding",
+          "detail": "Oral, taken only during menses; non-hormonal option.",
+          "accept": [
+            "Menorrhagia",
+            "Heavy periods",
+            "HMB"
+          ]
+        },
+        {
+          "short": "Reducing surgical blood loss",
+          "detail": "E.g. joint replacement, cardiac surgery; reduces transfusion requirement.",
+          "accept": [
+            "Perioperative bleeding",
+            "Surgical bleeding prophylaxis"
+          ]
+        },
+        {
+          "short": "Bleeding in bleeding disorders",
+          "detail": "E.g. dental extraction in haemophilia or von Willebrand disease; oral or mouthwash.",
+          "accept": [
+            "Dental bleeding in haemophilia",
+            "Von Willebrand bleeding"
+          ]
+        },
+        {
+          "short": "Epistaxis",
+          "detail": "When pressure fails: topical TXA (IV solution on cotton wool or pack) or systemic IV.",
+          "accept": [
+            "Nosebleed",
+            "Nose bleed"
+          ]
+        }
+      ],
+      "explanation": "Tranexamic acid is an antifibrinolytic and works best given early. In trauma and PPH, give it within 3 hours.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/MassiveTransfusionProtocol%20(POW)_0.pdf",
+          "title": "Prince of Wales Hospital and Community Health Services",
+          "quote": "Tranexamic Acid1g IV loading dose over 10 minutes followed by tranexamic acid 1g IV infusion over 8 hours"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0015/140136/g-pph.pdf",
+          "title": "Guideline: Primary postpartum haemorrhage (PPH)",
+          "quote": "If bleeding persists after 30 minutes or stops and restarts within 24 hours of the first dose, a second dose of 1 gram may be administered"
+        },
+        {
+          "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0015/180213/gdl-007450.pdf",
+          "title": "Emergency Department Management of Epistaxis Document ID CHQ-GDL-07450",
+          "quote": "Topical Tranexamic acid - also been found to be useful and is a safe consideration"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Tranexamic acid",
+      "source_checked": true
+    },
+    {
+      "id": "prednisolone--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Prednisolone",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Prednisolone: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Acute asthma",
+          "detail": "Oral 37.5-50 mg daily for 5-10 days in adults alongside bronchodilators, for moderate to severe exacerbations.",
+          "accept": [
+            "Asthma exacerbation",
+            "Acute severe asthma",
+            "Asthma attack"
+          ]
+        },
+        {
+          "short": "COPD exacerbation",
+          "detail": "30-50 mg daily for 5 days speeds recovery and reduces treatment failure.",
+          "accept": [
+            "AECOPD",
+            "Acute exacerbation of COPD",
+            "COPD flare"
+          ]
+        },
+        {
+          "short": "Giant cell arteritis",
+          "detail": "Start high-dose immediately on suspicion, before biopsy, to prevent blindness; IV methylprednisolone if visual symptoms.",
+          "accept": [
+            "GCA",
+            "Temporal arteritis"
+          ]
+        },
+        {
+          "short": "Polymyalgia rheumatica",
+          "detail": "Low dose (12.5-25 mg daily) gives dramatic response, then slow taper over 1-2 years.",
+          "accept": [
+            "PMR"
+          ]
+        },
+        {
+          "short": "Acute gout flare",
+          "detail": "Preferred when NSAIDs or colchicine are unsuitable, e.g. renal impairment, anticoagulation, interacting drugs.",
+          "accept": [
+            "Gout attack",
+            "Acute gout",
+            "Gouty arthritis flare"
+          ]
+        },
+        {
+          "short": "Rheumatoid arthritis bridging",
+          "detail": "Short-term symptom control while methotrexate/DMARDs take weeks to months to work; taper off.",
+          "accept": [
+            "RA flare",
+            "Bridging therapy while DMARD starts",
+            "Inflammatory arthritis"
+          ]
+        }
+      ],
+      "explanation": "Prednisolone is the go-to oral corticosteroid for inflammatory flares (asthma, COPD, gout when NSAIDs/colchicine are unsuitable, RA bridging) and the urgent first-line treatment for GCA and PMR.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.asthmahandbook.org.au/acute-asthma/adults-and-adolescents/managing-acute-asthma-in-adults-and-adolescents-in-the-ed",
+          "title": "Australian Asthma Handbook",
+          "quote": "Oral prednisone/prednisolone 37.5–50 mg, then repeat each morning on second and subsequent days (total 5–10 days)"
+        },
+        {
+          "url": "https://lungfoundation.com.au/wp-content/uploads/2025/06/Managing_Exacerbation-Algorithm_Digital_Final.pdf",
+          "title": "Improving COPD Exacerbation Algorithm COPD exacerbation",
+          "quote": "Oral prednisolone 30-50mg daily for 5 days"
+        },
+        {
+          "url": "https://www.nps.org.au/australian-prescriber/articles/prescribing-for-polymyalgia-rheumatica",
+          "title": "Prescribing for polymyalgia rheumatica",
+          "quote": "Corticosteroid therapy is therefore indicated and can result in a dramatic improvement for many patients."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Prednisolone",
+      "source_checked": true
+    },
+    {
+      "id": "adrenaline-autoinjector--athletics-a",
+      "group": "Acute care & emergencies",
+      "cluster": "Adrenaline autoinjector",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS A · Action: What does it do, and what is it used for?",
+      "items": [
+        {
+          "short": "Emergency treatment for anaphylaxis",
+          "detail": "First-line, life-saving treatment for severe allergic reaction; nothing replaces it, including antihistamines.",
+          "accept": [
+            "First-line for anaphylaxis",
+            "Treats severe allergic reaction",
+            "Life-saving emergency medicine"
+          ]
+        },
+        {
+          "short": "Opens the airways",
+          "detail": "Beta-2 action relaxes airway smooth muscle, relieving wheeze and breathing difficulty.",
+          "accept": [
+            "Bronchodilation",
+            "Beta-2 bronchodilator",
+            "Relieves wheeze"
+          ]
+        },
+        {
+          "short": "Raises blood pressure",
+          "detail": "Alpha-1 vasoconstriction reverses vasodilation and shock, restoring blood flow to vital organs.",
+          "accept": [
+            "Constricts blood vessels",
+            "Alpha-1 vasoconstriction",
+            "Treats shock/collapse"
+          ]
+        },
+        {
+          "short": "Strengthens the heart",
+          "detail": "Beta-1 action increases heart rate and force of contraction, raising cardiac output.",
+          "accept": [
+            "Increases heart rate and contractility",
+            "Beta-1 effect",
+            "Increases cardiac output"
+          ]
+        },
+        {
+          "short": "Reduces swelling",
+          "detail": "Reduces tongue, throat and upper airway swelling (angioedema).",
+          "accept": [
+            "Reduces airway oedema",
+            "Reduces throat swelling",
+            "Decreases angioedema"
+          ]
+        }
+      ],
+      "explanation": "Adrenaline reverses the life-threatening parts of anaphylaxis (shock, airway swelling, bronchospasm) via alpha and beta receptors, fast but briefly.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/epi-pen-auto-injector-solution-for-injection",
+          "title": "Epipen",
+          "quote": "This helps improve the very low blood pressure and poor circulation that occur in a severe allergic reaction."
+        },
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/adrenaline-devices",
+          "title": "Adrenaline (Epinephrine) Devices - Australasian Society of Clinical Immunology and Allergy (ASCIA)",
+          "quote": "Works within minutes and the effects last around 10 to 20 minutes."
+        },
+        {
+          "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Adrenaline_for_Anaphylaxis_Treatment_FAQ_2024.pdf",
+          "title": "Adrenaline (Epinephrine) for Anaphylaxis Treatment ...",
+          "quote": "works rapidly to reduce throat swelling, open the airways, and maintain heart function and blood pressure."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "A",
+      "drug": "Adrenaline autoinjector",
+      "source_checked": true
+    },
+    {
+      "id": "adrenaline-autoinjector--athletics-t1",
+      "group": "Acute care & emergencies",
+      "cluster": "Adrenaline autoinjector",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS T · Timing: When and how often is it taken?",
+      "items": [
+        {
+          "short": "At first sign of anaphylaxis",
+          "detail": "Breathing difficulty, tongue/throat swelling, wheeze, persistent cough, hoarse voice, dizziness/collapse, pale and floppy child.",
+          "accept": [
+            "Immediately for severe allergic reaction",
+            "As soon as anaphylaxis is recognised",
+            "Any sign of airway, breathing or circulation involvement"
+          ]
+        },
+        {
+          "short": "If in doubt, give it",
+          "detail": "Delay is linked to deaths; giving it unnecessarily is far safer than withholding it.",
+          "accept": [
+            "Don't hesitate",
+            "Use if unsure",
+            "Delay is dangerous"
+          ]
+        },
+        {
+          "short": "Repeat after 5 minutes if needed",
+          "detail": "Further adrenaline may be given if no response after 5 minutes; that's why two devices are usually prescribed.",
+          "accept": [
+            "Second dose after 5 minutes",
+            "Further dose if no improvement",
+            "Repeat dose at 5 minutes"
+          ]
+        }
+      ],
+      "explanation": "Use adrenaline immediately at the first sign of anaphylaxis, and if in doubt, give it.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/images/stories/anaphylaxis/2026/ASCIA_Action_Plan_Anaphylaxis_General_2pg.pdf",
+          "title": "ASCIA Action Plan Anaphylaxis Red General 2026",
+          "quote": "Further adrenaline may be given if no response after 5 minutes"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Adrenaline_for_Anaphylaxis_Treatment_FAQ_2024.pdf",
+          "title": "Adrenaline (Epinephrine) for Anaphylaxis Treatment ...",
+          "quote": "Give the adrenaline injector as soon as possible if anaphylaxis is suspected."
+        },
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/acute-management-guidelines",
+          "title": "ASCIA Guidelines - Acute Management of Anaphylaxis - Australasian Society of Clinical Immunology and Allergy (ASCIA)",
+          "quote": "Train patients to always give adrenaline device first, if they have asthma and have severe and sudden breathing difficulty"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "T",
+      "drug": "Adrenaline autoinjector",
+      "source_checked": true
+    },
+    {
+      "id": "adrenaline-autoinjector--athletics-h",
+      "group": "Acute care & emergencies",
+      "cluster": "Adrenaline autoinjector",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS H · How it's taken: How is it taken?",
+      "items": [
+        {
+          "short": "Outer mid-thigh",
+          "detail": "Place tip against outer middle thigh; can inject through clothing; never into hands, feet or buttock.",
+          "accept": [
+            "Into outer thigh",
+            "Lateral thigh",
+            "Orange to the thigh"
+          ]
+        },
+        {
+          "short": "Remove safety cap",
+          "detail": "EpiPen: form fist, pull off blue safety release ('blue to the sky'). Anapen: remove black needle shield, then grey cap.",
+          "accept": [
+            "Pull off blue safety release",
+            "Remove the safety release",
+            "Take off the cap"
+          ]
+        },
+        {
+          "short": "Push hard until click",
+          "detail": "EpiPen: push down hard until a click is heard or felt. Anapen: press red button so it clicks.",
+          "accept": [
+            "Press firmly until click",
+            "Press the red button (Anapen)",
+            "Activate the injector"
+          ]
+        },
+        {
+          "short": "Hold for 3 seconds",
+          "detail": "Hold in place 3 seconds to deliver full dose, then remove.",
+          "accept": [
+            "Hold 3 seconds",
+            "Keep in place for three seconds",
+            "Count to three"
+          ]
+        },
+        {
+          "short": "Lay patient flat",
+          "detail": "Do not stand or walk; sit with legs outstretched if breathing difficult; recovery position if unconscious or pregnant (left side).",
+          "accept": [
+            "Lie down, don't stand or walk",
+            "Hold young children flat",
+            "Sit with legs out if breathless"
+          ]
+        }
+      ],
+      "explanation": "Lay flat, blue to the sky, orange to the outer thigh, push until click, hold 3 seconds, call 000.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/images/stories/anaphylaxis/2022/ASCIA_How_to_give_adrenaline_injectors_2022.pdf",
+          "title": "Anapen® EpiPen®",
+          "quote": "PUSH DOWN HARD until a click is heard or felt and hold in place for 3 seconds"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/stories/anaphylaxis/2026/ASCIA_Action_Plan_Anaphylaxis_General_2pg.pdf",
+          "title": "ASCIA Action Plan Anaphylaxis Red General 2026",
+          "quote": "LAY PERSON FLAT - do NOT allow them to stand or walk"
+        },
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/adrenaline-devices",
+          "title": "Adrenaline (Epinephrine) Devices - Australasian Society of Clinical Immunology and Allergy (ASCIA)",
+          "quote": "For children 7.5-20kg (around 1 to 5 years of age), a 150 microgram adrenaline injector device should be used."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "H",
+      "drug": "Adrenaline autoinjector",
+      "source_checked": true
+    },
+    {
+      "id": "adrenaline-autoinjector--athletics-l",
+      "group": "Acute care & emergencies",
+      "cluster": "Adrenaline autoinjector",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS L · Length of treatment: How long is it taken for, and how soon does it work?",
+      "items": [
+        {
+          "short": "Effect wears off in minutes",
+          "detail": "Works within minutes, lasts roughly 10-20 minutes, so symptoms can return and further doses may be needed.",
+          "accept": [
+            "Short-acting",
+            "Wears off quickly",
+            "Effect lasts 10-20 minutes"
+          ]
+        },
+        {
+          "short": "Carry at all times, long term",
+          "detail": "Usually ongoing for as long as the allergy persists, often lifelong; reviewed by allergy specialist.",
+          "accept": [
+            "Always carry it",
+            "Lifelong carriage",
+            "Ongoing while allergic"
+          ]
+        }
+      ],
+      "explanation": "Adrenaline wears off in minutes and reactions can recur, so every use means an ambulance and at least 4 hours' hospital observation.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/acute-management-guidelines",
+          "title": "ASCIA Guidelines - Acute Management of Anaphylaxis - Australasian Society of Clinical Immunology and Allergy (ASCIA)",
+          "quote": "Observation of patients for at least 4 hours is recommended after the last dose of adrenaline"
+        },
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/adrenaline-devices",
+          "title": "Adrenaline (Epinephrine) Devices - Australasian Society of Clinical Immunology and Allergy (ASCIA)",
+          "quote": "Works within minutes and the effects last around 10 to 20 minutes."
+        },
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/adrenaline-devices-storage-expiry-and-disposal",
+          "title": "Adrenaline device storage, expiry and disposal - Australasian Society of Clinical Immunology and Allergy (ASCIA)",
+          "quote": "The shelf life of adrenaline devices is usually 1 to 2 years"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "L",
+      "drug": "Adrenaline autoinjector",
+      "source_checked": true
+    },
+    {
+      "id": "adrenaline-autoinjector--athletics-e",
+      "group": "Acute care & emergencies",
+      "cluster": "Adrenaline autoinjector",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS E · Effects: What are the expected effects and side effects, including red flags?",
+      "items": [
+        {
+          "short": "Red flag: chest pain",
+          "detail": "Or severe irregular heartbeat, sudden very high blood pressure or stroke signs; go to emergency immediately.",
+          "accept": [
+            "Chest pain",
+            "Irregular heartbeat",
+            "Arrhythmia"
+          ]
+        },
+        {
+          "short": "Red flag: symptoms returning",
+          "detail": "Recurrence or no improvement after 5 minutes: give second pen and seek emergency help.",
+          "accept": [
+            "Symptoms come back",
+            "No improvement",
+            "Biphasic reaction"
+          ]
+        },
+        {
+          "short": "Red flag: injection into finger/hand",
+          "detail": "Can cut off blood supply (white, cold, numb); seek urgent medical care.",
+          "accept": [
+            "Accidental injection into thumb",
+            "Digital injection",
+            "Finger goes white and numb"
+          ]
+        },
+        {
+          "short": "Biphasic reaction risk",
+          "detail": "Symptoms can recur hours later without re-exposure; may need further treatment.",
+          "accept": [
+            "Symptoms can come back",
+            "Second-phase reaction",
+            "Delayed recurrence"
+          ]
+        },
+        {
+          "short": "Red flag: site infection",
+          "detail": "Persistent redness, warmth, swelling or tenderness at the site needs prompt medical review.",
+          "accept": [
+            "Infected injection site",
+            "Red hot swollen thigh",
+            "Abscess"
+          ]
+        },
+        {
+          "short": "Rapid symptom relief",
+          "detail": "Breathing, swelling, dizziness and blood pressure should improve within minutes.",
+          "accept": [
+            "Breathing improves quickly",
+            "Swelling goes down",
+            "Anaphylaxis reverses"
+          ]
+        },
+        {
+          "short": "Fast or pounding heartbeat",
+          "detail": "Expected and temporary; settles as adrenaline wears off.",
+          "accept": [
+            "Palpitations",
+            "Racing heart",
+            "Tachycardia"
+          ]
+        },
+        {
+          "short": "Shaking and anxiety",
+          "detail": "Tremor, nervousness, fear or restlessness are common and short-lived.",
+          "accept": [
+            "Tremor",
+            "Feeling jittery",
+            "Nervousness"
+          ]
+        },
+        {
+          "short": "Pallor and sweating",
+          "detail": "Skin may look pale, with sweating and cold hands or feet, briefly.",
+          "accept": [
+            "Looking pale",
+            "Sweatiness",
+            "Clammy skin"
+          ]
+        },
+        {
+          "short": "Headache, dizziness, nausea",
+          "detail": "Common transient effects; vomiting may occur.",
+          "accept": [
+            "Headache",
+            "Feeling sick",
+            "Vomiting"
+          ]
+        },
+        {
+          "short": "Flushing and weakness",
+          "detail": "Red face and feeling weak or unable to sleep are minor and short-lasting.",
+          "accept": [
+            "Red face",
+            "Feeling weak",
+            "Sleeplessness"
+          ]
+        }
+      ],
+      "explanation": "Racing heart and shakiness after adrenaline are expected and brief; chest pain, recurrence or accidental hand injection need urgent help.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/epi-pen-auto-injector-solution-for-injection",
+          "title": "Epipen",
+          "quote": "These side effects are minor and short lasting."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/anapen",
+          "title": "Anapen",
+          "quote": "Accidental injection into the hand or foot may result in loss of blood flow to the affected part."
+        },
+        {
+          "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Adrenaline_for_Anaphylaxis_Treatment_FAQ_2024.pdf",
+          "title": "Adrenaline (Epinephrine) for Anaphylaxis Treatment ...",
+          "quote": "works rapidly to reduce throat swelling, open the airways, and maintain heart function and blood pressure"
+        },
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/acute-management-guidelines",
+          "title": "ASCIA Guidelines - Acute Management of Anaphylaxis - Australasian Society of Clinical Immunology and Allergy (ASCIA)",
+          "quote": "Observation of patients for at least 4 hours is recommended after the last dose of adrenaline"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "E",
+      "drug": "Adrenaline autoinjector",
+      "source_checked": true
+    },
+    {
+      "id": "adrenaline-autoinjector--athletics-t2",
+      "group": "Acute care & emergencies",
+      "cluster": "Adrenaline autoinjector",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS T · Tests and monitoring: What tests and monitoring are needed?",
+      "items": [
+        {
+          "short": "Hospital observation after use",
+          "detail": "At least 4 hours after last adrenaline dose: heart rate, blood pressure, breathing, oxygen.",
+          "accept": [
+            "Monitoring in ED",
+            "Observe 4 hours",
+            "Vital signs monitoring"
+          ]
+        },
+        {
+          "short": "Serum tryptase after anaphylaxis",
+          "detail": "Taken in hospital within 4 hours of onset; serial levels help confirm diagnosis.",
+          "accept": [
+            "Mast cell tryptase",
+            "Tryptase level",
+            "Blood test for anaphylaxis"
+          ]
+        },
+        {
+          "short": "Review dose as child grows",
+          "detail": "150 microgram for 7.5-20 kg; 300 microgram over 20 kg; 300 or 500 over 50 kg.",
+          "accept": [
+            "Weight check for dose",
+            "Upgrade dose with growth",
+            "Reassess strength"
+          ]
+        },
+        {
+          "short": "Allergy specialist review",
+          "detail": "Confirm triggers with skin prick or specific IgE testing and plan long-term management.",
+          "accept": [
+            "See an allergist/immunologist",
+            "Allergy testing",
+            "Clinical immunologist review"
+          ]
+        },
+        {
+          "short": "Check expiry date regularly",
+          "detail": "Mark on calendar or use a reminder service; replace before end of expiry month.",
+          "accept": [
+            "Check the use-by date",
+            "Expiry reminders",
+            "Keep in date"
+          ]
+        },
+        {
+          "short": "Check solution in window",
+          "detail": "Should be clear and colourless; replace if discoloured, cloudy or has particles.",
+          "accept": [
+            "Check viewing window",
+            "Solution clear",
+            "Discard if brown or cloudy"
+          ]
+        },
+        {
+          "short": "Update ASCIA action plan",
+          "detail": "Review with each new prescription or change; keep photo and contacts current.",
+          "accept": [
+            "Review action plan",
+            "Update anaphylaxis plan",
+            "Renew plan"
+          ]
+        },
+        {
+          "short": "Practise with trainer device",
+          "detail": "Regular rehearsal by patient and carers maintains correct technique.",
+          "accept": [
+            "Use trainer pen",
+            "Check technique",
+            "Practice device"
+          ]
+        }
+      ],
+      "explanation": "Monitoring means keeping the device in date, clear and the right dose, with a current action plan and allergist review.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/adrenaline-devices-storage-expiry-and-disposal",
+          "title": "Adrenaline device storage, expiry and disposal - Australasian Society of Clinical Immunology and Allergy (ASCIA)",
+          "quote": "The devices must be replaced prior to the end of the month in which it expires."
+        },
+        {
+          "url": "https://allergy.org.au/images/pc/ASCIA_PC_Checklist_Anaphylaxis_2026.pdf",
+          "title": "© ASCIA 2026 Content updated January 2026",
+          "quote": "300 mcg adrenaline injector devices for children weighing over 20kg and adults"
+        },
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2015-9066.pdf",
+          "title": "Anaphylaxis and Generalised Allergic Reaction (GAR)",
+          "quote": "within 4 hours of onset of symptoms of anaphylaxis"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "T",
+      "drug": "Adrenaline autoinjector",
+      "source_checked": true
+    },
+    {
+      "id": "adrenaline-autoinjector--athletics-i",
+      "group": "Acute care & emergencies",
+      "cluster": "Adrenaline autoinjector",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS I · Interactions: What are the important interactions?",
+      "items": [
+        {
+          "short": "No interaction prevents use",
+          "detail": "In anaphylaxis, still give adrenaline regardless of other medicines.",
+          "accept": [
+            "Always give in anaphylaxis",
+            "Interactions don't stop use",
+            "Benefit outweighs risk"
+          ]
+        },
+        {
+          "short": "Beta-blockers",
+          "detail": "Antagonise adrenaline's heart and bronchodilator effects; non-selective ones may cause severe hypertension and bradycardia.",
+          "accept": [
+            "Propranolol",
+            "Beta blockers reduce effect",
+            "Beta-adrenergic blockers"
+          ]
+        },
+        {
+          "short": "Tricyclic antidepressants",
+          "detail": "Potentiate adrenaline, increasing risk of hypertension and arrhythmias.",
+          "accept": [
+            "TCAs",
+            "Amitriptyline",
+            "Tricyclics"
+          ]
+        },
+        {
+          "short": "MAO inhibitors",
+          "detail": "Potentiate adrenaline, raising risk of severe hypertension.",
+          "accept": [
+            "MAOIs",
+            "Phenelzine, moclobemide",
+            "Monoamine oxidase inhibitors"
+          ]
+        },
+        {
+          "short": "Other sympathomimetics",
+          "detail": "Additive effects and increased toxicity, e.g. decongestants like pseudoephedrine.",
+          "accept": [
+            "Decongestants",
+            "Pseudoephedrine",
+            "Sympathomimetic drugs"
+          ]
+        },
+        {
+          "short": "Digoxin and antiarrhythmics",
+          "detail": "Sensitise the heart, increasing risk of arrhythmias, e.g. digoxin, quinidine.",
+          "accept": [
+            "Digoxin",
+            "Cardiac glycosides",
+            "Quinidine"
+          ]
+        },
+        {
+          "short": "Alpha-blockers",
+          "detail": "Antagonise adrenaline's vasoconstricting and blood pressure-raising effect.",
+          "accept": [
+            "Phentolamine",
+            "Alpha-adrenergic blockers",
+            "Ergot alkaloids"
+          ]
+        },
+        {
+          "short": "Thyroid hormones",
+          "detail": "Levothyroxine may potentiate cardiac effects of adrenaline.",
+          "accept": [
+            "Levothyroxine",
+            "Thyroxine",
+            "Thyroid replacement"
+          ]
+        },
+        {
+          "short": "Parkinson's medicines",
+          "detail": "COMT inhibitors and levodopa can potentiate adrenaline's effects.",
+          "accept": [
+            "COMT inhibitors",
+            "Levodopa",
+            "Entacapone"
+          ]
+        },
+        {
+          "short": "Antidiabetic medicines",
+          "detail": "Adrenaline raises blood glucose; diabetes control may be temporarily affected.",
+          "accept": [
+            "Insulin",
+            "Raises blood sugar",
+            "Hyperglycaemia"
+          ]
+        }
+      ],
+      "explanation": "Beta-blockers, TCAs, MAOIs and other sympathomimetics alter adrenaline's effect, but no interaction is a reason to withhold it in anaphylaxis.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/epi-pen-auto-injector-solution-for-injection",
+          "title": "Epipen",
+          "quote": "The effects of adrenaline may be potentiated by tricyclic antidepressants, levothyroxine sodium, thyroid hormones, monoamine oxidase inhibitors"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/epipen-jr",
+          "title": "EpiPen Jr.",
+          "quote": "may experience severe hypertension and bradycardia"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/anapen",
+          "title": "Anapen",
+          "quote": "may require upward adjustment of their insulin or other hypoglycaemic therapy"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "I",
+      "drug": "Adrenaline autoinjector",
+      "source_checked": true
+    },
+    {
+      "id": "adrenaline-autoinjector--athletics-c",
+      "group": "Acute care & emergencies",
+      "cluster": "Adrenaline autoinjector",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS C · Complications and contraindications: What are the complications and contraindications?",
+      "items": [
+        {
+          "short": "No absolute contraindication in anaphylaxis",
+          "detail": "Benefit always outweighs risk in a life-threatening reaction, including in pregnancy and older patients.",
+          "accept": [
+            "Always give in anaphylaxis",
+            "No contraindications in emergency",
+            "Benefit outweighs risk"
+          ]
+        },
+        {
+          "short": "Heart disease",
+          "detail": "Coronary disease, arrhythmias: risk of angina, ischaemia or arrhythmia; still give in anaphylaxis.",
+          "accept": [
+            "Ischaemic heart disease",
+            "Arrhythmias",
+            "Cardiac disease"
+          ]
+        },
+        {
+          "short": "Injection into buttock or vein",
+          "detail": "Buttock: may be ineffective, gas gangrene risk; IV: sharp BP rise, cerebral haemorrhage. Outer thigh only.",
+          "accept": [
+            "Wrong site",
+            "Intravenous injection",
+            "Gluteal injection"
+          ]
+        },
+        {
+          "short": "Hypertension",
+          "detail": "Adrenaline transiently raises blood pressure further.",
+          "accept": [
+            "High blood pressure",
+            "Hypertensive patients",
+            "Raised BP"
+          ]
+        },
+        {
+          "short": "Elderly and cerebrovascular disease",
+          "detail": "Higher risk of cardiac and stroke complications; still use when needed.",
+          "accept": [
+            "Older patients",
+            "Stroke history",
+            "Cerebrovascular disease"
+          ]
+        },
+        {
+          "short": "Phaeochromocytoma",
+          "detail": "Excess catecholamines; risk of hypertensive crisis.",
+          "accept": [
+            "Pheochromocytoma",
+            "Adrenal tumour",
+            "Catecholamine-secreting tumour"
+          ]
+        },
+        {
+          "short": "Hyperthyroidism",
+          "detail": "Greater sensitivity to adrenaline's cardiac effects.",
+          "accept": [
+            "Overactive thyroid",
+            "Thyrotoxicosis",
+            "Hyperthyroid"
+          ]
+        },
+        {
+          "short": "Diabetes",
+          "detail": "Raises blood glucose temporarily; monitor sugars afterwards.",
+          "accept": [
+            "Raised blood sugar",
+            "Hyperglycaemia",
+            "Diabetics"
+          ]
+        },
+        {
+          "short": "Sulfite sensitivity",
+          "detail": "Pens contain sodium metabisulfite; not a reason to withhold in anaphylaxis.",
+          "accept": [
+            "Metabisulfite allergy",
+            "Sulphite sensitivity",
+            "Preservative allergy"
+          ]
+        },
+        {
+          "short": "Laceration from movement",
+          "detail": "Needle injury if leg moves during injection; hold leg still.",
+          "accept": [
+            "Needle injury",
+            "Bent needle",
+            "Cut to thigh"
+          ]
+        }
+      ],
+      "explanation": "There are no absolute contraindications to adrenaline in anaphylaxis; the biggest complication is not using it or using it too late.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/epi-pen-auto-injector-solution-for-injection",
+          "title": "Epipen",
+          "quote": "Contraindications are relative as this product is intended for use in life threatening emergencies."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/anapen",
+          "title": "Anapen",
+          "quote": "hyperthyroidism, cardiovascular disease (severe angina pectoris, obstructive cardiomyopathy and ventricular arrhythmia and hypertension), phaeochromocytoma"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/pc/ASCIA_PC_Adrenaline_for_Anaphylaxis_Treatment_FAQ_2024.pdf",
+          "title": "Adrenaline (Epinephrine) for Anaphylaxis Treatment ...",
+          "quote": "Delayed treatment can result in fatal anaphylaxis."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "C",
+      "drug": "Adrenaline autoinjector",
+      "source_checked": true
+    },
+    {
+      "id": "adrenaline-autoinjector--athletics-s",
+      "group": "Acute care & emergencies",
+      "cluster": "Adrenaline autoinjector",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS S · Supplementary advice: What supplementary advice do you give the patient?",
+      "items": [
+        {
+          "short": "Carry it at all times",
+          "detail": "Keep with ASCIA action plan; many patients carry two (PBS allows two).",
+          "accept": [
+            "Always have it with you",
+            "Carry two pens",
+            "Never leave home without it"
+          ]
+        },
+        {
+          "short": "Call 000 even if better",
+          "detail": "Every use needs ambulance and hospital observation.",
+          "accept": [
+            "Always go to hospital",
+            "Call ambulance after use",
+            "Seek emergency care"
+          ]
+        },
+        {
+          "short": "Train family, carers, school",
+          "detail": "Show them how to use it with a trainer pen; provide action plan to school/childcare/workplace.",
+          "accept": [
+            "Teach others",
+            "Inform school",
+            "Educate carers"
+          ]
+        },
+        {
+          "short": "Store below 25°C",
+          "detail": "Do not refrigerate or freeze; avoid hot cars and sunlight; insulated pouch helps.",
+          "accept": [
+            "Room temperature",
+            "Not in the fridge",
+            "Keep out of heat and light"
+          ]
+        },
+        {
+          "short": "Antihistamines don't replace it",
+          "detail": "Antihistamines help hives only and do not treat anaphylaxis.",
+          "accept": [
+            "Don't rely on antihistamines",
+            "Antihistamine not a substitute",
+            "Adrenaline first"
+          ]
+        },
+        {
+          "short": "Replace after use",
+          "detail": "Get a new prescription promptly; give used pen to paramedics for disposal.",
+          "accept": [
+            "Get a new pen",
+            "Renew after use",
+            "Refill prescription"
+          ]
+        },
+        {
+          "short": "Avoid known triggers",
+          "detail": "Read food labels, tell restaurants, avoid insect stings or culprit drugs as relevant.",
+          "accept": [
+            "Allergen avoidance",
+            "Read labels",
+            "Avoid allergen"
+          ]
+        },
+        {
+          "short": "Keep asthma well controlled",
+          "detail": "Poorly controlled asthma increases risk of fatal anaphylaxis; use preventer as prescribed.",
+          "accept": [
+            "Good asthma control",
+            "Take asthma preventer",
+            "Asthma management"
+          ]
+        }
+      ],
+      "explanation": "Always carry the autoinjector with the action plan, store it below 25°C, train those around you, and call 000 after every use.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/patients/about-allergy/checklist-anaphylaxis",
+          "title": "Anaphylaxis Checklist - Patients and Carers - ASCIA",
+          "quote": "have asthma that is not well controlled, you are at increased risk of fatal anaphylaxis"
+        },
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/adrenaline-devices",
+          "title": "Adrenaline (Epinephrine) Devices - ASCIA",
+          "quote": "In a cool dark place at room temperature up to 25°C and not refrigerated or frozen."
+        },
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/adrenaline-devices-storage-expiry-and-disposal?highlight=WyJhcyJd",
+          "title": "Adrenaline (Epinephrine) Device storage, expiry and disposal - ASCIA",
+          "quote": "An ambulance should be called immediately to take the person to hospital"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "S",
+      "drug": "Adrenaline autoinjector",
+      "source_checked": true
+    },
+    {
+      "id": "acetylcysteine--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Acetylcysteine",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Acetylcysteine: what is it used for?",
+      "items": [
+        {
+          "short": "Paracetamol overdose",
+          "detail": "Includes: Paracetamol overdose above nomogram line; Late, unknown-time or level delayed; Modified-release paracetamol overdose; Repeated supratherapeutic paracetamol ingestion",
+          "accept": [
+            "Paracetamol overdose above nomogram line",
+            "Paracetamol poisoning",
+            "Paracetamol toxicity",
+            "NAC for paracetamol overdose",
+            "Late, unknown-time or level delayed",
+            "Empirical NAC"
+          ]
+        }
+      ],
+      "explanation": "Acetylcysteine replenishes glutathione and prevents serious liver injury in almost all patients if started within 8 hours, so never let waiting for a level delay it past 8 hours.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://pch.health.wa.gov.au/For-health-professionals/Emergency-Department-Guidelines/Poisoning-Paracetamol",
+          "title": "Poisoning - Paracetamol - Perth Children's Hospital - WA Health",
+          "quote": "Patients who present > 8 hours after ingestion OR with an unknown time of ingestion must have an acetylcysteine infusion commenced on arrival."
+        },
+        {
+          "url": "https://dora.health.qld.gov.au/qldresearchjspui/handle/1/4929",
+          "title": "Updated guidelines for the management of paracetamol poisoning in Australia and New Zealand",
+          "quote": "All potentially toxic modified release paracetamol ingestions (≥ 10 g or ≥ 200 mg/kg, whichever is less) should receive a full course of acetylcysteine."
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/paracetamol_poisoning/",
+          "title": "Clinical Practice Guidelines : Paracetamol poisoning",
+          "quote": "Commence acetylcysteine if - ALT >50 U/L OR - Serum paracetamol concentration >20 mg/L (132 micromol/L)"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Acetylcysteine",
+      "source_checked": true
+    },
+    {
+      "id": "calcium-chloride--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Calcium chloride",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Calcium chloride: what is it used for?",
+      "items": [
+        {
+          "short": "Hyperkalaemia with ECG changes",
+          "detail": "First drug to stabilise the myocardium. It does not lower potassium; give insulin-dextrose etc. as well.",
+          "accept": [
+            "Cardioprotection in hyperkalaemia",
+            "Myocardial membrane stabilisation",
+            "Severe hyperkalaemia"
+          ]
+        },
+        {
+          "short": "Hypocalcaemia",
+          "detail": "Includes: Severe symptomatic hypocalcaemia; Massive transfusion hypocalcaemia",
+          "accept": [
+            "Severe symptomatic hypocalcaemia",
+            "Low calcium with tetany",
+            "Massive transfusion hypocalcaemia",
+            "Citrate toxicity",
+            "Massive transfusion protocol"
+          ]
+        },
+        {
+          "short": "Calcium channel blocker overdose",
+          "detail": "Improves contractility and blood pressure in verapamil or diltiazem toxicity.",
+          "accept": [
+            "CCB toxicity",
+            "Verapamil overdose",
+            "Diltiazem overdose"
+          ]
+        },
+        {
+          "short": "Hypermagnesaemia",
+          "detail": "Calcium antagonises magnesium toxicity causing respiratory depression or arrhythmia.",
+          "accept": [
+            "Magnesium toxicity",
+            "High magnesium"
+          ]
+        }
+      ],
+      "explanation": "Calcium chloride stabilises the myocardium in hyperkalaemia and gives three times the elemental calcium of gluconate, but it is highly irritant, so a central or large vein is preferred.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.healthdirect.gov.au/medicines/brand/amt,65081011000036103/calcium-chloride-phebra",
+          "title": "Calcium Chloride (Phebra)",
+          "quote": "Intravenous calcium is also indicated to antagonise the cardiotoxicity of hyperkalaemia."
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Calcium-Chloride.pdf?thn=0",
+          "title": "ADULT MEDICATION GUIDELINE Calcium Chloride",
+          "quote": "Calcium chloride is three times more potent than calcium gluconate."
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/neomed21calciumchloride.pdf",
+          "title": "Calcium chloride 10% Newborn Use only 2021 ANMF Consensus Group",
+          "quote": "It antagonises the cardiotoxic effects (arrhythmias) of hyperkalaemia, hypermagnesaemia and calcium channel blockers."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Calcium chloride",
+      "source_checked": true
+    },
+    {
+      "id": "naloxone--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Naloxone",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Naloxone: what is it used for?",
+      "items": [
+        {
+          "short": "Opioid overdose (opioid-induced respiratory depression)",
+          "detail": "Includes: Opioid overdose; Opioid-induced respiratory depression in hospital; Take-home naloxone",
+          "accept": [
+            "Opioid overdose",
+            "Opioid toxicity",
+            "Opioid poisoning",
+            "Heroin overdose",
+            "Opioid-induced respiratory depression in hospital",
+            "Reversal of opioid sedation"
+          ]
+        },
+        {
+          "short": "Combined with buprenorphine",
+          "detail": "Buprenorphine/naloxone (Suboxone) for opioid dependence; naloxone deters injection of the drug.",
+          "accept": [
+            "Suboxone",
+            "Opioid substitution therapy with buprenorphine"
+          ]
+        },
+        {
+          "short": "Combined with oxycodone",
+          "detail": "Oxycodone/naloxone modified release reduces opioid-induced constipation; oral naloxone is barely absorbed.",
+          "accept": [
+            "Targin",
+            "Opioid-induced constipation prevention"
+          ]
+        }
+      ],
+      "explanation": "Naloxone is a short-acting opioid antagonist, so it can wear off before the opioid does; observe the patient and repeat doses or start an infusion if needed.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.healthdirect.gov.au/medicines/brand/snomed/1495501000168103/naloxone-sxp",
+          "title": "Naloxone (SXP)",
+          "quote": "Naloxone is indicated for the complete or partial reversal of opioid depression, including respiratory depression"
+        },
+        {
+          "url": "https://www.health.gov.au/our-work/take-home-naloxone-program/about-the-take-home-naloxone-program",
+          "title": "About the Take Home Naloxone program",
+          "quote": "makes naloxone available free to people who may experience, or witness, an opioid overdose"
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/medicines/brand/amt,773981000168100/targin-15-7.5-mg",
+          "title": "Targin 15/7.5 mg",
+          "quote": "The naloxone component in a fixed combination with oxycodone is indicated for the therapy and/or prophylaxis of opioid-induced constipation."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Naloxone",
+      "source_checked": true
+    },
+    {
+      "id": "vitamin-k--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Vitamin K",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Vitamin K: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Warfarin reversal",
+          "detail": "Includes: Warfarin reversal in major bleeding; High INR on warfarin, not bleeding; Urgent warfarin reversal before surgery",
+          "accept": [
+            "Warfarin reversal in major bleeding",
+            "Warfarin-associated haemorrhage",
+            "Bleeding on warfarin",
+            "Intracranial bleed on warfarin",
+            "High INR on warfarin, not bleeding",
+            "Supratherapeutic INR"
+          ]
+        },
+        {
+          "short": "Newborn vitamin K prophylaxis",
+          "detail": "1 mg IM at birth (0.5 mg if <1500 g) prevents vitamin K deficiency bleeding.",
+          "accept": [
+            "Haemorrhagic disease of the newborn prevention",
+            "Vitamin K deficiency bleeding prevention",
+            "Neonatal vitamin K injection"
+          ]
+        },
+        {
+          "short": "Vitamin K deficiency coagulopathy",
+          "detail": "Seen in malabsorption, cholestasis, prolonged antibiotics or poor intake, presenting as raised INR or bleeding.",
+          "accept": [
+            "Vitamin K deficiency",
+            "Coagulopathy of malabsorption or cholestasis"
+          ]
+        },
+        {
+          "short": "Superwarfarin rodenticide poisoning",
+          "detail": "Brodifacoum ingestion causes prolonged coagulopathy, often needing high-dose oral vitamin K for weeks to months.",
+          "accept": [
+            "Brodifacoum poisoning",
+            "Rat poison ingestion",
+            "Long-acting anticoagulant rodenticide"
+          ]
+        }
+      ],
+      "explanation": "Vitamin K reverses warfarin but takes hours to act, so in life-threatening bleeding it is given together with prothrombin complex concentrate (Beriplex, which replaced Prothrombinex-VF). Every newborn is also offered IM vitamin K at birth.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0025/443806/warfarin-guideline.pdf",
+          "title": "Guideline for Warfarin Management in the Community - Last minor update",
+          "quote": "Give phytomenadione (vitamin K) 5 to 10 mg IV and Beriplex® 50 units/kg IV"
+        },
+        {
+          "url": "https://www.rch.org.au/bloodtrans/about_blood_products/Beriplex/?LangType=3081",
+          "title": "Blood Transfusion : Beriplex",
+          "quote": "Beriplex ® AU (4-factor PCC) has replaced the previously available 3-factor concentrate Prothrombinex-VF"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/b02d36804cd80dd3bbf9bba496684d9f/VitaminK_Neo_v2_1.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-b02d36804cd80dd3bbf9bba496684d9f-p4chSlQ",
+          "title": "South Australian Neonatal Medication Guidelines Vitamin K",
+          "quote": "For neonates less than 1500 grams give 0.5 mg as single dose at birth. For neonates equal to or greater than 1500 grams give 1 mg"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Vitamin K",
+      "source_checked": true
+    },
+    {
+      "id": "verapamil--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Verapamil",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Verapamil: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "AF/flutter rate control",
+          "detail": "Alternative to beta-blocker if LV function preserved; avoid in HFrEF. IV form strongly negatively inotropic.",
+          "accept": [
+            "Atrial fibrillation rate control",
+            "Fast AF",
+            "Rate control in AF"
+          ]
+        },
+        {
+          "short": "SVT",
+          "detail": "Includes: Termination of SVT; Prevention of recurrent SVT",
+          "accept": [
+            "Termination of SVT",
+            "Acute SVT",
+            "AVNRT",
+            "Paroxysmal SVT",
+            "Prevention of recurrent SVT",
+            "SVT prophylaxis"
+          ]
+        },
+        {
+          "short": "Stable angina",
+          "detail": "Option when beta-blockers are contraindicated or not tolerated.",
+          "accept": [
+            "Angina",
+            "Angina pectoris"
+          ]
+        },
+        {
+          "short": "Hypertension",
+          "detail": "Not first-line; useful with angina or rate-control needs.",
+          "accept": [
+            "High blood pressure",
+            "HTN"
+          ]
+        },
+        {
+          "short": "Cluster headache prevention",
+          "detail": "First-line preventive; requires ECG monitoring for heart block as dose increases.",
+          "accept": [
+            "Cluster headache prophylaxis",
+            "Cluster headaches"
+          ]
+        }
+      ],
+      "explanation": "Verapamil is a rate-limiting calcium channel blocker for AF rate control, SVT and cluster headache. Avoid it in heart failure with reduced ejection fraction, with beta-blockers, and in WPW or VT.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/isoptin",
+          "title": "Isoptin",
+          "quote": "ISOPTIN and ISOPTIN SR are used for high blood pressure (hypertension) and angina (chest pain). ISOPTIN is also used to treat irregular heartbeats"
+        },
+        {
+          "url": "https://csanz.edu.au/Common/Uploaded%20files/Smart%20Suite/Smart%20Library/2fce1bd1-ba62-4138-9e9a-6ac4358b5932/NHFA_CSANZ%20Australian%20Clinical%20Guidelines%20for%20the%20Diagnosis%20and%20Management%20of%20Atrial%20Fibrillation%20(2018).pdf",
+          "title": "National Heart Foundation of Australia and the Cardiac Society of Australia and New Zealand: Australian Clinical Guidelines for the Diagnosis and Management of Atrial Fibrillation 2018",
+          "quote": "The only intravenous rate-control calcium antagonist available in Australia is verapamil, but it must be used with extreme caution"
+        },
+        {
+          "url": "https://gplearning.racgp.org.au/Content/check/2014/PDF/Aug.pdf",
+          "title": "www.racgp.org.au/check Independent learning program for GPs Head pain",
+          "quote": "Verapamil is considered first-line for preventive treatment"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Verapamil",
+      "source_checked": true
+    },
+    {
+      "id": "salbutamol--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Salbutamol",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Salbutamol: what is it used for?",
+      "items": [
+        {
+          "short": "Asthma symptom relief (reliever)",
+          "detail": "Includes: Asthma symptom relief (reliever); Acute asthma exacerbation",
+          "accept": [
+            "Reliever puffer",
+            "As-needed asthma reliever",
+            "SABA reliever",
+            "Acute asthma exacerbation",
+            "Asthma attack",
+            "Acute severe asthma"
+          ]
+        },
+        {
+          "short": "Exercise-induced bronchoconstriction",
+          "detail": "Taken 15 minutes before exercise to prevent symptoms.",
+          "accept": [
+            "Exercise-induced asthma",
+            "Pre-exercise prevention"
+          ]
+        },
+        {
+          "short": "COPD symptom relief and exacerbations",
+          "detail": "As-needed reliever, and an increased-dose bronchodilator during exacerbations.",
+          "accept": [
+            "COPD",
+            "Chronic obstructive pulmonary disease breathlessness"
+          ]
+        },
+        {
+          "short": "Hyperkalaemia (adjunct)",
+          "detail": "Nebulised salbutamol shifts potassium into cells; used alongside insulin-dextrose.",
+          "accept": [
+            "High potassium",
+            "Potassium shift"
+          ]
+        }
+      ],
+      "explanation": "Salbutamol is the short-acting beta-2 agonist used for rapid bronchodilation in asthma and COPD, and as an adjunct to shift potassium into cells in hyperkalaemia.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.healthdirect.gov.au/medicines/brand/snomed/52411000168107/ventolin-inhaler",
+          "title": "Ventolin Inhaler",
+          "quote": "For the relief of bronchospasm in patients with asthma or chronic obstructive pulmonary disease, and for acute prophylaxis against exercise-induced asthma"
+        },
+        {
+          "url": "https://www.asthmahandbook.org.au/clinical-topics/exercise-and-asthma",
+          "title": "Australian Asthma Handbook",
+          "quote": "Exercise-induced symptoms in adults, adolescents and children can be prevented by taking a reliever 15 minutes before exercise."
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/hyperkalaemia/",
+          "title": "Clinical Practice Guidelines : Hyperkalaemia",
+          "quote": "Shift potassium into cells: salbutamol nebulised, insulin and glucose IV."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Salbutamol",
+      "source_checked": true
+    },
+    {
+      "id": "prothrombin-complex-concentrate--reverse",
+      "group": "Acute care & emergencies",
+      "cluster": "Prothrombin complex concentrate",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Prothrombin complex concentrate: what is it used for?",
+      "items": [
+        {
+          "short": "Major bleeding on warfarin",
+          "detail": "Includes: Warfarin-associated intracranial haemorrhage; Other major bleeding on warfarin",
+          "accept": [
+            "Warfarin-associated intracranial haemorrhage",
+            "ICH on warfarin",
+            "Subdural on warfarin reversal",
+            "Urgent warfarin reversal in brain bleed",
+            "Other major bleeding on warfarin",
+            "Life-threatening bleeding on warfarin"
+          ]
+        },
+        {
+          "short": "Warfarin reversal for urgent surgery",
+          "detail": "When surgery cannot wait for vitamin K to work (IV about 12 hours, oral about 24 hours).",
+          "accept": [
+            "Urgent procedure on warfarin",
+            "Emergency surgery with raised INR"
+          ]
+        },
+        {
+          "short": "Factor Xa inhibitor-associated major bleeding",
+          "detail": "Off-label emergency DOAC (rivaroxaban/apixaban) reversal when a specific reversal agent is unavailable.",
+          "accept": [
+            "Rivaroxaban bleeding",
+            "Apixaban bleeding",
+            "DOAC bleeding reversal"
+          ]
+        }
+      ],
+      "explanation": "PCC (now Beriplex in Australia, containing factors II, VII, IX and X) rapidly reverses warfarin in life-threatening bleeding or before urgent surgery, and must be given with IV vitamin K to sustain the effect.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0025/443806/warfarin-guideline.pdf",
+          "title": "Guideline for Warfarin Management in the Community (Qld Health)",
+          "quote": "Give phytomenadione (vitamin K) 5 to 10 mg IV and Beriplex® 50 units/kg IV up to a maximum dose of 5,000 units"
+        },
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0006/458988/Guidelines-on-perioperative-management-of-anticoagulant-and-antiplatelet-agents.pdf",
+          "title": "Guidelines on Periprocedural Management of Anticoagulant and Antiplatelet Agents (NSW CEC)",
+          "quote": "If immediate reversal is required in the case of urgent procedures or major trauma, vitamin K1 should be administered intravenously in combination with a prothrombin complex concentrate"
+        },
+        {
+          "url": "https://www.rch.org.au/uploadedFiles/Main/Content/bloodtrans/Beriplex_Human%20prothrombin%20complex%20guideline_FINAL.pdf",
+          "title": "Beriplex (Human prothrombin complex) guideline - RCH",
+          "quote": "Reversal of vitamin K antagonists (e.g., warfarin) when rapid reversal required in perioperative setting or bleeding context."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Prothrombin complex concentrate",
+      "source_checked": true
+    }
+  ]
+}

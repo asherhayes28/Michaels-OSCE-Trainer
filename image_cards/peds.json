@@ -1,0 +1,1948 @@
+{
+  "tab": "peds",
+  "cards": [
+    {
+      "id": "croup-xray",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Croup",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 2-year-old boy presents to ED at night with a barking cough, hoarse voice and inspiratory stridor at rest. He had 2 days of coryza beforehand. He is febrile at 38.2°C and is not drooling. An AP neck X-ray was taken. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Croup",
+          "detail": "Viral laryngotracheobronchitis, most commonly parainfluenza. It typically affects children aged 6 months to 3 years.",
+          "accept": [
+            "laryngotracheobronchitis",
+            "viral croup",
+            "acute laryngotracheitis",
+            "steeple sign croup"
+          ]
+        },
+        {
+          "short": "Exclude bacterial tracheitis or epiglottitis",
+          "detail": "Red flags are a toxic appearance, high fever, drooling, a tripod posture, a muffled voice, and poor response to adrenaline. Also consider an inhaled foreign body.",
+          "accept": [
+            "bacterial tracheitis",
+            "epiglottitis",
+            "foreign body",
+            "retropharyngeal abscess"
+          ]
+        },
+        {
+          "short": "Clinical diagnosis; X-ray not needed",
+          "detail": "Assess severity clinically: stridor at rest, work of breathing, agitation or lethargy, and SpO2. Do not distress the child with examination of the throat or blood tests.",
+          "accept": [
+            "clinical severity assessment",
+            "no imaging required",
+            "clinical diagnosis"
+          ]
+        },
+        {
+          "short": "Oral dexamethasone",
+          "detail": "RCH guideline: dexamethasone 0.15 mg/kg orally as a single dose, or prednisolone 1 mg/kg. Use 0.6 mg/kg for severe croup.",
+          "accept": [
+            "dexamethasone",
+            "oral steroid",
+            "corticosteroid",
+            "prednisolone"
+          ]
+        },
+        {
+          "short": "Nebulised adrenaline if severe",
+          "detail": "Give 0.5 mL/kg of 1:1000 adrenaline, maximum 5 mL, nebulised for severe distress. Observe for 4 hours afterwards because of rebound. Keep the child calm on the parent's lap and give oxygen if hypoxic. Escalate to ICU or anaesthetics if there is no response.",
+          "accept": [
+            "nebulised adrenaline",
+            "epinephrine nebuliser",
+            "adrenaline neb"
+          ]
+        }
+      ],
+      "explanation": "The clue is the loss of the normal shouldered subglottic airway. Instead, the tracheal air column tapers symmetrically to a point below the vocal cords, like a church steeple, from subglottic oedema. The classic trap is ordering imaging in a child with stridor: croup is a clinical diagnosis. A drooling, toxic, tripoding child points to epiglottitis or bacterial tracheitis instead, and needs airway-secure management, not an X-ray room.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "80db1c7b6d924cf4.jpg",
+        "credit": {
+          "title": "Croup steeple sign.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Croup_steeple_sign.jpg",
+          "author": "Frank Gaillard",
+          "licence": "CC BY-SA 3.0"
+        },
+        "finding": "Croup: steeple sign on AP neck X-ray"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "croup-xray"
+    },
+    {
+      "id": "kawasaki",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Kawasaki disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 3-year-old boy is brought to ED with 6 days of fever to 39.5 °C despite oral amoxicillin from his GP. He is extremely irritable, his eyes have been red without discharge, and he has a unilateral tender neck lump. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Kawasaki disease",
+          "detail": "Fever ≥5 days plus ≥4 of 5 principal features: bilateral non-purulent conjunctival injection, oral changes (strawberry tongue, red cracked lips), polymorphous rash, extremity changes (erythema/oedema, later periungual desquamation), and cervical lymphadenopathy >1.5 cm.",
+          "accept": [
+            "Kawasaki",
+            "mucocutaneous lymph node syndrome",
+            "Kawasaki syndrome",
+            "incomplete Kawasaki disease"
+          ]
+        },
+        {
+          "short": "Coronary artery aneurysm",
+          "detail": "This is the key complication to exclude. It occurs in about 25% of untreated children and fewer than 5% treated within 10 days. Also consider the mimics: scarlet fever, measles, toxic shock syndrome, and PIMS-TS/MIS-C.",
+          "accept": [
+            "coronary aneurysm",
+            "coronary artery dilatation",
+            "myocardial infarction",
+            "MIS-C / PIMS-TS as differential",
+            "scarlet fever as differential"
+          ]
+        },
+        {
+          "short": "Echocardiogram plus inflammatory bloods",
+          "detail": "Order an echo at diagnosis, then repeat at about 2 and 6 weeks. Supporting bloods: FBC (later thrombocytosis, anaemia), CRP/ESR, LFTs (low albumin, raised ALT), and urinalysis (sterile pyuria). Add an ECG.",
+          "accept": [
+            "echo",
+            "echocardiography",
+            "transthoracic echo",
+            "CRP ESR FBC"
+          ]
+        },
+        {
+          "short": "IVIG plus aspirin",
+          "detail": "Per RCH: IV immunoglobulin 2 g/kg as a single infusion over 10–12 h, ideally within 10 days of fever onset. Add low-dose aspirin 3–5 mg/kg once daily until a 6-week echo is normal. Give corticosteroids if high-risk or IVIG-resistant. Discuss with the paediatric/cardiology team.",
+          "accept": [
+            "intravenous immunoglobulin",
+            "IVIG and aspirin",
+            "immunoglobulin 2 g/kg"
+          ]
+        }
+      ],
+      "explanation": "The clincher is the diffusely red tongue with prominent papillae (strawberry tongue) and fissured, bright red lips without exudate, in a child with prolonged fever unresponsive to antibiotics. The trap is calling it scarlet fever or a viral illness. Scarlet fever has a sandpaper rash, exudative pharyngitis and responds to penicillin. Kawasaki has no purulent conjunctivitis and no exudate. Also, incomplete Kawasaki (fewer criteria, especially in infants <6 months) still needs echo and IVIG, and delayed treatment raises the risk of coronary aneurysm.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "e9f58eb58e04dc7b.jpg",
+        "credit": {
+          "title": "Kawasaki symptoms B.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_symptoms_B.jpg",
+          "author": "Kawasaki_symptoms.jpg: Dong Soo Kim\nderivative work: Natr (talk)",
+          "licence": "CC BY 2.0"
+        },
+        "finding": "Kawasaki disease features (strawberry tongue / cracked red lips, non-purulent conjunctival injection, or periungual desquamation)"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "kawasaki"
+    },
+    {
+      "id": "hfmd",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Hand, foot and mouth disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 36-year-old man presents to his GP with 3 days of low-grade fever, sore throat and painful mouth ulcers, followed by a tender rash. His 2-year-old daughter, who attends childcare, was unwell with a similar illness last week. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Hand, foot and mouth disease",
+          "detail": "Enteroviral infection, most often coxsackievirus A16 or A6, or enterovirus 71. Spread is faecal-oral and by vesicle fluid/respiratory secretions.",
+          "accept": [
+            "HFMD",
+            "hand foot and mouth",
+            "coxsackievirus infection",
+            "enterovirus infection",
+            "coxsackie A16"
+          ]
+        },
+        {
+          "short": "Exclude EV71 neurological/cardiac complications",
+          "detail": "Look for brainstem encephalitis, aseptic meningitis, acute flaccid paralysis, myocarditis or pulmonary oedema, especially in young children. Red flags are lethargy, myoclonic jerks, vomiting, ataxia, tachycardia or poor perfusion. In children also watch for dehydration from painful mouth ulcers. Differentials to consider: varicella, HSV, secondary syphilis and erythema multiforme.",
+          "accept": [
+            "encephalitis",
+            "EV71",
+            "myocarditis",
+            "dehydration",
+            "meningitis"
+          ]
+        },
+        {
+          "short": "Clinical diagnosis; enterovirus PCR if atypical",
+          "detail": "The diagnosis is usually clinical. If severe, atypical or a neurological illness is present, send enterovirus PCR from a vesicle swab, throat swab or stool (and CSF if neurological).",
+          "accept": [
+            "clinical",
+            "enterovirus PCR",
+            "vesicle swab PCR",
+            "throat swab",
+            "stool PCR"
+          ]
+        },
+        {
+          "short": "Supportive care, fluids, analgesia, hygiene",
+          "detail": "Give paracetamol 15 mg/kg (adult 1 g) 4-6 hourly, maximum 4 g/day, or ibuprofen. Encourage frequent small cool drinks; topical lidocaine is optional for mouth pain. Stress handwashing and no sharing of utensils. Children should be excluded from childcare/school until all blisters have dried (Australian guidance). Self-limiting in 7-10 days. Late nail shedding (onychomadesis) may occur.",
+          "accept": [
+            "supportive",
+            "paracetamol",
+            "oral fluids",
+            "exclusion until blisters dry",
+            "hand hygiene"
+          ]
+        }
+      ],
+      "explanation": "The clue is the distribution: grey-red, oval or elongated vesicles aligned along skin creases on BOTH palms AND soles, with oral ulcers and a childcare contact. The trap is calling palmoplantar lesions secondary syphilis (non-vesicular, copper-coloured) or varicella (centripetal, crops on the trunk). Also remember that adults get HFMD too, often from their children, and coxsackie A6 can be extensive.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "5705be1456b237bc.jpg",
+        "credit": {
+          "title": "Hand Foot Mouth Disease Adult 36Years.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Hand_Foot_Mouth_Disease_Adult_36Years.jpg",
+          "author": "KlatschmohnAcker",
+          "licence": "CC BY-SA 3.0"
+        },
+        "finding": "Hand, foot and mouth disease: vesicles on palms/soles or mouth"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "hfmd"
+    },
+    {
+      "id": "varicella",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Chickenpox (varicella)",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 10-year-old unvaccinated boy presents to his GP with 3 days of low-grade fever, malaise and an intensely itchy rash. It started on his trunk, and new spots keep appearing. His younger sister's childcare centre recently notified parents of a case of the same illness.",
+      "items": [
+        {
+          "short": "Chickenpox (primary varicella)",
+          "detail": "Primary varicella-zoster virus infection. The rash is centripetal and itchy. Crops of lesions appear at different stages at the same time: macules, papules, vesicles ('dewdrop on a rose petal'), then crusts.",
+          "accept": [
+            "varicella",
+            "chickenpox",
+            "chicken pox",
+            "primary VZV infection",
+            "varicella zoster virus"
+          ]
+        },
+        {
+          "short": "Exclude secondary bacterial infection",
+          "detail": "Look for invasive group A streptococcal or Staphylococcus aureus superinfection: cellulitis, necrotising fasciitis, toxic shock. Red flags are a new or worsening fever after day 3–4, a spreading painful red area, or the child appearing unwell. Other complications are pneumonitis (more common in adults), cerebellar ataxia and encephalitis. The main differentials are hand, foot and mouth disease, insect bites and disseminated HSV, which is mostly a concern in eczema.",
+          "accept": [
+            "secondary bacterial infection",
+            "invasive group A strep",
+            "necrotising fasciitis",
+            "cellulitis",
+            "varicella pneumonitis"
+          ]
+        },
+        {
+          "short": "Clinical diagnosis; VZV PCR if unclear",
+          "detail": "The diagnosis is usually clinical. If atypical, immunocompromised or pregnant, send a swab of the vesicle base for VZV PCR. Ask about pregnant or immunocompromised household contacts.",
+          "accept": [
+            "clinical diagnosis",
+            "VZV PCR",
+            "vesicle swab PCR",
+            "PCR of lesion"
+          ]
+        },
+        {
+          "short": "Supportive care, paracetamol, exclude until crusted",
+          "detail": "Supportive care: paracetamol 15 mg/kg every 4–6 hours (max 60 mg/kg/day), fluids, calamine or cool baths, short nails, and a sedating antihistamine at night if needed. Avoid aspirin (Reye syndrome). RCH advises avoiding ibuprofen because of the possible link with invasive GAS. Exclude from school or childcare until all lesions are crusted (at least 5 days after the rash appears). Aciclovir or valaciclovir is not routine in healthy children; consider it for adolescents and adults within 24 hours of rash onset. Give IV aciclovir 10 mg/kg every 8 hours for immunocompromised patients, neonates or severe disease. Offer zoster immunoglobulin (ZIG) to susceptible high-risk contacts.",
+          "accept": [
+            "supportive care",
+            "paracetamol",
+            "exclusion until crusted",
+            "avoid aspirin",
+            "aciclovir if high risk"
+          ]
+        }
+      ],
+      "explanation": "The rash is concentrated on the trunk and less dense on the limbs. It mixes papules, clear vesicles on red bases and crusted lesions side by side, and lesions at different stages in one area are the hallmark of varicella. Smallpox, by contrast, has lesions all at the same stage and more dense on the limbs. The classic traps are giving ibuprofen or aspirin, and missing invasive GAS when fever returns or the child deteriorates after the first few days. Do not forget to check for pregnant or immunocompromised contacts who need post-exposure prophylaxis.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "8fefa8e60e754773.jpg",
+        "credit": {
+          "title": "Varicela Aranzales.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Varicela_Aranzales.jpg",
+          "author": "Camiloaranzales",
+          "licence": "Public domain"
+        },
+        "finding": "Chickenpox: crops of vesicles at different stages"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "varicella"
+    },
+    {
+      "id": "fifth",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Erythema infectiosum (parvovirus B19)",
+      "kind": "condition",
+      "yield": "high",
+      "question": "An 11-month-old boy is brought to his GP because of this facial redness that appeared yesterday. Last week he had a few days of runny nose and low-grade fever, but he is now afebrile, feeding well and playful. His older sister attends childcare, and his mother is 18 weeks pregnant. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Erythema infectiosum (parvovirus B19)",
+          "detail": "Slapped cheek syndrome, or fifth disease, caused by parvovirus B19. The facial rash appears after the viraemic, infectious prodrome. It may be followed by a lacy, reticular rash on the limbs and trunk that comes and goes for weeks.",
+          "accept": [
+            "slapped cheek syndrome",
+            "slapped cheek",
+            "fifth disease",
+            "parvovirus B19",
+            "parvovirus"
+          ]
+        },
+        {
+          "short": "Fetal risk to pregnant mother",
+          "detail": "Maternal infection, especially before 20 weeks, can cause fetal anaemia, hydrops fetalis or miscarriage. The fetal loss risk is roughly 5-10% when infection occurs in the first half of pregnancy. Also ask about chronic haemolytic anaemia in contacts (e.g. sickle cell, hereditary spherocytosis), which risks transient aplastic crisis.",
+          "accept": [
+            "hydrops fetalis",
+            "fetal hydrops",
+            "fetal anaemia",
+            "aplastic crisis",
+            "transient aplastic crisis"
+          ]
+        },
+        {
+          "short": "Maternal parvovirus IgG/IgM serology",
+          "detail": "The child's diagnosis is clinical, and no testing is needed in a well child. Test the exposed pregnant mother urgently for parvovirus B19 IgG and IgM. IgG positive with IgM negative means she is immune. If she is susceptible, repeat serology at about 2-4 weeks. If acute infection is confirmed, refer to maternal-fetal medicine for serial ultrasound with MCA Doppler, about every 1-2 weeks for 8-12 weeks.",
+          "accept": [
+            "parvovirus serology",
+            "maternal serology",
+            "IgM and IgG serology",
+            "B19 serology"
+          ]
+        },
+        {
+          "short": "Supportive care, no exclusion",
+          "detail": "The illness is self-limiting. Give paracetamol for discomfort and fluids. Under state health guidance, no childcare exclusion is needed because the child is no longer infectious once the rash appears. Reassure parents that the rash may recur with heat, sunlight or exercise.",
+          "accept": [
+            "supportive",
+            "reassurance",
+            "no exclusion",
+            "symptomatic"
+          ]
+        }
+      ],
+      "explanation": "The clinching clue is bright, confluent erythema of both cheeks that spares the nose, nasolabial folds and perioral area, in a child who is now well after a mild viral prodrome. One trap is treating it as cellulitis, or excluding the child from childcare, when he is no longer infectious. The other is missing the real clinical priority: the pregnant mother, who needs urgent serology and fetal surveillance if infected.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "e90fb7f8cc77c909.jpg",
+        "credit": {
+          "title": "Slapped cheek Erythema Infectiosum.png",
+          "page": "https://commons.wikimedia.org/wiki/File:Slapped_cheek_Erythema_Infectiosum.png",
+          "author": "Gzzz",
+          "licence": "CC BY-SA 4.0"
+        },
+        "finding": "Erythema infectiosum (slapped cheek)"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "fifth"
+    },
+    {
+      "id": "impetigo",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Impetigo",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 4-year-old boy is brought to his GP with a 3-day itchy rash around his mouth that started as small blisters and is spreading; his sister at childcare has similar spots. He is afebrile and otherwise well. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Impetigo (non-bullous)",
+          "detail": "Superficial skin infection due to Staphylococcus aureus and/or Streptococcus pyogenes (group A strep). Highly contagious; peak age 2-5 years.",
+          "accept": [
+            "impetigo",
+            "school sores",
+            "impetigo contagiosa",
+            "non-bullous impetigo",
+            "crusted impetigo"
+          ]
+        },
+        {
+          "short": "Watch for post-streptococcal glomerulonephritis",
+          "detail": "GAS skin strains cause PSGN, especially in remote Aboriginal and Torres Strait Islander communities. Check BP and urinalysis for haematuria/proteinuria if oedema, hypertension or dark urine develops. Also consider HSV (grouped vesicles, punched-out erosions) as the key differential.",
+          "accept": [
+            "PSGN",
+            "post-streptococcal glomerulonephritis",
+            "acute post-strep GN",
+            "check urine and BP",
+            "rheumatic fever"
+          ]
+        },
+        {
+          "short": "Clinical diagnosis; swab if extensive/recurrent",
+          "detail": "Swab lesions under the crust for MC&S if extensive, recurrent, not responding to treatment, or MRSA is suspected (common in community settings in Australia).",
+          "accept": [
+            "skin swab",
+            "swab for MCS",
+            "wound swab culture",
+            "clinical diagnosis"
+          ]
+        },
+        {
+          "short": "Antibiotics, hygiene, school exclusion",
+          "detail": "Localised: soak and gently remove crusts, then apply mupirocin 2% topically 8-hourly for 5 days (eTG). Extensive or multiple lesions: oral cefalexin per eTG/RCH, e.g. 25 mg/kg up to 500 mg 12-hourly for 5 days per eTG; RCH lists 33 mg/kg 8-hourly. Use trimethoprim-sulfamethoxazole if MRSA or in remote communities. Cover lesions, keep nails short, and wash hands and linen. Exclude from childcare until 24 h after starting antibiotics, with lesions covered.",
+          "accept": [
+            "mupirocin",
+            "topical antibiotic",
+            "cefalexin",
+            "oral antibiotics",
+            "exclude from childcare 24 hours"
+          ]
+        }
+      ],
+      "explanation": "The clincher is golden, 'honey-coloured' crusts on an erythematous base around the mouth and nose of a young child, with satellite spread and close contacts affected. Classic trap 1: calling it perioral HSV, which gives grouped vesicles and punched-out erosions on the vermilion border rather than thick honey crusts. Classic trap 2: missing secondary impetiginisation of eczema. Also remember PSGN, which antibiotics do not reliably prevent, and the childcare exclusion rule.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "91155218a3e74f25.jpg",
+        "credit": {
+          "title": "Your notes (Impetigo)",
+          "licence": "personal"
+        },
+        "finding": "Impetigo: honey-crusted lesions"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "impetigo"
+    },
+    {
+      "id": "measles",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Measles",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 2-year-old unvaccinated boy is brought to the ED. Ten days ago he returned from a family trip to Southeast Asia. He has had 4 days of high fever, cough, runny nose and red watery eyes, and a rash began on his face yesterday. T 39.8°C, HR 150, RR 34, SpO2 95% on room air. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Measles",
+          "detail": "Rubeola, a paramyxovirus infection. The picture is the prodrome of the 3 Cs (cough, coryza, conjunctivitis) with high fever, then a maculopapular rash. The rash starts at the hairline and face, spreads down the body, and becomes confluent.",
+          "accept": [
+            "measles",
+            "rubeola",
+            "morbilli",
+            "measles virus infection"
+          ]
+        },
+        {
+          "short": "Exclude pneumonia and encephalitis",
+          "detail": "Pneumonia (viral or secondary bacterial) is the commonest cause of measles death. Other complications are otitis media, diarrhoea and dehydration, acute encephalitis (about 1 in 1000), and late SSPE. Kawasaki disease is the key differential if fever lasts 5 days or more.",
+          "accept": [
+            "pneumonia",
+            "encephalitis",
+            "measles pneumonia",
+            "Kawasaki disease",
+            "SSPE"
+          ]
+        },
+        {
+          "short": "Measles PCR and serology",
+          "detail": "Take a nasopharyngeal or throat swab plus urine for measles PCR, the preferred test. Send serum measles IgM (and IgG). Collect specimens wearing an N95 mask, in an isolation room.",
+          "accept": [
+            "measles PCR",
+            "nasopharyngeal swab PCR",
+            "measles IgM",
+            "serology"
+          ]
+        },
+        {
+          "short": "Airborne isolation and urgent notification",
+          "detail": "Use a negative pressure room, or a single room with the door closed, and N95 masks for staff. Notify the public health unit immediately on clinical suspicion, without waiting for results. Contact trace. Susceptible contacts get MMR within 72 h of exposure, or normal human immunoglobulin within 6 days (for example infants, pregnant women, the immunocompromised).",
+          "accept": [
+            "isolation",
+            "notify public health",
+            "contact tracing",
+            "post-exposure prophylaxis"
+          ]
+        },
+        {
+          "short": "Supportive care plus vitamin A",
+          "detail": "Give fluids, antipyretics and antibiotics only for secondary bacterial infection. Vitamin A is given orally once daily for 2 days: 200,000 IU if 12 months or older, 100,000 IU at 6-11 months, 50,000 IU under 6 months. It reduces morbidity and mortality.",
+          "accept": [
+            "vitamin A",
+            "supportive care"
+          ]
+        }
+      ],
+      "explanation": "The clincher is a confluent, blotchy red maculopapular rash that is densest on the face and upper trunk. It comes after a febrile prodrome of cough, coryza and conjunctivitis in an unvaccinated returned traveller, and the child looks miserable and unwell. Koplik spots (white specks on the buccal mucosa) appear before the rash. The trap is calling it a nonspecific viral rash, or rubella: rubella is pinker, less confluent and milder, and the child is not this sick. Another trap is sending the child to the general waiting room or delaying notification until results return. Measles is airborne, so isolation and public health notification must happen on suspicion.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "d1b8c6455edf5e83.jpg",
+        "credit": {
+          "title": "RougeoleDP.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:RougeoleDP.jpg",
+          "author": "CDC/NIP/Barbara Rice",
+          "licence": "Public domain"
+        },
+        "finding": "Measles: maculopapular rash or Koplik spots"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "measles"
+    },
+    {
+      "id": "scarlet",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Scarlet fever",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 6-year-old girl is brought to a GP clinic with 2 days of fever (38.9°C), sore throat, headache and vomiting, and a rash that began on her neck and chest. She has tender anterior cervical nodes and no cough. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Scarlet fever (group A strep)",
+          "detail": "Streptococcus pyogenes pharyngitis with erythrogenic exotoxin: strawberry tongue, fine papular rough rash, flushed face with circumoral pallor, Pastia lines.",
+          "accept": [
+            "scarlet fever",
+            "scarlatina",
+            "group A streptococcal infection",
+            "GAS pharyngitis with scarlet fever",
+            "Streptococcus pyogenes"
+          ]
+        },
+        {
+          "short": "Exclude Kawasaki disease",
+          "detail": "Strawberry tongue also occurs in Kawasaki disease. Consider it if there is fever ≥5 days, non-purulent conjunctivitis, cracked lips, extremity changes or failure to respond to antibiotics. It needs an echo and IVIG. Also consider toxic shock syndrome if the child is unwell or hypotensive.",
+          "accept": [
+            "Kawasaki disease",
+            "Kawasaki",
+            "toxic shock syndrome"
+          ]
+        },
+        {
+          "short": "Throat swab for culture",
+          "detail": "Throat swab for culture or a rapid strep antigen test confirms GAS. Measure ASOT/anti-DNase B only if post-streptococcal complications are suspected.",
+          "accept": [
+            "throat swab",
+            "throat culture",
+            "rapid antigen test",
+            "rapid strep test"
+          ]
+        },
+        {
+          "short": "Oral penicillin V for 10 days",
+          "detail": "Per eTG, give phenoxymethylpenicillin 15 mg/kg (max 500 mg) orally 12-hourly for 10 days, or amoxicillin 50 mg/kg (max 1 g) orally once daily for 10 days. Exclude from school until 24 h after starting antibiotics. The full course is essential in high-risk groups (Aboriginal and Torres Strait Islander children) to prevent acute rheumatic fever.",
+          "accept": [
+            "penicillin",
+            "phenoxymethylpenicillin",
+            "penicillin V",
+            "amoxicillin",
+            "benzathine benzylpenicillin"
+          ]
+        },
+        {
+          "short": "Watch for rheumatic fever and glomerulonephritis",
+          "detail": "Acute rheumatic fever can follow at 2–4 weeks and post-streptococcal glomerulonephritis at 1–3 weeks (haematuria, oedema, hypertension). Desquamation of the hands and feet occurs in convalescence.",
+          "accept": [
+            "acute rheumatic fever",
+            "post-streptococcal glomerulonephritis",
+            "rheumatic fever",
+            "PSGN"
+          ]
+        }
+      ],
+      "explanation": "The clue is a beefy red tongue with enlarged papillae (strawberry tongue), in a febrile child with exudative-type pharyngitis and a rough, fine rash. The classic trap is calling it Kawasaki disease, which also causes strawberry tongue. Kawasaki needs ≥5 days of fever plus conjunctivitis, lip cracking and extremity changes, and tonsillar exudate argues against it. Don't treat the rash as viral or allergic and miss the 10-day penicillin course that prevents rheumatic fever.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "aac609a3e5c50f92.jpg",
+        "credit": {
+          "title": "Scarlatina tongue.JPG",
+          "page": "https://commons.wikimedia.org/wiki/File:Scarlatina_tongue.JPG",
+          "author": "SyntGrisha",
+          "licence": "CC BY-SA 4.0"
+        },
+        "finding": "Scarlet fever: sandpaper rash or strawberry tongue"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "scarlet"
+    },
+    {
+      "id": "meningococcal",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Meningococcal septicaemia",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 19-year-old university student living in a residential college presents to ED with 12 hours of fever, vomiting, severe leg pain and cold hands. HR 130, BP 85/50, capillary refill 4 seconds, temperature 39.4°C. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Meningococcal septicaemia",
+          "detail": "Invasive meningococcal disease (Neisseria meningitidis) with septic shock. The rash does not blanch.",
+          "accept": [
+            "invasive meningococcal disease",
+            "meningococcaemia",
+            "meningococcal sepsis",
+            "Neisseria meningitidis sepsis",
+            "meningococcal disease"
+          ]
+        },
+        {
+          "short": "Exclude DIC / purpura fulminans",
+          "detail": "Watch for septic shock with coagulopathy (DIC), purpura fulminans, adrenal haemorrhage (Waterhouse–Friderichsen) and meningitis. LP is contraindicated while shocked or coagulopathic.",
+          "accept": [
+            "DIC",
+            "disseminated intravascular coagulation",
+            "purpura fulminans",
+            "septic shock",
+            "Waterhouse-Friderichsen syndrome"
+          ]
+        },
+        {
+          "short": "Blood cultures and meningococcal PCR",
+          "detail": "Take blood cultures, EDTA blood for meningococcal PCR, FBC, coagulation studies, VBG/lactate, glucose and EUC. These must not delay antibiotics. Skin lesion aspirate or biopsy is optional. Defer LP.",
+          "accept": [
+            "blood cultures",
+            "meningococcal PCR",
+            "coags",
+            "lactate"
+          ]
+        },
+        {
+          "short": "Immediate IV ceftriaxone plus fluid resuscitation",
+          "detail": "Give ceftriaxone 2 g IV straight away (child 50 mg/kg, max 2 g), within 1 hour or sooner. Pre-hospital: benzylpenicillin 1.2 g IV/IM (child 50–60 mg/kg). Give fluid boluses (adult ~20 mL/kg; RCH child 10–20 mL/kg, reassess after each). Escalate to inotropes and ICU if shock persists.",
+          "accept": [
+            "ceftriaxone",
+            "benzylpenicillin",
+            "antibiotics and fluids",
+            "sepsis bundle"
+          ]
+        },
+        {
+          "short": "Notify public health; prophylaxis for contacts",
+          "detail": "Invasive meningococcal disease is urgently notifiable. Close contacts get clearance antibiotics: ciprofloxacin 500 mg PO single dose (adult), rifampicin, or ceftriaxone IM (preferred in pregnancy). Offer vaccination as advised by public health.",
+          "accept": [
+            "notify",
+            "contact tracing",
+            "ciprofloxacin prophylaxis",
+            "rifampicin prophylaxis"
+          ]
+        }
+      ],
+      "explanation": "The clincher is the glass test: the petechiae and purpuric macules stay visible through the pressed glass, so the rash does not blanch. A non-blanching rash with fever and shock is meningococcal disease until proven otherwise. Early red flags are leg pain, cold peripheries and delayed capillary refill, which often come before the rash. Classic traps: a few petechiae can be the only sign early on, and early rash may even be blanching or maculopapular. Never delay antibiotics for cultures, LP or imaging, and never do an LP in a shocked or coagulopathic patient.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "d3462ce8e4148521.jpg",
+        "credit": {
+          "title": "Your notes (Neisseria Meningitidis)",
+          "licence": "personal"
+        },
+        "finding": "Meningococcal septicaemia: non-blanching purpuric / petechial rash"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "meningococcal"
+    },
+    {
+      "id": "periorbital",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Periorbital (preseptal) cellulitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 17-year-old boy presents to the ED with 2 days of a painful, swollen left eyelid following a recent cold. He is febrile at 38.1°C but otherwise well. Vision is normal, and eye movements are full and painless. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Periorbital (preseptal) cellulitis",
+          "detail": "Infection of the eyelid and periorbital soft tissue anterior to the orbital septum. It often follows URTI or sinusitis, a local skin breach, or an insect bite. Usual organisms are Staph aureus, Strep pyogenes and Strep pneumoniae.",
+          "accept": [
+            "preseptal cellulitis",
+            "periorbital cellulitis",
+            "pre-septal cellulitis",
+            "eyelid cellulitis"
+          ]
+        },
+        {
+          "short": "Exclude orbital (postseptal) cellulitis",
+          "detail": "Red flags are proptosis, painful or restricted eye movements, reduced visual acuity, impaired colour vision, RAPD, chemosis, or systemic toxicity. If present, treat as orbital cellulitis. Complications include subperiosteal or orbital abscess, cavernous sinus thrombosis, meningitis and visual loss.",
+          "accept": [
+            "orbital cellulitis",
+            "postseptal cellulitis",
+            "subperiosteal abscess",
+            "cavernous sinus thrombosis"
+          ]
+        },
+        {
+          "short": "Examine eye; CT orbits if red flags",
+          "detail": "Document acuity, pupils, eye movements and proptosis. Imaging is not needed for uncomplicated preseptal disease. Get contrast CT of the orbits and sinuses if there are orbital signs, the eye cannot be assessed, there is no improvement after 24–48 h of IV antibiotics, or there are CNS signs. Refer to ophthalmology and ENT if orbital involvement is suspected.",
+          "accept": [
+            "CT orbits",
+            "contrast CT orbits and sinuses",
+            "assess visual acuity and eye movements"
+          ]
+        },
+        {
+          "short": "Oral amoxicillin-clavulanate",
+          "detail": "For mild disease in a well child, RCH advises oral amoxicillin-clavulanate 22.5 mg/kg (max 875 mg amoxicillin) twice daily, with review in 24–48 h. Treat for about 7–10 days in total. If moderate or severe, unwell, or very young, admit for IV flucloxacillin 50 mg/kg (max 2 g) 6-hourly. If orbital cellulitis is suspected, add ceftriaxone 50 mg/kg (max 2 g) daily.",
+          "accept": [
+            "amoxicillin clavulanate",
+            "Augmentin",
+            "oral antibiotics",
+            "IV flucloxacillin if severe"
+          ]
+        }
+      ],
+      "explanation": "The clue is unilateral, tender, erythematous swelling confined to the eyelid and periorbital skin. The globe is not proptosed and eye movements and vision are normal, which places the infection anterior to the orbital septum. The classic trap is calling it preseptal without checking acuity, pupils, eye movements and proptosis. Orbital cellulitis can look identical externally, and missing it risks abscess, cavernous sinus thrombosis and blindness. Another trap is confusing allergic lid oedema or an insect bite, which are itchy and non-tender, with infection.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "a5428f085c976fa4.jpg",
+        "credit": {
+          "title": "Celulitis Periorbitaria (Preseptal).JPG",
+          "page": "https://commons.wikimedia.org/wiki/File:Celulitis_Periorbitaria_(Preseptal).JPG",
+          "author": "Afrodriguezg",
+          "licence": "CC BY-SA 3.0"
+        },
+        "finding": "Periorbital (preseptal) cellulitis in a child"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "periorbital"
+    },
+    {
+      "id": "eczema",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Atopic eczema (child)",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 4-month-old boy is brought to his GP with a 6-week itchy rash; he is unsettled and rubs his legs against the bedding at night. His father has asthma and hay fever, and the baby is afebrile and feeding well. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Atopic eczema (flexural)",
+          "detail": "Atopic dermatitis: chronic relapsing itchy dermatitis with dry skin, erythema and scale in skin creases, on a background of family atopy.",
+          "accept": [
+            "atopic dermatitis",
+            "eczema",
+            "infantile eczema",
+            "flexural eczema",
+            "atopic eczema"
+          ]
+        },
+        {
+          "short": "Exclude secondary infection, esp. eczema herpeticum",
+          "detail": "Look for honey crusting or weeping, which suggests Staph aureus impetiginisation; take a swab and give oral cefalexin if it is extensive. Look for punched-out erosions or monomorphic vesicles in an unwell child, which suggest eczema herpeticum (HSV). This is an emergency: give urgent aciclovir and seek same-day review. Also consider scabies and seborrhoeic dermatitis.",
+          "accept": [
+            "eczema herpeticum",
+            "impetiginised eczema",
+            "secondary staph infection",
+            "infected eczema"
+          ]
+        },
+        {
+          "short": "Clinical diagnosis; swab only if infected",
+          "detail": "No routine blood or allergy tests are needed. Consider food allergy testing only if there are immediate reactions to food or the eczema is severe and resistant to treatment despite optimal care (ASCIA). Check growth.",
+          "accept": [
+            "clinical diagnosis",
+            "skin swab",
+            "no routine tests",
+            "bacterial/viral swab"
+          ]
+        },
+        {
+          "short": "Emollients, soap-free wash, topical steroid",
+          "detail": "Apply a thick moisturiser liberally at least twice daily. Use soap-free wash and short lukewarm baths. For flares (RCH guideline): methylprednisolone aceponate 0.1% once daily to inflamed body/flexural skin, and hydrocortisone 1% to the face, until the skin is clear. Add wet dressings for flares. Avoid triggers such as overheating, wool and soaps. Give a written eczema action plan and reassure the parents about steroid safety.",
+          "accept": [
+            "moisturisers",
+            "emollients",
+            "topical corticosteroids",
+            "methylprednisolone aceponate",
+            "wet dressings"
+          ]
+        }
+      ],
+      "explanation": "The clincher is ill-defined erythema with dry scale and fissuring sitting in a skin crease (here the ankle flexure), with generalised xerosis, in an itchy infant from an atopic family. The classic traps are under-treating flares out of steroid phobia (relying on emollients alone) and missing eczema herpeticum, which presents as a sudden painful worsening with punched-out erosions and needs urgent antivirals. In a young infant, seborrhoeic dermatitis (greasy yellow scale, non-itchy, nappy area and scalp) and scabies are the key differentials.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "404561aa97746f83.jpg",
+        "credit": {
+          "title": "Atopic dermatitis child 2.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Atopic_dermatitis_child_2.jpg",
+          "author": "Gzzz",
+          "licence": "CC BY-SA 4.0"
+        },
+        "finding": "Atopic eczema in a child (flexural)"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "eczema"
+    },
+    {
+      "id": "erythema-multiforme",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Erythema multiforme",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 24-year-old woman presents to her GP with a mildly itchy, slightly burning rash that appeared over 2 days on her hands, forearms and knees. She had a cold sore on her lip about 10 days ago. She is otherwise well, with no new medications and normal vital signs. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Erythema multiforme (minor), HSV-triggered",
+          "detail": "Acral, symmetric, typical target lesions with 3 zones: a dusky or blistered centre, a pale oedematous ring and an erythematous rim. HSV is the trigger in most cases; Mycoplasma is the next commonest trigger, especially in children.",
+          "accept": [
+            "erythema multiforme",
+            "EM",
+            "EM minor",
+            "erythema multiforme minor",
+            "HSV-associated erythema multiforme"
+          ]
+        },
+        {
+          "short": "Exclude SJS/TEN",
+          "detail": "Check for mucosal involvement (oral, ocular, genital) and look for skin detachment or a positive Nikolsky sign. Ask about a new drug in the past 8 weeks (e.g. allopurinol, anticonvulsants, sulfonamides). Flat atypical targets or purpuric macules on the trunk suggest SJS/TEN and need urgent hospital referral. Also distinguish EM from urticaria, whose wheals resolve within 24 h.",
+          "accept": [
+            "Stevens-Johnson syndrome",
+            "SJS",
+            "toxic epidermal necrolysis",
+            "TEN",
+            "mucosal involvement"
+          ]
+        },
+        {
+          "short": "Clinical diagnosis; HSV PCR, consider Mycoplasma",
+          "detail": "The diagnosis is usually clinical. Take an HSV PCR swab of any active cold sore. If there are respiratory symptoms, check Mycoplasma serology or PCR and consider a CXR. Do a skin biopsy if the diagnosis is uncertain or you need to exclude SJS, bullous pemphigoid or vasculitis.",
+          "accept": [
+            "HSV PCR",
+            "Mycoplasma serology",
+            "skin biopsy",
+            "clinical diagnosis"
+          ]
+        },
+        {
+          "short": "Supportive care; antivirals for recurrence",
+          "detail": "EM is self-limiting over 2-4 weeks. Give oral antihistamines for itch and a potent topical corticosteroid to lesions. Use antiseptic or anaesthetic mouthwashes if there are oral erosions. Treating the acute cold sore late does not alter the EM. For recurrent HSV-associated EM, use continuous suppression, e.g. valaciclovir 500 mg orally daily (or aciclovir 400 mg twice daily) for at least 6 months, in line with eTG. Refer severe mucosal disease to dermatology.",
+          "accept": [
+            "antihistamines",
+            "topical corticosteroid",
+            "aciclovir suppression",
+            "valaciclovir prophylaxis",
+            "supportive care"
+          ]
+        }
+      ],
+      "explanation": "The clincher is a fixed, round lesion with a dusky purple centre ringed by erythema: a true target, not a wheal that shifts within 24 h. It appears acrally soon after a cold sore. The classic trap is calling it urticaria, or missing SJS/TEN. Always examine the mouth, eyes and genitals and take a drug history: drug-triggered disease with mucosal involvement and atypical flat targets on the trunk is SJS, not EM.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "bc99bb58c734fb57.jpg",
+        "credit": {
+          "title": "Target lesion 1.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Target_lesion_1.jpg",
+          "author": "kilbad (talk)",
+          "licence": "CC BY-SA 3.0"
+        },
+        "finding": "Erythema multiforme: target lesions"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "erythema-multiforme"
+    },
+    {
+      "id": "dermal-melanocytosis",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Congenital dermal melanocytosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 6-month-old girl of Taiwanese background is brought to the ED with a mild viral URTI. During a nappy change, the triage nurse notices these marks and asks whether a child protection referral is needed. The parents say the marks have been unchanged since birth, and the baby is otherwise well and thriving. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Congenital dermal melanocytosis",
+          "detail": "This is a benign birthmark caused by dermal melanocytes that stayed in the dermis during migration. It is most common over the sacrum and buttocks in infants with darker skin, including Asian, African and Indigenous infants.",
+          "accept": [
+            "Mongolian blue spot",
+            "Mongolian spot",
+            "slate grey naevus",
+            "dermal melanocytosis",
+            "congenital dermal melanocytosis"
+          ]
+        },
+        {
+          "short": "Exclude non-accidental injury (bruising)",
+          "detail": "Any bruise in a non-mobile infant is a red flag. Bruises are tender, change colour (red-purple, then green-yellow) and fade over days. Dermal melanocytosis is non-tender, uniform slate-grey to blue and unchanged over weeks. If there is doubt, follow the state child protection pathway.",
+          "accept": [
+            "NAI",
+            "non-accidental injury",
+            "child abuse",
+            "physical abuse",
+            "bruising"
+          ]
+        },
+        {
+          "short": "Clinical diagnosis: examine, document, review",
+          "detail": "No investigation is needed if the picture is typical. Measure the lesions, draw them on a body chart or photograph them, and record them in the medical record and the child's personal health record (e.g. Blue Book). If the diagnosis is uncertain, re-examine within 1–2 weeks: a bruise will evolve and a birthmark will not. If you still suspect abuse, refer to the child protection team, which may arrange FBC, coagulation studies and a skeletal survey.",
+          "accept": [
+            "clinical diagnosis",
+            "documentation",
+            "body chart",
+            "photograph",
+            "review for change"
+          ]
+        },
+        {
+          "short": "Reassure; no treatment needed",
+          "detail": "Most patches fade over the first few years and are largely gone by about 6–10 years of age. Consider dermatology review only for extensive or atypical lesions, or lesions that persist in unusual sites, which can rarely be associated with lysosomal storage disorders or vascular birthmarks (phakomatosis pigmentovascularis).",
+          "accept": [
+            "reassurance",
+            "no treatment",
+            "observe",
+            "fades spontaneously"
+          ]
+        }
+      ],
+      "explanation": "The clincher is a flat, non-tender, uniformly slate-grey to blue patch with poorly defined edges over the sacrum and buttocks. It is present from birth and does not change colour over time, unlike a bruise. The classic trap runs both ways. One error is mislabelling it as abuse, which leads to distressing and unnecessary child protection involvement. The other is assuming every blue mark on a darker-skinned infant is a birthmark and missing a true bruise in a non-mobile baby. Documenting it in the health record prevents future misinterpretation.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "7cd05aa094573d5d.jpg",
+        "credit": {
+          "title": "Mongolianspotphoto.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Mongolianspotphoto.jpg",
+          "author": "abby lu",
+          "licence": "CC BY 2.0"
+        },
+        "finding": "Congenital dermal melanocytosis (Mongolian blue spot), a bruising mimic"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "dermal-melanocytosis"
+    },
+    {
+      "id": "scabies",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Scabies",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 15-year-old boy presents to his GP with 3 weeks of intensely itchy hands, worse at night. His younger siblings have also started scratching. He is afebrile and otherwise well. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Scabies",
+          "detail": "Infestation with Sarcoptes scabiei var. hominis. Itchy papules and burrows in the finger web spaces, sides of the fingers, wrists and palms, with nocturnal itch and itchy household contacts.",
+          "accept": [
+            "scabies",
+            "Sarcoptes scabiei infestation",
+            "mite infestation",
+            "classic scabies"
+          ]
+        },
+        {
+          "short": "Secondary impetigo and its sequelae",
+          "detail": "Look for secondary bacterial infection (Strep pyogenes or Staph aureus) with crusting or pustules. Group A strep infection can lead to post-streptococcal glomerulonephritis and acute rheumatic fever, which is a major issue in remote Aboriginal and Torres Strait Islander communities. Check urinalysis and BP if there is infected skin; give antibiotics per eTG. Also consider crusted scabies in immunosuppressed patients.",
+          "accept": [
+            "impetigo",
+            "secondary bacterial infection",
+            "APSGN",
+            "post-streptococcal glomerulonephritis",
+            "rheumatic fever"
+          ]
+        },
+        {
+          "short": "Clinical diagnosis; skin scraping or dermoscopy",
+          "detail": "Diagnosis is usually clinical. If uncertain, confirm with dermoscopy (the 'delta-wing jet' sign at the end of a burrow) or a skin scraping of a burrow examined under microscopy for mites, eggs or faeces.",
+          "accept": [
+            "skin scraping",
+            "microscopy",
+            "dermoscopy",
+            "burrow scraping"
+          ]
+        },
+        {
+          "short": "Permethrin 5% cream, repeat in 7 days",
+          "detail": "Apply to the whole body from the neck down (include scalp and face in infants and the elderly), including under the nails and in the web spaces. Leave on overnight (at least 8 hours) and wash off; repeat after 7 days. Alternative: oral ivermectin 200 micrograms/kg, repeated after 7–14 days. Avoid ivermectin if under 15 kg or pregnant.",
+          "accept": [
+            "permethrin",
+            "permethrin 5%",
+            "topical permethrin",
+            "ivermectin"
+          ]
+        },
+        {
+          "short": "Treat all contacts at the same time and decontaminate",
+          "detail": "Treat all household and close contacts simultaneously, even if they have no symptoms. Hot-wash clothing, towels and bedding, or seal them in a plastic bag for 72 hours. Warn that itch may persist for 2–4 weeks after successful treatment (post-scabetic itch); manage it with emollients or a mild steroid. This is not treatment failure.",
+          "accept": [
+            "treat contacts",
+            "treat household",
+            "wash bedding",
+            "contact tracing"
+          ]
+        }
+      ],
+      "explanation": "The clue is small excoriated papules clustered in the finger web spaces and along the sides of the fingers, with nocturnal itch and itchy family members. Those features point to scabies rather than eczema. The classic traps are calling it dermatitis and giving a steroid alone (this masks the infestation and can lead to scabies incognito), and treating only the index patient. Re-infestation from untreated contacts is the commonest cause of 'treatment failure'.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "b5c4acb4cc8be12e.jpg",
+        "credit": {
+          "title": "Scabies hand and fingers 2.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Scabies_hand_and_fingers_2.jpg",
+          "author": "Gzzz",
+          "licence": "CC BY-SA 4.0"
+        },
+        "finding": "Scabies: burrows / papules on hands or web spaces"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "scabies"
+    },
+    {
+      "id": "haemangioma",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Infantile haemangioma",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 3-month-old girl is brought to her GP by her mother because of a lesion on her abdomen. It was not visible at birth, appeared as a faint pink mark at 2 weeks of age and has grown quickly over the last 2 months. She is otherwise well and feeding normally. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Infantile haemangioma (superficial)",
+          "detail": "This is a benign vascular tumour of infancy. It is absent or subtle at birth and proliferates rapidly, with most growth before 5 months. It then slowly involutes over years. It is GLUT-1 positive.",
+          "accept": [
+            "infantile haemangioma",
+            "infantile hemangioma",
+            "strawberry naevus",
+            "strawberry birthmark",
+            "capillary haemangioma"
+          ]
+        },
+        {
+          "short": "Differentiate from vascular malformation",
+          "detail": "Capillary malformation (port-wine stain) and venous or lymphatic malformations are present at birth. They grow in proportion with the child and never involute. Also consider pyogenic granuloma and, if the lesion is firm and purple, kaposiform haemangioendothelioma (risk of Kasabach-Merritt phenomenon).",
+          "accept": [
+            "port wine stain",
+            "capillary malformation",
+            "vascular malformation",
+            "pyogenic granuloma",
+            "kaposiform haemangioendothelioma"
+          ]
+        },
+        {
+          "short": "Clinical diagnosis; screen for high-risk features",
+          "detail": "High-risk features are periocular, nasal tip, lip or beard-area (airway) lesions; ulceration; large segmental facial lesions (PHACE); and lumbosacral lesions (LUMBAR). Use Doppler ultrasound if the lesion is deep or the diagnosis is uncertain. Order a liver ultrasound if there are 5 or more cutaneous haemangiomas.",
+          "accept": [
+            "clinical diagnosis",
+            "ultrasound",
+            "doppler ultrasound",
+            "liver ultrasound"
+          ]
+        },
+        {
+          "short": "Reassure, observe; propranolol if high-risk",
+          "detail": "Small, uncomplicated lesions need reassurance, serial photographs and review. Topical timolol 0.5% gel twice daily can be used for small superficial lesions. Refer early (ideally before 1 month of age) to paediatric dermatology or a vascular anomalies clinic if high-risk. Oral propranolol is started at 1 mg/kg/day and titrated to 2 mg/kg/day in 2-3 divided doses. Give it with feeds because of the hypoglycaemia risk. Check HR and BP first, and withhold during illness or poor feeding.",
+          "accept": [
+            "propranolol",
+            "observation",
+            "topical timolol",
+            "refer paediatric dermatology"
+          ]
+        }
+      ],
+      "explanation": "The clue is a bright red, raised, lobulated 'strawberry' surface, together with a history of a lesion that was absent at birth and then grew rapidly in the first weeks of life. The classic trap is calling it a vascular malformation such as a port-wine stain, which is present at birth and never involutes. A second trap is reassuring every lesion: periocular, airway, ulcerated, segmental or multiple haemangiomas need early referral and propranolol, before the proliferative window closes.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "53fe1b4d88bf0b0b.jpg",
+        "credit": {
+          "title": "Capillary haemangioma.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Capillary_haemangioma.jpg",
+          "author": "User:Zeimusu",
+          "licence": "Public domain"
+        },
+        "finding": "Infantile haemangioma"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "haemangioma"
+    },
+    {
+      "id": "tonsillitis",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Exudative tonsillitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 16-year-old Aboriginal boy from a remote Northern Territory community presents to the clinic with 2 days of sore throat, fever and painful swallowing. He has no cough. Temperature is 38.9°C, and he has tender anterior cervical lymph nodes. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Acute exudative tonsillitis, likely group A strep",
+          "detail": "Bilateral enlarged, erythematous tonsils with confluent yellow-white exudate. With fever, absent cough and tender anterior cervical nodes, this is likely Streptococcus pyogenes (GAS) tonsillopharyngitis.",
+          "accept": [
+            "exudative tonsillitis",
+            "acute tonsillitis",
+            "bacterial tonsillitis",
+            "streptococcal tonsillitis",
+            "strep throat"
+          ]
+        },
+        {
+          "short": "Exclude infectious mononucleosis (EBV)",
+          "detail": "EBV also causes exudative tonsillitis. Look for posterior cervical nodes, splenomegaly and fatigue. Amoxicillin given in EBV causes a widespread maculopapular rash, so avoid it if EBV is possible.",
+          "accept": [
+            "glandular fever",
+            "infectious mononucleosis",
+            "EBV",
+            "Epstein-Barr virus",
+            "mono"
+          ]
+        },
+        {
+          "short": "Throat swab for GAS culture",
+          "detail": "Take a throat swab for culture and sensitivities, especially in high-risk populations for acute rheumatic fever. Order a monospot or EBV serology and FBC (atypical lymphocytes) if glandular fever is suspected.",
+          "accept": [
+            "throat swab",
+            "throat culture",
+            "rapid antigen test",
+            "monospot",
+            "EBV serology"
+          ]
+        },
+        {
+          "short": "Phenoxymethylpenicillin 10 days plus analgesia",
+          "detail": "eTG: he is high-risk for acute rheumatic fever (Aboriginal, remote NT), so treat. Give phenoxymethylpenicillin 500 mg orally 12-hourly for 10 days (child: 15 mg/kg up to 500 mg). Single-dose IM benzathine benzylpenicillin is an alternative where adherence is uncertain. Add paracetamol or ibuprofen and fluids. Low-risk patients with mild illness usually need symptomatic care only.",
+          "accept": [
+            "penicillin V",
+            "phenoxymethylpenicillin",
+            "benzathine penicillin",
+            "Bicillin L-A",
+            "antibiotics and analgesia"
+          ]
+        }
+      ],
+      "explanation": "The clincher is bilateral swollen tonsils with thick yellow-white exudate in a febrile patient without cough, and the uvula stays midline. A unilateral bulge with the uvula deviated, trismus or a 'hot potato' voice would instead suggest quinsy (peritonsillar abscess), which needs drainage. The classic trap is giving amoxicillin when the cause is EBV, which produces a rash. The other trap is withholding a full 10-day penicillin course in Aboriginal and Torres Strait Islander patients, who are at high risk of acute rheumatic fever and rheumatic heart disease.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "6bc1bf4b1f0bcee5.jpg",
+        "credit": {
+          "title": "Tonsillitis Img.jpeg",
+          "page": "https://commons.wikimedia.org/wiki/File:Tonsillitis_Img.jpeg",
+          "author": "Nick Berman",
+          "licence": "CC BY-SA 4.0"
+        },
+        "finding": "Exudative tonsillitis"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "tonsillitis"
+    },
+    {
+      "id": "leukocoria",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Retinoblastoma",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 10-month-old boy is brought to a GP because his parents noticed something unusual in one eye in recent flash photographs. He is otherwise well and thriving, and his parents think the eye sometimes drifts. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Retinoblastoma",
+          "detail": "Leukocoria in an infant is retinoblastoma until proven otherwise. It is the most common primary intraocular malignancy of childhood and usually presents before age 3.",
+          "accept": [
+            "retinoblastoma",
+            "RB",
+            "intraocular tumour",
+            "retinal tumour"
+          ]
+        },
+        {
+          "short": "Exclude congenital cataract, Coats disease",
+          "detail": "Other causes of leukocoria:\n- congenital cataract\n- Coats disease\n- persistent fetal vasculature\n- retinopathy of prematurity\n- toxocariasis\n- retinal detachment\n\nNone can be safely assumed in primary care.",
+          "accept": [
+            "congenital cataract",
+            "Coats disease",
+            "persistent fetal vasculature",
+            "PHPV",
+            "toxocara"
+          ]
+        },
+        {
+          "short": "Urgent same-day ophthalmology referral",
+          "detail": "An absent or abnormal red reflex needs urgent paediatric ophthalmology review, within 24-48 h or the same day per RCH guidance. Do not wait to see if it resolves.",
+          "accept": [
+            "urgent ophthalmology referral",
+            "same day referral",
+            "paediatric ophthalmologist"
+          ]
+        },
+        {
+          "short": "EUA with dilated fundoscopy, MRI",
+          "detail": "The tumour is assessed by:\n- examination under anaesthesia with dilated indirect ophthalmoscopy\n- ocular ultrasound, which shows a calcified mass\n- MRI of the orbits and brain, which looks for optic nerve spread and pinealoblastoma\n\nAvoid CT because radiation raises second-cancer risk in RB1 carriers.",
+          "accept": [
+            "examination under anaesthesia",
+            "EUA",
+            "MRI orbits and brain",
+            "B-scan ultrasound",
+            "ocular ultrasound"
+          ]
+        },
+        {
+          "short": "Oncology treatment, RB1 genetic testing",
+          "detail": "Tertiary paediatric oncology and ophthalmology plan treatment by stage:\n- enucleation for advanced unilateral disease\n- intra-arterial or systemic chemotherapy\n- focal laser or cryotherapy\n\nOffer germline RB1 testing. Screen siblings and offspring, and follow up long term for second cancers such as osteosarcoma.",
+          "accept": [
+            "enucleation",
+            "chemotherapy",
+            "RB1 testing",
+            "genetic counselling",
+            "sibling screening"
+          ]
+        }
+      ],
+      "explanation": "The clincher is a white pupillary reflex in one eye, with a normal dark or red reflex in the other. Classically it is noticed by parents in flash photos and may come with strabismus. The trap is reassuring parents that it is a photographic artefact, or delaying referral. Any child with leukocoria or new squint needs an urgent red reflex check and same-day ophthalmology referral. Another trap is ordering CT, which adds radiation in a cancer-predisposition syndrome; MRI is preferred.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "a583fbeaa3bb70e1.jpg",
+        "credit": {
+          "title": "Your notes (Retinoblastoma)",
+          "licence": "personal"
+        },
+        "finding": "Leukocoria (white pupillary reflex)"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "leukocoria"
+    },
+    {
+      "id": "tinea-capitis",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Tinea capitis (kerion)",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 7-year-old boy presents to his GP with a 3-week tender lump on the scalp that has not improved after 7 days of oral flucloxacillin. He is afebrile and has tender occipital lymph nodes, and the family has a new kitten. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Kerion (inflammatory tinea capitis)",
+          "detail": "This is a dermatophyte scalp infection, usually Trichophyton or Microsporum (e.g. M. canis from cats or dogs). It provokes a marked inflammatory hypersensitivity response.",
+          "accept": [
+            "kerion",
+            "kerion celsi",
+            "tinea capitis",
+            "inflammatory tinea capitis",
+            "scalp ringworm"
+          ]
+        },
+        {
+          "short": "Not a bacterial abscess: don't incise",
+          "detail": "Kerion is often misdiagnosed as a scalp abscess. Incision and drainage is unhelpful and worsens scarring. Untreated or delayed treatment risks permanent scarring alopecia. Consider secondary bacterial infection only if there is clear evidence.",
+          "accept": [
+            "scalp abscess",
+            "bacterial abscess",
+            "avoid incision and drainage",
+            "scarring alopecia"
+          ]
+        },
+        {
+          "short": "Hair pluck/scrapings for microscopy and culture",
+          "detail": "Pluck hairs and take scale from the lesion, or use a brush or swab of the pustular surface. Send for KOH microscopy and fungal culture to identify the species, which guides the choice of drug. A Wood's lamp may show green fluorescence with Microsporum.",
+          "accept": [
+            "fungal culture",
+            "skin scraping",
+            "hair microscopy",
+            "KOH microscopy",
+            "mycology"
+          ]
+        },
+        {
+          "short": "Oral antifungal (topical alone ineffective)",
+          "detail": "Choose the drug according to eTG/RCH. For Trichophyton, give terbinafine daily for 4 weeks: 62.5 mg if under 20 kg, 125 mg if 20–40 kg, 250 mg if over 40 kg. For Microsporum, give griseofulvin 20 mg/kg (max 1 g) daily with fatty food for 6–8 weeks or more. Add an adjunct ketoconazole or selenium sulfide shampoo to reduce spore shedding.",
+          "accept": [
+            "terbinafine",
+            "griseofulvin",
+            "oral antifungal",
+            "systemic antifungal"
+          ]
+        },
+        {
+          "short": "Treat source and contacts; school OK on treatment",
+          "detail": "Have the pet assessed by a vet. Screen and treat household contacts, and use antifungal shampoo for contacts. Do not share combs or hats. The child can attend school once treatment has started.",
+          "accept": [
+            "treat pet",
+            "screen contacts",
+            "antifungal shampoo for contacts",
+            "vet review"
+          ]
+        }
+      ],
+      "explanation": "The clincher is a boggy, crusted, pustular plaque with broken hairs and hair loss on a child's scalp, often with regional lymphadenopathy, that fails to respond to antibiotics. The classic trap is calling it a bacterial abscess and incising it or giving repeated antibiotics. It is a fungal hypersensitivity reaction that needs oral antifungals, guided by mycology, to prevent scarring alopecia.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "21d9aee391109985.jpg",
+        "credit": {
+          "title": "Kérion 02.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:K%C3%A9rion_02.jpg",
+          "author": "Grook Da Oger",
+          "licence": "CC BY-SA 3.0"
+        },
+        "finding": "Tinea capitis / kerion"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "tinea-capitis"
+    },
+    {
+      "id": "neonatal-jaundice",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Neonatal jaundice",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 3-day-old term boy (39 weeks), exclusively breastfed, is reviewed on the postnatal ward before discharge. He is afebrile, feeding 8 times a day, and has had 4 wet nappies today. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Neonatal jaundice (likely physiological/breastfeeding)",
+          "detail": "Unconjugated hyperbilirubinaemia on day 2–5 in a well term baby. This fits physiological or breastfeeding-associated jaundice.",
+          "accept": [
+            "neonatal jaundice",
+            "physiological jaundice",
+            "neonatal hyperbilirubinaemia",
+            "unconjugated hyperbilirubinaemia",
+            "breastfeeding jaundice"
+          ]
+        },
+        {
+          "short": "Exclude haemolysis and sepsis",
+          "detail": "Jaundice is pathological if: onset <24 h; rapid rise; an unwell baby; or persistence >14 days (>21 days if preterm). Causes to consider: ABO/Rh isoimmunisation, G6PD deficiency, spherocytosis, sepsis. Pale stools or conjugated bilirubin suggest biliary atresia.",
+          "accept": [
+            "haemolytic disease",
+            "isoimmunisation",
+            "ABO incompatibility",
+            "sepsis",
+            "biliary atresia"
+          ]
+        },
+        {
+          "short": "Measure bilirubin and plot on nomogram",
+          "detail": "Screen with transcutaneous bilirubin. Confirm with total serum bilirubin if near threshold or >250 µmol/L, and plot on a gestation- and age-specific treatment chart. If pathological features: blood group and DAT (Coombs), FBC and film, split (conjugated) bilirubin; consider G6PD.",
+          "accept": [
+            "serum bilirubin",
+            "SBR",
+            "transcutaneous bilirubin",
+            "TcB",
+            "bilirubin nomogram"
+          ]
+        },
+        {
+          "short": "Phototherapy if above threshold",
+          "detail": "Start phototherapy when bilirubin is above the treatment line for age and gestation. Continue breastfeeding, recheck SBR 4–6 hours after starting, and stop when >50 µmol/L below the line. Use exchange transfusion (± IVIG in isoimmune haemolysis) if above the exchange line or with signs of bilirubin encephalopathy.",
+          "accept": [
+            "phototherapy",
+            "exchange transfusion",
+            "support breastfeeding"
+          ]
+        }
+      ],
+      "explanation": "The clue is yellow skin spreading cephalocaudally over the face and trunk in a newborn whose umbilical clamp is still on, i.e. the first days of life. The trap is relying on visual assessment, which underestimates severity, especially in darker skin, so always measure bilirubin and plot it. The second trap is missing pathological jaundice: onset <24 h, rapid rise, an unwell baby, or prolonged/conjugated jaundice with pale stools (biliary atresia).",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "2f7b759b915741b2.jpg",
+        "credit": {
+          "title": "Ictericia neonatal.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Ictericia_neonatal.jpg",
+          "author": "Muago",
+          "licence": "CC0"
+        },
+        "finding": "Neonatal jaundice"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "neonatal-jaundice"
+    },
+    {
+      "id": "aom",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Acute otitis media",
+      "kind": "condition",
+      "yield": "high",
+      "question": "An 18-month-old boy is brought to a GP clinic with 2 days of fever (38.9°C), irritability, poor sleep and pulling at his right ear, following a runny nose last week. He is alert, well hydrated and has no swelling behind the ear. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Acute otitis media (right)",
+          "detail": "The diagnosis rests on acute-onset symptoms plus a bulging tympanic membrane with a middle-ear effusion and inflammation.",
+          "accept": [
+            "AOM",
+            "acute otitis media",
+            "middle ear infection",
+            "suppurative otitis media",
+            "acute suppurative otitis media"
+          ]
+        },
+        {
+          "short": "Exclude acute mastoiditis",
+          "detail": "Look for postauricular swelling, redness and tenderness, a protruding pinna, or a systemically unwell child. If present, refer urgently for IV antibiotics and imaging. Also consider meningitis if the child is drowsy or has neck stiffness.",
+          "accept": [
+            "mastoiditis",
+            "intracranial complication",
+            "meningitis",
+            "otitis media with effusion"
+          ]
+        },
+        {
+          "short": "Clinical otoscopic diagnosis, ± tympanometry",
+          "detail": "Look for bulging, loss of landmarks and reduced mobility on pneumatic otoscopy or a flat tympanogram. Bloods and imaging are not routine. Swab only if there is otorrhoea or a perforation.",
+          "accept": [
+            "otoscopy",
+            "pneumatic otoscopy",
+            "tympanometry",
+            "examine both ears"
+          ]
+        },
+        {
+          "short": "Analgesia and watchful waiting",
+          "detail": "Give regular paracetamol 15 mg/kg every 4–6 hours (max 60 mg/kg/day) or ibuprofen 5–10 mg/kg every 6–8 hours. Most cases resolve within 24–72 hours, so arrange review if no improvement after 48 hours.",
+          "accept": [
+            "paracetamol",
+            "ibuprofen",
+            "analgesia",
+            "wait and see",
+            "delayed antibiotics"
+          ]
+        },
+        {
+          "short": "Amoxicillin if criteria met",
+          "detail": "Under eTG/RCH guidance, give antibiotics if the child is under 6 months, systemically unwell, Aboriginal or Torres Strait Islander, has otorrhoea, has bilateral AOM under 2 years, or fails to improve by 48–72 hours. Dose: amoxicillin 15 mg/kg (max 500 mg) orally 8-hourly, or 25 mg/kg (max 1 g) 12-hourly, for 5 days (7 days if at high risk).",
+          "accept": [
+            "amoxicillin",
+            "oral amoxicillin",
+            "antibiotics"
+          ]
+        }
+      ],
+      "explanation": "The tympanic membrane is bulging outward, with pale-yellow pus behind it and dilated radial vessels. The bulge with an effusion clinches the diagnosis, more than redness alone. The classic trap is calling a red but non-bulging drum AOM, since crying or fever can redden the membrane. Another trap is confusing AOM with otitis media with effusion, which has fluid but no acute inflammation and is not treated with antibiotics. Finally, do not reflexively prescribe antibiotics to well children who don't meet the criteria, as analgesia comes first.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "5130058d78c7ed9f.jpg",
+        "credit": {
+          "title": "Acute Otitis Media Stage of Resolution.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Acute_Otitis_Media_Stage_of_Resolution.jpg",
+          "author": "Michael Hawke MD",
+          "licence": "CC BY 4.0"
+        },
+        "finding": "Acute otitis media: bulging red tympanic membrane"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "aom"
+    },
+    {
+      "id": "cleft-lip",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Cleft lip",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A term male neonate is reviewed on the postnatal ward at 2 hours of age after an uncomplicated vaginal delivery. The mother had no antenatal morphology scan, and the midwife is concerned about the baby's appearance and how he will feed. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Unilateral complete cleft lip",
+          "detail": "The defect runs through the upper lip and into the nostril floor on one side, with distortion of the nasal ala.",
+          "accept": [
+            "cleft lip",
+            "unilateral cleft lip",
+            "cleft lip and palate",
+            "orofacial cleft",
+            "harelip"
+          ]
+        },
+        {
+          "short": "Exclude associated cleft palate",
+          "detail": "Inspect the palate with a torch and tongue depressor, then palpate it. Check for a submucous cleft (bifid uvula, notched hard palate). Also look for syndromic features such as Pierre Robin sequence, 22q11 deletion, and Van der Woude lip pits.",
+          "accept": [
+            "cleft palate",
+            "submucous cleft palate",
+            "syndromic cleft",
+            "Pierre Robin sequence"
+          ]
+        },
+        {
+          "short": "Full examination and feeding assessment",
+          "detail": "Do a full top-to-toe examination for other anomalies, and get genetics input if the cleft looks syndromic. Assess suck and feeding, and monitor weight. Arrange newborn hearing screening, because eustachian tube dysfunction is common with palatal involvement.",
+          "accept": [
+            "feeding assessment",
+            "examine palate",
+            "weight monitoring",
+            "hearing screen"
+          ]
+        },
+        {
+          "short": "Refer to the multidisciplinary cleft team",
+          "detail": "Referral is early, before discharge. Support feeding: breastfeeding is often possible with an isolated cleft lip; if the palate is involved, use specialised squeezable bottles or teats (e.g. Pigeon). Lip repair is usually at about 3 months and palate repair at about 6–12 months. Long-term input includes speech pathology, ENT/audiology, orthodontics, and alveolar bone grafting.",
+          "accept": [
+            "cleft team referral",
+            "multidisciplinary cleft clinic",
+            "surgical repair at 3 months",
+            "specialised feeding bottles"
+          ]
+        }
+      ],
+      "explanation": "The clincher is a full-thickness gap in the upper lip that runs into the nostril, with flaring of the ala on that side. The classic trap is to stop at the lip. Always inspect and palpate the palate, look for a submucous cleft (bifid uvula), and screen for syndromic associations such as Pierre Robin sequence and Van der Woude syndrome (lower lip pits). Feeding and weight gain are the immediate priorities.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "99021cf277bc6dc7.jpg",
+        "credit": {
+          "title": "Your notes (Cleft Lip)",
+          "licence": "personal"
+        },
+        "finding": "Cleft lip"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "cleft-lip"
+    },
+    {
+      "id": "perthes",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Perthes disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 6-year-old boy is brought to his GP with a painless-to-mildly-painful limp and intermittent right knee and thigh pain for 6 weeks. He is afebrile and well. Examination shows reduced internal rotation and abduction of the right hip. An AP pelvis X-ray is taken. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Perthes disease (right hip)",
+          "detail": "Idiopathic avascular necrosis of the femoral capital epiphysis. Typically affects boys aged 4–8 years, and about 10–15% of cases are bilateral.",
+          "accept": [
+            "Legg-Calvé-Perthes disease",
+            "LCPD",
+            "Perthes",
+            "avascular necrosis of the femoral head",
+            "osteonecrosis of the femoral epiphysis"
+          ]
+        },
+        {
+          "short": "Exclude septic arthritis / infection",
+          "detail": "Check temperature, FBC, CRP and ESR, which should be normal in Perthes. If the disease is bilateral and symmetrical, consider skeletal dysplasia (multiple epiphyseal dysplasia) or hypothyroidism. SUFE is the key differential in older, overweight children.",
+          "accept": [
+            "septic arthritis",
+            "osteomyelitis",
+            "transient synovitis",
+            "SUFE",
+            "slipped upper femoral epiphysis"
+          ]
+        },
+        {
+          "short": "AP and frog-leg lateral pelvis X-ray",
+          "detail": "Both views are needed to stage the disease and assess lateral pillar involvement. MRI helps in early disease when plain films may be normal.",
+          "accept": [
+            "frog-leg lateral",
+            "AP pelvis and lateral views",
+            "MRI hips"
+          ]
+        },
+        {
+          "short": "Refer to paediatric orthopaedics",
+          "detail": "Initial management is analgesia (simple analgesics or NSAIDs) plus physiotherapy to maintain range of motion, especially abduction. Avoid high-impact activity. Containment surgery (femoral or pelvic osteotomy) is considered in older children (over about 8 years) with extensive head involvement.",
+          "accept": [
+            "orthopaedic referral",
+            "analgesia and physiotherapy",
+            "activity modification",
+            "containment"
+          ]
+        }
+      ],
+      "explanation": "The affected epiphysis is small, flattened, dense (sclerotic) and fragmented. Comparing it with the normal rounded contralateral femoral head clinches the diagnosis. The classic trap is hip pathology presenting as knee or thigh pain via the obturator nerve, so a child with a limp and knee pain needs the hip examined and imaged. Early X-rays may be normal or show only joint space widening, which can be mistaken for transient synovitis.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "755a6cac0821e759.jpg",
+        "credit": {
+          "title": "Morbus Perthes rechts 6W - CR ap - 001.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Morbus_Perthes_rechts_6W_-_CR_ap_-_001.jpg",
+          "author": "Hellerhoff",
+          "licence": "CC BY-SA 4.0"
+        },
+        "finding": "Perthes disease on hip X-ray"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "perthes"
+    },
+    {
+      "id": "tof-cxr",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Tetralogy of Fallot",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 4-year-old boy who recently arrived in Australia as a refugee is brought to clinic with central cyanosis and clubbing. He squats after running. He has a harsh ejection systolic murmur at the left sternal edge, and SpO2 is 82% on room air. His chest X-ray is shown. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Tetralogy of Fallot",
+          "detail": "Uncorrected cyanotic congenital heart disease with four components: VSD, overriding aorta, RV outflow tract (pulmonary) stenosis and RV hypertrophy.",
+          "accept": [
+            "TOF",
+            "Fallot's tetralogy",
+            "tetralogy",
+            "cyanotic congenital heart disease due to Fallot"
+          ]
+        },
+        {
+          "short": "Watch for hypercyanotic (tet) spells",
+          "detail": "Paroxysmal infundibular spasm causes worsening cyanosis, hyperpnoea and irritability, and the murmur softens. Can cause syncope or death. Other complications are cerebral abscess, paradoxical embolic stroke, polycythaemia and endocarditis.",
+          "accept": [
+            "tet spell",
+            "hypercyanotic spell",
+            "cyanotic spell",
+            "cerebral abscess"
+          ]
+        },
+        {
+          "short": "Echocardiogram",
+          "detail": "Transthoracic echo confirms the anatomy and the severity of RVOT obstruction. Also get an ECG (right axis deviation, RVH), FBC (polycythaemia) and pulse oximetry, then refer urgently to paediatric cardiology.",
+          "accept": [
+            "echo",
+            "TTE",
+            "echocardiography"
+          ]
+        },
+        {
+          "short": "Manage spell: knee-chest, oxygen, morphine",
+          "detail": "RCH approach: keep the child calm and place in knee-chest position, give high-flow O2 and IV/IN/IM morphine 0.1 mg/kg. Then give a 0.9% saline bolus of 10-20 mL/kg. If refractory, consider IV propranolol or phenylephrine (raises SVR) and call PICU/cardiology.",
+          "accept": [
+            "knee to chest",
+            "squatting position",
+            "morphine",
+            "fluid bolus",
+            "propranolol"
+          ]
+        },
+        {
+          "short": "Definitive surgical repair",
+          "detail": "Complete repair (VSD closure and RVOT relief) at a paediatric cardiac surgical centre. In Australia this is usually done in infancy, so it is urgent in an older child who has not had it. Give endocarditis prophylaxis as per eTG for unrepaired cyanotic CHD.",
+          "accept": [
+            "complete repair",
+            "cardiac surgery",
+            "VSD closure and RVOT reconstruction",
+            "BT shunt as palliation"
+          ]
+        }
+      ],
+      "explanation": "The clue is the 'coeur en sabot' (boot-shaped heart). RV hypertrophy lifts the cardiac apex, and the small pulmonary trunk leaves a concave pulmonary bay. The lung fields are oligaemic and the heart is not enlarged. The trap is calling it cardiomegaly or heart failure: the heart size is normal and the lungs are dark, not congested. Do not give oxygen alone and stop there during a tet spell. Avoid inotropes and agitation, because they worsen infundibular spasm.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "f0254dac3169418d.jpg",
+        "credit": {
+          "title": "Boot-shaped heart.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Boot-shaped_heart.jpg",
+          "author": "Medicalpal",
+          "licence": "CC BY-SA 4.0"
+        },
+        "finding": "Tetralogy of Fallot: boot-shaped heart on CXR"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "tof-cxr"
+    },
+    {
+      "id": "supracondylar",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Supracondylar humeral fracture",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 5-year-old boy is brought to the emergency department after falling onto his outstretched hand from the monkey bars. His elbow is swollen and he refuses to move it. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Displaced supracondylar humeral fracture",
+          "detail": "Extension-type supracondylar fracture with posterior displacement of the distal fragment, Gartland type III (completely displaced).",
+          "accept": [
+            "supracondylar fracture",
+            "supracondylar humerus fracture",
+            "Gartland III supracondylar fracture",
+            "extension-type supracondylar fracture",
+            "displaced distal humeral fracture"
+          ]
+        },
+        {
+          "short": "Neurovascular injury and compartment syndrome",
+          "detail": "Check radial pulse, capillary refill and hand perfusion; brachial artery injury. Test AIN (OK sign), median, radial and ulnar nerves and document. A pale, pulseless hand is an emergency. Watch for compartment syndrome (pain on passive finger extension, escalating analgesia need).",
+          "accept": [
+            "brachial artery injury",
+            "anterior interosseous nerve palsy",
+            "median nerve injury",
+            "Volkmann ischaemic contracture",
+            "pulseless hand"
+          ]
+        },
+        {
+          "short": "AP and lateral elbow X-rays",
+          "detail": "Assess anterior humeral line (should pass through the middle third of the capitellum), Baumann angle on AP, fat pad signs; exclude other elbow fractures (lateral condyle, medial epicondyle).",
+          "accept": [
+            "elbow X-ray",
+            "AP and lateral elbow radiographs",
+            "radiographs of the elbow"
+          ]
+        },
+        {
+          "short": "Analgesia, splint, fast, urgent ortho referral",
+          "detail": "Intranasal fentanyl 1.5 microgram/kg (max 100 microgram) then IV opioid; splint in position of comfort (about 20–40° flexion) without forcing; keep fasted. RCH: Gartland II/III need orthopaedic referral for closed reduction and percutaneous K-wire pinning (open if irreducible or vascular compromise). Undisplaced type I: above-elbow backslab at 90° and collar and cuff, fracture clinic follow-up.",
+          "accept": [
+            "closed reduction and percutaneous pinning",
+            "CRPP",
+            "K-wire fixation",
+            "orthopaedic referral",
+            "above-elbow backslab for type I"
+          ]
+        }
+      ],
+      "explanation": "On the lateral view the distal humeral fragment lies completely behind the shaft with a transverse metaphyseal fracture line just above the condyles. This is a completely displaced extension-type (Gartland III) fracture, the classic result of a fall onto an outstretched hand in a 5–7 year old. The trap is to focus on the bone and miss the hand: always document pulse, perfusion and AIN/median/radial/ulnar function before and after any splinting. Never splint the elbow in full flexion against swelling. In subtle injuries, a raised posterior fat pad or an anterior humeral line that misses the capitellum may be the only clue.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "921898efd23f258d.jpg",
+        "credit": {
+          "title": "Supracondylar09.JPG",
+          "page": "https://commons.wikimedia.org/wiki/File:Supracondylar09.JPG",
+          "author": "James Heilman, MD",
+          "licence": "CC BY-SA 3.0"
+        },
+        "finding": "Supracondylar humeral fracture in a child on X-ray"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "supracondylar"
+    },
+    {
+      "id": "intussusception-us",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Intussusception",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 9-month-old boy is brought to ED with 12 hours of episodic inconsolable crying, during which he draws up his legs, then becomes pale and lethargic between episodes. He has vomited several times. A right upper quadrant abdominal ultrasound is performed. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Intussusception",
+          "detail": "Most commonly ileocolic, typically between 3 months and 3 years of age. The ultrasound shows a transverse target (doughnut) sign.",
+          "accept": [
+            "ileocolic intussusception",
+            "intussusception",
+            "telescoping bowel"
+          ]
+        },
+        {
+          "short": "Exclude perforation, peritonitis or shock",
+          "detail": "Look for peritonism, free air or haemodynamic instability. These contraindicate enema reduction and mandate surgery.",
+          "accept": [
+            "perforation",
+            "peritonitis",
+            "bowel ischaemia",
+            "free air"
+          ]
+        },
+        {
+          "short": "Ultrasound confirms the diagnosis",
+          "detail": "Ultrasound is the investigation of choice, with high sensitivity. A plain AXR is only to look for obstruction or free air.",
+          "accept": [
+            "abdominal ultrasound",
+            "ultrasound"
+          ]
+        },
+        {
+          "short": "Resuscitate: IV access, fluids, NBM, surgical review",
+          "detail": "Keep the child nil by mouth and insert a nasogastric tube if vomiting. Give a fluid bolus of 10–20 mL/kg 0.9% saline if poorly perfused. Notify the paediatric surgeons early.",
+          "accept": [
+            "IV fluids",
+            "resuscitation",
+            "surgical consult"
+          ]
+        },
+        {
+          "short": "Air (pneumatic) enema reduction",
+          "detail": "Performed under fluoroscopy or ultrasound with a surgeon available (RCH). Proceed to laparotomy or laparoscopy if reduction fails or there is perforation or peritonitis.",
+          "accept": [
+            "pneumatic reduction",
+            "air enema",
+            "enema reduction",
+            "hydrostatic reduction"
+          ]
+        }
+      ],
+      "explanation": "The clue is the concentric rings in cross-section: an echogenic centre (the intussusceptum and its mesenteric fat) surrounded by a hypoechoic oedematous bowel wall. This is the target or doughnut sign, typically in the right abdomen. The classic trap is calling it gastroenteritis because of vomiting and lethargy. The lethargic, pale child between colicky episodes may have no 'redcurrant jelly' stool, which is a late sign.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "3e4abdb3d4a6f845.jpg",
+        "credit": {
+          "title": "Ultrasound of target sign in intussusception of the right bowel.png",
+          "page": "https://commons.wikimedia.org/wiki/File:Ultrasound_of_target_sign_in_intussusception_of_the_right_bowel.png",
+          "author": "Cerevisae",
+          "licence": "CC BY-SA 4.0"
+        },
+        "finding": "Intussusception: target sign on ultrasound"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "intussusception-us"
+    },
+    {
+      "id": "rickets",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Nutritional rickets",
+      "kind": "condition",
+      "yield": "high",
+      "question": "An 18-month-old girl is brought to her GP with delayed walking, irritability and 'thick wrists'. She was born in Australia to parents from Somalia and was exclusively breastfed until 12 months, with no supplements. She now eats a limited diet. A hand and wrist X-ray is taken. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Nutritional (vitamin D deficiency) rickets",
+          "detail": "Risk factors are prolonged exclusive breastfeeding without supplementation, dark skin and limited sun exposure. The X-ray shows cupping, fraying and splaying of the distal radial and ulnar metaphyses.",
+          "accept": [
+            "rickets",
+            "vitamin D deficiency rickets",
+            "nutritional rickets",
+            "calcipenic rickets"
+          ]
+        },
+        {
+          "short": "Exclude hypophosphataemic (X-linked) rickets",
+          "detail": "Suspect this if the 25-OH vitamin D is normal, phosphate is low with renal phosphate wasting, PTH is normal, or rickets fails to respond to vitamin D. Also watch for hypocalcaemic complications: seizures, tetany, laryngospasm and cardiomyopathy.",
+          "accept": [
+            "X-linked hypophosphataemia",
+            "XLH",
+            "hypophosphataemic rickets",
+            "hypocalcaemic seizures",
+            "renal rickets"
+          ]
+        },
+        {
+          "short": "Bloods: Ca, PO4, ALP, PTH, 25-OH vitamin D",
+          "detail": "Typical results are low or normal calcium, low phosphate, markedly raised ALP, raised PTH and 25-OH vitamin D below 30 nmol/L. Also check magnesium, U&E/creatinine and urine calcium/phosphate. Consider a knee X-ray.",
+          "accept": [
+            "vitamin D level",
+            "25-hydroxyvitamin D",
+            "calcium phosphate ALP PTH",
+            "bone profile"
+          ]
+        },
+        {
+          "short": "Cholecalciferol treatment plus calcium",
+          "detail": "For age 1–12 years (Global Consensus, used by RCH), give cholecalciferol 3000–6000 IU daily for at least 12 weeks, or a single 'stoss' dose of 150,000 IU. Add elemental calcium about 500 mg/day orally. Then give maintenance of 400–600 IU daily. Screen siblings and the mother.",
+          "accept": [
+            "vitamin D supplementation",
+            "cholecalciferol",
+            "stoss therapy",
+            "vitamin D and calcium"
+          ]
+        },
+        {
+          "short": "Recheck bloods and X-ray at ~3 months",
+          "detail": "ALP falls and the metaphyses re-mineralise on follow-up X-ray. Give IV calcium gluconate for symptomatic hypocalcaemia.",
+          "accept": [
+            "follow-up X-ray",
+            "monitor ALP",
+            "repeat bloods"
+          ]
+        }
+      ],
+      "explanation": "The clinching sign is at the distal radius and ulna. The metaphyses are widened, cup-shaped and have frayed, brush-like margins, with a widened gap to the epiphysis. Wrist swelling is the clinical correlate. The classic trap is to treat every case as nutritional rickets: a normal vitamin D with low phosphate points to X-linked hypophosphataemia. Another trap is missing hypocalcaemia before starting high-dose vitamin D.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "099ea7020c41dfeb.jpg",
+        "credit": {
+          "title": "X-ray of Hands Identifying Rickets.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:X-ray_of_Hands_Identifying_Rickets.jpg",
+          "author": "Frank Gaillard",
+          "licence": "CC BY-SA 4.0"
+        },
+        "finding": "Rickets: metaphyseal cupping and fraying on wrist/knee X-ray"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "rickets"
+    },
+    {
+      "id": "sufe",
+      "group": "Paediatrics & adolescents",
+      "tab": "peds",
+      "cluster": "Slipped upper femoral epiphysis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 12-year-old overweight boy presents to the ED with 3 weeks of left knee and thigh pain and a limp, now unable to fully weight-bear. On examination, his left hip rolls into external rotation when flexed and internal rotation is limited. A frog-leg lateral hip X-ray is shown. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Slipped upper femoral epiphysis",
+          "detail": "Posterior-inferior displacement of the capital femoral epiphysis relative to the metaphysis through the physis. This is an unstable slip if he cannot weight-bear.",
+          "accept": [
+            "SUFE",
+            "SCFE",
+            "slipped capital femoral epiphysis",
+            "slipped femoral epiphysis"
+          ]
+        },
+        {
+          "short": "Avascular necrosis; contralateral slip",
+          "detail": "AVN of the femoral head is the most feared complication, especially with unstable slips. Bilateral disease occurs in about 20% at presentation and up to 40% overall. Later complications include chondrolysis and early osteoarthritis.",
+          "accept": [
+            "AVN",
+            "osteonecrosis",
+            "bilateral SUFE",
+            "chondrolysis"
+          ]
+        },
+        {
+          "short": "AP and frog-leg lateral of both hips",
+          "detail": "Image both hips. On the AP view, Klein's line fails to intersect the epiphysis. The frog-leg lateral is more sensitive for early slips. In atypical patients (young, thin, or with endocrine features), screen for hypothyroidism and renal disease.",
+          "accept": [
+            "bilateral hip x-ray",
+            "frog lateral",
+            "Klein's line"
+          ]
+        },
+        {
+          "short": "Strict non-weight-bearing, urgent orthopaedic referral",
+          "detail": "Per RCH guidance: make the child non-weight-bearing immediately, using a wheelchair or crutches. Give analgesia and refer urgently to orthopaedics. Definitive treatment is in-situ screw fixation. Do not attempt forced reduction. Consider prophylactic pinning of the other hip.",
+          "accept": [
+            "non weight bearing",
+            "in situ pinning",
+            "screw fixation",
+            "urgent ortho referral"
+          ]
+        }
+      ],
+      "explanation": "The clue is the femoral head 'slipping off' the neck at a widened, irregular physis, like ice cream sliding off a cone. This is best seen on the frog-leg lateral view. The classic trap is a child with hip pathology who presents with knee pain. Examining and imaging only the knee delays diagnosis. A subtle slip can also be missed on the AP film alone.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "e18d5899c2bc3850.jpg",
+        "credit": {
+          "title": "SCFE FROG B&W.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:SCFE_FROG_B%26W.jpg",
+          "author": "Mikir at English Wikipedia",
+          "licence": "Public domain"
+        },
+        "finding": "Slipped upper femoral epiphysis on X-ray"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "sufe"
+    }
+  ]
+}

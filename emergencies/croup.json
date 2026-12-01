@@ -1,0 +1,123 @@
+{
+  "id": "emergency_croup",
+  "key": "croup",
+  "name": "Severe croup in a child",
+  "type": "structured",
+  "group": "Paediatrics & adolescents",
+  "stems": [
+    "A 2-year-old boy is brought to a regional ED at 2 am with 2 days of coryza and a barking cough. He now has stridor at rest. He is sitting upright on his mother's lap, agitated, with marked sternal recession and a tracheal tug. HR 170, RR 52, SpO2 95% on room air, temperature 38.1 °C, CRT 2 s. Assess and manage him using an A–E approach.",
+    "An 18-month-old girl (11 kg) has had a hoarse cry and barking cough for one day. In ED she has biphasic stridor, marked intercostal and subcostal recession and abdominal breathing. She is becoming drowsy. HR 180, RR 60, SpO2 91% on room air, temperature 38.4 °C. Assess and manage her using an A–E approach.",
+    "A 3-year-old boy with a history of previous ICU admission for croup has stridor at rest that keeps getting worse despite oral dexamethasone given by his GP 2 hours ago. He is restless and pale. HR 165, RR 48, SpO2 94% on room air, temperature 37.9 °C. Assess and manage him using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is severe croup, an airway emergency",
+        "Call senior ED or paediatric clinician now",
+        "Alert anaesthetics for a possible difficult airway",
+        "Keep child calm on parent's lap",
+        "SpO2 probe only if it doesn't upset him"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Listen for stridor at rest, biphasic or soft",
+        "Do not examine the throat",
+        "Let child stay in position of comfort",
+        "Drooling or toxic look: think epiglottitis or tracheitis",
+        "Nebulised adrenaline 5 mL of 1:1000 undiluted now"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "Work of breathing: sternal recession, tracheal tug",
+        "Respiratory rate, watching for exhaustion",
+        "SpO2: hypoxia is a late sign",
+        "Drive the nebuliser with oxygen 8–10 L/min",
+        "Life-threatening: 100% oxygen 15 L/min non-rebreather"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "Heart rate and capillary refill by observation",
+        "No bloods, croup is a clinical diagnosis",
+        "Defer IV access until airway secured"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "Agitation, drowsiness or lethargy means impending obstruction"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Temperature: fever but no toxicity",
+        "Look for urticaria or swelling, consider anaphylaxis",
+        "Ask about foreign body and previous severe croup"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Dexamethasone 0.6 mg/kg (max 12 mg) PO, IM or IV",
+        "Mild–moderate: dexamethasone 0.15 mg/kg or prednisolone 1 mg/kg oral",
+        "Repeat adrenaline nebs until senior airway help arrives",
+        "Life-threatening: intubation by experienced clinician",
+        "Endotracheal tube half to one size smaller",
+        "No antibiotics, codeine or humidified air"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "Observe at least 3 hours after nebulised adrenaline",
+        "Consult paediatrics if adrenaline is repeated or fails",
+        "PICU or retrieval if exhausted, SpO2 ≤93% or drowsy",
+        "PICU if more than two adrenaline nebs needed",
+        "Return if stridor at rest recurs"
+      ]
+    }
+  ],
+  "pearls": [
+    "Upsetting the child (throat exam, cannula, lying flat, separating from parent) can tip partial obstruction into complete obstruction.",
+    "A normal SpO2 doesn't mean he's safe: hypoxia is a late sign, and a quieter stridor in a tiring child is a warning sign.",
+    "For severe croup give both: nebulised adrenaline 5 mL of 1:1000 undiluted plus dexamethasone 0.6 mg/kg (max 12 mg).",
+    "Nebulised adrenaline lasts up to about 2 hours, so observe at least 3 hours after the last dose before discharge."
+  ],
+  "sources": [
+    {
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/croup_laryngotracheobronchitis/",
+      "title": "RCH Clinical Practice Guidelines: Croup (Laryngotracheobronchitis)",
+      "quote": "Minimise distress to the child, as this can worsen upper airway obstruction"
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/ecat/paediatric/croup-like-illness",
+      "title": "NSW ACI ECAT: Croup-like illness",
+      "quote": "Oxygen saturations may be near normal in croup, hypoxia is a late sign of deterioration."
+    },
+    {
+      "url": "https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/croup",
+      "title": "Queensland Paediatric Clinical Guidelines: Croup – Emergency management in children",
+      "quote": "5 mL of undiluted 1:1000 Adrenaline nebulised with oxygen as a single dose."
+    },
+    {
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/acute_upper_airway_obstruction/",
+      "title": "RCH Clinical Practice Guidelines: Acute upper airway obstruction",
+      "quote": "For intubation, use an endotracheal tube ½ to 1 size smaller than usual for age."
+    },
+    {
+      "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2009-0052.pdf",
+      "title": "SCHN Guideline 2009-0052 v4.0: Croup",
+      "quote": "No evidence supports the use of more than one dose of dexamethasone for children"
+    }
+  ],
+  "version_note": "Mainly follows the current online RCH Clinical Practice Guideline 'Croup (Laryngotracheobronchitis)'. This is PIC-endorsed, the state guideline for Victoria. Severity signs, oxygen flow and the neb adrenaline dose are cross-checked against the NSW ACI ECAT 'Croup-like illness' pathway (2023). Critical-care referral criteria come from the Queensland Paediatric Clinical Guideline CHQ-GDL-60004. Steroid dosing is cross-checked against SCHN Guideline 2009-0052 v4.0. Searches didn't find a separate SA Health croup guideline, so check with your clinical school which local guideline it uses. Neonates (<1 month) have a different, weight-based adrenaline neb dose (0.5 mL/kg of 1:1000), which is not covered here.",
+  "searches": 14,
+  "dropped_citations": []
+}

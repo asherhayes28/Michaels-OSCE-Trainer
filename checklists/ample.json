@@ -1,0 +1,35 @@
+{
+  "id": "ample",
+  "name": "AMPLE — acute/trauma history",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "trauma",
+    "acute",
+    "emergency",
+    "resus",
+    "a-e",
+    "als"
+  ],
+  "items": [
+    {
+      "letter": "A",
+      "label": "Allergies"
+    },
+    {
+      "letter": "M",
+      "label": "Medications"
+    },
+    {
+      "letter": "P",
+      "label": "Past medical/surgical history"
+    },
+    {
+      "letter": "L",
+      "label": "Last meal (time of last oral intake)"
+    },
+    {
+      "letter": "E",
+      "label": "Events leading up to presentation"
+    }
+  ]
+}

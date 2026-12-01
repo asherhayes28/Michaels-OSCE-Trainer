@@ -1,0 +1,3950 @@
+{
+  "group": "Neurology",
+  "cards": [
+    {
+      "id": "guillain-barr-syndrome--gbs-classic-presentation",
+      "group": "Neurology",
+      "cluster": "Guillain-Barré syndrome",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the classic clinical features of Guillain-Barré syndrome?",
+      "items": [
+        {
+          "short": "Symmetric ascending weakness",
+          "detail": "Starts in the legs and progresses proximally and upwards over days. Flaccid lower motor neuron pattern.",
+          "accept": [
+            "ascending paralysis",
+            "symmetrical ascending weakness",
+            "weakness starting in the legs and spreading upwards",
+            "ascending flaccid weakness"
+          ]
+        },
+        {
+          "short": "Areflexia or hyporeflexia",
+          "detail": "Reflexes are reduced or lost early. Brisk reflexes should prompt you to look for a cord lesion.",
+          "accept": [
+            "absent or reduced reflexes",
+            "loss of reflexes",
+            "reduced tendon reflexes",
+            "areflexic"
+          ]
+        },
+        {
+          "short": "Preceding infection",
+          "detail": "Usually 1–4 weeks before onset. Classically Campylobacter jejuni gastroenteritis; also CMV, EBV, Mycoplasma, URTI.",
+          "accept": [
+            "recent infection a few weeks before",
+            "preceding Campylobacter gastroenteritis",
+            "prior diarrhoeal illness",
+            "recent viral illness or URTI"
+          ]
+        },
+        {
+          "short": "Distal paraesthesia and back pain",
+          "detail": "Tingling in the hands and feet with mild sensory signs. Neuropathic back or limb pain is common and often early.",
+          "accept": [
+            "tingling in the hands and feet with back pain",
+            "pins and needles in the extremities and back pain",
+            "distal sensory symptoms and neuropathic pain"
+          ]
+        },
+        {
+          "short": "Cranial nerve involvement",
+          "detail": "Bilateral facial weakness and bulbar weakness, which creates aspiration risk. Ophthalmoplegia occurs in the Miller Fisher variant.",
+          "accept": [
+            "cranial neuropathies",
+            "bilateral facial weakness",
+            "facial diplegia",
+            "bulbar weakness",
+            "cranial nerve palsies"
+          ]
+        },
+        {
+          "short": "Autonomic dysfunction",
+          "detail": "Labile BP, arrhythmias, urinary retention and ileus. This is a major cause of death.",
+          "accept": [
+            "dysautonomia",
+            "autonomic instability",
+            "autonomic neuropathy",
+            "labile blood pressure and arrhythmias"
+          ]
+        },
+        {
+          "short": "Nadir within 4 weeks",
+          "detail": "Progression peaks by 2–4 weeks, then plateaus. Recovery is slow, over months.",
+          "accept": [
+            "peaks within 4 weeks",
+            "maximal weakness by 2 to 4 weeks",
+            "progresses for up to 4 weeks then plateaus",
+            "worst point within four weeks"
+          ]
+        }
+      ],
+      "explanation": "GBS is an acute post-infectious immune polyradiculoneuropathy. Think of rapidly progressive symmetric flaccid weakness with lost reflexes after a gut or respiratory infection. Respiratory, bulbar and autonomic involvement are what kill patients.",
+      "provenance": "generated",
+      "sources": [
+        "Guillain-Barré Syndrome"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "guillain-barr-syndrome--gbs-investigations",
+      "group": "Neurology",
+      "cluster": "Guillain-Barré syndrome",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What investigations would you request in suspected Guillain-Barré syndrome?",
+      "items": [
+        {
+          "short": "Lumbar puncture",
+          "detail": "Shows albuminocytologic dissociation: high protein with a normal cell count. It may be normal in the first week.",
+          "accept": [
+            "LP",
+            "CSF analysis",
+            "spinal tap",
+            "CSF showing raised protein with normal cell count",
+            "albuminocytologic dissociation"
+          ]
+        },
+        {
+          "short": "Nerve conduction studies",
+          "detail": "Show demyelinating (AIDP) or axonal (AMAN) patterns, which helps subtyping and prognosis. They can be normal early.",
+          "accept": [
+            "NCS",
+            "nerve conduction",
+            "neurophysiology studies",
+            "EMG and nerve conduction studies"
+          ]
+        },
+        {
+          "short": "Anti-ganglioside antibodies",
+          "detail": "Anti-GQ1b is strongly associated with Miller Fisher syndrome. Anti-GM1 is associated with axonal variants.",
+          "accept": [
+            "ganglioside antibodies",
+            "anti-GQ1b antibodies",
+            "anti-GM1 antibodies"
+          ]
+        },
+        {
+          "short": "Bloods to exclude mimics",
+          "detail": "Electrolytes including K, Mg and phosphate, plus CK, glucose and HIV, to exclude metabolic or myopathic causes.",
+          "accept": [
+            "electrolytes, CK and glucose",
+            "bloods including potassium, magnesium and phosphate",
+            "bloods to rule out metabolic or myopathic causes",
+            "UEC, CMP and CK"
+          ]
+        },
+        {
+          "short": "MRI spine",
+          "detail": "Excludes cord compression or transverse myelitis. May show nerve root enhancement.",
+          "accept": [
+            "spinal MRI",
+            "MRI of the spinal cord",
+            "MRI whole spine",
+            "MRI to exclude cord compression"
+          ]
+        }
+      ],
+      "explanation": "GBS is a clinical diagnosis, so treatment should not wait for tests. CSF and nerve conduction studies are often normal in week 1. A raised CSF white cell count (above about 50) should make you reconsider the diagnosis, e.g. HIV, Lyme disease or malignancy.",
+      "provenance": "generated",
+      "sources": [
+        "Guillain-Barré Syndrome"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "guillain-barr-syndrome--gbs-respiratory-thresholds",
+      "group": "Neurology",
+      "cluster": "Guillain-Barré syndrome",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In Guillain-Barré syndrome, which bedside respiratory measurements and thresholds indicate impending respiratory failure?",
+      "items": [
+        {
+          "short": "FVC < 20 mL/kg",
+          "detail": "Serial bedside FVC every 4–6 hours, or more often if deteriorating. This is the key monitoring test.",
+          "accept": [
+            "forced vital capacity under 20 mL per kilo",
+            "vital capacity less than 20 mL/kg",
+            "FVC below 20 mls per kg"
+          ]
+        },
+        {
+          "short": "MIP weaker than −30 cmH₂O",
+          "detail": "Maximal inspiratory pressure reflects diaphragm strength.",
+          "accept": [
+            "maximal inspiratory pressure worse than minus 30",
+            "MIP less than 30 cm of water",
+            "negative inspiratory force weaker than minus 30",
+            "NIF less negative than minus 30"
+          ]
+        },
+        {
+          "short": "MEP < 40 cmH₂O",
+          "detail": "Maximal expiratory pressure reflects cough strength and ability to clear secretions.",
+          "accept": [
+            "maximal expiratory pressure under 40",
+            "MEP less than 40 cm of water",
+            "expiratory pressure below 40 cmH2O"
+          ]
+        },
+        {
+          "short": "FVC fall > 30% from baseline",
+          "detail": "A rapid decline predicts the need for ventilation even before absolute thresholds are reached.",
+          "accept": [
+            "FVC dropping by more than 30 percent",
+            "more than 30% reduction in vital capacity from baseline",
+            "rapid decline in FVC over 30%"
+          ]
+        }
+      ],
+      "explanation": "Remember the 20/30/40 rule (FVC 20 mL/kg, MIP −30, MEP 40), plus a fall of more than 30% from baseline. Monitor with serial FVC, not SpO2, because saturations and gases deteriorate late. Hitting any threshold warrants ICU review for elective intubation.",
+      "provenance": "generated",
+      "sources": [
+        "Guillain-Barré Syndrome"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "guillain-barr-syndrome--gbs-disease-modifying-treatment",
+      "group": "Neurology",
+      "cluster": "Guillain-Barré syndrome",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What disease-modifying treatments are used for Guillain-Barré syndrome in a patient who cannot walk unaided, and which commonly considered drug class should be avoided?",
+      "items": [
+        {
+          "short": "IV immunoglobulin",
+          "detail": "0.4 g/kg daily for 5 days (2 g/kg total), ideally within 2 weeks of onset. Usual first choice as it is easier to give.",
+          "accept": [
+            "IVIG",
+            "intravenous immunoglobulin",
+            "IV Ig",
+            "immunoglobulin infusion"
+          ]
+        },
+        {
+          "short": "Plasma exchange",
+          "detail": "Equally effective alternative, best within 4 weeks of onset. Needs central access and causes haemodynamic shifts.",
+          "accept": [
+            "plasmapheresis",
+            "PLEX",
+            "therapeutic plasma exchange"
+          ]
+        },
+        {
+          "short": "Not corticosteroids",
+          "detail": "Steroids are ineffective in GBS and may delay recovery. They are a classic exam trap.",
+          "accept": [
+            "steroids don't work",
+            "avoid steroids",
+            "steroids are ineffective",
+            "no role for corticosteroids"
+          ]
+        }
+      ],
+      "explanation": "IVIg and plasma exchange are equally effective, so choose one. Giving plasma exchange followed by IVIg adds no benefit. Treatment is indicated for patients who cannot walk unaided or are progressing, and steroids have no role.",
+      "provenance": "generated",
+      "sources": [
+        "Guillain-Barré Syndrome"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "guillain-barr-syndrome--gbs-supportive-care",
+      "group": "Neurology",
+      "cluster": "Guillain-Barré syndrome",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What supportive care measures are needed for an inpatient with Guillain-Barré syndrome?",
+      "items": [
+        {
+          "short": "Respiratory monitoring",
+          "detail": "Serial FVC, MIP and MEP, with early ICU referral for elective intubation if thresholds are reached or decline is rapid.",
+          "accept": [
+            "serial FVC",
+            "monitor vital capacity",
+            "serial FVC, MIP and MEP",
+            "monitor respiratory function"
+          ]
+        },
+        {
+          "short": "VTE prophylaxis",
+          "detail": "Enoxaparin plus compression stockings while immobile, because PE is a major cause of death.",
+          "accept": [
+            "DVT prophylaxis",
+            "thromboprophylaxis",
+            "enoxaparin and compression stockings",
+            "clexane and TEDs",
+            "low molecular weight heparin"
+          ]
+        },
+        {
+          "short": "Cardiac monitoring",
+          "detail": "Telemetry and BP monitoring for autonomic instability, arrhythmias and labile BP.",
+          "accept": [
+            "telemetry",
+            "continuous ECG monitoring",
+            "monitor for arrhythmias and blood pressure swings",
+            "cardiac and BP monitoring"
+          ]
+        },
+        {
+          "short": "Swallow assessment",
+          "detail": "Speech pathology review for bulbar weakness. Nil by mouth or NG feeding if there is aspiration risk.",
+          "accept": [
+            "speech pathology review",
+            "SLP assessment",
+            "swallow screen",
+            "assess aspiration risk"
+          ]
+        },
+        {
+          "short": "Neuropathic pain relief",
+          "detail": "Gabapentin, pregabalin or amitriptyline, plus simple analgesia. Pain is often under-recognised.",
+          "accept": [
+            "gabapentin or pregabalin",
+            "amitriptyline for pain",
+            "analgesia including neuropathic agents",
+            "treat the neuropathic pain"
+          ]
+        },
+        {
+          "short": "Bladder and bowel care",
+          "detail": "Watch for urinary retention and ileus from autonomic involvement.",
+          "accept": [
+            "monitor for urinary retention",
+            "watch for retention and ileus",
+            "bowel care",
+            "bladder scans for retention"
+          ]
+        },
+        {
+          "short": "Physiotherapy and rehabilitation",
+          "detail": "Pressure care, positioning, contracture prevention, chest physio and multidisciplinary rehabilitation for the slow recovery.",
+          "accept": [
+            "physio",
+            "rehab",
+            "multidisciplinary rehabilitation",
+            "pressure area care and positioning",
+            "physio and OT"
+          ]
+        }
+      ],
+      "explanation": "Most GBS deaths come from complications (respiratory failure, autonomic arrhythmias, PE, aspiration, infection), so supportive care is as important as IVIg. If intubating, avoid suxamethonium because of the hyperkalaemia risk in denervated muscle. About 80% walk independently by 6 months.",
+      "provenance": "generated",
+      "sources": [
+        "Guillain-Barré Syndrome"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bell-s-palsy-and-ramsay-hunt--umn-vs-lmn-facial-weakness",
+      "group": "Neurology",
+      "cluster": "Bell's palsy and Ramsay Hunt",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How do you clinically distinguish an upper motor neuron from a lower motor neuron facial palsy?",
+      "items": [
+        {
+          "short": "UMN spares the forehead",
+          "detail": "Bilateral cortical supply to upper face, so the patient can still raise the eyebrow and wrinkle the forehead.",
+          "accept": [
+            "forehead sparing",
+            "can still wrinkle the forehead in UMN",
+            "upper face spared in a central palsy",
+            "central facial palsy spares the forehead"
+          ]
+        },
+        {
+          "short": "LMN affects whole hemiface",
+          "detail": "Includes the forehead; cannot raise eyebrow or close eye fully, and the eye rolls up on attempted closure (Bell phenomenon).",
+          "accept": [
+            "LMN involves the forehead",
+            "whole side of the face is weak",
+            "can't raise the eyebrow in LMN",
+            "forehead involved in peripheral palsy"
+          ]
+        },
+        {
+          "short": "UMN has other CNS signs",
+          "detail": "Look for ipsilateral arm or leg weakness, dysarthria, dysphasia or a visual field defect, which suggest stroke.",
+          "accept": [
+            "other focal neurology",
+            "associated limb weakness or dysphasia",
+            "signs of stroke",
+            "other neurological signs"
+          ]
+        },
+        {
+          "short": "LMN may have hyperacusis, taste loss or dry eye",
+          "detail": "Hyperacusis (stapedius), loss of taste anterior two-thirds of tongue, reduced lacrimation.",
+          "accept": [
+            "LMN may have VII branch features",
+            "hyperacusis",
+            "loss of taste anterior two-thirds of tongue",
+            "reduced tear production",
+            "features of other facial nerve branches"
+          ]
+        }
+      ],
+      "explanation": "Forehead sparing means UMN (think stroke, so activate a stroke pathway). Forehead involvement means LMN (Bell's, Ramsay Hunt, parotid tumour, middle ear disease).",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bell-s-palsy-and-ramsay-hunt--bells-palsy-first-line-management",
+      "group": "Neurology",
+      "cluster": "Bell's palsy and Ramsay Hunt",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the first-line management of Bell's palsy, and what follow-up and escalation plan would you make?",
+      "items": [
+        {
+          "short": "Oral prednisolone",
+          "detail": "Start within 72 hours of onset; about 50 mg daily for 10 days. Improves the chance of complete recovery.",
+          "accept": [
+            "oral steroids",
+            "corticosteroids within 72 hours",
+            "prednisolone",
+            "steroids"
+          ]
+        },
+        {
+          "short": "Eye protection",
+          "detail": "Incomplete eye closure risks exposure keratitis and corneal ulceration.",
+          "accept": [
+            "eye care",
+            "protect the cornea",
+            "lubricating drops and taping the eye",
+            "artificial tears and eye taping"
+          ]
+        },
+        {
+          "short": "Antiviral only as adjunct",
+          "detail": "Not recommended alone. Can add valaciclovir to the steroid in severe or complete palsy, with marginal benefit.",
+          "accept": [
+            "add valaciclovir to steroids if severe",
+            "antivirals not on their own",
+            "antivirals only alongside steroids",
+            "consider antiviral with prednisolone in severe palsy"
+          ]
+        },
+        {
+          "short": "Review and refer if not improving",
+          "detail": "Re-examine; refer if no improvement by 3 weeks, atypical features, or incomplete recovery by 3 months.",
+          "accept": [
+            "follow up and refer if no improvement by 3 weeks",
+            "specialist referral if not recovering",
+            "re-examine and refer if atypical",
+            "safety net and review"
+          ]
+        }
+      ],
+      "explanation": "Steroid within 72 hours is the key evidence-based treatment, and eye care is the key safety step. Most patients (around 70-85%) recover fully, especially with incomplete palsy.",
+      "provenance": "generated",
+      "sources": [
+        "Prednisolone",
+        "Antiviral"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bell-s-palsy-and-ramsay-hunt--bells-palsy-eye-care",
+      "group": "Neurology",
+      "cluster": "Bell's palsy and Ramsay Hunt",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What eye care advice do you give a patient with Bell's palsy who cannot fully close their eye?",
+      "items": [
+        {
+          "short": "Lubricating drops by day",
+          "detail": "Preservative-free artificial tears used frequently while awake.",
+          "accept": [
+            "artificial tears during the day",
+            "preservative-free eye drops",
+            "lubricant eye drops",
+            "frequent eye drops while awake"
+          ]
+        },
+        {
+          "short": "Lubricating ointment at night",
+          "detail": "Thicker ointment protects the cornea during sleep.",
+          "accept": [
+            "eye ointment at night",
+            "Lacri-Lube at night",
+            "paraffin eye ointment overnight"
+          ]
+        },
+        {
+          "short": "Tape eyelid closed overnight",
+          "detail": "Use tape or an eye patch at night to prevent corneal exposure.",
+          "accept": [
+            "tape the eye shut at night",
+            "eye patch overnight",
+            "tape the eye closed when sleeping"
+          ]
+        },
+        {
+          "short": "Sunglasses or wraparound glasses",
+          "detail": "Protect from wind, dust and drying during the day.",
+          "accept": [
+            "wraparound sunglasses",
+            "protective glasses",
+            "glasses to protect from wind and dust"
+          ]
+        },
+        {
+          "short": "Urgent review if eye symptoms",
+          "detail": "Pain, redness, discharge or blurred vision suggest exposure keratitis and need ophthalmology review.",
+          "accept": [
+            "seek review for a painful red eye",
+            "ophthalmology review if eye pain or blurred vision",
+            "return if red eye or discharge",
+            "safety net for exposure keratitis"
+          ]
+        }
+      ],
+      "explanation": "Corneal damage is the main preventable complication of LMN facial palsy, so give every patient a clear eye protection plan.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bell-s-palsy-and-ramsay-hunt--ramsay-hunt-clinical-features",
+      "group": "Neurology",
+      "cluster": "Bell's palsy and Ramsay Hunt",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What clinical features distinguish Ramsay Hunt syndrome from Bell's palsy?",
+      "items": [
+        {
+          "short": "Vesicular rash",
+          "detail": "Vesicles in the external auditory canal, on the auricle, or on the palate or tongue. May lag behind the palsy.",
+          "accept": [
+            "vesicles in the ear canal",
+            "blisters in or around the ear",
+            "herpetic rash on the ear",
+            "zoster rash on the ear or palate"
+          ]
+        },
+        {
+          "short": "Severe otalgia",
+          "detail": "Ear pain is often prominent and may precede the facial weakness.",
+          "accept": [
+            "severe ear pain",
+            "very painful ear",
+            "otalgia"
+          ]
+        },
+        {
+          "short": "Ipsilateral LMN facial palsy",
+          "detail": "Usually more severe, with poorer recovery than Bell's palsy.",
+          "accept": [
+            "same-side lower motor neuron facial weakness",
+            "ipsilateral facial nerve palsy",
+            "more severe LMN facial palsy",
+            "peripheral facial palsy on the same side"
+          ]
+        },
+        {
+          "short": "Vestibulocochlear symptoms",
+          "detail": "Sensorineural hearing loss, tinnitus and vertigo from involvement of CN VIII.",
+          "accept": [
+            "CN VIII involvement",
+            "hearing loss, tinnitus and vertigo",
+            "sensorineural hearing loss",
+            "vertigo",
+            "auditory and vestibular symptoms"
+          ]
+        }
+      ],
+      "explanation": "Ramsay Hunt is VZV reactivation in the geniculate ganglion, so always examine the ear and mouth for vesicles in any facial palsy. It carries a worse prognosis than Bell's palsy.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bell-s-palsy-and-ramsay-hunt--ramsay-hunt-management",
+      "group": "Neurology",
+      "cluster": "Bell's palsy and Ramsay Hunt",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the first-line management of Ramsay Hunt syndrome?",
+      "items": [
+        {
+          "short": "Valaciclovir or famciclovir + Oral prednisolone",
+          "detail": "Includes: Valaciclovir or famciclovir; Oral prednisolone (Given together with the antiviral, as for Bell's palsy.)",
+          "accept": [
+            "Valaciclovir or famciclovir",
+            "oral antiviral therapy",
+            "valaciclovir",
+            "famciclovir",
+            "antivirals within 72 hours",
+            "Oral prednisolone"
+          ]
+        },
+        {
+          "short": "Eye protection",
+          "detail": "Lubricants by day, ointment and taping at night.",
+          "accept": [
+            "eye care",
+            "protect the cornea",
+            "lubricant drops and taping at night"
+          ]
+        },
+        {
+          "short": "Analgesia",
+          "detail": "Otalgia and neuralgic pain can be severe; watch for postherpetic neuralgia.",
+          "accept": [
+            "pain relief",
+            "manage the ear pain",
+            "treat neuralgic pain"
+          ]
+        },
+        {
+          "short": "ENT and audiology referral",
+          "detail": "Assess hearing loss and vestibular involvement, and follow up facial nerve recovery.",
+          "accept": [
+            "ENT referral",
+            "audiology",
+            "hearing test",
+            "audiogram"
+          ]
+        }
+      ],
+      "explanation": "Unlike Bell's palsy, the antiviral is a core part of treatment because this is active VZV, combined with steroid and eye care.",
+      "provenance": "generated",
+      "sources": [
+        "Antiviral",
+        "Prednisolone"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-stroke--fast-stroke-recognition",
+      "group": "Neurology",
+      "cluster": "Acute stroke",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What does the FAST acronym for stroke recognition stand for?",
+      "items": [
+        {
+          "short": "Face",
+          "detail": "Has their face drooped? Ask them to smile.",
+          "accept": [
+            "facial droop",
+            "face drooping",
+            "ask them to smile"
+          ]
+        },
+        {
+          "short": "Arms",
+          "detail": "Can they lift both arms and hold them up?",
+          "accept": [
+            "arm weakness",
+            "arm drift",
+            "can they lift both arms"
+          ]
+        },
+        {
+          "short": "Speech",
+          "detail": "Is their speech slurred, and do they understand you?",
+          "accept": [
+            "slurred speech",
+            "speech difficulty",
+            "speech problems"
+          ]
+        },
+        {
+          "short": "Time",
+          "detail": "Time is critical: call 000 immediately and note the time of onset.",
+          "accept": [
+            "time to call 000",
+            "time to call an ambulance",
+            "note the time of onset"
+          ]
+        }
+      ],
+      "explanation": "FAST is the Stroke Foundation public and prehospital screen. Onset time determines eligibility for reperfusion, so 'last known well' must be recorded.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-stroke--acute-stroke-immediate-investigations",
+      "group": "Neurology",
+      "cluster": "Acute stroke",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What investigations do you order immediately for a patient with suspected acute ischaemic stroke?",
+      "items": [
+        {
+          "short": "Blood glucose level",
+          "detail": "Exclude hypoglycaemia as a stroke mimic before anything else.",
+          "accept": [
+            "BGL",
+            "BSL",
+            "fingerprick glucose",
+            "capillary glucose",
+            "check the sugar"
+          ]
+        },
+        {
+          "short": "Non-contrast CT brain",
+          "detail": "Excludes intracranial haemorrhage before thrombolysis.",
+          "accept": [
+            "plain CT head",
+            "non-con CT",
+            "CT brain to exclude a bleed",
+            "unenhanced CT head"
+          ]
+        },
+        {
+          "short": "CT angiography",
+          "detail": "Arch to vertex; identifies large vessel occlusion for clot retrieval and shows carotid disease.",
+          "accept": [
+            "CTA",
+            "CT angiogram",
+            "CT angio arch to vertex"
+          ]
+        },
+        {
+          "short": "CT perfusion",
+          "detail": "Shows salvageable penumbra versus core; selects patients for extended-window reperfusion.",
+          "accept": [
+            "CTP",
+            "perfusion CT",
+            "CT perfusion imaging"
+          ]
+        },
+        {
+          "short": "ECG",
+          "detail": "Detect atrial fibrillation or acute MI as a cardioembolic source.",
+          "accept": [
+            "12-lead ECG",
+            "electrocardiogram"
+          ]
+        },
+        {
+          "short": "FBC, coagulation, UEC",
+          "detail": "Platelets and INR guide thrombolysis eligibility, but don't delay treatment awaiting results unless anticoagulated.",
+          "accept": [
+            "full blood count, coags and electrolytes",
+            "FBC, INR and UEC",
+            "CBC, coags and EUC",
+            "platelets, INR and kidney function"
+          ]
+        }
+      ],
+      "explanation": "Imaging is a hyperacute pathway: CT, CTA and CTP done together answer bleed or not, occlusion or not, and penumbra or not. Glucose is the only test always needed before lysis.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-stroke--thrombolysis-time-window",
+      "group": "Neurology",
+      "cluster": "Acute stroke",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the time windows for intravenous thrombolysis in acute ischaemic stroke? Cover the standard window, how onset is timed if it was unwitnessed, the extended window beyond 4.5 hours, and wake-up stroke.",
+      "items": [
+        {
+          "short": "Within 4.5 hours of onset",
+          "detail": "Standard window. Earlier treatment gives greater benefit ('time is brain').",
+          "accept": [
+            "four and a half hours",
+            "within 4 and a half hours of symptom onset",
+            "4.5 hour window",
+            "270 minutes from onset"
+          ]
+        },
+        {
+          "short": "Onset is when last known well",
+          "detail": "If onset is unwitnessed, time from when the patient was last seen normal.",
+          "accept": [
+            "Onset = last known well",
+            "time last seen normal",
+            "last known well",
+            "LKW",
+            "if unwitnessed, time from when last seen well"
+          ]
+        },
+        {
+          "short": "Up to 9 hours with perfusion mismatch",
+          "detail": "Beyond 4.5 hours, eligible if CT perfusion or MRI shows salvageable penumbra.",
+          "accept": [
+            "up to 9 hours if there's salvageable penumbra",
+            "4.5 to 9 hours with CT perfusion mismatch",
+            "extended window to 9 hours on perfusion imaging"
+          ]
+        },
+        {
+          "short": "Wake-up stroke if imaging-selected",
+          "detail": "Perfusion mismatch or MRI DWI-FLAIR mismatch can allow lysis.",
+          "accept": [
+            "wake-up stroke with DWI-FLAIR mismatch",
+            "unknown onset stroke selected on MRI",
+            "wake-up stroke if perfusion mismatch",
+            "wake-up stroke if imaging shows mismatch"
+          ]
+        }
+      ],
+      "explanation": "Australian guidelines now prefer tenecteplase 0.25 mg/kg IV bolus over alteplase. Imaging can extend the window when there is still salvageable brain.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-stroke--thrombolysis-contraindications",
+      "group": "Neurology",
+      "cluster": "Acute stroke",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the contraindications to thrombolysis in acute ischaemic stroke?",
+      "items": [
+        {
+          "short": "Intracranial haemorrhage on CT",
+          "detail": "Also extensive established infarct on imaging.",
+          "accept": [
+            "bleed on the CT",
+            "haemorrhagic stroke on CT",
+            "brain bleed on imaging",
+            "ICH on CT"
+          ]
+        },
+        {
+          "short": "Previous intracranial haemorrhage",
+          "detail": "Includes known intracranial neoplasm, AVM or aneurysm.",
+          "accept": [
+            "prior brain bleed",
+            "history of intracranial haemorrhage",
+            "previous haemorrhagic stroke",
+            "previous ICH"
+          ]
+        },
+        {
+          "short": "Recent stroke or head trauma",
+          "detail": "Significant ischaemic stroke or head injury within the past 3 months.",
+          "accept": [
+            "stroke or head injury in the last 3 months",
+            "recent head injury or stroke",
+            "stroke or head trauma within 3 months"
+          ]
+        },
+        {
+          "short": "Recent major surgery or bleeding",
+          "detail": "Major surgery in about 14 days, active internal bleeding, or GI or urinary bleed in 21 days.",
+          "accept": [
+            "active bleeding or recent major surgery",
+            "recent operation or active bleed",
+            "major surgery in the last two weeks or recent bleeding"
+          ]
+        },
+        {
+          "short": "Uncontrolled hypertension",
+          "detail": "BP persistently above 185/110 mmHg despite treatment.",
+          "accept": [
+            "BP over 185/110",
+            "blood pressure above 185 over 110",
+            "uncontrolled high blood pressure",
+            "severe hypertension not controlled"
+          ]
+        },
+        {
+          "short": "Therapeutic anticoagulation",
+          "detail": "Warfarin with INR above 1.7, or DOAC taken within about 48 hours, unless reversed or levels low.",
+          "accept": [
+            "on anticoagulants",
+            "anticoagulated",
+            "on warfarin with INR above 1.7",
+            "DOAC in the last 48 hours"
+          ]
+        },
+        {
+          "short": "Thrombocytopenia",
+          "detail": "Platelets below 100 × 10⁹/L.",
+          "accept": [
+            "low platelets",
+            "platelets under 100",
+            "low platelet count"
+          ]
+        },
+        {
+          "short": "Abnormal glucose",
+          "detail": "Below 2.7 or above 22 mmol/L may be a mimic; correct and reassess.",
+          "accept": [
+            "hypo- or hyperglycaemia",
+            "glucose below 2.7 or above 22",
+            "deranged blood sugar",
+            "abnormal blood sugar"
+          ]
+        }
+      ],
+      "explanation": "The theme is bleeding risk: existing bleed, structural lesion, recent trauma or surgery, high BP, or impaired clotting. Most are relative and need stroke team judgement.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-stroke--endovascular-clot-retrieval",
+      "group": "Neurology",
+      "cluster": "Acute stroke",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Which patients with acute ischaemic stroke should be considered for endovascular clot retrieval? Give the occlusions that qualify, the time windows (standard and extended), and how clot retrieval relates to thrombolysis.",
+      "items": [
+        {
+          "short": "Large vessel occlusion",
+          "detail": "Anterior circulation occlusion (internal carotid, proximal MCA M1) confirmed on CT angiography.",
+          "accept": [
+            "LVO",
+            "ICA or M1 occlusion",
+            "proximal MCA or carotid occlusion on CTA",
+            "large vessel blockage on CT angiogram"
+          ]
+        },
+        {
+          "short": "Within 6 hours of onset",
+          "detail": "Standard window for anterior circulation LVO with significant deficit.",
+          "accept": [
+            "less than 6 hours from onset",
+            "six hour window",
+            "within 6 hours of symptom onset"
+          ]
+        },
+        {
+          "short": "6-24 hours if perfusion mismatch",
+          "detail": "Selected by CT perfusion or MRI showing small core and salvageable penumbra.",
+          "accept": [
+            "up to 24 hours with salvageable penumbra",
+            "6 to 24 hours with mismatch on perfusion imaging",
+            "extended window with small core and penumbra"
+          ]
+        },
+        {
+          "short": "Basilar artery occlusion",
+          "detail": "Consider up to 24 hours; very high mortality untreated.",
+          "accept": [
+            "basilar occlusion",
+            "basilar artery clot",
+            "basilar thrombosis"
+          ]
+        },
+        {
+          "short": "In addition to thrombolysis",
+          "detail": "Give lysis if eligible and don't delay transfer to a clot retrieval centre.",
+          "accept": [
+            "give thrombolysis as well if eligible",
+            "bridging thrombolysis",
+            "alongside tPA if eligible",
+            "lyse first if eligible then retrieve"
+          ]
+        }
+      ],
+      "explanation": "Clot retrieval is for LVO, which lysis alone rarely reopens. Do CTA in every suspected stroke and transfer early to a comprehensive stroke centre.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "tia-and-stroke-prevention--tia-urgency-of-assessment",
+      "group": "Neurology",
+      "cluster": "TIA and stroke prevention",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How urgently should a patient with a suspected TIA be assessed? Give the general timeframe, say whether the ABCD2 score should change it, and say which patients need faster assessment and where.",
+      "items": [
+        {
+          "short": "Within 24 hours",
+          "detail": "Specialist assessment and investigation the same day or within 24 hours of first contact.",
+          "accept": [
+            "same-day assessment",
+            "seen within a day",
+            "urgent specialist review within 24 hours"
+          ]
+        },
+        {
+          "short": "Regardless of ABCD2 score",
+          "detail": "Australian guidelines advise against using ABCD2 alone to downgrade urgency.",
+          "accept": [
+            "don't rely on the ABCD2 score",
+            "ABCD2 shouldn't be used to downgrade urgency",
+            "all suspected TIAs urgent irrespective of ABCD2"
+          ]
+        },
+        {
+          "short": "Immediately in ED if high risk",
+          "detail": "Ongoing or crescendo symptoms, anticoagulated, or onset within 4.5 hours: acute stroke pathway.",
+          "accept": [
+            "send straight to ED if high risk",
+            "acute stroke pathway if high risk",
+            "emergency department now if crescendo or ongoing symptoms",
+            "code stroke if within 4.5 hours"
+          ]
+        }
+      ],
+      "explanation": "Stroke risk after TIA is highest in the first 48 hours. Urgent assessment and early secondary prevention substantially reduce early stroke.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "tia-and-stroke-prevention--tia-investigations",
+      "group": "Neurology",
+      "cluster": "TIA and stroke prevention",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What investigations should be done for a patient with a TIA?",
+      "items": [
+        {
+          "short": "MRI brain with DWI",
+          "detail": "Preferred: detects small infarcts and confirms ischaemia. CT if MRI is unavailable.",
+          "accept": [
+            "diffusion-weighted MRI",
+            "MRI brain",
+            "MRI with diffusion sequences",
+            "DWI MRI"
+          ]
+        },
+        {
+          "short": "Carotid imaging",
+          "detail": "Carotid duplex or CT angiography within 24 hours for anterior circulation symptoms.",
+          "accept": [
+            "carotid Doppler",
+            "carotid ultrasound",
+            "carotid duplex",
+            "CT angiogram of the carotids"
+          ]
+        },
+        {
+          "short": "ECG and cardiac monitoring",
+          "detail": "Look for atrial fibrillation; Holter or prolonged monitoring if paroxysmal AF is suspected.",
+          "accept": [
+            "ECG and Holter",
+            "ECG and telemetry",
+            "ECG and prolonged monitoring for AF"
+          ]
+        },
+        {
+          "short": "Bloods",
+          "detail": "FBC, UEC, glucose/HbA1c, lipid profile, coagulation.",
+          "accept": [
+            "blood tests",
+            "FBC, UEC, glucose, lipids and coags",
+            "routine bloods including lipids and HbA1c"
+          ]
+        },
+        {
+          "short": "Echocardiography",
+          "detail": "If cardioembolic source is suspected, e.g. valve disease, LV thrombus or PFO in young patients.",
+          "accept": [
+            "echo",
+            "TTE",
+            "transthoracic or transoesophageal echo",
+            "cardiac ultrasound"
+          ]
+        }
+      ],
+      "explanation": "Investigations look for the cause, whether large artery, cardioembolic or small vessel, because the cause dictates prevention: endarterectomy for carotid stenosis, anticoagulation for AF.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "tia-and-stroke-prevention--tia-antiplatelet-therapy",
+      "group": "Neurology",
+      "cluster": "TIA and stroke prevention",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A patient has a minor ischaemic stroke (NIHSS ≤3) or high-risk TIA (ABCD2 ≥4), with no AF, and CT has excluded haemorrhage. What antiplatelet regimen do you start and for how long, and what happens after that?",
+      "items": [
+        {
+          "short": "Aspirin + clopidogrel for 21 days",
+          "detail": "Start within 24 h. Load with aspirin 300 mg + clopidogrel 300–600 mg, then aspirin 100–150 mg + clopidogrel 75 mg daily for 3 weeks.",
+          "accept": [
+            "DAPT for 21 days",
+            "dual antiplatelet therapy for three weeks",
+            "aspirin and clopidogrel for three weeks",
+            "aspirin and Plavix for 21 days",
+            "clopidogrel and aspirin dual therapy 21 days"
+          ]
+        },
+        {
+          "short": "Then single antiplatelet long term",
+          "detail": "Stop DAPT after 21 days because longer use adds bleeding risk without benefit. Continue one agent indefinitely, e.g. clopidogrel alone (aspirin, or aspirin + dipyridamole, are alternatives).",
+          "accept": [
+            "then monotherapy",
+            "then clopidogrel alone long term",
+            "then step down to one antiplatelet",
+            "single antiplatelet indefinitely",
+            "then just clopidogrel"
+          ]
+        }
+      ],
+      "explanation": "Recurrence risk is highest in the first days after a minor stroke or high-risk TIA. Short-term aspirin plus clopidogrel lowers early recurrence, and the benefit is confined to about the first 3 weeks. Aspirin plus ticagrelor for 30 days is a weaker-recommended alternative. Long-term DAPT is not recommended for stroke prevention unless the patient has acute coronary disease or a recent stent. If the cause is AF, anticoagulate (usually with a DOAC) instead of using antiplatelets.",
+      "provenance": "generated",
+      "sources": [
+        "Antiplatelet"
+      ],
+      "reviewed": false,
+      "revised_from_flag": 7
+    },
+    {
+      "id": "tia-and-stroke-prevention--tia-statin-therapy",
+      "group": "Neurology",
+      "cluster": "TIA and stroke prevention",
+      "kind": "condition",
+      "yield": "core",
+      "question": "After an ischaemic stroke or TIA, what lipid-lowering drug do you start, what LDL target do you aim for, and what do you add if the target isn't reached?",
+      "items": [
+        {
+          "short": "High-potency statin",
+          "detail": "E.g. atorvastatin 40–80 mg or rosuvastatin 20–40 mg daily, regardless of baseline cholesterol, if atherosclerosis may have contributed and life expectancy is reasonable.",
+          "accept": [
+            "high-dose statin",
+            "high-intensity statin",
+            "atorvastatin 80",
+            "atorvastatin 40 to 80",
+            "rosuvastatin"
+          ]
+        },
+        {
+          "short": "LDL below 1.8 mmol/L",
+          "detail": "Strong recommendation for secondary prevention of atherosclerotic cardiovascular disease after ischaemic stroke/TIA.",
+          "accept": [
+            "LDL under 1.8",
+            "LDL less than 1.8",
+            "target LDL below 1.8",
+            "LDL under 70"
+          ]
+        },
+        {
+          "short": "Add ezetimibe",
+          "detail": "10 mg daily if LDL stays ≥1.8 on the maximum tolerated statin, or with a lower-dose statin if the high dose isn't tolerated.",
+          "accept": [
+            "ezetimibe",
+            "add ezetimibe if not at target",
+            "statin plus ezetimibe"
+          ]
+        }
+      ],
+      "explanation": "No absolute cardiovascular risk calculation is needed: ischaemic stroke/TIA is already established atherosclerotic disease. If LDL is still above target on statin plus ezetimibe, a PCSK9 inhibitor (e.g. evolocumab) is the next step. Check lipids and LFTs at baseline and at follow-up. Statins are not used routinely after intracerebral haemorrhage. Antiplatelets and lifestyle changes are separate secondary-prevention measures.",
+      "provenance": "generated",
+      "sources": [
+        "Statin"
+      ],
+      "reviewed": false,
+      "revised_from_flag": 2
+    },
+    {
+      "id": "tia-and-stroke-prevention--carotid-endarterectomy-indications",
+      "group": "Neurology",
+      "cluster": "TIA and stroke prevention",
+      "kind": "condition",
+      "yield": "high",
+      "question": "When is carotid endarterectomy indicated after an anterior circulation TIA or minor stroke?",
+      "items": [
+        {
+          "short": "Symptomatic stenosis 70-99%",
+          "detail": "Ipsilateral to symptoms; greatest benefit from surgery.",
+          "accept": [
+            "70 to 99 percent stenosis on the symptomatic side",
+            "severe symptomatic carotid stenosis over 70%",
+            "ipsilateral stenosis of 70-99%"
+          ]
+        },
+        {
+          "short": "Selected 50-69% stenosis",
+          "detail": "Consider in low surgical risk patients, with more benefit in men.",
+          "accept": [
+            "consider for 50 to 69 percent stenosis",
+            "moderate stenosis 50-69% in selected patients",
+            "50-69% if low surgical risk"
+          ]
+        },
+        {
+          "short": "Within 2 weeks of event",
+          "detail": "Benefit falls rapidly with delay because early recurrence risk is highest.",
+          "accept": [
+            "within 14 days",
+            "within a fortnight",
+            "within two weeks of symptoms"
+          ]
+        },
+        {
+          "short": "Not for complete occlusion",
+          "detail": "Also not for stenosis below 50%; manage medically.",
+          "accept": [
+            "not if fully occluded",
+            "not for 100% occlusion",
+            "don't operate on a totally occluded carotid"
+          ]
+        }
+      ],
+      "explanation": "Image the carotids urgently in anterior circulation TIA, because early endarterectomy for significant symptomatic stenosis prevents stroke. Stenting is an alternative in selected patients.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cauda-equina-syndrome--ces-red-flags",
+      "group": "Neurology",
+      "cluster": "Cauda equina syndrome",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In a patient with back pain, what symptoms are red flags for cauda equina syndrome?",
+      "items": [
+        {
+          "short": "Saddle anaesthesia",
+          "detail": "Numbness of perineum, buttocks and inner thighs; ask about altered sensation when wiping.",
+          "accept": [
+            "perineal numbness",
+            "saddle numbness",
+            "numbness around the bottom and inner thighs",
+            "altered sensation when wiping"
+          ]
+        },
+        {
+          "short": "Urinary retention",
+          "detail": "Early: hesitancy, poor stream, reduced bladder sensation. Late: painless retention with overflow incontinence.",
+          "accept": [
+            "can't pass urine",
+            "difficulty passing urine",
+            "painless retention with overflow",
+            "retention of urine"
+          ]
+        },
+        {
+          "short": "Faecal incontinence",
+          "detail": "Loss of bowel control or awareness; usually late and implies poorer prognosis.",
+          "accept": [
+            "bowel incontinence",
+            "loss of bowel control",
+            "incontinence of faeces"
+          ]
+        },
+        {
+          "short": "Bilateral sciatica",
+          "detail": "Bilateral or alternating radicular leg pain suggests a large central disc.",
+          "accept": [
+            "sciatica in both legs",
+            "bilateral radicular pain",
+            "alternating sciatica"
+          ]
+        },
+        {
+          "short": "Progressive leg weakness",
+          "detail": "New or worsening motor deficit, often asymmetric LMN pattern.",
+          "accept": [
+            "worsening leg weakness",
+            "progressive motor deficit in the legs",
+            "new or worsening weakness in the legs"
+          ]
+        },
+        {
+          "short": "Sexual dysfunction",
+          "detail": "New erectile dysfunction or loss of genital sensation.",
+          "accept": [
+            "erectile dysfunction",
+            "loss of genital sensation",
+            "new impotence"
+          ]
+        }
+      ],
+      "explanation": "Cauda equina is a clinical diagnosis made on symptoms; any back pain with saddle or sphincter symptoms needs emergency MRI. Outcomes are best if decompressed before established retention (CES-R).",
+      "provenance": "generated",
+      "sources": [
+        "Cauda Equina Syndrome"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cauda-equina-syndrome--ces-examination",
+      "group": "Neurology",
+      "cluster": "Cauda equina syndrome",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What examination findings would you look for when assessing suspected cauda equina syndrome?",
+      "items": [
+        {
+          "short": "Reduced perianal sensation",
+          "detail": "Test S2–S5 dermatomes to light touch and pinprick.",
+          "accept": [
+            "perianal numbness",
+            "reduced S2 to S5 sensation",
+            "reduced saddle sensation",
+            "perianal sensory loss"
+          ]
+        },
+        {
+          "short": "Reduced anal tone",
+          "detail": "On PR exam, including voluntary squeeze; normal tone does not exclude CES.",
+          "accept": [
+            "lax anal tone on PR",
+            "decreased anal tone",
+            "weak anal squeeze",
+            "poor sphincter tone on PR"
+          ]
+        },
+        {
+          "short": "Elevated post-void residual",
+          "detail": "Bladder scan after voiding; residual >200 mL is concerning.",
+          "accept": [
+            "high post-void residual",
+            "large residual on bladder scan",
+            "residual over 200 mL",
+            "raised PVR"
+          ]
+        },
+        {
+          "short": "Lower limb LMN signs",
+          "detail": "Weakness, reduced tone, hyporeflexia, especially absent ankle jerks.",
+          "accept": [
+            "lower motor neurone signs in the legs",
+            "absent ankle reflexes",
+            "hyporeflexia, reduced tone and weakness in the legs",
+            "LMN signs in the legs"
+          ]
+        },
+        {
+          "short": "Lower limb sensory loss",
+          "detail": "Dermatomal deficits, often bilateral and asymmetric.",
+          "accept": [
+            "dermatomal sensory loss in the legs",
+            "reduced sensation in the legs",
+            "numbness in the legs"
+          ]
+        }
+      ],
+      "explanation": "Roots below the conus are peripheral nerves, so CES gives LMN signs; UMN signs or a positive Babinski suggest conus or cord pathology instead.",
+      "provenance": "generated",
+      "sources": [
+        "Cauda Equina Syndrome"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cauda-equina-syndrome--ces-investigation",
+      "group": "Neurology",
+      "cluster": "Cauda equina syndrome",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the investigation of choice for suspected cauda equina syndrome, and what would you use if it is contraindicated?",
+      "items": [
+        {
+          "short": "Emergency MRI lumbosacral spine",
+          "detail": "Same-day, ideally within hours of presentation; do not delay for outpatient imaging.",
+          "accept": [
+            "urgent MRI lumbar spine",
+            "same-day MRI spine",
+            "emergency MRI L-spine",
+            "MRI of the lumbosacral spine urgently"
+          ]
+        },
+        {
+          "short": "CT myelogram if MRI contraindicated",
+          "detail": "E.g. incompatible pacemaker or unavailable MRI.",
+          "accept": [
+            "CT myelography",
+            "CT myelogram if they can't have an MRI",
+            "CT myelogram if MRI unavailable"
+          ]
+        }
+      ],
+      "explanation": "Suspected CES is a surgical emergency, so get an emergency MRI and involve neurosurgery or orthopaedics early. Plain X-ray has no role in excluding it.",
+      "provenance": "generated",
+      "sources": [
+        "Cauda Equina Syndrome"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cauda-equina-syndrome--ces-causes",
+      "group": "Neurology",
+      "cluster": "Cauda equina syndrome",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the causes of cauda equina syndrome?",
+      "items": [
+        {
+          "short": "Central disc herniation",
+          "detail": "Commonest cause, typically L4/5 or L5/S1.",
+          "accept": [
+            "central disc prolapse",
+            "slipped disc",
+            "large central disc",
+            "disc herniation"
+          ]
+        },
+        {
+          "short": "Metastatic malignancy",
+          "detail": "Breast, prostate, lung, renal, thyroid, myeloma; consider dexamethasone and oncology input.",
+          "accept": [
+            "spinal metastases",
+            "mets",
+            "metastatic compression",
+            "malignant compression"
+          ]
+        },
+        {
+          "short": "Spinal epidural abscess",
+          "detail": "Fever, IV drug use, diabetes, recent spinal procedure.",
+          "accept": [
+            "epidural abscess",
+            "spinal abscess"
+          ]
+        },
+        {
+          "short": "Epidural haematoma",
+          "detail": "Anticoagulation or after spinal surgery or neuraxial anaesthesia.",
+          "accept": [
+            "spinal haematoma",
+            "spinal epidural haematoma",
+            "bleed in the epidural space"
+          ]
+        },
+        {
+          "short": "Trauma",
+          "detail": "Fractures or retropulsed fragments compressing the canal.",
+          "accept": [
+            "spinal fracture",
+            "spinal injury",
+            "traumatic fracture with retropulsion"
+          ]
+        },
+        {
+          "short": "Spinal stenosis",
+          "detail": "Severe lumbar canal stenosis, usually more gradual onset.",
+          "accept": [
+            "lumbar canal stenosis",
+            "narrowing of the spinal canal",
+            "lumbar spinal stenosis"
+          ]
+        }
+      ],
+      "explanation": "Most CES comes from a large central lumbar disc. Always think malignancy, infection or haematoma when there is fever, cancer history or anticoagulation.",
+      "provenance": "generated",
+      "sources": [
+        "Cauda Equina Syndrome"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cauda-equina-syndrome--ces-management",
+      "group": "Neurology",
+      "cluster": "Cauda equina syndrome",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the management of confirmed cauda equina syndrome due to disc herniation?",
+      "items": [
+        {
+          "short": "Urgent surgical decompression",
+          "detail": "Emergency discectomy or laminectomy by spinal surgeons, as soon as possible after MRI confirmation.",
+          "accept": [
+            "emergency decompression",
+            "emergency spinal surgery",
+            "urgent discectomy",
+            "laminectomy",
+            "decompressive surgery"
+          ]
+        },
+        {
+          "short": "Catheterise if retention",
+          "detail": "IDC for bladder decompression while awaiting surgery.",
+          "accept": [
+            "urinary catheter",
+            "IDC",
+            "indwelling catheter",
+            "catheterise the bladder",
+            "Foley catheter"
+          ]
+        },
+        {
+          "short": "Analgesia",
+          "detail": "Adequate pain relief while awaiting theatre.",
+          "accept": [
+            "pain relief",
+            "painkillers",
+            "analgesics"
+          ]
+        }
+      ],
+      "explanation": "Early decompression gives the best chance of preserving bladder, bowel and sexual function. Delay, especially after retention develops, worsens long-term outcomes.",
+      "provenance": "generated",
+      "sources": [
+        "Cauda Equina Syndrome"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "idiopathic-intracranial-hypertension--iih-risk-factors",
+      "group": "Neurology",
+      "cluster": "Idiopathic intracranial hypertension",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Who gets idiopathic intracranial hypertension? List the risk factors.",
+      "items": [
+        {
+          "short": "Obesity",
+          "detail": "Strongest risk factor; recent weight gain is particularly associated.",
+          "accept": [
+            "overweight",
+            "high BMI",
+            "recent weight gain"
+          ]
+        },
+        {
+          "short": "Women of childbearing age",
+          "detail": "Typically 15–45 years.",
+          "accept": [
+            "young women",
+            "women of reproductive age",
+            "females aged 15 to 45"
+          ]
+        },
+        {
+          "short": "Tetracyclines",
+          "detail": "Doxycycline and minocycline, e.g. in acne treatment.",
+          "accept": [
+            "doxycycline",
+            "minocycline",
+            "tetracycline antibiotics for acne"
+          ]
+        },
+        {
+          "short": "Vitamin A derivatives",
+          "detail": "Isotretinoin, high-dose vitamin A.",
+          "accept": [
+            "retinoids",
+            "isotretinoin",
+            "Roaccutane",
+            "high-dose vitamin A",
+            "hypervitaminosis A"
+          ]
+        },
+        {
+          "short": "Other drugs",
+          "detail": "Corticosteroid withdrawal, growth hormone, lithium.",
+          "accept": [
+            "steroid withdrawal",
+            "corticosteroid withdrawal",
+            "growth hormone",
+            "lithium"
+          ]
+        },
+        {
+          "short": "Endocrine conditions",
+          "detail": "E.g. polycystic ovary syndrome, Addison disease, hypoparathyroidism.",
+          "accept": [
+            "PCOS",
+            "polycystic ovary syndrome",
+            "Addison's disease",
+            "hypoparathyroidism",
+            "endocrine disorders"
+          ]
+        }
+      ],
+      "explanation": "The classic patient is a young obese woman, sometimes on doxycycline or isotretinoin for acne. Always take a drug history and stop the culprit.",
+      "provenance": "generated",
+      "sources": [
+        "Idiopathic Intracranial Hypertension"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "idiopathic-intracranial-hypertension--iih-symptoms",
+      "group": "Neurology",
+      "cluster": "Idiopathic intracranial hypertension",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the presenting symptoms of idiopathic intracranial hypertension?",
+      "items": [
+        {
+          "short": "Headache",
+          "detail": "Daily, worse lying down, on waking and with Valsalva.",
+          "accept": [
+            "headaches",
+            "morning headache",
+            "headache worse lying down",
+            "headache worse on coughing or straining"
+          ]
+        },
+        {
+          "short": "Transient visual obscurations",
+          "detail": "Seconds-long greying or blackouts of vision, often on standing or bending.",
+          "accept": [
+            "TVOs",
+            "brief greying out of vision",
+            "transient blackouts of vision",
+            "momentary loss of vision on standing or bending"
+          ]
+        },
+        {
+          "short": "Pulsatile tinnitus",
+          "detail": "Whooshing synchronous with the heartbeat.",
+          "accept": [
+            "whooshing in the ears",
+            "hearing the heartbeat in the ears",
+            "pulse-synchronous tinnitus"
+          ]
+        },
+        {
+          "short": "Horizontal diplopia",
+          "detail": "From a false-localising CN VI palsy.",
+          "accept": [
+            "double vision",
+            "sixth nerve palsy",
+            "abducens palsy",
+            "CN6 palsy"
+          ]
+        },
+        {
+          "short": "Visual field loss",
+          "detail": "Enlarged blind spot, then peripheral constriction; can progress to blindness.",
+          "accept": [
+            "enlarged blind spot",
+            "peripheral vision loss",
+            "constricted visual fields",
+            "visual field defects"
+          ]
+        },
+        {
+          "short": "Nausea and vomiting",
+          "detail": "Features of raised intracranial pressure.",
+          "accept": [
+            "nausea",
+            "vomiting",
+            "feeling sick"
+          ]
+        }
+      ],
+      "explanation": "Vision is what is at stake: IIH can cause permanent visual loss, so formal visual fields and fundoscopy guide urgency.",
+      "provenance": "generated",
+      "sources": [
+        "Idiopathic Intracranial Hypertension"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "idiopathic-intracranial-hypertension--iih-papilloedema-signs",
+      "group": "Neurology",
+      "cluster": "Idiopathic intracranial hypertension",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What would you see on fundoscopy in papilloedema?",
+      "items": [
+        {
+          "short": "Blurred disc margins",
+          "detail": "Usually bilateral; nasal margins blur first.",
+          "accept": [
+            "indistinct disc margins",
+            "fuzzy disc edges",
+            "blurring of the optic disc margins",
+            "loss of clear disc margin"
+          ]
+        },
+        {
+          "short": "Disc swelling and elevation",
+          "detail": "Hyperaemic, raised optic disc with loss of the optic cup.",
+          "accept": [
+            "swollen optic disc",
+            "raised disc",
+            "optic disc oedema",
+            "loss of the optic cup",
+            "hyperaemic disc"
+          ]
+        },
+        {
+          "short": "Obscured vessels at disc margin",
+          "detail": "Vessels disappear as they cross the swollen nerve fibre layer.",
+          "accept": [
+            "vessel obscuration",
+            "blood vessels disappear at the disc edge",
+            "vessels obscured as they cross the disc"
+          ]
+        },
+        {
+          "short": "Loss of spontaneous venous pulsations",
+          "detail": "Venous engorgement; absence alone is not diagnostic as 10–20% of normals lack them.",
+          "accept": [
+            "absent venous pulsations",
+            "loss of SVPs",
+            "venous engorgement",
+            "engorged retinal veins"
+          ]
+        },
+        {
+          "short": "Peripapillary haemorrhages",
+          "detail": "Flame haemorrhages and cotton wool spots around the disc.",
+          "accept": [
+            "flame haemorrhages",
+            "haemorrhages around the disc",
+            "splinter haemorrhages at the disc",
+            "cotton wool spots around the disc"
+          ]
+        }
+      ],
+      "explanation": "Papilloedema means disc swelling from raised ICP and is usually bilateral. Visual acuity is typically preserved early, unlike optic neuritis.",
+      "provenance": "generated",
+      "sources": [
+        "Papilloedema",
+        "Idiopathic Intracranial Hypertension"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "idiopathic-intracranial-hypertension--iih-investigations",
+      "group": "Neurology",
+      "cluster": "Idiopathic intracranial hypertension",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What investigations would you arrange for suspected idiopathic intracranial hypertension?",
+      "items": [
+        {
+          "short": "MRI brain with MR venography",
+          "detail": "Urgent; excludes mass, hydrocephalus and cerebral venous sinus thrombosis. May show empty sella.",
+          "accept": [
+            "MRI and MRV",
+            "MRI head with venogram",
+            "MR venogram",
+            "urgent neuroimaging with venography"
+          ]
+        },
+        {
+          "short": "LP opening pressure",
+          "detail": "After imaging, lateral decubitus; raised opening pressure is >25 cmH2O in adults.",
+          "accept": [
+            "lumbar puncture",
+            "LP",
+            "measure CSF opening pressure",
+            "spinal tap with opening pressure"
+          ]
+        },
+        {
+          "short": "CSF analysis",
+          "detail": "Normal protein, glucose and cell count is required for diagnosis.",
+          "accept": [
+            "CSF protein, glucose and cell count",
+            "send CSF for analysis",
+            "CSF microscopy and biochemistry"
+          ]
+        },
+        {
+          "short": "Formal visual fields and acuity",
+          "detail": "Baseline perimetry and OCT by ophthalmology to monitor disease.",
+          "accept": [
+            "perimetry",
+            "visual field testing",
+            "OCT",
+            "ophthalmology review",
+            "visual acuity"
+          ]
+        }
+      ],
+      "explanation": "IIH is a diagnosis of exclusion: imaging must come before LP, and venous sinus thrombosis must be excluded with venography because it mimics IIH.",
+      "provenance": "generated",
+      "sources": [
+        "Idiopathic Intracranial Hypertension",
+        "Papilloedema"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "idiopathic-intracranial-hypertension--iih-management",
+      "group": "Neurology",
+      "cluster": "Idiopathic intracranial hypertension",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the lifestyle, medication and surgical management options for idiopathic intracranial hypertension?",
+      "items": [
+        {
+          "short": "Weight loss",
+          "detail": "Only disease-modifying therapy; 5–10% loss can induce remission. Consider bariatric surgery.",
+          "accept": [
+            "lose weight",
+            "weight reduction",
+            "bariatric surgery",
+            "dietary weight loss"
+          ]
+        },
+        {
+          "short": "Acetazolamide",
+          "detail": "First-line drug; reduces CSF production. Watch for paraesthesia, altered taste, hypokalaemia, renal stones.",
+          "accept": [
+            "Diamox",
+            "carbonic anhydrase inhibitor"
+          ]
+        },
+        {
+          "short": "Stop causative drugs",
+          "detail": "E.g. tetracyclines, isotretinoin.",
+          "accept": [
+            "stop tetracyclines",
+            "stop isotretinoin",
+            "withdraw offending medications",
+            "stop precipitating drugs"
+          ]
+        },
+        {
+          "short": "Topiramate",
+          "detail": "Alternative or adjunct; helps headache and promotes weight loss.",
+          "accept": [
+            "Topamax"
+          ]
+        },
+        {
+          "short": "Surgery for threatened vision",
+          "detail": "CSF shunting, optic nerve sheath fenestration or venous sinus stenting.",
+          "accept": [
+            "CSF shunt",
+            "VP or LP shunt",
+            "optic nerve sheath fenestration",
+            "venous sinus stenting"
+          ]
+        }
+      ],
+      "explanation": "Weight loss plus acetazolamide is the mainstay. Rapidly worsening vision is an emergency needing urgent neurosurgical or ophthalmic intervention, not just more medication.",
+      "provenance": "generated",
+      "sources": [
+        "Idiopathic Intracranial Hypertension",
+        "Acetazolamide"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "carpal-tunnel-syndrome--cts-exam-signs",
+      "group": "Neurology",
+      "cluster": "Carpal tunnel syndrome",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What would you look for when examining a patient with suspected carpal tunnel syndrome?",
+      "items": [
+        {
+          "short": "Thenar wasting",
+          "detail": "Abductor pollicis brevis wasting indicates severe or longstanding compression.",
+          "accept": [
+            "wasting of the thenar eminence",
+            "APB wasting",
+            "thenar muscle atrophy"
+          ]
+        },
+        {
+          "short": "Weak thumb abduction",
+          "detail": "Test abductor pollicis brevis against resistance.",
+          "accept": [
+            "APB weakness",
+            "weakness of abductor pollicis brevis",
+            "weak thumb abduction against resistance"
+          ]
+        },
+        {
+          "short": "Lateral 3½ digit sensory loss",
+          "detail": "Palmar thumb, index, middle and radial ring finger; thenar eminence spared.",
+          "accept": [
+            "sensory loss in the lateral three and a half fingers",
+            "numbness in median nerve distribution",
+            "reduced sensation in thumb, index and middle finger",
+            "median nerve sensory loss"
+          ]
+        },
+        {
+          "short": "Tinel sign",
+          "detail": "Tapping over the carpal tunnel reproduces paraesthesia.",
+          "accept": [
+            "Tinel's test",
+            "Tinel's",
+            "tapping over the carpal tunnel"
+          ]
+        },
+        {
+          "short": "Phalen test",
+          "detail": "Sustained wrist flexion for 60 seconds reproduces symptoms.",
+          "accept": [
+            "Phalen's sign",
+            "Phalen's manoeuvre",
+            "sustained wrist flexion test"
+          ]
+        },
+        {
+          "short": "Carpal compression test",
+          "detail": "Durkan test: direct pressure over the tunnel for 30 seconds reproduces symptoms.",
+          "accept": [
+            "Durkan's test",
+            "direct pressure over the carpal tunnel",
+            "median nerve compression test"
+          ]
+        }
+      ],
+      "explanation": "Thenar eminence sensation is spared because the palmar cutaneous branch leaves the median nerve before the tunnel. This helps distinguish CTS from a more proximal median nerve lesion.",
+      "provenance": "generated",
+      "sources": [
+        "Carpal Tunnel Syndrome"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "carpal-tunnel-syndrome--cts-risk-factors",
+      "group": "Neurology",
+      "cluster": "Carpal tunnel syndrome",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the risk factors and associated conditions for carpal tunnel syndrome?",
+      "items": [
+        {
+          "short": "Pregnancy",
+          "detail": "Fluid retention; often resolves postpartum.",
+          "accept": [
+            "being pregnant"
+          ]
+        },
+        {
+          "short": "Hypothyroidism",
+          "detail": "Check TSH.",
+          "accept": [
+            "underactive thyroid",
+            "myxoedema",
+            "low thyroid"
+          ]
+        },
+        {
+          "short": "Diabetes",
+          "detail": "Check HbA1c; also predisposes to neuropathy.",
+          "accept": [
+            "diabetes mellitus",
+            "DM",
+            "diabetic"
+          ]
+        },
+        {
+          "short": "Rheumatoid arthritis",
+          "detail": "Synovitis of flexor tendons narrows the tunnel.",
+          "accept": [
+            "RA",
+            "rheumatoid"
+          ]
+        },
+        {
+          "short": "Obesity",
+          "detail": "Independent risk factor.",
+          "accept": [
+            "high BMI",
+            "overweight"
+          ]
+        },
+        {
+          "short": "Acromegaly",
+          "detail": "Soft tissue overgrowth.",
+          "accept": [
+            "growth hormone excess",
+            "GH excess"
+          ]
+        },
+        {
+          "short": "Repetitive wrist use",
+          "detail": "Vibrating tools, repetitive flexion and extension.",
+          "accept": [
+            "vibrating tools",
+            "repetitive wrist movements",
+            "repetitive wrist flexion and extension",
+            "occupational wrist overuse"
+          ]
+        },
+        {
+          "short": "Dialysis and amyloidosis",
+          "detail": "Beta-2 microglobulin or amyloid deposition.",
+          "accept": [
+            "haemodialysis",
+            "renal failure on dialysis",
+            "amyloid",
+            "beta-2 microglobulin amyloidosis"
+          ]
+        }
+      ],
+      "explanation": "Remember the mnemonic of fluid, inflammation and infiltration narrowing the tunnel. Screen for treatable systemic causes such as hypothyroidism and diabetes.",
+      "provenance": "generated",
+      "sources": [
+        "Carpal Tunnel Syndrome"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "carpal-tunnel-syndrome--cts-nerve-conduction",
+      "group": "Neurology",
+      "cluster": "Carpal tunnel syndrome",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What findings on nerve conduction studies and EMG support carpal tunnel syndrome?",
+      "items": [
+        {
+          "short": "Prolonged sensory latency",
+          "detail": "Median sensory conduction slowed across the wrist; earliest and most sensitive finding.",
+          "accept": [
+            "prolonged median sensory latency",
+            "slowed median sensory conduction across the wrist",
+            "delayed sensory latency",
+            "reduced sensory conduction velocity"
+          ]
+        },
+        {
+          "short": "Prolonged distal motor latency",
+          "detail": "Median motor latency to abductor pollicis brevis is delayed.",
+          "accept": [
+            "prolonged DML",
+            "delayed median motor latency",
+            "slowed motor conduction to APB"
+          ]
+        },
+        {
+          "short": "Reduced SNAP amplitude",
+          "detail": "Reflects axonal loss in more severe disease.",
+          "accept": [
+            "reduced sensory nerve action potential amplitude",
+            "low sensory amplitudes",
+            "small SNAPs"
+          ]
+        },
+        {
+          "short": "Reduced CMAP amplitude",
+          "detail": "Motor axonal loss in severe disease.",
+          "accept": [
+            "reduced compound muscle action potential amplitude",
+            "low motor amplitudes",
+            "small CMAPs"
+          ]
+        },
+        {
+          "short": "Denervation of APB on EMG",
+          "detail": "Fibrillations indicate severe disease.",
+          "accept": [
+            "fibrillation potentials in APB",
+            "fibrillations on EMG",
+            "denervation changes in abductor pollicis brevis"
+          ]
+        }
+      ],
+      "explanation": "NCS confirm the diagnosis, grade severity and exclude mimics such as C6–7 radiculopathy. Demyelination causes slowing and delayed latency; axonal loss causes reduced amplitude.",
+      "provenance": "generated",
+      "sources": [
+        "Carpal Tunnel Syndrome"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "carpal-tunnel-syndrome--cts-management",
+      "group": "Neurology",
+      "cluster": "Carpal tunnel syndrome",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the management of carpal tunnel syndrome?",
+      "items": [
+        {
+          "short": "Activity modification",
+          "detail": "Avoid repetitive wrist flexion and vibrating tools.",
+          "accept": [
+            "avoid repetitive wrist movements",
+            "avoid vibrating tools",
+            "modify activities",
+            "ergonomic changes"
+          ]
+        },
+        {
+          "short": "Night wrist splint",
+          "detail": "Neutral position splint; first-line for mild to moderate disease.",
+          "accept": [
+            "wrist splint",
+            "night splint",
+            "splinting",
+            "neutral wrist splint",
+            "wrist brace"
+          ]
+        },
+        {
+          "short": "Corticosteroid injection",
+          "detail": "Into the carpal tunnel; good short-term relief, but symptoms often recur.",
+          "accept": [
+            "steroid injection",
+            "local steroid injection",
+            "injection into the carpal tunnel"
+          ]
+        },
+        {
+          "short": "Treat underlying cause",
+          "detail": "E.g. thyroxine for hypothyroidism, diabetes control; reassure in pregnancy.",
+          "accept": [
+            "treat hypothyroidism with thyroxine",
+            "optimise diabetes control",
+            "manage reversible causes",
+            "treat the underlying condition"
+          ]
+        },
+        {
+          "short": "Carpal tunnel release",
+          "detail": "Surgical division of the transverse carpal ligament, open or endoscopic; definitive treatment.",
+          "accept": [
+            "carpal tunnel decompression",
+            "surgical decompression",
+            "division of the transverse carpal ligament",
+            "flexor retinaculum release",
+            "surgery"
+          ]
+        }
+      ],
+      "explanation": "Start with splinting and injection for mild to moderate symptoms, and go to surgery for severe disease. Oral NSAIDs and diuretics are not effective.",
+      "provenance": "generated",
+      "sources": [
+        "Carpal Tunnel Syndrome"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "carpal-tunnel-syndrome--cts-surgery-indications",
+      "group": "Neurology",
+      "cluster": "Carpal tunnel syndrome",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the indications for surgical carpal tunnel release?",
+      "items": [
+        {
+          "short": "Thenar wasting",
+          "detail": "Motor involvement suggests axonal loss and risk of permanent deficit.",
+          "accept": [
+            "wasting of the thenar eminence",
+            "APB wasting",
+            "motor involvement",
+            "thenar weakness"
+          ]
+        },
+        {
+          "short": "Persistent sensory loss",
+          "detail": "Constant numbness rather than intermittent paraesthesia.",
+          "accept": [
+            "constant numbness",
+            "permanent numbness",
+            "fixed sensory deficit"
+          ]
+        },
+        {
+          "short": "Failed conservative management",
+          "detail": "Ongoing symptoms despite splinting or injection.",
+          "accept": [
+            "no improvement with splinting",
+            "symptoms despite steroid injection",
+            "refractory to conservative treatment",
+            "failed splint or injection"
+          ]
+        },
+        {
+          "short": "Severe nerve conduction findings",
+          "detail": "Axonal loss or denervation on NCS and EMG.",
+          "accept": [
+            "axonal loss on nerve conduction studies",
+            "denervation on EMG",
+            "severe NCS",
+            "severe nerve conduction study results"
+          ]
+        }
+      ],
+      "explanation": "Constant symptoms or motor signs mean the nerve is being damaged, so decompress early before irreversible wasting sets in.",
+      "provenance": "generated",
+      "sources": [
+        "Carpal Tunnel Syndrome"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "antiepileptic-drugs--valproate-adverse-effects",
+      "group": "Neurology",
+      "cluster": "Antiepileptic drugs",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the key adverse effects of sodium valproate?",
+      "items": [
+        {
+          "short": "Teratogenicity",
+          "detail": "~10% major malformations (neural tube defects, cardiac, clefts); 30–40% neurodevelopmental disorders, including lower IQ and autism.",
+          "accept": [
+            "teratogenic",
+            "birth defects",
+            "neural tube defects",
+            "fetal valproate syndrome",
+            "harmful to the baby in pregnancy"
+          ]
+        },
+        {
+          "short": "Hepatotoxicity",
+          "detail": "Rare but potentially fatal. Highest risk in children <2 years, polytherapy and mitochondrial disease (POLG). Check LFTs.",
+          "accept": [
+            "liver failure",
+            "liver damage",
+            "liver toxicity",
+            "hepatic failure"
+          ]
+        },
+        {
+          "short": "Pancreatitis",
+          "detail": "Rare but serious. Suspect with abdominal pain and vomiting; check lipase.",
+          "accept": [
+            "acute pancreatitis"
+          ]
+        },
+        {
+          "short": "Thrombocytopenia",
+          "detail": "Dose-related. Can impair platelet function; check FBC before surgery.",
+          "accept": [
+            "low platelets",
+            "reduced platelet count",
+            "platelet dysfunction"
+          ]
+        },
+        {
+          "short": "Weight gain",
+          "detail": "Common, with increased appetite. Associated with insulin resistance and PCOS-like features.",
+          "accept": [
+            "putting on weight",
+            "increased appetite"
+          ]
+        },
+        {
+          "short": "Tremor",
+          "detail": "Dose-related postural tremor, common.",
+          "accept": [
+            "postural tremor",
+            "shaking hands"
+          ]
+        },
+        {
+          "short": "Hair loss",
+          "detail": "Usually transient thinning; regrowth may be curly.",
+          "accept": [
+            "alopecia",
+            "hair thinning",
+            "curly hair regrowth"
+          ]
+        }
+      ],
+      "explanation": "Valproate is highly effective for generalised epilepsy, but it is the most teratogenic antiseizure medication. Avoid it in women of childbearing potential unless there is no alternative. Also remember hyperammonaemic encephalopathy in a drowsy patient with normal LFTs.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "antiepileptic-drugs--carbamazepine-adverse-effects",
+      "group": "Neurology",
+      "cluster": "Antiepileptic drugs",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the key adverse effects of carbamazepine?",
+      "items": [
+        {
+          "short": "Severe cutaneous reactions",
+          "detail": "SJS/TEN and DRESS. Test for HLA-B*15:02 in Han Chinese and Southeast Asian ancestry before starting.",
+          "accept": [
+            "Stevens-Johnson syndrome",
+            "toxic epidermal necrolysis",
+            "SJS/TEN",
+            "DRESS",
+            "serious skin rash"
+          ]
+        },
+        {
+          "short": "Hyponatraemia",
+          "detail": "SIADH-like effect; worse in the elderly and with diuretics. Monitor sodium.",
+          "accept": [
+            "low sodium",
+            "SIADH",
+            "low serum sodium"
+          ]
+        },
+        {
+          "short": "Blood dyscrasias",
+          "detail": "Leucopenia is common. Agranulocytosis and aplastic anaemia are rare; check FBC.",
+          "accept": [
+            "bone marrow suppression",
+            "leucopenia",
+            "agranulocytosis",
+            "aplastic anaemia",
+            "low white cell count"
+          ]
+        },
+        {
+          "short": "Hepatotoxicity",
+          "detail": "Ranges from raised LFTs to hepatitis. Monitor LFTs.",
+          "accept": [
+            "liver toxicity",
+            "hepatitis",
+            "deranged LFTs",
+            "raised liver enzymes",
+            "liver damage"
+          ]
+        },
+        {
+          "short": "Dizziness, ataxia, diplopia",
+          "detail": "Dose-related neurotoxicity, especially at initiation or with toxicity.",
+          "accept": [
+            "dizziness, unsteadiness and double vision",
+            "dose-related neurotoxicity",
+            "unsteady gait and double vision",
+            "incoordination"
+          ]
+        },
+        {
+          "short": "Enzyme induction interactions",
+          "detail": "Strong CYP3A4 inducer, so the COCP fails and warfarin and DOAC levels fall. Also induces its own metabolism.",
+          "accept": [
+            "enzyme inducer",
+            "CYP3A4 inducer",
+            "liver enzyme inducer",
+            "P450 induction",
+            "makes the pill fail"
+          ]
+        },
+        {
+          "short": "Teratogenicity",
+          "detail": "Neural tube defects and other malformations; Australian pregnancy category D.",
+          "accept": [
+            "teratogenic",
+            "neural tube defects",
+            "birth defects",
+            "fetal malformations",
+            "category D in pregnancy"
+          ]
+        }
+      ],
+      "explanation": "Carbamazepine's dangers are rash (genotype-linked SJS), low sodium, low white cells and interactions. Ask about ancestry, sodium and contraception before prescribing.",
+      "provenance": "generated",
+      "sources": [
+        "Carbamazepine"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "antiepileptic-drugs--lamotrigine-adverse-effects",
+      "group": "Neurology",
+      "cluster": "Antiepileptic drugs",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the key adverse effects of lamotrigine?",
+      "items": [
+        {
+          "short": "Serious rash (SJS/TEN)",
+          "detail": "Mostly in the first 8 weeks. Risk rises with fast titration, valproate co-therapy and in children. Stop at first sign.",
+          "accept": [
+            "Stevens-Johnson syndrome",
+            "toxic epidermal necrolysis",
+            "severe rash",
+            "life-threatening skin reaction",
+            "severe skin reaction"
+          ]
+        },
+        {
+          "short": "Dizziness and ataxia",
+          "detail": "Common, dose-related.",
+          "accept": [
+            "dizziness and unsteadiness",
+            "unsteady gait",
+            "poor coordination",
+            "dizzy and unsteady"
+          ]
+        },
+        {
+          "short": "Diplopia or blurred vision",
+          "detail": "Common, dose-related.",
+          "accept": [
+            "double vision",
+            "blurry vision",
+            "visual disturbance"
+          ]
+        },
+        {
+          "short": "Headache",
+          "detail": "Common, especially early in treatment.",
+          "accept": [
+            "headaches"
+          ]
+        },
+        {
+          "short": "Insomnia",
+          "detail": "Can be activating; give the dose in the morning if sleep is affected.",
+          "accept": [
+            "trouble sleeping",
+            "sleep disturbance",
+            "poor sleep",
+            "can't sleep"
+          ]
+        },
+        {
+          "short": "Nausea",
+          "detail": "Common GI effect, usually early.",
+          "accept": [
+            "feeling sick",
+            "nauseated",
+            "nausea and vomiting"
+          ]
+        }
+      ],
+      "explanation": "Rash is the big one. Titrate slowly and halve the dose when combined with valproate, which doubles lamotrigine levels. Oestrogen-containing contraceptives and pregnancy lower lamotrigine levels, so seizure control can deteriorate.",
+      "provenance": "generated",
+      "sources": [
+        "Lamotrigine"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "antiepileptic-drugs--levetiracetam-adverse-effects",
+      "group": "Neurology",
+      "cluster": "Antiepileptic drugs",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the key adverse effects of levetiracetam?",
+      "items": [
+        {
+          "short": "Irritability and aggression",
+          "detail": "Behavioural change is the classic problem. Ask family about mood and temper.",
+          "accept": [
+            "behavioural change",
+            "agitation",
+            "anger",
+            "short temper",
+            "hostility"
+          ]
+        },
+        {
+          "short": "Depression and suicidal ideation",
+          "detail": "Screen mood, especially with a psychiatric history.",
+          "accept": [
+            "low mood",
+            "suicidal thoughts",
+            "suicidality",
+            "depression"
+          ]
+        },
+        {
+          "short": "Somnolence and fatigue",
+          "detail": "Common, particularly during titration.",
+          "accept": [
+            "drowsiness",
+            "sleepiness",
+            "tiredness",
+            "sedation",
+            "lethargy"
+          ]
+        },
+        {
+          "short": "Dizziness",
+          "detail": "Common, usually settles.",
+          "accept": [
+            "feeling dizzy",
+            "light-headedness"
+          ]
+        },
+        {
+          "short": "Psychosis",
+          "detail": "Rare but serious psychiatric effect; may require switching drug.",
+          "accept": [
+            "psychotic symptoms",
+            "hallucinations",
+            "paranoia"
+          ]
+        }
+      ],
+      "explanation": "Levetiracetam is broad-spectrum, has few interactions and is relatively safe in pregnancy. Its main drawback is psychiatric and behavioural effects. It is renally cleared, so reduce the dose in renal impairment.",
+      "provenance": "generated",
+      "sources": [
+        "Levetiracetam"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "antiepileptic-drugs--epilepsy-pregnancy-planning",
+      "group": "Neurology",
+      "cluster": "Antiepileptic drugs",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the key steps in managing a woman with epilepsy who is planning pregnancy?",
+      "items": [
+        {
+          "short": "Avoid valproate",
+          "detail": "Switch before conception unless no alternative. ~10% malformations and 30–40% neurodevelopmental disorders.",
+          "accept": [
+            "stop sodium valproate",
+            "switch off valproate",
+            "avoid Epilim",
+            "no valproate"
+          ]
+        },
+        {
+          "short": "Prefer lamotrigine or levetiracetam",
+          "detail": "Malformation rates close to background population risk.",
+          "accept": [
+            "switch to lamotrigine",
+            "use levetiracetam",
+            "use Keppra or Lamictal",
+            "safer drugs like lamotrigine or levetiracetam"
+          ]
+        },
+        {
+          "short": "Monotherapy, lowest effective dose",
+          "detail": "Teratogenic risk is dose-dependent and higher with polytherapy.",
+          "accept": [
+            "single drug at the lowest effective dose",
+            "avoid polytherapy",
+            "one drug at the lowest dose",
+            "minimise dose and number of drugs"
+          ]
+        },
+        {
+          "short": "Folic acid 5 mg daily",
+          "detail": "High dose from at least 1 month pre-conception until the end of the first trimester.",
+          "accept": [
+            "high-dose folic acid",
+            "5 mg folate",
+            "high-dose folate"
+          ]
+        },
+        {
+          "short": "Don't stop medication abruptly",
+          "detail": "Uncontrolled convulsive seizures risk maternal injury, SUDEP and fetal hypoxia.",
+          "accept": [
+            "don't stop antiepileptics suddenly",
+            "continue medication",
+            "avoid abrupt withdrawal",
+            "keep taking the medication"
+          ]
+        },
+        {
+          "short": "Monitor drug levels",
+          "detail": "Lamotrigine and levetiracetam levels fall in pregnancy from increased clearance; adjust dose, then reduce postpartum.",
+          "accept": [
+            "therapeutic drug monitoring",
+            "check lamotrigine levels",
+            "check serum drug levels",
+            "monitor levels and adjust dose"
+          ]
+        },
+        {
+          "short": "Australian Pregnancy Register",
+          "detail": "Register for antiseizure medication exposure in pregnancy.",
+          "accept": [
+            "Australian Pregnancy Register for Antiepileptic Drugs",
+            "enrol in the pregnancy register",
+            "epilepsy pregnancy registry",
+            "APR"
+          ]
+        }
+      ],
+      "explanation": "Optimise before conception: get off valproate, use lamotrigine or levetiracetam monotherapy, and give 5 mg folic acid. Then watch levels through pregnancy. Enzyme inducers such as carbamazepine also cause contraceptive failure, so plan contraception too.",
+      "provenance": "generated",
+      "sources": [
+        "Lamotrigine",
+        "Levetiracetam",
+        "Carbamazepine"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "status-epilepticus--se-time-thresholds",
+      "group": "Neurology",
+      "cluster": "Status epilepticus",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In convulsive status epilepticus, give the time point for each of these: when the seizure counts as status epilepticus and the first benzodiazepine is given; when the benzodiazepine is repeated; when a second-line antiseizure medication is loaded IV; when there is risk of long-term neuronal injury; and when refractory SE needs ICU, intubation and an anaesthetic infusion.",
+      "items": [
+        {
+          "short": "5 minutes",
+          "detail": "Seizure lasting ≥5 min is status epilepticus. Give the first benzodiazepine now.",
+          "accept": [
+            "5 min",
+            "five minutes",
+            "first benzo at 5 minutes"
+          ]
+        },
+        {
+          "short": "10 minutes",
+          "detail": "Still seizing 5 min after the first dose: repeat the benzodiazepine once, two doses maximum.",
+          "accept": [
+            "10 min",
+            "ten minutes",
+            "repeat benzo at 10 minutes"
+          ]
+        },
+        {
+          "short": "~20 minutes",
+          "detail": "Established SE after two benzodiazepine doses: load a second-line antiseizure medication IV.",
+          "accept": [
+            "20 min",
+            "twenty minutes",
+            "second-line at 20 minutes"
+          ]
+        },
+        {
+          "short": "30 minutes",
+          "detail": "Beyond this, there is risk of long-term neuronal injury.",
+          "accept": [
+            "30 min",
+            "thirty minutes",
+            "half an hour"
+          ]
+        },
+        {
+          "short": "~40 minutes",
+          "detail": "Refractory SE despite second-line therapy: involve ICU, intubate, start anaesthetic infusion.",
+          "accept": [
+            "40 min",
+            "forty minutes",
+            "refractory at 40 minutes"
+          ]
+        }
+      ],
+      "explanation": "Status epilepticus is ≥5 min of continuous seizure, or recurrent seizures without return to baseline between them. Treatment escalates by the clock: benzodiazepine, repeat benzodiazepine, second-line load, then anaesthesia. Delay makes seizures more drug-resistant.",
+      "provenance": "generated",
+      "sources": [
+        "Status Epilepticus"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "status-epilepticus--se-first-line-benzodiazepines",
+      "group": "Neurology",
+      "cluster": "Status epilepticus",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the first-line benzodiazepine options, with routes and adult doses, for status epilepticus in Australia?",
+      "items": [
+        {
+          "short": "Midazolam 10 mg IM",
+          "detail": "First choice without IV access; as effective as IV benzodiazepine prehospital.",
+          "accept": [
+            "intramuscular midazolam 10 mg",
+            "IM midaz 10 mg",
+            "10 mg midazolam intramuscularly"
+          ]
+        },
+        {
+          "short": "Midazolam 10 mg buccal/intranasal",
+          "detail": "For no IV access or community use. Children: 0.3 mg/kg up to 10 mg.",
+          "accept": [
+            "buccal midazolam 10 mg",
+            "intranasal midazolam 10 mg",
+            "10 mg midaz in the cheek or nose"
+          ]
+        },
+        {
+          "short": "Midazolam IV",
+          "detail": "0.1–0.2 mg/kg, up to 10 mg, if IV access is available.",
+          "accept": [
+            "intravenous midazolam",
+            "IV midaz",
+            "midazolam 0.1–0.2 mg/kg IV"
+          ]
+        },
+        {
+          "short": "Diazepam IV",
+          "detail": "0.1–0.2 mg/kg, up to 10 mg.",
+          "accept": [
+            "intravenous diazepam",
+            "IV Valium",
+            "diazepam 0.1–0.2 mg/kg IV"
+          ]
+        },
+        {
+          "short": "Clonazepam IV",
+          "detail": "0.01–0.02 mg/kg, up to 1 mg; an alternative IV option.",
+          "accept": [
+            "intravenous clonazepam",
+            "IV Rivotril",
+            "clonazepam up to 1 mg IV"
+          ]
+        }
+      ],
+      "explanation": "In Australia, midazolam is the workhorse because it can be given IM, buccal or intranasally. IV lorazepam (as in many US flowcharts) is not readily available. Repeat once after 5 min if still seizing, and watch for respiratory depression.",
+      "provenance": "generated",
+      "sources": [
+        "Status Epilepticus"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "status-epilepticus--se-second-line",
+      "group": "Neurology",
+      "cluster": "Status epilepticus",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the second-line drug options for status epilepticus that persists after two doses of benzodiazepine?",
+      "items": [
+        {
+          "short": "Levetiracetam IV",
+          "detail": "60 mg/kg, max 4500 mg, over ~10 min. Few interactions; often preferred.",
+          "accept": [
+            "intravenous levetiracetam",
+            "IV Keppra",
+            "levetiracetam 60 mg/kg"
+          ]
+        },
+        {
+          "short": "Phenytoin IV",
+          "detail": "20 mg/kg at ≤50 mg/min with ECG and BP monitoring (arrhythmia, hypotension).",
+          "accept": [
+            "intravenous phenytoin",
+            "IV Dilantin",
+            "phenytoin 20 mg/kg"
+          ]
+        },
+        {
+          "short": "Sodium valproate IV",
+          "detail": "40 mg/kg, max 3000 mg. Avoid in pregnancy, liver disease and mitochondrial disorders.",
+          "accept": [
+            "IV valproate",
+            "intravenous valproate",
+            "IV Epilim",
+            "valproate 40 mg/kg"
+          ]
+        },
+        {
+          "short": "Phenobarbital IV",
+          "detail": "Alternative if the others are unavailable or have failed; causes respiratory depression and hypotension.",
+          "accept": [
+            "phenobarbitone",
+            "IV phenobarbitone",
+            "intravenous phenobarbital"
+          ]
+        }
+      ],
+      "explanation": "Levetiracetam, phenytoin and valproate are similarly effective in established SE (ESETT trial), so choose by patient factors. If seizures continue, it is refractory SE: intubate and start propofol or midazolam infusion in ICU.",
+      "provenance": "generated",
+      "sources": [
+        "Status Epilepticus"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "status-epilepticus--se-reversible-causes",
+      "group": "Neurology",
+      "cluster": "Status epilepticus",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What reversible causes should you check for and treat in a patient in status epilepticus?",
+      "items": [
+        {
+          "short": "Hypoglycaemia",
+          "detail": "Check BSL early. Give IV glucose (e.g. 50 mL 50%); add thiamine if alcohol/malnutrition, without delaying glucose.",
+          "accept": [
+            "low blood sugar",
+            "low glucose",
+            "low BSL"
+          ]
+        },
+        {
+          "short": "Hyponatraemia",
+          "detail": "Give 3% hypertonic saline bolus for seizures due to severe hyponatraemia.",
+          "accept": [
+            "low sodium",
+            "low serum sodium"
+          ]
+        },
+        {
+          "short": "Hypocalcaemia or hypomagnesaemia",
+          "detail": "Check and replace IV.",
+          "accept": [
+            "low calcium or magnesium",
+            "low calcium",
+            "low magnesium"
+          ]
+        },
+        {
+          "short": "Eclampsia",
+          "detail": "Pregnant or postpartum woman: magnesium sulfate is the anticonvulsant of choice.",
+          "accept": [
+            "eclamptic seizures",
+            "seizures from eclampsia in pregnancy"
+          ]
+        },
+        {
+          "short": "Low antiseizure medication levels",
+          "detail": "Non-adherence or interaction in known epilepsy; check levels.",
+          "accept": [
+            "subtherapeutic antiepileptic levels",
+            "low AED levels",
+            "non-adherence to antiepileptics",
+            "missed medication doses"
+          ]
+        },
+        {
+          "short": "Toxins or withdrawal",
+          "detail": "Alcohol or benzodiazepine withdrawal, TCAs, stimulants. Isoniazid toxicity needs pyridoxine.",
+          "accept": [
+            "drug toxicity or withdrawal",
+            "poisoning or overdose",
+            "alcohol or benzo withdrawal",
+            "drug or alcohol withdrawal"
+          ]
+        },
+        {
+          "short": "CNS infection",
+          "detail": "Meningitis or encephalitis: give empirical antibiotics and aciclovir without delay.",
+          "accept": [
+            "meningitis",
+            "encephalitis",
+            "meningoencephalitis",
+            "brain infection"
+          ]
+        }
+      ],
+      "explanation": "Benzodiazepines won't fix the underlying cause, so check glucose, electrolytes, pregnancy, drugs and infection in parallel. Several causes need specific treatment: hypertonic saline, magnesium, pyridoxine or antimicrobials.",
+      "provenance": "generated",
+      "sources": [
+        "Status Epilepticus"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "seizures-and-driving--driving-first-unprovoked-seizure",
+      "group": "Neurology",
+      "cluster": "Seizures and driving",
+      "kind": "condition",
+      "yield": "high",
+      "question": "After a first unprovoked seizure, what is the minimum seizure-free period before driving for a private licence, and for a commercial licence?",
+      "items": [
+        {
+          "short": "Private: 6 months",
+          "detail": "A conditional licence may then be granted by the licensing authority, guided by treating doctor or specialist opinion.",
+          "accept": [
+            "6 months for private drivers",
+            "six months for a car licence",
+            "private licence six months seizure-free"
+          ]
+        },
+        {
+          "short": "Commercial: 12 months",
+          "detail": "Requires specialist review, and EEG/MRI must not indicate high recurrence risk.",
+          "accept": [
+            "12 months for commercial drivers",
+            "one year for commercial",
+            "a year for heavy vehicle drivers"
+          ]
+        }
+      ],
+      "explanation": "First unprovoked seizure means no driving for 6 months (private) or 12 months (commercial). The licensing authority, not the doctor, issues any conditional licence.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "seizures-and-driving--driving-epilepsy-periods",
+      "group": "Neurology",
+      "cluster": "Seizures and driving",
+      "kind": "condition",
+      "yield": "core",
+      "question": "With established epilepsy, what is the minimum seizure-free period before driving for a private licence, and for a commercial licence?",
+      "items": [
+        {
+          "short": "Private: 12 months",
+          "detail": "A conditional licence may be considered with treating doctor or specialist support and adherence to treatment.",
+          "accept": [
+            "12 months for private drivers",
+            "one year for a car licence",
+            "a year seizure-free for private"
+          ]
+        },
+        {
+          "short": "Commercial: 10 years",
+          "detail": "Long seizure-free period with specialist review; EEG must not show epileptiform activity.",
+          "accept": [
+            "ten years for commercial drivers",
+            "10 years for heavy vehicle drivers",
+            "a decade for commercial"
+          ]
+        }
+      ],
+      "explanation": "Epilepsy carries longer exclusions than a single seizure: 12 months for private drivers and 10 years for commercial. This contrasts with 6 and 12 months after a first unprovoked seizure.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "seizures-and-driving--driving-doctor-responsibilities",
+      "group": "Neurology",
+      "cluster": "Seizures and driving",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the doctor's responsibilities regarding driving when a patient presents after a seizure?",
+      "items": [
+        {
+          "short": "Advise not to drive",
+          "detail": "Explain the non-driving period and the reason (risk to self and others).",
+          "accept": [
+            "tell them not to drive",
+            "counsel against driving",
+            "explain the non-driving period"
+          ]
+        },
+        {
+          "short": "Document the advice",
+          "detail": "Record clearly in the notes that driving advice was given.",
+          "accept": [
+            "document in the notes",
+            "record the driving advice",
+            "write it in the notes"
+          ]
+        },
+        {
+          "short": "Inform patient of duty to notify",
+          "detail": "The patient is legally responsible for informing the driver licensing authority.",
+          "accept": [
+            "patient must tell the licensing authority",
+            "tell them to notify the driver licensing authority",
+            "patient's responsibility to inform the transport authority"
+          ]
+        },
+        {
+          "short": "Complete medical reports",
+          "detail": "Provide an accurate fitness-to-drive assessment when requested by the authority.",
+          "accept": [
+            "fill out fitness-to-drive forms",
+            "provide medical reports to the licensing authority",
+            "complete the driving assessment"
+          ]
+        },
+        {
+          "short": "Report if public safety at risk",
+          "detail": "Doctors may notify the authority if the patient keeps driving. Mandatory in SA and NT; legally protected elsewhere.",
+          "accept": [
+            "notify the licensing authority if they keep driving",
+            "report to the transport authority if unsafe",
+            "breach confidentiality to report an unsafe driver"
+          ]
+        }
+      ],
+      "explanation": "The doctor advises and documents, and the patient notifies the licensing authority. The doctor can breach confidentiality to report a patient who continues to drive unsafely.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "headache-red-flags--headache-red-flags",
+      "group": "Neurology",
+      "cluster": "Headache red flags",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the red flags in a patient presenting with headache?",
+      "items": [
+        {
+          "short": "Thunderclap onset",
+          "detail": "Peaks within 1 minute; treat as SAH until proven otherwise.",
+          "accept": [
+            "thunderclap headache",
+            "sudden severe headache",
+            "maximal at onset",
+            "peaks within a minute"
+          ]
+        },
+        {
+          "short": "Systemic features",
+          "detail": "Fever, neck stiffness, rash, weight loss: think meningitis, encephalitis, malignancy.",
+          "accept": [
+            "systemic symptoms",
+            "fever and neck stiffness",
+            "fever",
+            "weight loss",
+            "meningism"
+          ]
+        },
+        {
+          "short": "Focal neurology or reduced GCS",
+          "detail": "Weakness, confusion, seizures, diplopia: suggests mass, stroke, haemorrhage.",
+          "accept": [
+            "focal neurological deficit",
+            "neurological signs",
+            "reduced consciousness",
+            "confusion",
+            "limb weakness"
+          ]
+        },
+        {
+          "short": "New headache over 50",
+          "detail": "Consider giant cell arteritis (jaw claudication, scalp tenderness, visual symptoms) and malignancy.",
+          "accept": [
+            "new-onset headache after age 50",
+            "new headache in someone over 50",
+            "age over 50 with new headache"
+          ]
+        },
+        {
+          "short": "Raised ICP features",
+          "detail": "Papilloedema, worse lying or on waking, vomiting, Valsalva-provoked: space-occupying lesion, IIH, venous sinus thrombosis.",
+          "accept": [
+            "signs of raised intracranial pressure",
+            "papilloedema",
+            "worse lying down or on waking",
+            "worse with coughing or straining"
+          ]
+        },
+        {
+          "short": "Progressive or changed pattern",
+          "detail": "Escalating frequency or severity over weeks, or different from usual headaches.",
+          "accept": [
+            "worsening headache",
+            "change in headache pattern",
+            "escalating headaches",
+            "different from usual headaches"
+          ]
+        },
+        {
+          "short": "Immunosuppression or cancer",
+          "detail": "HIV, chemotherapy, past malignancy: opportunistic infection, metastases.",
+          "accept": [
+            "immunocompromised",
+            "HIV",
+            "history of cancer",
+            "on chemotherapy",
+            "history of malignancy"
+          ]
+        },
+        {
+          "short": "Pregnancy or postpartum",
+          "detail": "Pre-eclampsia, venous sinus thrombosis, pituitary apoplexy, RCVS.",
+          "accept": [
+            "pregnant",
+            "postpartum",
+            "peripartum",
+            "recently given birth"
+          ]
+        }
+      ],
+      "explanation": "SNOOP covers it: Systemic, Neurological, Onset sudden, Older age, Pattern change/Positional/Papilloedema/Pregnancy. Any red flag means you need to look for a secondary cause, usually with imaging.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "headache-red-flags--thunderclap-headache-causes",
+      "group": "Neurology",
+      "cluster": "Headache red flags",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the causes of a thunderclap headache?",
+      "items": [
+        {
+          "short": "Subarachnoid haemorrhage",
+          "detail": "Most important cause; usually ruptured berry aneurysm. About 10% of thunderclap headaches.",
+          "accept": [
+            "SAH",
+            "subarachnoid bleed",
+            "subarachnoid hemorrhage",
+            "ruptured berry aneurysm"
+          ]
+        },
+        {
+          "short": "RCVS",
+          "detail": "Reversible cerebral vasoconstriction syndrome: recurrent thunderclaps over days; postpartum, serotonergic or vasoactive drugs.",
+          "accept": [
+            "reversible cerebral vasoconstriction syndrome",
+            "reversible vasoconstriction syndrome",
+            "Call-Fleming syndrome"
+          ]
+        },
+        {
+          "short": "Cerebral venous sinus thrombosis",
+          "detail": "Pregnancy, OCP, prothrombotic states; diagnose with CT or MR venogram.",
+          "accept": [
+            "CVST",
+            "venous sinus thrombosis",
+            "cerebral venous thrombosis",
+            "CVT",
+            "sinus thrombosis"
+          ]
+        },
+        {
+          "short": "Cervical artery dissection",
+          "detail": "Neck pain, Horner's syndrome; after neck trauma or manipulation.",
+          "accept": [
+            "carotid dissection",
+            "vertebral artery dissection",
+            "carotid or vertebral dissection",
+            "arterial dissection in the neck"
+          ]
+        },
+        {
+          "short": "Pituitary apoplexy",
+          "detail": "Visual field loss, ophthalmoplegia, acute hypopituitarism, so cortisol is critical.",
+          "accept": [
+            "pituitary haemorrhage",
+            "pituitary infarction",
+            "bleed into the pituitary"
+          ]
+        },
+        {
+          "short": "Intracerebral haemorrhage",
+          "detail": "Hypertension, anticoagulation; usually with focal deficit.",
+          "accept": [
+            "ICH",
+            "intracerebral bleed",
+            "intraparenchymal haemorrhage",
+            "bleed into the brain"
+          ]
+        },
+        {
+          "short": "Spontaneous intracranial hypotension",
+          "detail": "CSF leak; headache worse upright, relieved lying flat.",
+          "accept": [
+            "intracranial hypotension",
+            "low-pressure headache",
+            "spontaneous CSF leak",
+            "CSF leak"
+          ]
+        }
+      ],
+      "explanation": "A normal CT does not exclude everything. Once SAH is excluded, RCVS, venous sinus thrombosis and dissection need vascular imaging (CTA/CTV or MRA/MRV).",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "headache-red-flags--sah-investigation",
+      "group": "Neurology",
+      "cluster": "Headache red flags",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What investigations do you do for a suspected subarachnoid haemorrhage, and when is each indicated?",
+      "items": [
+        {
+          "short": "Urgent non-contrast CT brain",
+          "detail": "Close to 100% sensitive within 6 h of onset on a modern scanner; sensitivity falls after that.",
+          "accept": [
+            "CT head",
+            "non-contrast CT",
+            "plain CT head",
+            "unenhanced CT brain",
+            "urgent CT scan of the head"
+          ]
+        },
+        {
+          "short": "LP if CT negative + LP at least 12 h post-onset + Xanthochromia on spectrophotometry",
+          "detail": "Includes: LP if CT negative (Required if CT was done more than 6 h after onset or is equivocal.); LP at least 12 h post-onset (Allows bilirubin to form, distinguishing true SAH from a traumatic tap.); Xanthochromia on spectrophotometry (CSF bilirubin confirms SAH; also record opening pressure and cell count.)",
+          "accept": [
+            "LP if CT negative",
+            "lumbar puncture if CT normal",
+            "LP if the CT is clear",
+            "LP if CT equivocal or done after 6 hours",
+            "lumbar puncture if the scan is negative",
+            "LP at least 12 h post-onset"
+          ]
+        },
+        {
+          "short": "CT angiography",
+          "detail": "Identifies the aneurysm once SAH is confirmed and guides coiling or clipping.",
+          "accept": [
+            "CTA",
+            "CT angiogram",
+            "CT cerebral angiography"
+          ]
+        }
+      ],
+      "explanation": "The pathway is CT first, then LP at 12 hours or more if CT is negative and was done after 6 hours, then CTA to find the bleeding source. Red cells alone don't distinguish SAH from a traumatic tap, but xanthochromia does.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "headache-red-flags--ottawa-sah-rule",
+      "group": "Neurology",
+      "cluster": "Headache red flags",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the criteria of the Ottawa SAH rule?",
+      "items": [
+        {
+          "short": "Age 40 or over",
+          "detail": "Age 40 years or older.",
+          "accept": [
+            "over 40",
+            "40 or older",
+            "aged at least 40"
+          ]
+        },
+        {
+          "short": "Neck pain or stiffness",
+          "detail": "Reported symptom of neck pain or stiffness.",
+          "accept": [
+            "neck pain",
+            "complains of a stiff neck",
+            "neck stiffness as a symptom"
+          ]
+        },
+        {
+          "short": "Witnessed loss of consciousness",
+          "detail": "Collapse or syncope at onset, as seen by another person.",
+          "accept": [
+            "witnessed LOC",
+            "witnessed collapse",
+            "witnessed syncope",
+            "someone saw them pass out"
+          ]
+        },
+        {
+          "short": "Onset during exertion",
+          "detail": "For example, lifting, sex or straining.",
+          "accept": [
+            "onset on exertion",
+            "came on with exertion",
+            "started during exercise or straining",
+            "onset during sex or lifting"
+          ]
+        },
+        {
+          "short": "Thunderclap onset",
+          "detail": "Instantly peaking pain.",
+          "accept": [
+            "instantly peaking headache",
+            "maximal at onset",
+            "peak intensity at onset",
+            "thunderclap headache"
+          ]
+        },
+        {
+          "short": "Limited neck flexion on examination",
+          "detail": "Unable to touch chin to chest or raise the head 3 cm off the bed when supine.",
+          "accept": [
+            "can't touch chin to chest",
+            "reduced neck flexion on examination",
+            "can't lift head 3 cm off the bed",
+            "neck stiffness on examination"
+          ]
+        }
+      ],
+      "explanation": "The rule applies to alert patients aged 15 or older with a new severe atraumatic headache peaking within an hour. Any single criterion mandates investigation, and because the rule is highly sensitive, SAH is effectively ruled out if all criteria are absent.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bacterial-meningitis--meningitis-empirical-antibiotics",
+      "group": "Neurology",
+      "cluster": "Bacterial meningitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the empirical antibiotic therapy for suspected bacterial meningitis in an adult?",
+      "items": [
+        {
+          "short": "Ceftriaxone IV, give immediately",
+          "detail": "Includes: Ceftriaxone IV; Give immediately (Within 1 hour; take blood cultures first but never delay for CT or LP.)",
+          "accept": [
+            "Ceftriaxone IV",
+            "IV ceftriaxone",
+            "cefotaxime",
+            "third-generation cephalosporin",
+            "Give immediately",
+            "within an hour"
+          ]
+        },
+        {
+          "short": "Add benzylpenicillin if Listeria risk",
+          "detail": "Risk factors: over 50, pregnancy, immunocompromise, alcohol dependence. Cephalosporins don't cover Listeria.",
+          "accept": [
+            "benzylpenicillin for Listeria cover",
+            "add penicillin if over 50, pregnant or immunocompromised",
+            "Listeria cover with benzylpenicillin",
+            "add benpen"
+          ]
+        },
+        {
+          "short": "Add vancomycin",
+          "detail": "If Gram-positive diplococci on Gram stain, because of possible resistant pneumococcus.",
+          "accept": [
+            "add vanc",
+            "vancomycin for resistant pneumococcus",
+            "vancomycin if Gram-positive diplococci"
+          ]
+        }
+      ],
+      "explanation": "Ceftriaxone is the backbone, with benzylpenicillin added for Listeria and vancomycin for resistant pneumococcus. In general practice, give benzylpenicillin IM/IV (or ceftriaxone) before transfer if meningococcal disease is suspected. Add aciclovir if encephalitis is possible.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bacterial-meningitis--meningitis-dexamethasone",
+      "group": "Neurology",
+      "cluster": "Bacterial meningitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Suspected bacterial meningitis in an adult: for adjunctive dexamethasone, state the dose, when to give it relative to antibiotics, and how long to continue it (and when to stop).",
+      "items": [
+        {
+          "short": "Dexamethasone 10 mg IV 6-hourly",
+          "detail": "Children: 0.15 mg/kg (max 10 mg) IV 6-hourly. Not used in neonates.",
+          "accept": [
+            "dex 10 mg every 6 hours",
+            "10 mg IV QID",
+            "10 mg dexamethasone four times a day",
+            "10 mg IV six-hourly"
+          ]
+        },
+        {
+          "short": "Before or with first antibiotic dose",
+          "detail": "Never delay antibiotics to wait for it. If missed, paediatric guidelines allow a first dose ideally within 4 h and no later than 12 h after antibiotics.",
+          "accept": [
+            "just before the antibiotics",
+            "with the first dose of antibiotics",
+            "give it before antibiotics",
+            "at the same time as the first antibiotic"
+          ]
+        },
+        {
+          "short": "4 days if pneumococcal/Hib; otherwise stop",
+          "detail": "Continue for 4 days if S. pneumoniae (or Hib) is confirmed. Stop if meningococcal or another cause, since there's no clear benefit there.",
+          "accept": [
+            "four-day course if pneumococcal",
+            "continue 4 days",
+            "stop if meningococcal",
+            "stop if not pneumococcus",
+            "stop if another cause is found"
+          ]
+        }
+      ],
+      "explanation": "Dexamethasone dampens the inflammatory response in the subarachnoid space. This reduces neurological sequelae, especially hearing loss, and in adults reduces death, mainly in pneumococcal meningitis. That's why it's given up front with the first antibiotic dose, before the organism is known. It's then continued for 4 days only if pneumococcus or Hib is confirmed. It is not an analgesic.",
+      "provenance": "generated",
+      "sources": [
+        "Dexamethasone"
+      ],
+      "reviewed": false,
+      "revised_from_flag": 3
+    },
+    {
+      "id": "bacterial-meningitis--meningococcal-contacts-who",
+      "group": "Neurology",
+      "cluster": "Bacterial meningitis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "Who should receive clearance antibiotics after a case of invasive meningococcal disease?",
+      "items": [
+        {
+          "short": "Household contacts",
+          "detail": "Lived or slept in the same house during the 7 days before onset.",
+          "accept": [
+            "household members",
+            "people living in the same house",
+            "anyone who slept in the same household"
+          ]
+        },
+        {
+          "short": "Intimate kissing or sexual contacts",
+          "detail": "Within the 7 days before onset.",
+          "accept": [
+            "kissing contacts",
+            "sexual partners",
+            "intimate contacts"
+          ]
+        },
+        {
+          "short": "Household-like settings",
+          "detail": "For example, boarding school dormitory, or seated next to the case on a long-haul flight; public health advises.",
+          "accept": [
+            "boarding school dormitory contacts",
+            "people sat next to them on a long-haul flight",
+            "shared dormitory contacts",
+            "household-type close contacts"
+          ]
+        },
+        {
+          "short": "Healthcare workers with airway exposure",
+          "detail": "Intubation or suctioning without a mask.",
+          "accept": [
+            "staff who intubated without a mask",
+            "healthcare workers who did suctioning without a mask",
+            "staff exposed to respiratory droplets without a mask"
+          ]
+        },
+        {
+          "short": "Index case",
+          "detail": "If treated with penicillin only, because it doesn't eradicate nasopharyngeal carriage.",
+          "accept": [
+            "the patient themselves",
+            "the case if only given penicillin",
+            "clearance for the patient"
+          ]
+        }
+      ],
+      "explanation": "Prophylaxis targets prolonged close contact with respiratory secretions in the week before onset; casual contacts don't need it. Notify public health immediately, and they coordinate contact tracing.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bacterial-meningitis--meningococcal-prophylaxis-drugs",
+      "group": "Neurology",
+      "cluster": "Bacterial meningitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Which antibiotics are used for clearance prophylaxis in close contacts of meningococcal disease?",
+      "items": [
+        {
+          "short": "Ciprofloxacin",
+          "detail": "Single oral dose (500 mg adult); first choice for most contacts.",
+          "accept": [
+            "cipro",
+            "single-dose ciprofloxacin"
+          ]
+        },
+        {
+          "short": "Ceftriaxone",
+          "detail": "Single IM dose (250 mg adult); an option in pregnancy and young children.",
+          "accept": [
+            "IM ceftriaxone",
+            "single-dose ceftriaxone"
+          ]
+        },
+        {
+          "short": "Rifampicin",
+          "detail": "600 mg 12-hourly for 2 days. Turns secretions orange, reduces OCP efficacy, avoid in pregnancy.",
+          "accept": [
+            "rifampin",
+            "two days of rifampicin"
+          ]
+        }
+      ],
+      "explanation": "Single-dose ciprofloxacin is simplest and is preferred. Contacts should also be offered meningococcal vaccination if the serogroup is vaccine-preventable.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bacterial-meningitis--lp-contraindications-meningitis",
+      "group": "Neurology",
+      "cluster": "Bacterial meningitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "When should a lumbar puncture be delayed or avoided in suspected bacterial meningitis?",
+      "items": [
+        {
+          "short": "Reduced or fluctuating consciousness",
+          "detail": "GCS below 13 or falling suggests raised ICP and herniation risk.",
+          "accept": [
+            "low GCS",
+            "GCS under 13",
+            "falling GCS",
+            "reduced conscious level"
+          ]
+        },
+        {
+          "short": "Focal neurological signs",
+          "detail": "Possible mass lesion or abscess, so do CT first.",
+          "accept": [
+            "focal neurology",
+            "focal deficit",
+            "focal signs"
+          ]
+        },
+        {
+          "short": "Papilloedema",
+          "detail": "Raised intracranial pressure.",
+          "accept": [
+            "swollen optic discs",
+            "optic disc swelling",
+            "papilledema"
+          ]
+        },
+        {
+          "short": "Recent seizures",
+          "detail": "New or prolonged seizures.",
+          "accept": [
+            "seizures",
+            "fitting",
+            "new or prolonged seizures"
+          ]
+        },
+        {
+          "short": "Coagulopathy or thrombocytopenia",
+          "detail": "Anticoagulation or low platelets carry a risk of spinal haematoma.",
+          "accept": [
+            "bleeding disorder",
+            "low platelets",
+            "on anticoagulants",
+            "deranged clotting"
+          ]
+        },
+        {
+          "short": "Skin infection at puncture site",
+          "detail": "Risk of introducing infection into the CSF.",
+          "accept": [
+            "local infection over the lumbar spine",
+            "cellulitis at the LP site",
+            "infected skin where you'd do the LP"
+          ]
+        },
+        {
+          "short": "Shock or meningococcal septicaemia",
+          "detail": "Haemodynamically unstable or purpuric; resuscitate first. LP won't change management.",
+          "accept": [
+            "haemodynamically unstable",
+            "septic shock",
+            "purpuric rash",
+            "meningococcal sepsis",
+            "shocked patient"
+          ]
+        }
+      ],
+      "explanation": "If LP must be delayed, don't delay antibiotics. Take blood cultures, give dexamethasone and antibiotics, and do the LP later when safe.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "parkinson-s-disease--levodopa-decarboxylase-inhibitor",
+      "group": "Neurology",
+      "cluster": "Parkinson's disease",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Why is levodopa always combined with carbidopa or benserazide?",
+      "items": [
+        {
+          "short": "Peripheral decarboxylase inhibitor",
+          "detail": "Blocks conversion of levodopa to dopamine outside the brain; doesn't cross the BBB.",
+          "accept": [
+            "inhibits peripheral dopa decarboxylase",
+            "stops levodopa being converted to dopamine peripherally",
+            "peripheral DDC inhibitor",
+            "AADC inhibitor that doesn't cross the blood-brain barrier"
+          ]
+        },
+        {
+          "short": "More levodopa reaches the brain",
+          "detail": "Allows lower levodopa doses for the same effect.",
+          "accept": [
+            "more gets into the brain",
+            "increases central bioavailability",
+            "allows a lower levodopa dose",
+            "lower doses needed"
+          ]
+        },
+        {
+          "short": "Fewer peripheral side effects",
+          "detail": "Less nausea, vomiting and postural hypotension.",
+          "accept": [
+            "less nausea and vomiting",
+            "less postural hypotension",
+            "fewer peripheral dopaminergic side effects"
+          ]
+        }
+      ],
+      "explanation": "Levodopa is a dopamine precursor, not a dopamine agonist. Carbidopa (Sinemet) and benserazide (Madopar) are decarboxylase inhibitors, not dopamine agonists. True dopamine agonists are drugs like pramipexole and ropinirole.",
+      "provenance": "generated",
+      "sources": [
+        "Levodopa",
+        "Parkinson's Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "parkinson-s-disease--levodopa-adverse-effects",
+      "group": "Neurology",
+      "cluster": "Parkinson's disease",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the adverse effects of levodopa?",
+      "items": [
+        {
+          "short": "Nausea and vomiting",
+          "detail": "Early, from peripheral dopamine; domperidone helps.",
+          "accept": [
+            "nausea",
+            "vomiting",
+            "feeling sick"
+          ]
+        },
+        {
+          "short": "Postural hypotension",
+          "detail": "Increases falls risk, especially in the elderly.",
+          "accept": [
+            "orthostatic hypotension",
+            "low blood pressure on standing",
+            "BP drop on standing"
+          ]
+        },
+        {
+          "short": "Dyskinesias",
+          "detail": "Peak-dose choreiform movements; develop with longer duration of therapy.",
+          "accept": [
+            "peak-dose dyskinesia",
+            "choreiform movements",
+            "chorea",
+            "involuntary writhing movements"
+          ]
+        },
+        {
+          "short": "Motor fluctuations",
+          "detail": "Wearing off and unpredictable on-off swings with advancing disease.",
+          "accept": [
+            "wearing off",
+            "on-off phenomenon",
+            "on-off fluctuations",
+            "end-of-dose deterioration"
+          ]
+        },
+        {
+          "short": "Hallucinations and confusion",
+          "detail": "Especially in elderly patients or those with cognitive impairment.",
+          "accept": [
+            "hallucinations",
+            "visual hallucinations",
+            "confusion",
+            "psychosis"
+          ]
+        },
+        {
+          "short": "Impulse control disorders",
+          "detail": "Gambling, hypersexuality, dopamine dysregulation syndrome; more common with dopamine agonists.",
+          "accept": [
+            "compulsive gambling",
+            "hypersexuality",
+            "compulsive behaviours",
+            "dopamine dysregulation syndrome",
+            "impulsive behaviour"
+          ]
+        },
+        {
+          "short": "Daytime somnolence",
+          "detail": "Sudden sleep attacks; counsel about driving.",
+          "accept": [
+            "excessive daytime sleepiness",
+            "sudden sleep attacks",
+            "falling asleep suddenly",
+            "daytime sleepiness"
+          ]
+        }
+      ],
+      "explanation": "Early effects are peripheral (nausea, hypotension), while long-term effects are motor fluctuations and dyskinesias. Neuropsychiatric effects are the ones you must ask about.",
+      "provenance": "generated",
+      "sources": [
+        "Levodopa"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "parkinson-s-disease--parkinsons-drugs-to-avoid",
+      "group": "Neurology",
+      "cluster": "Parkinson's disease",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which drugs should be avoided in a patient with Parkinson's disease?",
+      "items": [
+        {
+          "short": "Typical antipsychotics",
+          "detail": "Haloperidol, droperidol; D2 blockade causes severe worsening of parkinsonism.",
+          "accept": [
+            "haloperidol",
+            "droperidol",
+            "first-generation antipsychotics"
+          ]
+        },
+        {
+          "short": "Metoclopramide",
+          "detail": "Dopamine-antagonist antiemetic; commonly given by mistake in hospital.",
+          "accept": [
+            "Maxolon",
+            "metoclo"
+          ]
+        },
+        {
+          "short": "Prochlorperazine",
+          "detail": "Phenothiazine antiemetic with central dopamine blockade.",
+          "accept": [
+            "Stemetil",
+            "phenothiazine antiemetic"
+          ]
+        },
+        {
+          "short": "Most atypical antipsychotics",
+          "detail": "Risperidone, olanzapine also worsen motor symptoms.",
+          "accept": [
+            "risperidone",
+            "olanzapine",
+            "second-generation antipsychotics"
+          ]
+        }
+      ],
+      "explanation": "For nausea, use domperidone or ondansetron. For psychosis, use low-dose quetiapine or clozapine. Levodopa is time-critical: never omit it or stop it abruptly, as this risks severe rigidity and parkinsonism-hyperpyrexia syndrome.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "parkinson-s-disease--parkinsons-wearing-off-management",
+      "group": "Neurology",
+      "cluster": "Parkinson's disease",
+      "kind": "medication",
+      "yield": "core",
+      "question": "How do you manage end-of-dose wearing off in a patient on levodopa?",
+      "items": [
+        {
+          "short": "Smaller, more frequent doses",
+          "detail": "Fractionate the levodopa dose; consider modified-release formulations.",
+          "accept": [
+            "fractionate the dose",
+            "split the levodopa doses",
+            "increase dosing frequency",
+            "modified-release levodopa"
+          ]
+        },
+        {
+          "short": "Add entacapone",
+          "detail": "COMT inhibitor that prolongs each levodopa dose.",
+          "accept": [
+            "entacapone",
+            "add a COMT inhibitor",
+            "COMT inhibitor such as opicapone",
+            "Stalevo"
+          ]
+        },
+        {
+          "short": "Add an MAO-B inhibitor",
+          "detail": "Rasagiline or safinamide; reduces dopamine breakdown.",
+          "accept": [
+            "rasagiline",
+            "safinamide",
+            "MAO-B inhibitor",
+            "selegiline"
+          ]
+        },
+        {
+          "short": "Add a dopamine agonist",
+          "detail": "Pramipexole, ropinirole or rotigotine patch provide longer-acting stimulation.",
+          "accept": [
+            "pramipexole",
+            "ropinirole",
+            "rotigotine patch",
+            "dopamine agonist"
+          ]
+        },
+        {
+          "short": "Separate doses from protein",
+          "detail": "Dietary protein competes with levodopa absorption; take 30-60 min before meals.",
+          "accept": [
+            "take levodopa before meals",
+            "avoid taking it with protein",
+            "take 30 to 60 minutes before food",
+            "separate from high-protein meals"
+          ]
+        },
+        {
+          "short": "Device-aided therapy",
+          "detail": "Deep brain stimulation, apomorphine infusion, or levodopa intestinal gel or subcutaneous infusion.",
+          "accept": [
+            "deep brain stimulation",
+            "DBS",
+            "apomorphine pump",
+            "Duodopa",
+            "advanced device therapies"
+          ]
+        }
+      ],
+      "explanation": "Wearing off reflects shortening levodopa benefit as disease progresses, so the aim is to smooth dopamine delivery. Amantadine is the add-on for troublesome dyskinesias rather than wearing off.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "parkinson-s-disease--parkinsons-non-motor-features",
+      "group": "Neurology",
+      "cluster": "Parkinson's disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the non-motor features of Parkinson's disease?",
+      "items": [
+        {
+          "short": "Anosmia",
+          "detail": "Often precedes motor symptoms by years.",
+          "accept": [
+            "loss of smell",
+            "reduced sense of smell",
+            "hyposmia",
+            "impaired smell"
+          ]
+        },
+        {
+          "short": "REM sleep behaviour disorder",
+          "detail": "Acting out dreams; a strong prodromal marker.",
+          "accept": [
+            "RBD",
+            "acting out dreams",
+            "dream enactment behaviour",
+            "REM behaviour disorder"
+          ]
+        },
+        {
+          "short": "Constipation",
+          "detail": "Common and often prodromal; also affects levodopa absorption.",
+          "accept": [
+            "slow bowel transit",
+            "infrequent bowel movements",
+            "reduced gut motility"
+          ]
+        },
+        {
+          "short": "Depression and anxiety",
+          "detail": "Common and underdiagnosed; major drivers of poor quality of life.",
+          "accept": [
+            "low mood and anxiety",
+            "anxiety and depression",
+            "mood disturbance and anxiety"
+          ]
+        },
+        {
+          "short": "Orthostatic hypotension",
+          "detail": "Autonomic dysfunction, worsened by dopaminergic drugs.",
+          "accept": [
+            "postural hypotension",
+            "postural drop in blood pressure",
+            "blood pressure drops on standing",
+            "low blood pressure on standing"
+          ]
+        },
+        {
+          "short": "Urinary urgency and frequency",
+          "detail": "Autonomic bladder dysfunction; nocturia common.",
+          "accept": [
+            "overactive bladder",
+            "bladder urgency and frequency",
+            "detrusor overactivity",
+            "needing to pee urgently and often"
+          ]
+        },
+        {
+          "short": "Dementia and hallucinations",
+          "detail": "Parkinson's disease dementia in later disease; visual hallucinations.",
+          "accept": [
+            "Parkinson's disease dementia and visual hallucinations",
+            "PDD and hallucinations",
+            "cognitive decline and hallucinations",
+            "cognitive impairment and visual hallucinations"
+          ]
+        }
+      ],
+      "explanation": "Several non-motor features (anosmia, REM sleep behaviour disorder, constipation, depression) precede the motor triad and drive disability. Ask about them in every Parkinson's history.",
+      "provenance": "generated",
+      "sources": [
+        "Parkinson's Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    }
+  ]
+}

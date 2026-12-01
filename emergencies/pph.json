@@ -1,0 +1,129 @@
+{
+  "id": "emergency_pph",
+  "key": "pph",
+  "name": "Primary postpartum haemorrhage",
+  "type": "structured",
+  "group": "Women's health",
+  "stems": [
+    "A 32-year-old woman is in birth suite 20 minutes after the spontaneous vaginal birth of her third baby, following a long oxytocin-augmented labour. The placenta has delivered. The midwife says blood loss is about 1200 mL and she is still bleeding steadily. HR 128, BP 86/50, RR 24, SpO2 96% on room air. She is pale and anxious, and her fundus feels soft above the umbilicus. Assess and manage her using an A–E approach.",
+    "A 28-year-old first-time mother with pre-eclampsia is on the postnatal ward 1 hour after a forceps birth of a 4.3 kg baby. The midwife finds her lying in a pool of blood. HR 118, BP 145/95 (her booking BP was 110/70), RR 22, SpO2 97%, GCS 15. Her uterus is boggy. Assess and manage her using an A–E approach.",
+    "A 35-year-old woman with asthma had a twin vaginal birth 45 minutes ago. Bleeding continues despite oxytocin 10 units IM given for the third stage. Estimated blood loss is 1500 mL. HR 135, BP 80/45, RR 26, SpO2 94% on room air, and she is drowsy. Assess and manage her using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is a primary PPH: an obstetric emergency",
+        "Obstetric emergency call: senior obstetrician, anaesthetist, midwives",
+        "Rub up a contraction with fundal massage",
+        "Continuous pulse and SpO2 monitoring",
+        "BP every 5 minutes"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Airway patent, she is talking"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "Respiratory rate and SpO2",
+        "Oxygen 10–15 L/min via non-rebreather mask"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "Heart rate, BP, cap refill: is she shocked?",
+        "Two large-bore IV cannulas",
+        "Bloods: FBC, coags, fibrinogen, crossmatch",
+        "Tranexamic acid 1 g IV over 10 minutes",
+        "Warmed crystalloid, but avoid more than 2 L",
+        "Activate the massive haemorrhage protocol"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "Conscious state: AVPU or GCS",
+        "Bedside blood glucose"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Weigh pads and clots to measure blood loss",
+        "Tone: palpate the fundus for a boggy uterus",
+        "Trauma: inspect perineum, vagina and cervix",
+        "Tissue: check placenta and membranes are complete",
+        "Indwelling catheter to empty the bladder",
+        "Keep her warm"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Bimanual compression if the uterus stays atonic",
+        "Oxytocin 10 units IM or slow IV",
+        "Oxytocin infusion 40 units at 10 units/hour",
+        "Ergometrine IM unless BP ≥140/90",
+        "Carboprost 250 microg IM every 15 minutes",
+        "Misoprostol 800–1000 microg sublingual or PR"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "Theatre for examination under anaesthesia if still bleeding",
+        "Intrauterine balloon tamponade in theatre",
+        "HDU or ICU after the bleeding is controlled",
+        "Hourly urine output and observations",
+        "Screen for inherited coagulopathy before discharge",
+        "Incident report"
+      ]
+    }
+  ],
+  "pearls": [
+    "Give tranexamic acid 1 g IV in every PPH, whatever the cause, within 3 hours of birth. After 3 hours it may cause harm.",
+    "Tone is the cause in 70–80% of cases: massage the fundus, empty the bladder and give oxytocin first.",
+    "Do not give ergometrine if she has had hypertension or BP ≥140/90 in labour, or pre-eclampsia. Give carboprost with caution in asthma (risk of bronchospasm).",
+    "Don't wait for blood results and don't drown her in crystalloid: after about 2 L, switch to blood products and the massive haemorrhage protocol. Give cryoprecipitate if fibrinogen is below 2.5 g/L."
+  ],
+  "sources": [
+    {
+      "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/7a6f45804ee56498a97eadd150ce4f37/Postpartum+Haemorrhage+PPG_v6_0.pdf?MOD=AJPERES",
+      "title": "South Australian Perinatal Practice Guideline Postpartum Haemorrhage",
+      "quote": "It is recommended that Tranexamic acid is given within 3 hours of birth for maximum"
+    },
+    {
+      "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0015/140136/g-pph.pdf",
+      "title": "Queensland Clinical Guideline: Primary postpartum haemorrhage (PPH)",
+      "quote": "Avoid high-volume IV fluid use (e.g. > 2 L), prioritise blood products"
+    },
+    {
+      "url": "https://www1.health.nsw.gov.au/pds/ActivePDSDocuments/GL2025_013.pdf",
+      "title": "NSW Health Guideline: Postpartum Haemorrhage (GL2025_013)",
+      "quote": "Insert an indwelling catheter (IDC) with hourly urine measurements."
+    },
+    {
+      "url": "https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/maternity/postpartum-haemorrhage-pph-prevention-assessment-and-management",
+      "title": "Safer Care Victoria: Postpartum haemorrhage (PPH) – prevention, assessment and management",
+      "quote": "Carboprost can be repeated at intervals of not less than 15 minutes to a maximum of 8 doses."
+    },
+    {
+      "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/401c51004ee1e329ade5add150ce4f37/Blood+Transfusion+and+Massive+Blood+Transfusion+(perinatal)_PPG_v7_0.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-401c51004ee1e329ade5add150ce4f37-nDEZ.BF",
+      "title": "South Australian Perinatal Practice Guideline Blood Transfusion and Massive Blood Transfusion",
+      "quote": "TXA use beyond 3 hours may be harmful and is not recommended"
+    },
+    {
+      "url": "https://www.ranzcog.edu.au/wp-content/uploads/Management-Postpartum-Haemorrhage.pdf",
+      "title": "RANZCOG Management of Postpartum Haemorrhage (C-Obs 43)",
+      "quote": "The successful management of PPH requires a multidisciplinary team approach."
+    }
+  ],
+  "version_note": "This checklist mainly follows the SA Health Perinatal Practice Guideline on Postpartum Haemorrhage, version 6.0. Its drugs are oxytocin 10 units IM/IV, an oxytocin infusion of 40 units at 10 units/hour, ergometrine avoided if BP ≥140/90, misoprostol 800–1000 microg sublingual or PR, and tranexamic acid 1 g IV over 10 minutes. It also draws on the SA Health Blood Transfusion and Massive Blood Transfusion (perinatal) guideline, version 7.0, which covers tranexamic acid within 3 hours and the massive transfusion triggers. Other sources were the Queensland Clinical Guideline MN24.1-V13 (assessment, oxygen 10–15 L/min, fluid limits), NSW Health GL2025_013 (2025; catheter, cryoprecipitate if fibrinogen <2.5 g/L, coagulopathy screening), Safer Care Victoria (carboprost every 15 minutes, maximum 8 doses) and RANZCOG C-Obs 43. States differ on some doses. Queensland gives oxytocin 5 units IV over 1–2 minutes and ergometrine 250 microg. SA gives ergometrine 500 microg IM. So use your local hospital's protocol in practice. I could only see search-result extracts of these documents, not the full PDFs.",
+  "searches": 14,
+  "dropped_citations": []
+}

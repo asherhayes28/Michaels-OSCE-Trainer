@@ -1,0 +1,4668 @@
+{
+  "group": "Musculoskeletal",
+  "cards": [
+    {
+      "id": "gout--acute-gout-flare-drugs",
+      "group": "Musculoskeletal",
+      "cluster": "Gout",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the first-line drug options for an acute gout flare?",
+      "items": [
+        {
+          "short": "NSAID",
+          "detail": "E.g. naproxen or indometacin until resolved; avoid in CKD, heart failure, peptic ulcer, anticoagulation.",
+          "accept": [
+            "non-steroidal anti-inflammatory drug",
+            "non-steroidals",
+            "naproxen",
+            "indometacin"
+          ]
+        },
+        {
+          "short": "Low-dose colchicine",
+          "detail": "1 mg then 0.5 mg one hour later (max 1.5 mg first day); best started within 12-24 hours.",
+          "accept": [
+            "colchicine at low dose",
+            "colchicine 1 mg then 0.5 mg an hour later",
+            "low dose colchicine regimen"
+          ]
+        },
+        {
+          "short": "Oral prednisolone",
+          "detail": "Short course then taper; ideal when NSAIDs and colchicine are contraindicated, e.g. CKD.",
+          "accept": [
+            "oral steroids",
+            "oral corticosteroids",
+            "short course of prednisolone",
+            "oral glucocorticoid",
+            "pred"
+          ]
+        },
+        {
+          "short": "Intra-articular corticosteroid",
+          "detail": "For one or two accessible joints once septic arthritis is excluded.",
+          "accept": [
+            "intra-articular steroid injection",
+            "steroid injection into the joint",
+            "joint injection with steroid",
+            "IA steroid"
+          ]
+        }
+      ],
+      "explanation": "Start treatment early and choose based on comorbidities, especially renal function; prednisolone is often safest in elderly patients with CKD. Never stop existing allopurinol during a flare.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "gout--allopurinol-start-titration",
+      "group": "Musculoskeletal",
+      "cluster": "Gout",
+      "kind": "medication",
+      "yield": "high",
+      "question": "When starting allopurinol for gout, what starting dose do you use, how do you titrate it, what do you monitor and aim for and for how long, what flare prophylaxis do you give alongside it, and what pre-treatment genetic test is relevant in at-risk ancestry?",
+      "items": [
+        {
+          "short": "Start low",
+          "detail": "100 mg daily; 50 mg daily in CKD. Reduces flares and allopurinol hypersensitivity syndrome risk.",
+          "accept": [
+            "start at 100 mg a day",
+            "start at a low dose",
+            "low starting dose",
+            "50 mg daily in CKD"
+          ]
+        },
+        {
+          "short": "Titrate every 2-4 weeks",
+          "detail": "Increase by 50-100 mg; can go above renally-adjusted doses if tolerated (max 900 mg).",
+          "accept": [
+            "increase by 50 to 100 mg every 2 to 4 weeks",
+            "up-titrate every 2 to 4 weeks",
+            "dose escalation every 2-4 weeks"
+          ]
+        },
+        {
+          "short": "Treat to target urate",
+          "detail": "Check urate every 2-4 weeks while titrating, then 6-12 monthly; continue therapy lifelong.",
+          "accept": [
+            "titrate to target serum urate",
+            "treat to target",
+            "aim for a target uric acid level",
+            "titrate until urate is below target"
+          ]
+        },
+        {
+          "short": "Colchicine flare prophylaxis",
+          "detail": "0.5 mg once or twice daily for ~6 months; low-dose NSAID or prednisolone if colchicine unsuitable.",
+          "accept": [
+            "prophylactic colchicine",
+            "colchicine cover",
+            "colchicine cover for six months",
+            "flare prophylaxis with colchicine"
+          ]
+        },
+        {
+          "short": "HLA-B*5801 in at-risk ancestry",
+          "detail": "Han Chinese, Thai, Korean patients: higher risk of SJS/TEN and DRESS.",
+          "accept": [
+            "HLA-B5801 testing",
+            "HLA-B58 screening in Han Chinese, Thai or Korean patients",
+            "test for HLA-B*58:01 before starting",
+            "genetic testing for HLA-B 5801 in Asian ancestry"
+          ]
+        }
+      ],
+      "explanation": "The mantra is start low, go slow, treat to target. Initiation mobilises urate and provokes flares, so prophylaxis and counselling prevent the patient abandoning therapy.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "gout--target-serum-urate",
+      "group": "Musculoskeletal",
+      "cluster": "Gout",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What is the target serum urate on urate-lowering therapy for most patients, and for patients with tophaceous or severe gout?",
+      "items": [
+        {
+          "short": "Below 0.36 mmol/L",
+          "detail": "Standard target for all patients on urate-lowering therapy, below the urate saturation point.",
+          "accept": [
+            "less than 0.36",
+            "under 360 micromoles per litre",
+            "below 360 µmol/L",
+            "below 6 mg/dL"
+          ]
+        },
+        {
+          "short": "Below 0.30 mmol/L if tophi",
+          "detail": "Lower target for tophaceous or severe gout, to dissolve existing crystal deposits.",
+          "accept": [
+            "less than 0.3 if tophaceous",
+            "under 300 micromoles per litre in tophaceous gout",
+            "below 300 µmol/L in severe gout",
+            "below 5 mg/dL if tophi"
+          ]
+        }
+      ],
+      "explanation": "Urate crystallises above about 0.40 mmol/L, so the target sits safely below that. Titrate the dose to the target rather than using a fixed dose.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "gout--colchicine-toxicity-features",
+      "group": "Musculoskeletal",
+      "cluster": "Gout",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the clinical features of colchicine toxicity?",
+      "items": [
+        {
+          "short": "GI upset first",
+          "detail": "Diarrhoea, nausea, vomiting, abdominal pain; early warning sign, so stop the drug.",
+          "accept": [
+            "diarrhoea",
+            "nausea and vomiting",
+            "gastrointestinal symptoms",
+            "abdominal pain and diarrhoea"
+          ]
+        },
+        {
+          "short": "Bone marrow suppression",
+          "detail": "Pancytopenia and neutropenic sepsis, usually from days 2-7.",
+          "accept": [
+            "pancytopenia",
+            "myelosuppression",
+            "neutropenia",
+            "low blood counts"
+          ]
+        },
+        {
+          "short": "Multiorgan failure",
+          "detail": "Cardiogenic shock, arrhythmias, renal and hepatic failure, ARDS; often fatal.",
+          "accept": [
+            "multi-organ dysfunction",
+            "multiple organ failure",
+            "MODS",
+            "cardiovascular collapse and organ failure"
+          ]
+        },
+        {
+          "short": "Myopathy/rhabdomyolysis",
+          "detail": "Neuromyopathy with raised CK, especially with chronic use and statins.",
+          "accept": [
+            "myopathy",
+            "rhabdomyolysis",
+            "rhabdo",
+            "neuromyopathy",
+            "muscle weakness with raised CK"
+          ]
+        },
+        {
+          "short": "Alopecia",
+          "detail": "Late feature, occurs in survivors at around 2-3 weeks.",
+          "accept": [
+            "hair loss"
+          ]
+        }
+      ],
+      "explanation": "Colchicine has a narrow therapeutic index and no specific antidote, so overdose is a toxicology emergency. Diarrhoea is the cue to stop.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "gout--colchicine-toxicity-risk-factors",
+      "group": "Musculoskeletal",
+      "cluster": "Gout",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What factors increase the risk of colchicine toxicity?",
+      "items": [
+        {
+          "short": "Renal impairment",
+          "detail": "Reduced clearance; reduce dose or avoid in severe CKD.",
+          "accept": [
+            "CKD",
+            "kidney disease",
+            "reduced renal function",
+            "renal failure",
+            "low eGFR"
+          ]
+        },
+        {
+          "short": "Hepatic impairment",
+          "detail": "Reduced metabolism; avoid in combination with renal impairment.",
+          "accept": [
+            "liver disease",
+            "liver impairment",
+            "hepatic failure",
+            "cirrhosis"
+          ]
+        },
+        {
+          "short": "CYP3A4/P-gp inhibitors",
+          "detail": "Clarithromycin, erythromycin, azole antifungals, ciclosporin, verapamil, diltiazem, grapefruit juice.",
+          "accept": [
+            "CYP3A4 inhibitors",
+            "P-glycoprotein inhibitors",
+            "clarithromycin or erythromycin",
+            "azole antifungals",
+            "verapamil or diltiazem"
+          ]
+        },
+        {
+          "short": "Statins or fibrates",
+          "detail": "Additive myotoxicity, risk of myopathy and rhabdomyolysis.",
+          "accept": [
+            "statin",
+            "fibrate",
+            "simvastatin or atorvastatin"
+          ]
+        },
+        {
+          "short": "Elderly or low body weight",
+          "detail": "Higher drug exposure for a given dose.",
+          "accept": [
+            "older age",
+            "old age",
+            "frail elderly",
+            "low weight",
+            "small body size"
+          ]
+        },
+        {
+          "short": "High-dose regimens",
+          "detail": "Old hourly dosing until diarrhoea is obsolete; low-dose works as well.",
+          "accept": [
+            "high doses of colchicine",
+            "excessive dosing",
+            "old hourly dosing regimen",
+            "taking too much colchicine"
+          ]
+        }
+      ],
+      "explanation": "Most fatal colchicine toxicity is unintentional in elderly patients with CKD or an interacting drug, classically clarithromycin. Always check renal function and the medication list before prescribing.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "rheumatoid-arthritis--ra-serology",
+      "group": "Musculoskeletal",
+      "cluster": "Rheumatoid arthritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Which blood tests support a diagnosis of rheumatoid arthritis?",
+      "items": [
+        {
+          "short": "Anti-CCP antibodies",
+          "detail": "Highly specific (~95%); predicts erosive disease and can precede symptoms.",
+          "accept": [
+            "ACPA",
+            "anti-citrullinated peptide antibodies",
+            "anti-cyclic citrullinated peptide",
+            "CCP antibodies"
+          ]
+        },
+        {
+          "short": "Rheumatoid factor",
+          "detail": "~70% sensitive but non-specific: also in Sjögren's, hepatitis C, elderly people.",
+          "accept": [
+            "RF",
+            "rheumatoid factor positive"
+          ]
+        },
+        {
+          "short": "ESR and CRP",
+          "detail": "Raised inflammatory markers; used in diagnosis criteria and DAS28 disease activity monitoring.",
+          "accept": [
+            "inflammatory markers",
+            "raised CRP and ESR",
+            "acute phase reactants"
+          ]
+        }
+      ],
+      "explanation": "Anti-CCP is the most specific test and RF the classic one; both positive with high titres means worse prognosis. Seronegative RA exists, so negative serology doesn't exclude it.",
+      "provenance": "generated",
+      "sources": [
+        "Rheumatoid Arthritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "rheumatoid-arthritis--ra-joint-pattern",
+      "group": "Musculoskeletal",
+      "cluster": "Rheumatoid arthritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the typical joint distribution in rheumatoid arthritis?",
+      "items": [
+        {
+          "short": "Symmetrical polyarthritis",
+          "detail": "Bilateral involvement of the same joints, usually five or more.",
+          "accept": [
+            "symmetrical arthritis of multiple joints",
+            "bilateral symmetrical polyarthritis",
+            "symmetric small joint polyarthritis",
+            "affects the same joints on both sides"
+          ]
+        },
+        {
+          "short": "MCPs and PIPs",
+          "detail": "Small joints of the hands most commonly affected first.",
+          "accept": [
+            "metacarpophalangeal and proximal interphalangeal joints",
+            "knuckles and middle finger joints",
+            "small joints of the hands",
+            "MCP and PIP joints"
+          ]
+        },
+        {
+          "short": "Wrists",
+          "detail": "Early involvement; can cause carpal tunnel syndrome and ulnar styloid prominence.",
+          "accept": [
+            "wrist joints",
+            "wrist involvement"
+          ]
+        },
+        {
+          "short": "MTPs of feet",
+          "detail": "Often early; squeeze test of MTPs is painful.",
+          "accept": [
+            "metatarsophalangeal joints",
+            "small joints of the feet",
+            "MTP joints",
+            "forefoot joints"
+          ]
+        },
+        {
+          "short": "DIPs spared",
+          "detail": "DIP involvement suggests osteoarthritis or psoriatic arthritis instead.",
+          "accept": [
+            "spares the DIPs",
+            "distal interphalangeal joints not involved",
+            "DIP sparing"
+          ]
+        },
+        {
+          "short": "Cervical spine",
+          "detail": "Atlantoaxial subluxation; risk with intubation or neck manipulation.",
+          "accept": [
+            "C-spine",
+            "neck",
+            "atlantoaxial joint",
+            "atlantoaxial subluxation",
+            "C1-C2"
+          ]
+        }
+      ],
+      "explanation": "RA is a symmetrical small-joint inflammatory polyarthritis that spares the DIPs, with morning stiffness over an hour. Always remember C1-C2 instability before anaesthesia.",
+      "provenance": "generated",
+      "sources": [
+        "Rheumatoid Arthritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "rheumatoid-arthritis--ra-hand-signs",
+      "group": "Musculoskeletal",
+      "cluster": "Rheumatoid arthritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What signs of established rheumatoid arthritis might you find on hand examination?",
+      "items": [
+        {
+          "short": "Ulnar deviation",
+          "detail": "At the MCPs, often with volar subluxation of the MCP joints.",
+          "accept": [
+            "ulnar drift",
+            "ulnar deviation of the fingers at the MCPs"
+          ]
+        },
+        {
+          "short": "Swan-neck deformity",
+          "detail": "PIP hyperextension with DIP flexion.",
+          "accept": [
+            "swan neck fingers",
+            "swan neck"
+          ]
+        },
+        {
+          "short": "Boutonnière deformity",
+          "detail": "PIP flexion with DIP hyperextension from central slip disruption.",
+          "accept": [
+            "buttonhole deformity",
+            "boutonniere"
+          ]
+        },
+        {
+          "short": "Z-thumb",
+          "detail": "Thumb MCP flexion with IP joint hyperextension.",
+          "accept": [
+            "Z-shaped thumb",
+            "Z deformity of the thumb"
+          ]
+        },
+        {
+          "short": "Rheumatoid nodules",
+          "detail": "Firm subcutaneous nodules at extensor surfaces, e.g. elbows; associated with seropositive disease.",
+          "accept": [
+            "nodules",
+            "subcutaneous nodules",
+            "nodules at the elbows"
+          ]
+        },
+        {
+          "short": "Small muscle wasting",
+          "detail": "Dorsal interossei wasting from disuse; thenar wasting suggests carpal tunnel.",
+          "accept": [
+            "wasting of the small muscles of the hand",
+            "interossei wasting",
+            "dorsal guttering",
+            "intrinsic muscle wasting"
+          ]
+        },
+        {
+          "short": "Joint swelling and synovitis",
+          "detail": "Boggy, tender MCPs and PIPs indicating active disease.",
+          "accept": [
+            "synovitis",
+            "swollen tender joints",
+            "boggy swelling of the joints",
+            "active synovitis"
+          ]
+        }
+      ],
+      "explanation": "In a hands station, describe deformities, then assess for active synovitis, then function (grip, pincer, buttons). Look for surgical scars and nodules at the elbows.",
+      "provenance": "generated",
+      "sources": [
+        "Rheumatoid Arthritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "rheumatoid-arthritis--ra-extra-articular",
+      "group": "Musculoskeletal",
+      "cluster": "Rheumatoid arthritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the extra-articular manifestations of rheumatoid arthritis?",
+      "items": [
+        {
+          "short": "Rheumatoid nodules",
+          "detail": "Most common extra-articular feature; also occur in lungs.",
+          "accept": [
+            "nodules",
+            "subcutaneous nodules"
+          ]
+        },
+        {
+          "short": "Lung disease",
+          "detail": "Interstitial lung disease/fibrosis, pleural effusions (low-glucose exudate), pulmonary nodules.",
+          "accept": [
+            "interstitial lung disease",
+            "ILD",
+            "pulmonary fibrosis",
+            "pleural effusion",
+            "lung involvement"
+          ]
+        },
+        {
+          "short": "Eye disease",
+          "detail": "Scleritis, episcleritis, secondary Sjögren's with keratoconjunctivitis sicca.",
+          "accept": [
+            "scleritis",
+            "episcleritis",
+            "dry eyes",
+            "keratoconjunctivitis sicca",
+            "secondary Sjögren's"
+          ]
+        },
+        {
+          "short": "Anaemia of chronic disease",
+          "detail": "Normocytic anaemia, most common haematological finding.",
+          "accept": [
+            "normocytic anaemia",
+            "anaemia of inflammation",
+            "anaemia of chronic inflammation",
+            "ACD"
+          ]
+        },
+        {
+          "short": "Felty syndrome",
+          "detail": "RA plus splenomegaly plus neutropenia, with recurrent infections.",
+          "accept": [
+            "Felty's syndrome",
+            "Felty's",
+            "splenomegaly and neutropenia"
+          ]
+        },
+        {
+          "short": "Cardiovascular disease",
+          "detail": "Accelerated atherosclerosis; also pericarditis and pericardial effusion.",
+          "accept": [
+            "accelerated atherosclerosis",
+            "ischaemic heart disease",
+            "increased cardiovascular risk",
+            "pericarditis",
+            "pericardial effusion"
+          ]
+        },
+        {
+          "short": "Rheumatoid vasculitis",
+          "detail": "Nail-fold infarcts, skin ulcers, mononeuritis multiplex.",
+          "accept": [
+            "vasculitis",
+            "nail-fold infarcts",
+            "mononeuritis multiplex",
+            "vasculitic ulcers"
+          ]
+        },
+        {
+          "short": "Osteoporosis",
+          "detail": "From inflammation, immobility and glucocorticoids.",
+          "accept": [
+            "low bone density",
+            "reduced bone mineral density",
+            "bone thinning"
+          ]
+        }
+      ],
+      "explanation": "RA is a systemic disease, and extra-articular features are commoner in seropositive, nodular disease. Cardiovascular disease is the leading cause of excess mortality.",
+      "provenance": "generated",
+      "sources": [
+        "Rheumatoid Arthritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "rheumatoid-arthritis--ra-dmard-management",
+      "group": "Musculoskeletal",
+      "cluster": "Rheumatoid arthritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "For newly diagnosed rheumatoid arthritis, outline the disease-modifying management: referral, first-line DMARD, bridging therapy, the escalation steps if response is inadequate, and the treatment target with review frequency.",
+      "items": [
+        {
+          "short": "Early rheumatology referral",
+          "detail": "Ideally within 6 weeks of symptom onset; early DMARDs prevent erosions.",
+          "accept": [
+            "urgent referral to rheumatology",
+            "refer to a rheumatologist early",
+            "early specialist referral",
+            "refer within 6 weeks"
+          ]
+        },
+        {
+          "short": "Methotrexate first-line",
+          "detail": "Conventional synthetic DMARD, given once WEEKLY, with folic acid on a different day.",
+          "accept": [
+            "methotrexate",
+            "MTX",
+            "weekly methotrexate with folic acid"
+          ]
+        },
+        {
+          "short": "Combination csDMARDs",
+          "detail": "Add sulfasalazine and/or hydroxychloroquine (triple therapy) if inadequate response.",
+          "accept": [
+            "triple therapy",
+            "add sulfasalazine and hydroxychloroquine",
+            "combination DMARDs",
+            "combination conventional DMARDs"
+          ]
+        },
+        {
+          "short": "Bridging glucocorticoid",
+          "detail": "Short-term prednisolone or intra-articular steroid while DMARDs take effect, then taper.",
+          "accept": [
+            "bridging steroids",
+            "bridging prednisolone",
+            "short course of prednisolone",
+            "steroids while waiting for DMARDs to work"
+          ]
+        },
+        {
+          "short": "Biologic or targeted DMARD",
+          "detail": "TNF inhibitors or JAK inhibitors via PBS after failure of csDMARDs.",
+          "accept": [
+            "biologics",
+            "TNF inhibitors",
+            "anti-TNF",
+            "JAK inhibitors",
+            "bDMARD or tsDMARD"
+          ]
+        },
+        {
+          "short": "Treat to target",
+          "detail": "Aim for remission or low disease activity, reviewing every 1-3 months.",
+          "accept": [
+            "aim for remission",
+            "target low disease activity",
+            "treat-to-target strategy",
+            "titrate to remission"
+          ]
+        }
+      ],
+      "explanation": "Methotrexate is a conventional synthetic DMARD (not a biologic) and the anchor drug; weekly dosing errors are a classic fatal mistake. Escalate to biologics only after csDMARD failure, per PBS criteria.",
+      "provenance": "generated",
+      "sources": [
+        "Rheumatoid Arthritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hydroxychloroquine-and-sulfasalazine--hcq-adverse-effects",
+      "group": "Musculoskeletal",
+      "cluster": "Hydroxychloroquine and sulfasalazine",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the key adverse effects of hydroxychloroquine?",
+      "items": [
+        {
+          "short": "Retinopathy",
+          "detail": "Irreversible bull's-eye maculopathy; risk rises with dose above 5 mg/kg/day and duration.",
+          "accept": [
+            "retinal toxicity",
+            "maculopathy",
+            "bull's-eye maculopathy",
+            "eye toxicity"
+          ]
+        },
+        {
+          "short": "GI upset",
+          "detail": "Nausea, diarrhoea, abdominal cramps; most common, take with food.",
+          "accept": [
+            "nausea",
+            "diarrhoea",
+            "gastrointestinal side effects",
+            "abdominal cramps"
+          ]
+        },
+        {
+          "short": "Rash and pigmentation",
+          "detail": "Pruritic rashes, blue-grey skin pigmentation; rarely SJS/TEN.",
+          "accept": [
+            "skin rash",
+            "skin pigmentation",
+            "blue-grey skin discolouration",
+            "skin reactions"
+          ]
+        },
+        {
+          "short": "QT prolongation",
+          "detail": "Caution with other QT-prolonging drugs; rare cardiomyopathy with long-term use.",
+          "accept": [
+            "long QT",
+            "prolonged QT interval",
+            "QTc prolongation"
+          ]
+        },
+        {
+          "short": "Hypoglycaemia",
+          "detail": "Can potentiate insulin and sulfonylureas.",
+          "accept": [
+            "low blood sugar",
+            "low glucose",
+            "hypos"
+          ]
+        }
+      ],
+      "explanation": "Hydroxychloroquine is generally well tolerated and doesn't need blood monitoring, but retinal toxicity is irreversible. That's why eye screening is the key safety step.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hydroxychloroquine-and-sulfasalazine--hcq-eye-screening",
+      "group": "Musculoskeletal",
+      "cluster": "Hydroxychloroquine and sulfasalazine",
+      "kind": "medication",
+      "yield": "high",
+      "question": "For retinal toxicity screening on hydroxychloroquine, when is the baseline exam done, how often are low-risk and high-risk patients screened, and which tests are used?",
+      "items": [
+        {
+          "short": "Baseline eye examination",
+          "detail": "Within the first year to exclude pre-existing maculopathy.",
+          "accept": [
+            "baseline ophthalmology review",
+            "baseline retinal exam",
+            "eye check within the first year",
+            "baseline optometrist review"
+          ]
+        },
+        {
+          "short": "Annual screening after 5 years",
+          "detail": "Annual from 5 years of use if low risk.",
+          "accept": [
+            "yearly screening after five years",
+            "annual review from five years of use",
+            "annual eye checks after 5 years if low risk"
+          ]
+        },
+        {
+          "short": "Annual from start if high-risk",
+          "detail": "Dose above 5 mg/kg/day, CKD, tamoxifen, or pre-existing retinal disease.",
+          "accept": [
+            "yearly screening from the start if high risk",
+            "annual screening from baseline in high-risk patients",
+            "screen annually from the outset if high dose or CKD"
+          ]
+        },
+        {
+          "short": "OCT and visual fields",
+          "detail": "SD-OCT plus automated visual fields (10-2); fundus autofluorescence adds sensitivity.",
+          "accept": [
+            "optical coherence tomography and visual field testing",
+            "OCT plus automated perimetry",
+            "SD-OCT and 10-2 visual fields"
+          ]
+        }
+      ],
+      "explanation": "Screening aims to detect early toxicity before visible bull's-eye changes or symptoms, because damage is irreversible; fundoscopy alone is not adequate. Keeping the dose ≤5 mg/kg/day actual body weight minimises risk.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hydroxychloroquine-and-sulfasalazine--ssz-adverse-effects",
+      "group": "Musculoskeletal",
+      "cluster": "Hydroxychloroquine and sulfasalazine",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the key adverse effects of sulfasalazine?",
+      "items": [
+        {
+          "short": "GI upset",
+          "detail": "Nausea, dyspepsia, anorexia; most common, reduced by enteric-coated tablets and slow titration.",
+          "accept": [
+            "gastrointestinal upset",
+            "GI side effects",
+            "nausea",
+            "dyspepsia",
+            "GI intolerance"
+          ]
+        },
+        {
+          "short": "Myelosuppression",
+          "detail": "Neutropenia or agranulocytosis, mostly in the first 3 months.",
+          "accept": [
+            "bone marrow suppression",
+            "neutropenia",
+            "agranulocytosis",
+            "blood dyscrasias",
+            "low white cell count"
+          ]
+        },
+        {
+          "short": "Hepatotoxicity",
+          "detail": "Raised transaminases, occasionally hepatitis as part of hypersensitivity.",
+          "accept": [
+            "liver toxicity",
+            "deranged LFTs",
+            "raised transaminases",
+            "drug-induced hepatitis",
+            "liver damage"
+          ]
+        },
+        {
+          "short": "Rash/hypersensitivity",
+          "detail": "Including DRESS and SJS/TEN; avoid in sulfonamide allergy.",
+          "accept": [
+            "skin rash",
+            "allergic reaction",
+            "hypersensitivity reaction",
+            "DRESS",
+            "Stevens-Johnson syndrome"
+          ]
+        },
+        {
+          "short": "Reversible oligospermia",
+          "detail": "Male infertility, resolves about 3 months after stopping.",
+          "accept": [
+            "low sperm count",
+            "male infertility",
+            "reduced fertility in men",
+            "oligospermia"
+          ]
+        },
+        {
+          "short": "Orange discolouration",
+          "detail": "Urine, sweat and tears; can stain soft contact lenses.",
+          "accept": [
+            "orange urine",
+            "orange-yellow discolouration of body fluids",
+            "orange tears or sweat",
+            "stains contact lenses"
+          ]
+        },
+        {
+          "short": "Haemolysis in G6PD deficiency",
+          "detail": "Haemolytic anaemia; check G6PD in at-risk ethnic groups.",
+          "accept": [
+            "haemolytic anaemia in G6PD deficiency",
+            "G6PD-related haemolysis",
+            "haemolytic anaemia"
+          ]
+        }
+      ],
+      "explanation": "Most serious toxicity (blood dyscrasias, hepatitis, hypersensitivity) occurs early, which drives the intensive early monitoring. Warn patients to report sore throat, fever, or mouth ulcers.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hydroxychloroquine-and-sulfasalazine--ssz-monitoring",
+      "group": "Musculoskeletal",
+      "cluster": "Hydroxychloroquine and sulfasalazine",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What blood monitoring is required for sulfasalazine?",
+      "items": [
+        {
+          "short": "Baseline FBC, LFTs, U&Es",
+          "detail": "Before starting, plus G6PD if at-risk ancestry.",
+          "accept": [
+            "baseline full blood count, liver and kidney function",
+            "pre-treatment FBC, LFTs and renal function",
+            "baseline blood count, LFTs and creatinine"
+          ]
+        },
+        {
+          "short": "FBC and LFTs every 2-4 weeks",
+          "detail": "For the first 3 months, when blood dyscrasias and hepatotoxicity peak.",
+          "accept": [
+            "fortnightly to monthly FBC and LFTs for the first three months",
+            "blood count and liver tests every two to four weeks initially",
+            "FBC and LFT every 2 to 4 weeks for 3 months"
+          ]
+        },
+        {
+          "short": "Then every 3 months",
+          "detail": "Ongoing FBC and LFTs for the duration of therapy; include creatinine periodically.",
+          "accept": [
+            "three-monthly FBC and LFTs long term",
+            "quarterly bloods thereafter",
+            "every three months after that"
+          ]
+        },
+        {
+          "short": "Urgent FBC if infection symptoms",
+          "detail": "Sore throat, fever, mouth ulcers or bruising suggest agranulocytosis; withhold the drug.",
+          "accept": [
+            "urgent blood count if sore throat or fever",
+            "check FBC if signs of infection or bruising",
+            "stop the drug and check FBC if sore throat, fever or mouth ulcers"
+          ]
+        }
+      ],
+      "explanation": "Sulfasalazine needs blood monitoring because of early marrow and liver toxicity, unlike hydroxychloroquine, which needs eye screening instead.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "compartment-syndrome--cs-early-features",
+      "group": "Musculoskeletal",
+      "cluster": "Compartment syndrome",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the early clinical features of acute compartment syndrome?",
+      "items": [
+        {
+          "short": "Pain out of proportion",
+          "detail": "Severe, escalating pain disproportionate to the injury and poorly responsive to opioids. The earliest and most important sign.",
+          "accept": [
+            "pain disproportionate to the injury",
+            "pain out of keeping with the injury",
+            "severe pain not relieved by opioids",
+            "escalating pain"
+          ]
+        },
+        {
+          "short": "Pain on passive stretch",
+          "detail": "Passively stretching muscles in the affected compartment (e.g. toe flexion/extension) markedly worsens pain. A sensitive early sign.",
+          "accept": [
+            "pain on passive movement",
+            "pain on passive stretching of the muscles",
+            "pain on passive flexion or extension of the toes",
+            "stretch pain"
+          ]
+        },
+        {
+          "short": "Tense, swollen compartment",
+          "detail": "Woody, tight compartment on palpation. Assessment is subjective and unreliable alone.",
+          "accept": [
+            "tight compartment",
+            "woody hard compartment",
+            "swollen tense limb",
+            "firm compartment on palpation"
+          ]
+        },
+        {
+          "short": "Paraesthesia",
+          "detail": "Tingling or numbness in the distribution of nerves crossing the compartment, e.g. first web space in anterior leg compartment.",
+          "accept": [
+            "tingling",
+            "pins and needles",
+            "numbness",
+            "altered sensation"
+          ]
+        }
+      ],
+      "explanation": "Pallor, pulselessness and paralysis are LATE signs. A palpable pulse does not exclude compartment syndrome, because compartment pressure exceeds capillary perfusion pressure long before arterial flow stops. Diagnosis is clinical, and you should act on pain.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "compartment-syndrome--cs-causes",
+      "group": "Musculoskeletal",
+      "cluster": "Compartment syndrome",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the causes of acute compartment syndrome?",
+      "items": [
+        {
+          "short": "Fracture",
+          "detail": "Most common cause, classically tibial shaft fracture. Also forearm and supracondylar fractures in children.",
+          "accept": [
+            "tibial fracture",
+            "tibial shaft fracture",
+            "long bone fracture",
+            "broken bone"
+          ]
+        },
+        {
+          "short": "Crush injury",
+          "detail": "Includes prolonged limb compression, e.g. after being immobile on the floor from intoxication or a fall.",
+          "accept": [
+            "prolonged limb compression",
+            "crush",
+            "long lie on the limb",
+            "lying on the limb for a long time"
+          ]
+        },
+        {
+          "short": "Tight casts or bandages",
+          "detail": "External compression from circumferential dressings or plaster limits compartment expansion.",
+          "accept": [
+            "tight plaster",
+            "restrictive dressings",
+            "circumferential cast",
+            "tight splint"
+          ]
+        },
+        {
+          "short": "Reperfusion after ischaemia",
+          "detail": "Oedema follows revascularisation, e.g. after arterial repair or embolectomy.",
+          "accept": [
+            "reperfusion injury",
+            "ischaemia-reperfusion",
+            "post-revascularisation",
+            "after embolectomy or arterial repair"
+          ]
+        },
+        {
+          "short": "Circumferential burns",
+          "detail": "Inelastic eschar constricts the limb and may need escharotomy.",
+          "accept": [
+            "burn eschar",
+            "full-thickness circumferential burns",
+            "burns with constricting eschar"
+          ]
+        },
+        {
+          "short": "Bleeding into compartment",
+          "detail": "Severe soft tissue injury or muscle contusion, especially if the patient is anticoagulated or has a bleeding disorder.",
+          "accept": [
+            "haemorrhage into the compartment",
+            "haematoma within the compartment",
+            "bleeding in an anticoagulated patient",
+            "muscle contusion with bleeding"
+          ]
+        }
+      ],
+      "explanation": "Anything that increases compartment contents (bleeding, oedema) or decreases compartment size (casts, eschar) raises pressure. Always think of it in a fractured tibia, especially with a fresh cast.",
+      "provenance": "generated",
+      "sources": [
+        "Compartment Syndrome"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "compartment-syndrome--cs-immediate-management",
+      "group": "Musculoskeletal",
+      "cluster": "Compartment syndrome",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the immediate management of suspected acute compartment syndrome?",
+      "items": [
+        {
+          "short": "Remove/split cast and dressings",
+          "detail": "Bivalve the cast and cut the padding down to skin. Restrictive dressings alone can cause or worsen it.",
+          "accept": [
+            "bivalve the cast",
+            "release all dressings down to skin",
+            "take off the plaster",
+            "loosen tight bandages"
+          ]
+        },
+        {
+          "short": "Limb at heart level",
+          "detail": "Do not elevate, because elevation reduces arterial perfusion pressure further.",
+          "accept": [
+            "don't elevate the limb",
+            "avoid elevation",
+            "keep the limb at the level of the heart",
+            "keep the limb neutral"
+          ]
+        },
+        {
+          "short": "Analgesia and oxygen",
+          "detail": "Give adequate analgesia, but escalating opioid need is itself a warning sign. Give supplemental oxygen to maximise tissue oxygenation.",
+          "accept": [
+            "pain relief and oxygen",
+            "analgesia plus supplemental O2",
+            "opioids and high-flow oxygen"
+          ]
+        },
+        {
+          "short": "Correct hypotension",
+          "detail": "Maintain perfusion with IV fluids. Low diastolic BP lowers the delta pressure and worsens ischaemia.",
+          "accept": [
+            "IV fluids",
+            "fluid resuscitation",
+            "maintain blood pressure",
+            "avoid hypotension"
+          ]
+        },
+        {
+          "short": "Urgent orthopaedic review",
+          "detail": "This is a surgical emergency. Measure compartment pressure if the diagnosis is uncertain or the patient is obtunded.",
+          "accept": [
+            "call orthopaedics urgently",
+            "urgent ortho referral",
+            "senior surgical review",
+            "escalate to the orthopaedic surgeon"
+          ]
+        },
+        {
+          "short": "Emergency fasciotomy",
+          "detail": "Definitive treatment, ideally within 6 hours. Decompress all compartments, e.g. the four leg compartments via two incisions.",
+          "accept": [
+            "fasciotomy",
+            "urgent fasciotomy",
+            "surgical decompression",
+            "decompress the compartments"
+          ]
+        }
+      ],
+      "explanation": "First remove anything constricting and optimise perfusion, then get to theatre. Fasciotomy wounds are left open and closed or grafted days later. Delay beyond about 6 hours risks irreversible muscle necrosis.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "compartment-syndrome--cs-pressure-threshold",
+      "group": "Musculoskeletal",
+      "cluster": "Compartment syndrome",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What delta pressure and absolute intracompartmental pressure thresholds support the need for fasciotomy?",
+      "items": [
+        {
+          "short": "Delta pressure ≤30 mmHg",
+          "detail": "Diastolic BP minus intracompartmental pressure. A value of 30 mmHg or less indicates inadequate perfusion; this is the preferred measure.",
+          "accept": [
+            "delta P 30 or less",
+            "diastolic minus compartment pressure under 30",
+            "difference between diastolic and compartment pressure of 30 mmHg or less",
+            "perfusion pressure ≤30 mmHg"
+          ]
+        },
+        {
+          "short": "Absolute pressure >30 mmHg",
+          "detail": "An older threshold. It is less reliable because it ignores the patient's blood pressure.",
+          "accept": [
+            "compartment pressure over 30 mmHg",
+            "intracompartmental pressure above 30",
+            "absolute compartment pressure greater than 30"
+          ]
+        }
+      ],
+      "explanation": "Pressure measurement is an adjunct used when clinical assessment is unreliable, such as in unconscious, sedated or paediatric patients. A clear clinical diagnosis should not be delayed for measurement.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "compartment-syndrome--cs-complications",
+      "group": "Musculoskeletal",
+      "cluster": "Compartment syndrome",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the complications of untreated or delayed-treatment compartment syndrome?",
+      "items": [
+        {
+          "short": "Rhabdomyolysis",
+          "detail": "Muscle necrosis releases myoglobin and CK. Monitor CK and urine output.",
+          "accept": [
+            "rhabdo",
+            "muscle breakdown",
+            "muscle necrosis",
+            "myonecrosis with raised CK"
+          ]
+        },
+        {
+          "short": "Acute kidney injury",
+          "detail": "Myoglobinuria causes tubular injury. Treat with aggressive IV fluids.",
+          "accept": [
+            "AKI",
+            "renal failure",
+            "acute renal failure",
+            "kidney failure from myoglobinuria"
+          ]
+        },
+        {
+          "short": "Hyperkalaemia",
+          "detail": "Potassium released from necrotic muscle, especially on reperfusion. Risk of arrhythmia.",
+          "accept": [
+            "high potassium",
+            "raised K",
+            "raised potassium"
+          ]
+        },
+        {
+          "short": "Volkmann ischaemic contracture",
+          "detail": "Fibrotic shortening of necrotic muscle, classically forearm flexors after supracondylar fracture.",
+          "accept": [
+            "Volkmann's contracture",
+            "ischaemic contracture",
+            "ischaemic muscle contracture"
+          ]
+        },
+        {
+          "short": "Permanent nerve deficit",
+          "detail": "Ischaemic neuropathy causes sensory loss and weakness, e.g. foot drop.",
+          "accept": [
+            "permanent nerve damage",
+            "permanent neurological deficit",
+            "ischaemic neuropathy",
+            "foot drop"
+          ]
+        },
+        {
+          "short": "Infection or amputation",
+          "detail": "Necrotic tissue becomes infected. A non-viable limb may require amputation.",
+          "accept": [
+            "infection and limb loss",
+            "infected necrotic tissue or amputation",
+            "wound infection and amputation"
+          ]
+        }
+      ],
+      "explanation": "Local complications (contracture, nerve injury, limb loss) sit alongside systemic ones from muscle breakdown. Rhabdomyolysis with hyperkalaemia and AKI can be fatal, so check CK, electrolytes and renal function.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hand-fractures--scaphoid-clinical-signs",
+      "group": "Musculoskeletal",
+      "cluster": "Hand fractures",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What examination findings suggest a scaphoid fracture?",
+      "items": [
+        {
+          "short": "Anatomical snuffbox tenderness",
+          "detail": "Lies between extensor pollicis longus and the brevis/abductor pollicis longus tendons. Sensitive but not specific.",
+          "accept": [
+            "snuffbox tenderness",
+            "tenderness in the anatomical snuffbox",
+            "tender snuffbox"
+          ]
+        },
+        {
+          "short": "Scaphoid tubercle tenderness",
+          "detail": "Palpated on the volar wrist at the distal wrist crease with the wrist extended.",
+          "accept": [
+            "tender scaphoid tubercle",
+            "volar scaphoid tenderness",
+            "tenderness over the scaphoid tubercle on the palmar wrist"
+          ]
+        },
+        {
+          "short": "Pain on thumb axial compression",
+          "detail": "Longitudinal pressure along the first metacarpal (telescoping) reproduces pain.",
+          "accept": [
+            "telescoping of the thumb",
+            "pain on axial loading of the thumb",
+            "thumb compression test",
+            "pain on longitudinal compression of the thumb"
+          ]
+        },
+        {
+          "short": "Pain on ulnar deviation",
+          "detail": "Pain on ulnar deviation with pronation of the wrist.",
+          "accept": [
+            "pain with ulnar deviation and pronation",
+            "pain on ulnar deviation of the wrist"
+          ]
+        }
+      ],
+      "explanation": "The classic history is a young adult with a fall on an outstretched hand. Combining these signs improves accuracy. Any positive sign warrants treatment as a fracture until proven otherwise.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hand-fractures--scaphoid-occult-management",
+      "group": "Musculoskeletal",
+      "cluster": "Hand fractures",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How do you manage clinically suspected scaphoid fracture with normal initial X-rays?",
+      "items": [
+        {
+          "short": "Immobilise in splint",
+          "detail": "Use a thumb spica or wrist splint. Treat as a fracture until excluded.",
+          "accept": [
+            "thumb spica",
+            "wrist splint",
+            "treat as a fracture and immobilise",
+            "scaphoid splint"
+          ]
+        },
+        {
+          "short": "MRI",
+          "detail": "Preferred investigation for occult fracture: highly sensitive, best done early (within days). CT if MRI unavailable.",
+          "accept": [
+            "MRI scan",
+            "MRI of the wrist",
+            "magnetic resonance imaging"
+          ]
+        },
+        {
+          "short": "Repeat X-ray at 10-14 days",
+          "detail": "An alternative if advanced imaging is unavailable, because bone resorption makes the fracture line visible.",
+          "accept": [
+            "repeat X-ray in two weeks",
+            "repeat scaphoid views at 10 to 14 days",
+            "re-X-ray after 10 to 14 days"
+          ]
+        },
+        {
+          "short": "Fracture clinic follow-up",
+          "detail": "Arrange orthopaedic or hand follow-up to confirm the diagnosis and guide immobilisation duration or fixation.",
+          "accept": [
+            "orthopaedic follow-up",
+            "refer to fracture clinic",
+            "hand clinic review",
+            "ortho follow-up"
+          ]
+        }
+      ],
+      "explanation": "Up to 20% of scaphoid fractures are invisible on initial scaphoid-series X-rays. Missing one risks non-union and avascular necrosis, so immobilise and image further rather than reassure.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hand-fractures--scaphoid-complications",
+      "group": "Musculoskeletal",
+      "cluster": "Hand fractures",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the complications of a scaphoid fracture?",
+      "items": [
+        {
+          "short": "Avascular necrosis",
+          "detail": "Affects the proximal pole because blood supply enters distally and flows retrograde from the dorsal radial artery branch.",
+          "accept": [
+            "AVN",
+            "osteonecrosis",
+            "avascular necrosis of the proximal pole",
+            "loss of blood supply to the proximal pole"
+          ]
+        },
+        {
+          "short": "Non-union",
+          "detail": "Higher risk with proximal, displaced or missed fractures and in smokers. Often needs ORIF and bone graft.",
+          "accept": [
+            "nonunion",
+            "failure to heal",
+            "fracture doesn't unite"
+          ]
+        },
+        {
+          "short": "Malunion",
+          "detail": "Humpback deformity alters carpal mechanics.",
+          "accept": [
+            "humpback deformity",
+            "healing in a bad position",
+            "malunited fracture"
+          ]
+        },
+        {
+          "short": "Wrist osteoarthritis",
+          "detail": "Progressive carpal collapse and arthritis (scaphoid non-union advanced collapse) after non-union.",
+          "accept": [
+            "SNAC wrist",
+            "scaphoid non-union advanced collapse",
+            "arthritis of the wrist",
+            "carpal collapse",
+            "degenerative wrist arthritis"
+          ]
+        }
+      ],
+      "explanation": "Retrograde blood supply is the key fact. The more proximal the fracture, the higher the risk of AVN and non-union. This is why occult fractures are immobilised and proximal or displaced fractures are fixed surgically.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hand-fractures--boxers-fracture-assessment",
+      "group": "Musculoskeletal",
+      "cluster": "Hand fractures",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In a patient with a boxer's fracture, what must you specifically assess for?",
+      "items": [
+        {
+          "short": "Rotational deformity",
+          "detail": "Look for scissoring or overlap of fingers on flexion and nail plate malalignment. Not tolerated; needs reduction or fixation.",
+          "accept": [
+            "malrotation",
+            "scissoring of the fingers",
+            "finger overlap on flexion",
+            "rotational malalignment"
+          ]
+        },
+        {
+          "short": "Fight bite wound",
+          "detail": "Any laceration over the MCP joint from striking teeth. Assume joint penetration until proven otherwise.",
+          "accept": [
+            "clenched fist injury",
+            "tooth laceration over the knuckle",
+            "human bite wound over the MCP joint",
+            "laceration over the knuckle from teeth"
+          ]
+        },
+        {
+          "short": "Degree of angulation",
+          "detail": "Check the fifth metacarpal neck on X-ray. Considerable angulation is tolerated in the little finger; excessive angulation needs reduction.",
+          "accept": [
+            "angulation of the fracture",
+            "how angulated the metacarpal neck is",
+            "amount of angulation on X-ray"
+          ]
+        },
+        {
+          "short": "Extensor tendon integrity",
+          "detail": "Check active finger extension. Tendon injury is common with overlying wounds.",
+          "accept": [
+            "extensor tendon injury",
+            "check active finger extension",
+            "extensor tendon damage"
+          ]
+        },
+        {
+          "short": "Neurovascular status",
+          "detail": "Document digital sensation and capillary refill distally.",
+          "accept": [
+            "neurovascular examination",
+            "distal sensation and capillary refill",
+            "NV status",
+            "distal neurovascular check"
+          ]
+        }
+      ],
+      "explanation": "A boxer's fracture is a fifth metacarpal neck fracture from punching. It is mostly managed with an ulnar gutter splint or buddy strapping. Rotation and open (fight bite) injuries are the things that change management and must not be missed.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hand-fractures--fight-bite-management",
+      "group": "Musculoskeletal",
+      "cluster": "Hand fractures",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What is the management of a clenched-fist (fight bite) injury over the MCP joint?",
+      "items": [
+        {
+          "short": "Surgical exploration and washout",
+          "detail": "Hand surgeon referral for exploration of the joint and tendon with irrigation. Leave the wound open.",
+          "accept": [
+            "washout in theatre",
+            "surgical debridement and irrigation",
+            "refer to hand surgeon for exploration",
+            "explore and irrigate the joint"
+          ]
+        },
+        {
+          "short": "Amoxicillin-clavulanate",
+          "detail": "Oral first-line (eTG); covers Eikenella, streptococci, anaerobes. Severe or established infection: IV piperacillin-tazobactam.",
+          "accept": [
+            "Augmentin",
+            "co-amoxiclav",
+            "amoxicillin with clavulanic acid",
+            "amox-clav"
+          ]
+        },
+        {
+          "short": "X-ray",
+          "detail": "Look for underlying fracture, tooth fragments or air in the joint.",
+          "accept": [
+            "X-ray the hand",
+            "plain radiograph",
+            "plain film for fracture or tooth fragment"
+          ]
+        },
+        {
+          "short": "Tetanus prophylaxis",
+          "detail": "Check immunisation status. Give a tetanus-containing vaccine with or without immunoglobulin per the Australian Immunisation Handbook.",
+          "accept": [
+            "tetanus booster",
+            "tetanus vaccine",
+            "check tetanus status",
+            "tetanus immunoglobulin if needed"
+          ]
+        },
+        {
+          "short": "Blood-borne virus risk assessment",
+          "detail": "Consider hepatitis B, hepatitis C and HIV exposure from human saliva and blood.",
+          "accept": [
+            "BBV risk assessment",
+            "hepatitis B, C and HIV risk",
+            "blood-borne virus screening",
+            "assess HIV and hepatitis exposure risk"
+          ]
+        }
+      ],
+      "explanation": "Small, innocuous-looking wounds over the knuckle can seed the MCP joint and extensor tendon sheath, causing septic arthritis. Treat aggressively with washout and amoxicillin-clavulanate rather than simple closure.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "low-back-pain--lbp-red-flags",
+      "group": "Musculoskeletal",
+      "cluster": "Low back pain",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What red flags in a low back pain history suggest serious underlying pathology?",
+      "items": [
+        {
+          "short": "Cauda equina symptoms",
+          "detail": "Saddle anaesthesia, new urinary retention or incontinence, faecal incontinence, bilateral leg symptoms: needs urgent MRI and surgical referral.",
+          "accept": [
+            "cauda equina syndrome",
+            "CES",
+            "saddle anaesthesia",
+            "new bladder or bowel dysfunction",
+            "urinary retention or incontinence"
+          ]
+        },
+        {
+          "short": "Progressive neurological deficit",
+          "detail": "Worsening limb weakness or sensory loss suggests cord or nerve root compression.",
+          "accept": [
+            "worsening weakness",
+            "progressive weakness or numbness",
+            "worsening neurology",
+            "progressive neuro deficit"
+          ]
+        },
+        {
+          "short": "History of cancer",
+          "detail": "Especially breast, prostate, lung, kidney or thyroid. Also unexplained weight loss, suggesting spinal metastases.",
+          "accept": [
+            "previous malignancy",
+            "known cancer",
+            "past history of cancer",
+            "history of malignancy",
+            "unexplained weight loss"
+          ]
+        },
+        {
+          "short": "Fever or infection risk",
+          "detail": "IV drug use, immunosuppression, recent infection or procedure raise concern for vertebral osteomyelitis, discitis or epidural abscess.",
+          "accept": [
+            "fever",
+            "IV drug use",
+            "immunosuppression",
+            "risk factors for spinal infection",
+            "systemic signs of infection"
+          ]
+        },
+        {
+          "short": "Significant trauma or osteoporosis",
+          "detail": "Minor trauma in the elderly, long-term corticosteroids or known osteoporosis suggest vertebral fracture.",
+          "accept": [
+            "major trauma",
+            "osteoporosis",
+            "long-term steroid use",
+            "risk of vertebral fracture",
+            "minor trauma in the elderly"
+          ]
+        },
+        {
+          "short": "Onset over 50 or under 20",
+          "detail": "New back pain over 50 or under 20 years raises the probability of serious causes.",
+          "accept": [
+            "age extremes at onset",
+            "new back pain over 50",
+            "age under 20 or over 50",
+            "very young or older age at onset"
+          ]
+        },
+        {
+          "short": "Constant non-mechanical pain",
+          "detail": "Night or rest pain unrelieved by position suggests malignancy or infection.",
+          "accept": [
+            "night pain",
+            "pain at rest",
+            "rest pain",
+            "pain not relieved by position",
+            "unremitting constant pain"
+          ]
+        }
+      ],
+      "explanation": "Over 90% of low back pain is non-specific. The history is a screen for the rare serious causes: cauda equina, malignancy, infection and fracture. Remember non-spinal mimics such as AAA. Cauda equina is the emergency examiners most want named.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "low-back-pain--lbp-yellow-flags",
+      "group": "Musculoskeletal",
+      "cluster": "Low back pain",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What yellow flags predict that acute low back pain will become chronic and disabling?",
+      "items": [
+        {
+          "short": "Belief pain is harmful",
+          "detail": "Catastrophising, or believing that hurt means damage or that recovery is unlikely.",
+          "accept": [
+            "catastrophising",
+            "believing hurt means harm",
+            "believing pain means damage",
+            "belief that recovery is unlikely"
+          ]
+        },
+        {
+          "short": "Fear-avoidance behaviour",
+          "detail": "Avoiding activity or movement for fear of pain or reinjury.",
+          "accept": [
+            "fear avoidance",
+            "fear of movement",
+            "kinesiophobia",
+            "avoiding activity for fear of pain or reinjury"
+          ]
+        },
+        {
+          "short": "Low mood or anxiety",
+          "detail": "Depression, distress and anxiety are strongly associated with poor recovery.",
+          "accept": [
+            "depression",
+            "anxiety",
+            "psychological distress",
+            "low mood"
+          ]
+        },
+        {
+          "short": "Passive treatment expectations",
+          "detail": "Expecting passive treatments (rest, imaging, procedures) to fix it rather than active self-management.",
+          "accept": [
+            "expecting passive treatment",
+            "expecting rest or imaging to fix it",
+            "reliance on passive treatments",
+            "not engaging in active self-management"
+          ]
+        },
+        {
+          "short": "Work-related problems",
+          "detail": "Job dissatisfaction, prolonged time off, and compensation or litigation claims.",
+          "accept": [
+            "job dissatisfaction",
+            "compensation claims",
+            "litigation",
+            "prolonged time off work",
+            "workplace issues"
+          ]
+        },
+        {
+          "short": "Social stressors",
+          "detail": "Poor social support, family problems or overprotective family reinforce illness behaviour.",
+          "accept": [
+            "poor social support",
+            "family problems",
+            "overprotective family",
+            "social problems"
+          ]
+        }
+      ],
+      "explanation": "Yellow flags are psychosocial risk factors for chronicity, not markers of serious pathology. Identifying them early allows targeted reassurance, an active approach and psychological support.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "low-back-pain--lbp-acute-management",
+      "group": "Musculoskeletal",
+      "cluster": "Low back pain",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the first-line management of acute non-specific low back pain?",
+      "items": [
+        {
+          "short": "Reassurance and education",
+          "detail": "Explain the favourable prognosis: most improve substantially within weeks, and pain does not equal damage.",
+          "accept": [
+            "reassure",
+            "explain the good prognosis",
+            "patient education",
+            "most get better within weeks",
+            "hurt doesn't mean harm"
+          ]
+        },
+        {
+          "short": "Stay active",
+          "detail": "Continue normal activities and work as able. Avoid bed rest, which delays recovery.",
+          "accept": [
+            "avoid bed rest",
+            "keep moving",
+            "continue normal activities",
+            "keep working as able"
+          ]
+        },
+        {
+          "short": "Superficial heat",
+          "detail": "Simple, effective non-drug measure for short-term relief.",
+          "accept": [
+            "heat packs",
+            "heat therapy",
+            "heat wrap",
+            "warm packs"
+          ]
+        },
+        {
+          "short": "Short-course NSAID",
+          "detail": "Lowest effective dose for the shortest time if analgesia is needed. Paracetamol alone is ineffective for acute LBP.",
+          "accept": [
+            "NSAIDs",
+            "anti-inflammatories",
+            "ibuprofen",
+            "naproxen"
+          ]
+        },
+        {
+          "short": "Avoid opioids and benzodiazepines",
+          "detail": "Opioids only if other options are unsuitable: short course, lowest dose. Benzodiazepines are not recommended.",
+          "accept": [
+            "no opioids or benzos",
+            "avoid benzos",
+            "minimise opioids",
+            "don't use benzodiazepines"
+          ]
+        },
+        {
+          "short": "Exercise or physiotherapy",
+          "detail": "For persistent pain or high-risk patients. Graded activity and manual therapy are reasonable options.",
+          "accept": [
+            "physio",
+            "graded exercise",
+            "exercise therapy",
+            "graded activity",
+            "manual therapy"
+          ]
+        }
+      ],
+      "explanation": "Australia's Low Back Pain Clinical Care Standard emphasises reassurance, staying active and avoiding imaging and opioids. Medication plays a minor, short-term role.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "low-back-pain--lbp-imaging-indications",
+      "group": "Musculoskeletal",
+      "cluster": "Low back pain",
+      "kind": "condition",
+      "yield": "high",
+      "question": "When is imaging indicated in a patient with low back pain?",
+      "items": [
+        {
+          "short": "Suspected cauda equina",
+          "detail": "Urgent MRI lumbosacral spine with same-day surgical referral.",
+          "accept": [
+            "cauda equina syndrome",
+            "CES",
+            "saddle anaesthesia or sphincter disturbance",
+            "urgent MRI for cauda equina"
+          ]
+        },
+        {
+          "short": "Suspected malignancy or infection",
+          "detail": "MRI is the modality of choice, alongside bloods including FBC, ESR and CRP.",
+          "accept": [
+            "suspected cancer",
+            "suspected spinal metastases",
+            "suspected spinal infection",
+            "suspected discitis or epidural abscess"
+          ]
+        },
+        {
+          "short": "Suspected vertebral fracture",
+          "detail": "After significant trauma, or minor trauma with osteoporosis or steroid use: X-ray or CT.",
+          "accept": [
+            "suspected spinal fracture",
+            "significant trauma",
+            "suspected osteoporotic fracture",
+            "minor trauma with osteoporosis or steroids"
+          ]
+        },
+        {
+          "short": "Progressive neurological deficit",
+          "detail": "Severe or worsening motor deficit warrants urgent MRI.",
+          "accept": [
+            "worsening weakness",
+            "severe motor deficit",
+            "progressive neurology",
+            "worsening neuro deficit"
+          ]
+        },
+        {
+          "short": "Persistent radicular pain if considering surgery",
+          "detail": "Radicular pain not improving after about 6 weeks, if surgery or injection is being considered. Use MRI.",
+          "accept": [
+            "persistent radiculopathy for intervention",
+            "sciatica not improving after 6 weeks",
+            "radicular pain over 6 weeks if surgery or injection planned",
+            "persistent radiculopathy if considering intervention"
+          ]
+        }
+      ],
+      "explanation": "Routine imaging for non-specific low back pain does not improve outcomes. It increases incidental findings, anxiety and unnecessary intervention, so imaging is reserved for red flags or when the result will change management.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "psoriatic-arthritis--psa-patterns",
+      "group": "Musculoskeletal",
+      "cluster": "Psoriatic arthritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the patterns of joint involvement in psoriatic arthritis?",
+      "items": [
+        {
+          "short": "Asymmetric oligoarthritis",
+          "detail": "Four or fewer joints, often large joints plus digits with dactylitis. Classically described as the most common.",
+          "accept": [
+            "asymmetrical oligoarticular arthritis",
+            "asymmetric oligoarticular",
+            "four or fewer joints asymmetrically",
+            "asymmetric few-joint arthritis"
+          ]
+        },
+        {
+          "short": "Symmetric polyarthritis",
+          "detail": "Resembles rheumatoid arthritis but usually seronegative. Very common in modern cohorts.",
+          "accept": [
+            "symmetrical polyarticular",
+            "rheumatoid-like pattern",
+            "RA-like symmetrical polyarthritis",
+            "symmetrical polyarthritis"
+          ]
+        },
+        {
+          "short": "DIP-predominant arthritis",
+          "detail": "Distal interphalangeal joints, strongly associated with adjacent nail disease.",
+          "accept": [
+            "distal interphalangeal joint arthritis",
+            "DIP joint involvement",
+            "DIP disease",
+            "distal interphalangeal predominant"
+          ]
+        },
+        {
+          "short": "Axial spondyloarthritis",
+          "detail": "Inflammatory back pain, often asymmetric sacroiliitis. HLA-B27 associated.",
+          "accept": [
+            "spondylitis",
+            "sacroiliitis",
+            "axial disease",
+            "spinal involvement",
+            "psoriatic spondylitis"
+          ]
+        },
+        {
+          "short": "Arthritis mutilans",
+          "detail": "Rare, severe, destructive osteolysis causing digit shortening and 'telescoping' fingers.",
+          "accept": [
+            "mutilans",
+            "telescoping fingers",
+            "opera glass hand",
+            "severe destructive osteolytic arthritis"
+          ]
+        }
+      ],
+      "explanation": "These are the five Moll and Wright patterns, which frequently overlap and change over time. Oligo- and polyarthritis are the commonest; DIP involvement and mutilans are the distinctive ones, and enthesitis and dactylitis can accompany any pattern.",
+      "provenance": "generated",
+      "sources": [
+        "Psoriatic Arthritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "psoriatic-arthritis--psa-nail-changes",
+      "group": "Musculoskeletal",
+      "cluster": "Psoriatic arthritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What nail changes are seen in psoriatic disease?",
+      "items": [
+        {
+          "short": "Pitting",
+          "detail": "Small punctate depressions in the nail plate. The most common finding.",
+          "accept": [
+            "nail pitting",
+            "pitted nails",
+            "pits in the nails"
+          ]
+        },
+        {
+          "short": "Onycholysis",
+          "detail": "Separation of the nail plate from the nail bed, starting distally.",
+          "accept": [
+            "nail lifting off the nail bed",
+            "separation of the nail from the nail bed",
+            "nail plate separation"
+          ]
+        },
+        {
+          "short": "Subungual hyperkeratosis",
+          "detail": "Thickened debris accumulating under the nail.",
+          "accept": [
+            "thickening under the nail",
+            "debris under the nail",
+            "hyperkeratosis under the nail"
+          ]
+        },
+        {
+          "short": "Oil-drop discolouration",
+          "detail": "Yellow-brown 'salmon patch' under the nail plate.",
+          "accept": [
+            "oil drop sign",
+            "salmon patch",
+            "oil spots",
+            "yellow-brown discolouration under the nail"
+          ]
+        },
+        {
+          "short": "Transverse ridging",
+          "detail": "Horizontal ridges and nail plate crumbling or dystrophy.",
+          "accept": [
+            "horizontal ridges",
+            "transverse ridges",
+            "nail crumbling",
+            "nail dystrophy"
+          ]
+        },
+        {
+          "short": "Splinter haemorrhages",
+          "detail": "Linear nail bed haemorrhages, a less specific finding.",
+          "accept": [
+            "splinters",
+            "splinter haemorrhage",
+            "linear haemorrhages under the nail"
+          ]
+        }
+      ],
+      "explanation": "Nail disease occurs in most patients with psoriatic arthritis and is a strong predictor of joint involvement, particularly DIP arthritis. Always examine the nails, and the scalp, natal cleft and umbilicus for hidden psoriasis.",
+      "provenance": "generated",
+      "sources": [
+        "Psoriatic Arthritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "psoriatic-arthritis--dactylitis-differentials",
+      "group": "Musculoskeletal",
+      "cluster": "Psoriatic arthritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the causes of dactylitis?",
+      "items": [
+        {
+          "short": "Psoriatic arthritis",
+          "detail": "The classic cause. Swelling of the whole digit from tenosynovitis plus joint inflammation.",
+          "accept": [
+            "PsA",
+            "psoriatic",
+            "psoriatic dactylitis"
+          ]
+        },
+        {
+          "short": "Reactive arthritis",
+          "detail": "Seronegative spondyloarthropathy following GI or GU infection. Also seen in other spondyloarthritis.",
+          "accept": [
+            "ReA",
+            "Reiter's syndrome",
+            "post-infectious reactive arthritis"
+          ]
+        },
+        {
+          "short": "Gout",
+          "detail": "Tophaceous or acute gout can mimic a sausage digit.",
+          "accept": [
+            "gouty arthritis",
+            "tophaceous gout",
+            "acute gout"
+          ]
+        },
+        {
+          "short": "Sickle cell disease",
+          "detail": "Hand-foot syndrome from vaso-occlusive bone infarction in young children.",
+          "accept": [
+            "sickle cell",
+            "sickle cell anaemia",
+            "hand-foot syndrome",
+            "sickle cell dactylitis"
+          ]
+        },
+        {
+          "short": "Infection",
+          "detail": "Tuberculous dactylitis, or septic tenosynovitis, which is an emergency.",
+          "accept": [
+            "TB dactylitis",
+            "tuberculosis",
+            "septic tenosynovitis",
+            "flexor sheath infection",
+            "infective dactylitis"
+          ]
+        },
+        {
+          "short": "Sarcoidosis",
+          "detail": "Uncommon cause, with lytic bone lesions in the phalanges.",
+          "accept": [
+            "sarcoid",
+            "sarcoid dactylitis"
+          ]
+        }
+      ],
+      "explanation": "Dactylitis is swelling of the entire digit involving tendon sheaths, joints and soft tissue. In an adult it should make you think psoriatic or other seronegative spondyloarthritis first, and in a child think sickle cell.",
+      "provenance": "generated",
+      "sources": [
+        "Dactylitis",
+        "Psoriatic Arthritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "psoriatic-arthritis--psa-xray-findings",
+      "group": "Musculoskeletal",
+      "cluster": "Psoriatic arthritis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the characteristic X-ray findings in psoriatic arthritis?",
+      "items": [
+        {
+          "short": "Pencil-in-cup deformity",
+          "detail": "Central erosion and tapering of one bone end with a cupped opposing surface, typically at the DIP.",
+          "accept": [
+            "pencil in cup",
+            "pencil and cup",
+            "cup and pencil deformity"
+          ]
+        },
+        {
+          "short": "Erosions with new bone formation",
+          "detail": "Marginal erosions alongside periostitis or fluffy new bone, unlike RA.",
+          "accept": [
+            "erosions with periostitis",
+            "fluffy periostitis",
+            "marginal erosions with new bone",
+            "erosions plus bone proliferation"
+          ]
+        },
+        {
+          "short": "Preserved bone density",
+          "detail": "Bone density is usually preserved, in contrast to rheumatoid arthritis.",
+          "accept": [
+            "lack of periarticular osteopenia",
+            "no periarticular osteopenia",
+            "no osteopenia",
+            "normal bone density"
+          ]
+        },
+        {
+          "short": "Asymmetric sacroiliitis",
+          "detail": "Unilateral or asymmetric, with chunky non-marginal syndesmophytes in the spine.",
+          "accept": [
+            "unilateral sacroiliitis",
+            "asymmetrical SI joint involvement",
+            "asymmetric SI joint changes",
+            "chunky non-marginal syndesmophytes"
+          ]
+        },
+        {
+          "short": "Acro-osteolysis",
+          "detail": "Resorption of the terminal phalangeal tufts, seen in mutilans.",
+          "accept": [
+            "tuft resorption",
+            "resorption of the terminal tufts",
+            "terminal phalanx resorption"
+          ]
+        }
+      ],
+      "explanation": "Psoriatic arthritis combines bone destruction with bone formation, which helps distinguish it from RA on X-ray. Pencil-in-cup is the classic exam answer.",
+      "provenance": "generated",
+      "sources": [
+        "Psoriatic Arthritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "psoriatic-arthritis--psa-management",
+      "group": "Musculoskeletal",
+      "cluster": "Psoriatic arthritis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What is the management of peripheral psoriatic arthritis?",
+      "items": [
+        {
+          "short": "NSAIDs",
+          "detail": "First-line for symptom control in mild disease.",
+          "accept": [
+            "anti-inflammatories",
+            "non-steroidal anti-inflammatories",
+            "ibuprofen",
+            "naproxen"
+          ]
+        },
+        {
+          "short": "Intra-articular corticosteroid",
+          "detail": "For oligoarthritis or a troublesome single joint. Avoid systemic steroids, which risk a psoriasis flare on withdrawal.",
+          "accept": [
+            "steroid joint injection",
+            "intra-articular steroids",
+            "IA steroid",
+            "joint injection with steroid"
+          ]
+        },
+        {
+          "short": "Methotrexate",
+          "detail": "First-line conventional DMARD; also treats skin. Leflunomide or sulfasalazine are alternatives.",
+          "accept": [
+            "MTX",
+            "csDMARD",
+            "conventional DMARD such as methotrexate"
+          ]
+        },
+        {
+          "short": "Biologic or targeted therapy",
+          "detail": "TNF inhibitors, IL-17 or IL-12/23 inhibitors, or JAK inhibitors if DMARDs fail. PBS criteria apply.",
+          "accept": [
+            "biologics",
+            "anti-TNF",
+            "TNF inhibitors",
+            "IL-17 inhibitors",
+            "JAK inhibitors"
+          ]
+        },
+        {
+          "short": "Physiotherapy and exercise",
+          "detail": "Maintains joint function and mobility, especially with enthesitis or axial disease.",
+          "accept": [
+            "physio",
+            "exercise",
+            "exercise program",
+            "physiotherapy"
+          ]
+        },
+        {
+          "short": "Cardiovascular risk management",
+          "detail": "High rates of metabolic syndrome, obesity and CVD warrant screening and risk factor control.",
+          "accept": [
+            "manage cardiovascular risk factors",
+            "CVD risk factor control",
+            "screen for metabolic syndrome",
+            "cardiovascular risk screening"
+          ]
+        }
+      ],
+      "explanation": "Management is rheumatologist-led and treats skin, joints and comorbidities together. Methotrexate is the usual first DMARD, and biologics are used when conventional DMARDs fail or for axial disease.",
+      "provenance": "generated",
+      "sources": [
+        "Psoriatic Arthritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "ankle-and-knee-injury-rules--ottawa-ankle-rules",
+      "group": "Musculoskeletal",
+      "cluster": "Ankle and knee injury rules",
+      "kind": "condition",
+      "yield": "high",
+      "question": "According to the Ottawa ankle rules, when is an ankle X-ray indicated?",
+      "items": [
+        {
+          "short": "Pain in the malleolar zone",
+          "detail": "A prerequisite, plus any one of the following criteria.",
+          "accept": [
+            "malleolar pain",
+            "pain around the malleoli",
+            "pain in the malleolar area"
+          ]
+        },
+        {
+          "short": "Lateral malleolus bone tenderness",
+          "detail": "At the posterior edge or tip, over the distal 6 cm.",
+          "accept": [
+            "tenderness over the lateral malleolus",
+            "lateral malleolar tenderness",
+            "tender posterior edge or tip of the lateral malleolus"
+          ]
+        },
+        {
+          "short": "Medial malleolus bone tenderness",
+          "detail": "At the posterior edge or tip, over the distal 6 cm.",
+          "accept": [
+            "tenderness over the medial malleolus",
+            "medial malleolar tenderness",
+            "tender posterior edge or tip of the medial malleolus"
+          ]
+        },
+        {
+          "short": "Inability to weight bear",
+          "detail": "Unable to take 4 steps both immediately after injury and in the ED.",
+          "accept": [
+            "can't weight bear",
+            "unable to take four steps",
+            "can't walk four steps",
+            "unable to bear weight"
+          ]
+        }
+      ],
+      "explanation": "The posterior edge is palpated because it avoids ligament tenderness, which lies anteriorly. The rules are close to 100% sensitive for significant fracture, so a negative result safely avoids X-ray.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "ankle-and-knee-injury-rules--ottawa-foot-rules",
+      "group": "Musculoskeletal",
+      "cluster": "Ankle and knee injury rules",
+      "kind": "condition",
+      "yield": "high",
+      "question": "According to the Ottawa foot rules, when is a foot X-ray indicated?",
+      "items": [
+        {
+          "short": "Pain in the midfoot zone",
+          "detail": "A prerequisite, plus any one of the following criteria.",
+          "accept": [
+            "midfoot pain",
+            "pain in the midfoot"
+          ]
+        },
+        {
+          "short": "Tenderness at base of 5th metatarsal",
+          "detail": "Common site of avulsion or Jones fracture after an inversion injury.",
+          "accept": [
+            "fifth metatarsal base tenderness",
+            "tender base of fifth met",
+            "tenderness over the base of the fifth metatarsal"
+          ]
+        },
+        {
+          "short": "Navicular bone tenderness",
+          "detail": "Navicular fractures are easily missed and risk avascular necrosis.",
+          "accept": [
+            "tender navicular",
+            "tenderness over the navicular"
+          ]
+        },
+        {
+          "short": "Inability to weight bear",
+          "detail": "Unable to take 4 steps both immediately after injury and in the ED.",
+          "accept": [
+            "can't weight bear",
+            "unable to take four steps",
+            "can't walk four steps",
+            "unable to bear weight"
+          ]
+        }
+      ],
+      "explanation": "The foot rules accompany the ankle rules and assess midfoot injury, which ankle films may miss. Fifth metatarsal base and navicular are the two key palpation points.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "ankle-and-knee-injury-rules--ottawa-knee-rules",
+      "group": "Musculoskeletal",
+      "cluster": "Ankle and knee injury rules",
+      "kind": "condition",
+      "yield": "high",
+      "question": "According to the Ottawa knee rules, when is a knee X-ray indicated after acute injury?",
+      "items": [
+        {
+          "short": "Age 55 or older",
+          "detail": "Older patients have a higher fracture risk.",
+          "accept": [
+            "over 55",
+            "55 and over",
+            "aged 55 plus"
+          ]
+        },
+        {
+          "short": "Isolated patellar tenderness",
+          "detail": "No other bony tenderness of the knee.",
+          "accept": [
+            "tenderness of the patella only",
+            "tender patella with no other bony tenderness",
+            "patellar tenderness alone"
+          ]
+        },
+        {
+          "short": "Fibular head tenderness",
+          "detail": "Suggests proximal fibular fracture; check common peroneal nerve function.",
+          "accept": [
+            "tender fibular head",
+            "tenderness at the head of the fibula",
+            "proximal fibula tenderness"
+          ]
+        },
+        {
+          "short": "Unable to flex to 90°",
+          "detail": "Inability to bend the knee to a right angle.",
+          "accept": [
+            "can't bend the knee to 90 degrees",
+            "unable to flex to a right angle",
+            "inability to flex to 90 degrees"
+          ]
+        },
+        {
+          "short": "Inability to weight bear",
+          "detail": "Unable to take 4 steps both immediately after injury and in the ED, regardless of limping.",
+          "accept": [
+            "can't weight bear",
+            "unable to take four steps",
+            "can't walk four steps",
+            "unable to bear weight"
+          ]
+        }
+      ],
+      "explanation": "Any one criterion warrants a knee X-ray. The rules are highly sensitive for fracture but do not assess ligament or meniscal injury, which need clinical assessment and possibly MRI.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "ankle-and-knee-injury-rules--ottawa-rules-limitations",
+      "group": "Musculoskeletal",
+      "cluster": "Ankle and knee injury rules",
+      "kind": "condition",
+      "yield": "core",
+      "question": "In which patients are the Ottawa ankle and knee rules unreliable?",
+      "items": [
+        {
+          "short": "Intoxication or altered consciousness",
+          "detail": "Includes head injury. These patients cannot reliably report tenderness or attempt weight bearing.",
+          "accept": [
+            "drunk or confused",
+            "intoxicated or head injured",
+            "reduced GCS or under the influence",
+            "altered mental status",
+            "reduced level of consciousness"
+          ]
+        },
+        {
+          "short": "Distracting injuries",
+          "detail": "Other painful injuries mask localised bony tenderness.",
+          "accept": [
+            "other painful injuries",
+            "distracting pain",
+            "multiple injuries masking the pain"
+          ]
+        },
+        {
+          "short": "Reduced sensation",
+          "detail": "Neuropathy, such as diabetic, or neurological deficit makes examination unreliable.",
+          "accept": [
+            "neuropathy",
+            "peripheral neuropathy",
+            "diabetic neuropathy",
+            "numbness in the limb",
+            "neurological deficit"
+          ]
+        },
+        {
+          "short": "Delayed presentation",
+          "detail": "More than about 10 days post injury, or re-presenting for reassessment.",
+          "accept": [
+            "presenting late",
+            "late presentation",
+            "more than 10 days after the injury",
+            "re-presenting for reassessment"
+          ]
+        },
+        {
+          "short": "Young children",
+          "detail": "Less reliable in young children who cannot cooperate. Validated in older children, but use with caution.",
+          "accept": [
+            "small children",
+            "toddlers",
+            "young kids who can't cooperate"
+          ]
+        },
+        {
+          "short": "Pregnancy",
+          "detail": "Excluded from the original validation studies.",
+          "accept": [
+            "pregnant patients",
+            "pregnant women"
+          ]
+        }
+      ],
+      "explanation": "The rules rely on an accurate patient-reported examination, so anything impairing communication, sensation or cooperation invalidates them. In those cases, use clinical judgement and a low threshold for imaging.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "osteoporosis--dexa-t-score-interpretation",
+      "group": "Musculoskeletal",
+      "cluster": "Osteoporosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How do you interpret a DEXA T-score?",
+      "items": [
+        {
+          "short": "Minus 1 or above: normal",
+          "detail": "Bone density within 1 SD of the young adult mean.",
+          "accept": [
+            "≥ −1.0: normal",
+            "T-score of -1 or higher is normal",
+            "greater than or equal to minus 1 is normal",
+            "within 1 SD of the young adult mean is normal"
+          ]
+        },
+        {
+          "short": "Minus 1 to minus 2.5: osteopenia",
+          "detail": "Low bone mass; treat if fracture risk is high or a minimal-trauma fracture has occurred.",
+          "accept": [
+            "−1.0 to −2.5: osteopenia",
+            "between -1 and -2.5 is osteopenia",
+            "-1 to -2.5 is low bone mass"
+          ]
+        },
+        {
+          "short": "Minus 2.5 or below: osteoporosis",
+          "detail": "Measured at lumbar spine, femoral neck or total hip; applies to postmenopausal women and men ≥50.",
+          "accept": [
+            "≤ −2.5: osteoporosis",
+            "-2.5 or lower is osteoporosis",
+            "less than or equal to minus 2.5 is osteoporosis",
+            "below minus 2.5 is osteoporosis"
+          ]
+        }
+      ],
+      "explanation": "The T-score compares the patient with a young adult peak bone mass. Use the Z-score (age-matched) in premenopausal women and men under 50. A minimal-trauma hip or vertebral fracture means clinical osteoporosis regardless of T-score.",
+      "provenance": "generated",
+      "sources": [
+        "Osteoporosis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "osteoporosis--osteoporosis-risk-factors",
+      "group": "Musculoskeletal",
+      "cluster": "Osteoporosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the major risk factors for osteoporosis?",
+      "items": [
+        {
+          "short": "Previous minimal-trauma fracture",
+          "detail": "Strongest predictor of future fracture; the 'imminent fracture risk' is highest in the following 1–2 years.",
+          "accept": [
+            "prior fragility fracture",
+            "previous low-trauma fracture",
+            "history of fragility fracture",
+            "fracture from a fall from standing height"
+          ]
+        },
+        {
+          "short": "Older age, female sex",
+          "detail": "Postmenopausal women and men over 70 are at greatest risk.",
+          "accept": [
+            "being an older woman",
+            "age and female sex",
+            "postmenopausal women",
+            "elderly female"
+          ]
+        },
+        {
+          "short": "Glucocorticoid use",
+          "detail": "Prednisolone ≥7.5 mg/day for ≥3 months.",
+          "accept": [
+            "steroid use",
+            "long-term corticosteroids",
+            "chronic prednisolone",
+            "long-term oral steroids"
+          ]
+        },
+        {
+          "short": "Early menopause or hypogonadism",
+          "detail": "Menopause before 45, aromatase inhibitors, androgen deprivation therapy.",
+          "accept": [
+            "premature menopause",
+            "low oestrogen or testosterone",
+            "menopause before 45",
+            "androgen deprivation therapy",
+            "aromatase inhibitors"
+          ]
+        },
+        {
+          "short": "Family history of hip fracture",
+          "detail": "Particularly a parental hip fracture.",
+          "accept": [
+            "parental hip fracture",
+            "mother or father had a hip fracture",
+            "family history of fractured neck of femur"
+          ]
+        },
+        {
+          "short": "Low body weight",
+          "detail": "BMI below 20, anorexia nervosa.",
+          "accept": [
+            "low BMI",
+            "BMI under 20",
+            "being underweight",
+            "anorexia nervosa"
+          ]
+        },
+        {
+          "short": "Smoking and excess alcohol",
+          "detail": "Alcohol more than 2 standard drinks per day.",
+          "accept": [
+            "smoking and heavy drinking",
+            "tobacco and alcohol excess",
+            "cigarettes and more than 2 drinks a day"
+          ]
+        },
+        {
+          "short": "Secondary causes",
+          "detail": "RA, hyperthyroidism, hyperparathyroidism, coeliac disease, CKD, myeloma, malabsorption.",
+          "accept": [
+            "secondary osteoporosis",
+            "underlying conditions like hyperthyroidism or hyperparathyroidism",
+            "diseases such as rheumatoid arthritis, coeliac or CKD",
+            "medical causes like myeloma or malabsorption"
+          ]
+        }
+      ],
+      "explanation": "Fracture risk combines BMD with clinical factors (FRAX or Garvan calculators). Falls risk also matters, because most fractures follow a fall.",
+      "provenance": "generated",
+      "sources": [
+        "Osteoporosis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "osteoporosis--calcium-vitamin-d-recommendations",
+      "group": "Musculoskeletal",
+      "cluster": "Osteoporosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "For a patient with osteoporosis, what daily calcium intake do you recommend and when should calcium be supplemented? What serum vitamin D target and what vitamin D replacement dose do you use? What must be done before starting an antiresorptive?",
+      "items": [
+        {
+          "short": "Calcium 1000–1300 mg/day",
+          "detail": "1300 mg for women over 50 and men over 70; dietary sources preferred, about 3–4 dairy serves.",
+          "accept": [
+            "1 to 1.3 grams of calcium a day",
+            "about 1000 to 1300 milligrams of calcium daily",
+            "1300 mg calcium for women over 50"
+          ]
+        },
+        {
+          "short": "Supplement only if diet inadequate",
+          "detail": "Calcium 500–600 mg/day top-up; excess raises kidney stone and GI side-effect risk.",
+          "accept": [
+            "diet first, supplement only if intake is low",
+            "calcium supplements only if dietary intake is insufficient",
+            "500 to 600 mg calcium top-up if diet falls short"
+          ]
+        },
+        {
+          "short": "Vitamin D ≥50 nmol/L",
+          "detail": "Target serum 25-OH vitamin D, ideally at the end of winter.",
+          "accept": [
+            "vitamin D level at least 50",
+            "25-OH vitamin D above 50",
+            "target vitamin D over 50 nanomoles per litre"
+          ]
+        },
+        {
+          "short": "Colecalciferol 1000–2000 IU daily",
+          "detail": "For deficiency or low sun exposure; higher doses may be needed for severe deficiency.",
+          "accept": [
+            "vitamin D3 1000 to 2000 units a day",
+            "cholecalciferol 1000 to 2000 IU",
+            "vitamin D supplement 1000 to 2000 international units daily"
+          ]
+        },
+        {
+          "short": "Replete before antiresorptives",
+          "detail": "Correct vitamin D and calcium before denosumab or zoledronic acid to prevent hypocalcaemia.",
+          "accept": [
+            "correct vitamin D before denosumab or zoledronic acid",
+            "fix calcium and vitamin D before starting an antiresorptive",
+            "make sure vitamin D is replete before zoledronate or Prolia"
+          ]
+        }
+      ],
+      "explanation": "Calcium and vitamin D are adjuncts, not treatment on their own; antiresorptives work poorly and can cause hypocalcaemia if the patient is deplete. Food is the preferred calcium source.",
+      "provenance": "generated",
+      "sources": [
+        "Vitamin D",
+        "Calcium"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "osteoporosis--denosumab-rebound",
+      "group": "Musculoskeletal",
+      "cluster": "Osteoporosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What must you counsel a patient about stopping or delaying denosumab?",
+      "items": [
+        {
+          "short": "Rapid rebound bone loss",
+          "detail": "BMD gains are lost within about 12 months as bone turnover surges above baseline.",
+          "accept": [
+            "rebound increase in bone turnover",
+            "bone density gains lost within a year",
+            "rapid loss of bone density after stopping",
+            "rebound bone resorption"
+          ]
+        },
+        {
+          "short": "Multiple vertebral fractures",
+          "detail": "Risk of spontaneous multiple vertebral fractures rises sharply after a missed or late dose.",
+          "accept": [
+            "rebound vertebral fractures",
+            "spontaneous spinal fractures",
+            "multiple spinal compression fractures"
+          ]
+        },
+        {
+          "short": "Never delay doses",
+          "detail": "60 mg SC every 6 months; give no more than about 4 weeks late.",
+          "accept": [
+            "don't miss or delay doses",
+            "dose on time every 6 months",
+            "no more than 4 weeks late",
+            "strict six-monthly injections"
+          ]
+        },
+        {
+          "short": "Transition to bisphosphonate",
+          "detail": "If ceasing, give zoledronic acid (or an oral bisphosphonate) around 6 months after the last dose.",
+          "accept": [
+            "switch to zoledronic acid when stopping",
+            "follow on with a bisphosphonate",
+            "give zoledronate 6 months after the last dose",
+            "bisphosphonate cover if ceasing denosumab"
+          ]
+        }
+      ],
+      "explanation": "Unlike bisphosphonates, denosumab has no residual skeletal effect and offers no drug holiday. Cessation must be planned with bisphosphonate cover, and ongoing reminders and recall are essential.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "osteoporosis--oral-bisphosphonate-counselling",
+      "group": "Musculoskeletal",
+      "cluster": "Osteoporosis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What do you counsel a patient starting an oral bisphosphonate such as alendronate about how to take it, and what safety steps and warning symptoms do you cover?",
+      "items": [
+        {
+          "short": "Take fasting with plain water",
+          "detail": "Take first thing in the morning with a full glass of plain water, never milk, coffee or juice.",
+          "accept": [
+            "take on an empty stomach with a full glass of water",
+            "first thing in the morning with water only",
+            "take before breakfast with plain water"
+          ]
+        },
+        {
+          "short": "Stay upright 30 minutes",
+          "detail": "Reduces the risk of oesophagitis and oesophageal ulceration.",
+          "accept": [
+            "don't lie down for half an hour",
+            "remain sitting or standing for 30 minutes",
+            "stay upright for half an hour"
+          ]
+        },
+        {
+          "short": "Wait 30 minutes before eating",
+          "detail": "Delay food, drinks and other medicines, especially calcium, which blocks absorption.",
+          "accept": [
+            "no food, drink or other medicines for half an hour",
+            "wait 30 minutes before breakfast or calcium",
+            "separate from food and calcium by 30 minutes"
+          ]
+        },
+        {
+          "short": "Dental review first",
+          "detail": "Reduces the risk of osteonecrosis of the jaw; maintain good oral hygiene.",
+          "accept": [
+            "see a dentist before starting",
+            "dental check-up before treatment",
+            "dental assessment to reduce jaw osteonecrosis risk"
+          ]
+        },
+        {
+          "short": "Report thigh or groin pain",
+          "detail": "May signal an atypical femoral fracture, especially with long-term use.",
+          "accept": [
+            "tell us about new thigh or groin pain",
+            "warn about atypical femoral fracture symptoms",
+            "report groin pain as it could be an atypical femur fracture"
+          ]
+        }
+      ],
+      "explanation": "Poor absorption (under 1%) and oesophageal irritation drive the strict administration rules. Weekly dosing (alendronate 70 mg, risedronate 35 mg) improves adherence.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "osteoarthritis--oa-non-drug-management",
+      "group": "Musculoskeletal",
+      "cluster": "Osteoarthritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the first-line non-pharmacological management of knee or hip osteoarthritis?",
+      "items": [
+        {
+          "short": "Exercise",
+          "detail": "Strengthening and aerobic exercise, land- or water-based, ideally physiotherapist-guided; strongly recommended.",
+          "accept": [
+            "strengthening exercise",
+            "physiotherapy-guided exercise program",
+            "aerobic exercise",
+            "hydrotherapy"
+          ]
+        },
+        {
+          "short": "Weight loss",
+          "detail": "Aim for ≥5–10% loss if overweight, especially for knee OA; strongly recommended.",
+          "accept": [
+            "lose weight",
+            "weight reduction",
+            "losing 5 to 10 percent of body weight"
+          ]
+        },
+        {
+          "short": "Education and self-management",
+          "detail": "Explain the condition, that exercise is safe, and pacing; e.g. the GLA:D program.",
+          "accept": [
+            "patient education",
+            "explaining the condition",
+            "self-management program",
+            "GLA:D program"
+          ]
+        },
+        {
+          "short": "Walking aids and supports",
+          "detail": "Walking stick in the contralateral hand, appropriate footwear, bracing for some knees.",
+          "accept": [
+            "walking stick",
+            "cane in the opposite hand",
+            "knee brace",
+            "supportive footwear",
+            "gait aids"
+          ]
+        }
+      ],
+      "explanation": "RACGP guidance puts exercise and weight loss at the core of OA care, before and alongside any drug. These should be optimised before considering joint replacement referral.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "osteoarthritis--oa-drug-management",
+      "group": "Musculoskeletal",
+      "cluster": "Osteoarthritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What pharmacological options are recommended for osteoarthritis pain?",
+      "items": [
+        {
+          "short": "Topical NSAIDs",
+          "detail": "First-line for knee and hand OA; minimal systemic adverse effects.",
+          "accept": [
+            "NSAID gel",
+            "diclofenac gel",
+            "topical anti-inflammatories",
+            "Voltaren gel"
+          ]
+        },
+        {
+          "short": "Oral NSAIDs",
+          "detail": "Most effective analgesic; lowest dose, shortest duration; consider PPI and check renal, CV and GI risk.",
+          "accept": [
+            "anti-inflammatory tablets",
+            "oral anti-inflammatories like ibuprofen or naproxen",
+            "NSAID tablets",
+            "celecoxib"
+          ]
+        },
+        {
+          "short": "Intra-articular corticosteroid",
+          "detail": "Short-term relief (weeks) for flares; limit the frequency of injections.",
+          "accept": [
+            "steroid injection into the joint",
+            "intra-articular steroid",
+            "cortisone injection into the joint",
+            "joint steroid injection"
+          ]
+        }
+      ],
+      "explanation": "Drugs are adjuncts to exercise and weight loss. NSAIDs (topical before oral) have the best evidence. Refer for joint replacement when severe pain and function loss persist despite optimal conservative care.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "osteoarthritis--oa-what-not-to-use",
+      "group": "Musculoskeletal",
+      "cluster": "Osteoarthritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Which treatments are not recommended for osteoarthritis?",
+      "items": [
+        {
+          "short": "Opioids, including tramadol",
+          "detail": "Small benefit outweighed by harms: falls, dependence, constipation.",
+          "accept": [
+            "opioids",
+            "tramadol",
+            "opiates like codeine or oxycodone"
+          ]
+        },
+        {
+          "short": "Knee arthroscopy",
+          "detail": "Lavage or debridement gives no benefit over sham and is no longer MBS-funded for OA.",
+          "accept": [
+            "arthroscopic washout",
+            "arthroscopic debridement",
+            "knee scope",
+            "arthroscopic lavage"
+          ]
+        },
+        {
+          "short": "Glucosamine and chondroitin",
+          "detail": "No clinically meaningful benefit over placebo.",
+          "accept": [
+            "glucosamine",
+            "chondroitin",
+            "joint supplements like glucosamine"
+          ]
+        },
+        {
+          "short": "Hyaluronic acid injections",
+          "detail": "Minimal benefit; recommended against.",
+          "accept": [
+            "viscosupplementation",
+            "hyaluronan injections",
+            "Synvisc injections",
+            "gel injections into the knee"
+          ]
+        },
+        {
+          "short": "Stem cell or PRP injections",
+          "detail": "Unproven, costly; stem cells strongly recommended against.",
+          "accept": [
+            "platelet-rich plasma",
+            "PRP",
+            "stem cell therapy",
+            "stem cell injections"
+          ]
+        },
+        {
+          "short": "Regular paracetamol",
+          "detail": "Minimal benefit in knee and hip OA; no longer recommended as first-line.",
+          "accept": [
+            "routine paracetamol",
+            "regular acetaminophen",
+            "paracetamol as first-line",
+            "regular Panadol"
+          ]
+        }
+      ],
+      "explanation": "Low-value OA care is a common examiner theme. Steer patients away from opioids, arthroscopy and supplements and towards exercise, weight loss and NSAIDs.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "osteoarthritis--oa-xray-features",
+      "group": "Musculoskeletal",
+      "cluster": "Osteoarthritis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the X-ray features of osteoarthritis?",
+      "items": [
+        {
+          "short": "Loss of joint space",
+          "detail": "Asymmetrical narrowing, e.g. the medial knee compartment.",
+          "accept": [
+            "joint space narrowing",
+            "reduced joint space",
+            "narrowing of the joint space"
+          ]
+        },
+        {
+          "short": "Osteophytes",
+          "detail": "Bony spurs at joint margins; correspond to Heberden's and Bouchard's nodes in the hands.",
+          "accept": [
+            "bony spurs",
+            "bone spurs",
+            "osteophyte formation",
+            "marginal osteophytes"
+          ]
+        },
+        {
+          "short": "Subchondral sclerosis",
+          "detail": "Increased bone density beneath the articular cartilage.",
+          "accept": [
+            "sclerosis under the cartilage",
+            "increased bone density beneath the joint surface",
+            "bony sclerosis beneath the articular surface"
+          ]
+        },
+        {
+          "short": "Subchondral cysts",
+          "detail": "Lucent areas in the bone adjacent to the joint.",
+          "accept": [
+            "bone cysts next to the joint",
+            "geodes",
+            "cysts under the cartilage",
+            "subarticular cysts"
+          ]
+        }
+      ],
+      "explanation": "Remember the mnemonic LOSS. OA is a clinical diagnosis (age ≥45, activity-related pain, morning stiffness under 30 minutes), so imaging isn't needed in typical cases, and X-ray severity correlates poorly with symptoms.",
+      "provenance": "generated",
+      "sources": [
+        "Osteoarthritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "septic-arthritis--septic-arthritis-initial-management",
+      "group": "Musculoskeletal",
+      "cluster": "Septic arthritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the initial management of a suspected septic native joint in an adult?",
+      "items": [
+        {
+          "short": "Urgent joint aspiration",
+          "detail": "Before antibiotics if this causes no delay; ultrasound- or image-guided for the hip.",
+          "accept": [
+            "aspirate the joint",
+            "arthrocentesis",
+            "joint tap",
+            "synovial fluid aspiration"
+          ]
+        },
+        {
+          "short": "Blood cultures",
+          "detail": "Two sets before antibiotics; positive in about half of cases.",
+          "accept": [
+            "two sets of blood cultures",
+            "blood cultures before antibiotics",
+            "BCs"
+          ]
+        },
+        {
+          "short": "Empirical IV antibiotics",
+          "detail": "Start immediately after aspiration; never delay in sepsis or septic shock.",
+          "accept": [
+            "IV antibiotics",
+            "empiric antibiotics",
+            "start intravenous antibiotics",
+            "broad-spectrum IV antibiotics"
+          ]
+        },
+        {
+          "short": "Urgent orthopaedic referral",
+          "detail": "For washout or drainage (arthroscopic or open), or repeated aspiration.",
+          "accept": [
+            "call orthopaedics",
+            "ortho referral for washout",
+            "surgical washout",
+            "joint washout",
+            "surgical drainage of the joint"
+          ]
+        },
+        {
+          "short": "Analgesia and joint rest",
+          "detail": "Short splinting, then early mobilisation and physiotherapy to preserve function.",
+          "accept": [
+            "pain relief and splinting",
+            "analgesia and immobilisation",
+            "rest the joint and give pain relief"
+          ]
+        }
+      ],
+      "explanation": "Septic arthritis is an emergency: cartilage destruction begins within hours. Aspirate first so cultures are not sterilised, then give antibiotics and drain the joint.",
+      "provenance": "generated",
+      "sources": [
+        "Septic Arthritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "septic-arthritis--septic-arthritis-aspirate-tests",
+      "group": "Musculoskeletal",
+      "cluster": "Septic arthritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What tests do you request on synovial fluid from a suspected septic joint?",
+      "items": [
+        {
+          "short": "Gram stain and culture",
+          "detail": "Identifies the organism and sensitivities; Gram stain is negative in up to half of cases.",
+          "accept": [
+            "MC&S",
+            "microscopy, culture and sensitivities",
+            "Gram stain, culture and sensitivities"
+          ]
+        },
+        {
+          "short": "Cell count and differential",
+          "detail": "WCC above 50 × 10⁹/L with neutrophil predominance strongly suggests sepsis.",
+          "accept": [
+            "white cell count",
+            "synovial WCC",
+            "cell count",
+            "WCC with differential"
+          ]
+        },
+        {
+          "short": "Polarised light microscopy",
+          "detail": "Looks for gout or CPPD crystals; crystals do not exclude coexisting infection.",
+          "accept": [
+            "look for crystals",
+            "crystal analysis",
+            "polarising microscopy for crystals",
+            "microscopy for urate or CPPD crystals"
+          ]
+        },
+        {
+          "short": "Gonococcal NAAT",
+          "detail": "PCR on joint fluid (and urogenital swabs) if gonococcal arthritis is suspected.",
+          "accept": [
+            "gonorrhoea PCR",
+            "gonococcal PCR",
+            "NAAT for gonorrhoea",
+            "test for Neisseria gonorrhoeae"
+          ]
+        }
+      ],
+      "explanation": "The aspirate distinguishes septic from crystal arthritis. A negative Gram stain does not exclude infection, so treat on clinical suspicion pending cultures.",
+      "provenance": "generated",
+      "sources": [
+        "Septic Arthritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "septic-arthritis--septic-arthritis-empirical-antibiotics",
+      "group": "Musculoskeletal",
+      "cluster": "Septic arthritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the empirical IV antibiotic for septic arthritis in an adult (eTG), and what do you use instead if there is non-severe penicillin hypersensitivity, if there is MRSA risk or severe penicillin hypersensitivity, and if gonococcal arthritis is suspected?",
+      "items": [
+        {
+          "short": "Flucloxacillin IV",
+          "detail": "2 g IV 6-hourly; covers S. aureus and streptococci.",
+          "accept": [
+            "IV fluclox",
+            "intravenous flucloxacillin",
+            "fluclox"
+          ]
+        },
+        {
+          "short": "Cefazolin IV",
+          "detail": "2 g IV 8-hourly if non-severe penicillin hypersensitivity.",
+          "accept": [
+            "IV cefazolin",
+            "intravenous cefazolin",
+            "cephazolin"
+          ]
+        },
+        {
+          "short": "Vancomycin IV",
+          "detail": "If MRSA risk or severe penicillin hypersensitivity; dose by weight and renal function, monitor levels.",
+          "accept": [
+            "IV vancomycin",
+            "IV vanc",
+            "vanc",
+            "vanco"
+          ]
+        },
+        {
+          "short": "Ceftriaxone IV",
+          "detail": "1 g IV daily if gonococcal arthritis suspected (young, sexually active).",
+          "accept": [
+            "IV ceftriaxone",
+            "intravenous ceftriaxone",
+            "ceftriaxone for gonococcal arthritis"
+          ]
+        }
+      ],
+      "explanation": "Empirical cover targets S. aureus, the dominant pathogen. Narrow therapy once cultures return, and switch to oral therapy after clinical improvement for a prolonged total course.",
+      "provenance": "generated",
+      "sources": [
+        "Septic Arthritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "septic-arthritis--kocher-criteria",
+      "group": "Musculoskeletal",
+      "cluster": "Septic arthritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the Kocher criteria for a child with an irritable hip?",
+      "items": [
+        {
+          "short": "Non-weight-bearing",
+          "detail": "Refusal or inability to bear weight on the affected side.",
+          "accept": [
+            "refusing to weight bear",
+            "unable to bear weight",
+            "won't walk on it",
+            "not weight bearing"
+          ]
+        },
+        {
+          "short": "Fever above 38.5°C",
+          "detail": "Measured temperature, not just a history of feeling hot.",
+          "accept": [
+            "temperature over 38.5",
+            "temp greater than 38.5 degrees",
+            "febrile above 38.5"
+          ]
+        },
+        {
+          "short": "ESR above 40 mm/h",
+          "detail": "Elevated inflammatory marker; a CRP above 20 mg/L is added in the modified criteria.",
+          "accept": [
+            "ESR over 40",
+            "ESR greater than 40",
+            "sed rate over 40",
+            "raised ESR above 40"
+          ]
+        },
+        {
+          "short": "WCC above 12 × 10⁹/L",
+          "detail": "Serum white cell count.",
+          "accept": [
+            "white cell count over 12",
+            "white count greater than 12",
+            "WBC above 12",
+            "leukocytosis over 12"
+          ]
+        }
+      ],
+      "explanation": "The criteria separate septic arthritis from transient synovitis. Probability of septic arthritis is about 3% with 1 criterion, 40% with 2, 93% with 3 and over 99% with all 4. Two or more warrants urgent ultrasound-guided aspiration and orthopaedic review.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "septic-arthritis--septic-arthritis-organisms",
+      "group": "Musculoskeletal",
+      "cluster": "Septic arthritis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the common causative organisms of septic arthritis?",
+      "items": [
+        {
+          "short": "Staphylococcus aureus",
+          "detail": "Most common at all ages; includes MRSA in at-risk groups.",
+          "accept": [
+            "Staph aureus",
+            "S. aureus",
+            "golden staph"
+          ]
+        },
+        {
+          "short": "Streptococci",
+          "detail": "Group A and other beta-haemolytic streptococci; second most common.",
+          "accept": [
+            "strep",
+            "streptococcus",
+            "streptococcal species",
+            "beta-haemolytic streptococci"
+          ]
+        },
+        {
+          "short": "Neisseria gonorrhoeae",
+          "detail": "Young sexually active adults; migratory polyarthralgia, tenosynovitis and pustular rash.",
+          "accept": [
+            "gonococcus",
+            "gonorrhoea",
+            "N. gonorrhoeae",
+            "gonococcal arthritis"
+          ]
+        },
+        {
+          "short": "Kingella kingae",
+          "detail": "Common in children under 4; hard to culture, so PCR is needed.",
+          "accept": [
+            "Kingella"
+          ]
+        },
+        {
+          "short": "Gram-negative bacilli",
+          "detail": "Elderly, immunocompromised and people who inject drugs (Pseudomonas).",
+          "accept": [
+            "gram-negative rods",
+            "GNBs",
+            "gram-negative bacilli like Pseudomonas"
+          ]
+        }
+      ],
+      "explanation": "S. aureus dominates and drives empirical flucloxacillin choice. Tailor cover to the patient's age and risk factors.",
+      "provenance": "generated",
+      "sources": [
+        "Septic Arthritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bisphosphonates--bisphosphonate-indications",
+      "group": "Musculoskeletal",
+      "cluster": "Bisphosphonates",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the main indications for bisphosphonates?",
+      "items": [
+        {
+          "short": "Osteoporosis",
+          "detail": "Postmenopausal women and men; after minimal-trauma fracture or low BMD. Reduces vertebral and hip fracture risk.",
+          "accept": [
+            "postmenopausal osteoporosis",
+            "osteoporosis treatment",
+            "fragility fracture prevention"
+          ]
+        },
+        {
+          "short": "Glucocorticoid-induced osteoporosis",
+          "detail": "Prevention and treatment in patients on long-term oral corticosteroids, e.g. prednisolone ≥7.5 mg daily for ≥3 months.",
+          "accept": [
+            "steroid-induced osteoporosis",
+            "corticosteroid-induced osteoporosis",
+            "patients on long-term steroids",
+            "long-term prednisolone"
+          ]
+        },
+        {
+          "short": "Paget's disease of bone",
+          "detail": "Suppresses disordered bone turnover. Zoledronic acid is often used as a single infusion.",
+          "accept": [
+            "Paget's",
+            "Paget disease",
+            "osteitis deformans"
+          ]
+        },
+        {
+          "short": "Hypercalcaemia of malignancy",
+          "detail": "IV zoledronic acid or pamidronate after IV rehydration with sodium chloride 0.9%.",
+          "accept": [
+            "malignant hypercalcaemia",
+            "cancer-related hypercalcaemia",
+            "high calcium from cancer"
+          ]
+        },
+        {
+          "short": "Bone metastases and myeloma",
+          "detail": "IV zoledronic acid reduces skeletal-related events such as fractures, bone pain and cord compression.",
+          "accept": [
+            "bone mets and myeloma",
+            "bony metastases and multiple myeloma",
+            "skeletal metastases and myeloma",
+            "metastatic bone disease and myeloma"
+          ]
+        }
+      ],
+      "explanation": "Bisphosphonates inhibit osteoclast-mediated bone resorption, so they are used wherever excess bone breakdown causes harm. Osteoporosis is the headline indication; IV agents are used for malignancy-related bone disease.",
+      "provenance": "vault",
+      "sources": [
+        "Bisphosphonate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bisphosphonates--bisphosphonate-administration",
+      "group": "Musculoskeletal",
+      "cluster": "Bisphosphonates",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What instructions do you give a patient on taking oral alendronate: how often, at what time relative to waking and food, with what drink, what to do after the dose, and when they may eat?",
+      "items": [
+        {
+          "short": "Once weekly, same day",
+          "detail": "Alendronate 70 mg weekly. Risedronate is weekly or monthly. Daily preparations are uncommon.",
+          "accept": [
+            "once a week",
+            "weekly on the same day each week",
+            "weekly dosing"
+          ]
+        },
+        {
+          "short": "On waking, empty stomach",
+          "detail": "Take first thing in the morning, before any food, drink or other medicines. Absorption is very poor (<1%).",
+          "accept": [
+            "first thing in the morning before breakfast",
+            "on an empty stomach first thing",
+            "fasting in the morning",
+            "before any food or other medicines in the morning"
+          ]
+        },
+        {
+          "short": "Full glass of plain water",
+          "detail": "About 200 mL of tap water only, not mineral water, tea, coffee, juice or milk. Swallow whole.",
+          "accept": [
+            "full glass of water",
+            "200 mL of tap water",
+            "with plain water only",
+            "big glass of water"
+          ]
+        },
+        {
+          "short": "Stay upright 30 minutes",
+          "detail": "Sit or stand, and don't lie down until after first food. Reduces oesophagitis, ulceration and stricture.",
+          "accept": [
+            "don't lie down for 30 minutes",
+            "sit or stand for half an hour",
+            "remain upright for 30 minutes"
+          ]
+        },
+        {
+          "short": "Wait 30 minutes before eating",
+          "detail": "No food, drink or other medicines for at least 30 minutes after the dose.",
+          "accept": [
+            "nothing else by mouth for 30 minutes",
+            "don't eat or drink for half an hour after",
+            "no food or other medicines for 30 minutes after"
+          ]
+        }
+      ],
+      "explanation": "Oral bisphosphonates are barely absorbed and are caustic to the oesophagus. Plain water, an empty stomach and staying upright both maximise absorption and protect the oesophagus.",
+      "provenance": "vault",
+      "sources": [
+        "Bisphosphonate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bisphosphonates--bisphosphonate-duration",
+      "group": "Musculoskeletal",
+      "cluster": "Bisphosphonates",
+      "kind": "medication",
+      "yield": "core",
+      "question": "For bisphosphonate treatment of osteoporosis, when should treatment be reviewed, what are the options at review for lower-risk and higher-risk patients, and what follow-up is needed if treatment is stopped?",
+      "items": [
+        {
+          "short": "Review after ~5 years oral",
+          "detail": "Reassess fracture risk and BMD after about 5 years oral or 3 years IV zoledronic acid.",
+          "accept": [
+            "review after about 5 years",
+            "reassess at 5 years oral or 3 years IV",
+            "five years then reassess"
+          ]
+        },
+        {
+          "short": "Consider drug holiday",
+          "detail": "Lower-risk patients may stop because the effect persists in bone. Atypical fracture risk rises with longer use.",
+          "accept": [
+            "bisphosphonate holiday",
+            "treatment break",
+            "stop for a while if low risk",
+            "pause treatment"
+          ]
+        },
+        {
+          "short": "Continue if high risk",
+          "detail": "Prior vertebral or hip fracture, or T-score ≤−2.5: continue up to ~10 years oral or 6 years IV.",
+          "accept": [
+            "keep going if high fracture risk",
+            "continue up to 10 years if high risk",
+            "high-risk patients stay on it"
+          ]
+        },
+        {
+          "short": "Reassess during holiday",
+          "detail": "Review fracture risk and BMD after 2–3 years off, or sooner if a new fracture occurs; restart if needed.",
+          "accept": [
+            "review after 2 to 3 years off",
+            "monitor during the break",
+            "restart if fracture risk rises or new fracture"
+          ]
+        }
+      ],
+      "explanation": "Bisphosphonates bind to bone and keep working after cessation. Treatment is reviewed at about 5 years (3 years IV), weighing ongoing fracture risk against rare long-term harms.",
+      "provenance": "vault",
+      "sources": [
+        "Bisphosphonate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bisphosphonates--bisphosphonate-adverse-effects",
+      "group": "Musculoskeletal",
+      "cluster": "Bisphosphonates",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the adverse effects of bisphosphonates?",
+      "items": [
+        {
+          "short": "Oesophagitis and ulceration",
+          "detail": "Heartburn, dysphagia, retrosternal pain and stricture. Mostly from poor administration technique.",
+          "accept": [
+            "oesophagitis",
+            "oesophageal ulcers",
+            "oesophageal irritation",
+            "erosive oesophagitis"
+          ]
+        },
+        {
+          "short": "GI upset",
+          "detail": "Nausea, dyspepsia, abdominal pain, diarrhoea. Common in the first month, usually settles.",
+          "accept": [
+            "gastrointestinal upset",
+            "upset stomach",
+            "nausea and dyspepsia",
+            "gastrointestinal side effects"
+          ]
+        },
+        {
+          "short": "Musculoskeletal pain",
+          "detail": "Bone, joint or muscle pain. Occasionally severe.",
+          "accept": [
+            "bone, joint or muscle pain",
+            "arthralgia and myalgia",
+            "musculoskeletal aches"
+          ]
+        },
+        {
+          "short": "Acute phase reaction",
+          "detail": "Flu-like fever, myalgia and headache for 1–3 days after IV zoledronic acid, mainly the first infusion.",
+          "accept": [
+            "flu-like reaction",
+            "flu-like symptoms after the infusion",
+            "acute phase response",
+            "post-infusion fever and myalgia"
+          ]
+        },
+        {
+          "short": "Osteonecrosis of the jaw",
+          "detail": "Rare, mostly with high-dose IV in cancer. Risk factors: dental extraction, poor oral hygiene.",
+          "accept": [
+            "ONJ",
+            "jaw osteonecrosis",
+            "MRONJ",
+            "medication-related osteonecrosis of the jaw"
+          ]
+        },
+        {
+          "short": "Atypical femoral fracture",
+          "detail": "Rare, with long-term use. Preceded by thigh or groin pain.",
+          "accept": [
+            "atypical femur fracture",
+            "AFF",
+            "atypical femoral shaft fracture",
+            "atypical subtrochanteric fracture"
+          ]
+        },
+        {
+          "short": "Hypocalcaemia",
+          "detail": "Especially IV or with vitamin D deficiency. Correct calcium and vitamin D before starting.",
+          "accept": [
+            "low calcium",
+            "low serum calcium"
+          ]
+        },
+        {
+          "short": "Renal impairment",
+          "detail": "Mainly IV zoledronic acid, especially rapid infusion or dehydration. Check renal function before each dose.",
+          "accept": [
+            "nephrotoxicity",
+            "kidney damage",
+            "renal toxicity",
+            "acute kidney injury"
+          ]
+        }
+      ],
+      "explanation": "Upper GI irritation is the common oral problem, and the acute phase reaction is the common IV one. ONJ and atypical femoral fractures are rare but classic exam answers.",
+      "provenance": "vault",
+      "sources": [
+        "Bisphosphonate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bisphosphonates--bisphosphonate-red-flags",
+      "group": "Musculoskeletal",
+      "cluster": "Bisphosphonates",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which symptoms should a patient on a bisphosphonate be told to report promptly?",
+      "items": [
+        {
+          "short": "Difficulty or pain swallowing",
+          "detail": "Also new or worsening heartburn and retrosternal pain. Suggests oesophagitis or ulceration; stop and seek review.",
+          "accept": [
+            "dysphagia",
+            "odynophagia",
+            "painful swallowing",
+            "trouble swallowing"
+          ]
+        },
+        {
+          "short": "Jaw pain or exposed bone",
+          "detail": "Also persistent mouth ulcers, loose teeth, gum or facial swelling. Possible osteonecrosis of the jaw.",
+          "accept": [
+            "jaw pain",
+            "exposed bone in the mouth",
+            "loose teeth or jaw swelling",
+            "symptoms of osteonecrosis of the jaw"
+          ]
+        },
+        {
+          "short": "Thigh or groin pain",
+          "detail": "New dull ache may herald an atypical femoral fracture, which can be bilateral.",
+          "accept": [
+            "new thigh pain",
+            "aching in the thigh",
+            "new groin pain"
+          ]
+        },
+        {
+          "short": "Eye pain or redness",
+          "detail": "Possible uveitis or scleritis; needs urgent ophthalmology review.",
+          "accept": [
+            "red painful eye",
+            "red eye",
+            "eye inflammation",
+            "symptoms of uveitis or scleritis"
+          ]
+        }
+      ],
+      "explanation": "Counselling should cover the four red flags: oesophageal injury, ONJ, atypical femoral fracture and ocular inflammation. All are rare except oesophageal irritation, but each needs prompt review.",
+      "provenance": "vault",
+      "sources": [
+        "Bisphosphonate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bisphosphonates--bisphosphonate-monitoring",
+      "group": "Musculoskeletal",
+      "cluster": "Bisphosphonates",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What tests and monitoring are needed for a patient starting a bisphosphonate?",
+      "items": [
+        {
+          "short": "Serum calcium",
+          "detail": "Correct hypocalcaemia before starting, and check before each IV dose.",
+          "accept": [
+            "calcium level",
+            "check calcium",
+            "corrected calcium"
+          ]
+        },
+        {
+          "short": "Vitamin D level",
+          "detail": "Replace deficiency first to avoid hypocalcaemia and maximise efficacy.",
+          "accept": [
+            "vit D level",
+            "25-hydroxy vitamin D",
+            "vitamin D levels"
+          ]
+        },
+        {
+          "short": "Renal function (eGFR)",
+          "detail": "Avoid if CrCl <35 mL/min. Check before each zoledronic acid infusion.",
+          "accept": [
+            "kidney function",
+            "eGFR",
+            "creatinine clearance",
+            "creatinine",
+            "U&Es"
+          ]
+        },
+        {
+          "short": "Dental assessment",
+          "detail": "Review before starting, complete invasive work first, then regular check-ups.",
+          "accept": [
+            "dental review",
+            "see a dentist before starting",
+            "dental check-up"
+          ]
+        },
+        {
+          "short": "DXA bone density",
+          "detail": "Baseline, then repeat after about 2 years to assess response.",
+          "accept": [
+            "bone density scan",
+            "DEXA scan",
+            "BMD",
+            "bone mineral density"
+          ]
+        },
+        {
+          "short": "Regular review",
+          "detail": "Check adherence, technique, adverse effects, falls risk and need to continue.",
+          "accept": [
+            "follow-up",
+            "ongoing clinical review",
+            "periodic review",
+            "check adherence and side effects"
+          ]
+        }
+      ],
+      "explanation": "Before starting, check calcium, vitamin D, renal function and dental health. Then follow up with periodic DXA and review of adherence and technique, which are the main causes of treatment failure.",
+      "provenance": "vault",
+      "sources": [
+        "Bisphosphonate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bisphosphonates--bisphosphonate-interactions",
+      "group": "Musculoskeletal",
+      "cluster": "Bisphosphonates",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are the important interactions of bisphosphonates?",
+      "items": [
+        {
+          "short": "Calcium supplements and dairy",
+          "detail": "Chelate and block absorption. Take calcium later in the day, never with the dose.",
+          "accept": [
+            "calcium tablets and milk",
+            "calcium and dairy products",
+            "calcium-containing foods and supplements"
+          ]
+        },
+        {
+          "short": "Antacids, iron, magnesium",
+          "detail": "Multivalent cations reduce absorption, as do multivitamins. Separate by at least 30 minutes, ideally longer.",
+          "accept": [
+            "multivalent cations such as antacids, iron and magnesium",
+            "antacids and iron supplements",
+            "metal ions like iron and magnesium"
+          ]
+        },
+        {
+          "short": "Food and drinks other than water",
+          "detail": "Coffee, tea, juice and mineral water markedly reduce absorption.",
+          "accept": [
+            "taking it with food",
+            "anything other than plain water",
+            "coffee, tea, juice or mineral water"
+          ]
+        },
+        {
+          "short": "NSAIDs",
+          "detail": "Ibuprofen and aspirin add to upper GI irritation and ulceration. Check before using OTC painkillers.",
+          "accept": [
+            "non-steroidal anti-inflammatories",
+            "anti-inflammatories like ibuprofen",
+            "aspirin and ibuprofen"
+          ]
+        },
+        {
+          "short": "Aminoglycosides and loop diuretics",
+          "detail": "With IV bisphosphonates: additive hypocalcaemia. Nephrotoxic drugs add renal risk.",
+          "accept": [
+            "gentamicin and furosemide",
+            "aminoglycosides and frusemide",
+            "aminoglycosides and loop diuretics like furosemide"
+          ]
+        }
+      ],
+      "explanation": "The key interaction is reduced absorption from anything taken alongside except plain water, especially calcium, iron and antacids. NSAIDs compound oesophageal and gastric irritation.",
+      "provenance": "vault",
+      "sources": [
+        "Bisphosphonate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bisphosphonates--bisphosphonate-contraindications",
+      "group": "Musculoskeletal",
+      "cluster": "Bisphosphonates",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the contraindications to oral bisphosphonates?",
+      "items": [
+        {
+          "short": "Hypocalcaemia",
+          "detail": "Must be corrected first; bisphosphonates lower serum calcium further.",
+          "accept": [
+            "low calcium",
+            "uncorrected hypocalcaemia"
+          ]
+        },
+        {
+          "short": "Severe renal impairment",
+          "detail": "CrCl <35 mL/min. Drug is renally excreted and nephrotoxic, especially IV.",
+          "accept": [
+            "CrCl under 35",
+            "creatinine clearance below 35",
+            "severe kidney disease",
+            "severe CKD"
+          ]
+        },
+        {
+          "short": "Oesophageal abnormalities",
+          "detail": "Stricture, achalasia or delayed oesophageal emptying.",
+          "accept": [
+            "oesophageal stricture or achalasia",
+            "oesophageal disorders",
+            "delayed oesophageal emptying",
+            "oesophageal disease"
+          ]
+        },
+        {
+          "short": "Unable to stay upright",
+          "detail": "Cannot sit or stand for 30 minutes, e.g. bedbound. Consider IV or denosumab.",
+          "accept": [
+            "can't sit up for 30 minutes",
+            "unable to sit or stand for 30 minutes",
+            "bedbound"
+          ]
+        },
+        {
+          "short": "Pregnancy and breastfeeding",
+          "detail": "Avoid. Long skeletal retention means caution in women planning pregnancy.",
+          "accept": [
+            "pregnancy and lactation",
+            "pregnant or breastfeeding"
+          ]
+        }
+      ],
+      "explanation": "Contraindications reflect calcium lowering, renal excretion and caustic oesophageal effects. Active upper GI disease, GORD and planned invasive dental work are cautions; IV zoledronic acid avoids the oesophageal issues.",
+      "provenance": "vault",
+      "sources": [
+        "Bisphosphonate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bisphosphonates--bisphosphonate-supplementary-advice",
+      "group": "Musculoskeletal",
+      "cluster": "Bisphosphonates",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What supplementary advice should be given to a patient starting a weekly bisphosphonate?",
+      "items": [
+        {
+          "short": "Missed dose",
+          "detail": "Take the morning after remembering, then resume the usual day. Never two doses on the same day.",
+          "accept": [
+            "what to do if you miss a dose",
+            "take it the next morning if missed",
+            "missed dose advice"
+          ]
+        },
+        {
+          "short": "Adequate calcium",
+          "detail": "About 1000–1300 mg/day, preferably dietary: dairy, leafy greens, fortified soy, bony fish. Supplement only if intake is low.",
+          "accept": [
+            "enough dietary calcium",
+            "calcium-rich diet",
+            "adequate calcium intake",
+            "1000 to 1300 mg calcium a day"
+          ]
+        },
+        {
+          "short": "Vitamin D",
+          "detail": "Safe sun exposure, or supplement if deficient or housebound.",
+          "accept": [
+            "vit D",
+            "safe sun exposure",
+            "vitamin D supplements"
+          ]
+        },
+        {
+          "short": "Weight-bearing and resistance exercise",
+          "detail": "Walking, jogging and strength training improve bone strength and balance.",
+          "accept": [
+            "weight-bearing exercise",
+            "weight-bearing exercise and strength training",
+            "resistance training"
+          ]
+        },
+        {
+          "short": "Falls prevention",
+          "detail": "Home hazards, footwear, vision checks, review sedating medicines, balance training.",
+          "accept": [
+            "preventing falls",
+            "fall prevention",
+            "falls risk reduction",
+            "home safety and falls risk"
+          ]
+        },
+        {
+          "short": "Stop smoking, limit alcohol",
+          "detail": "Both accelerate bone loss and increase fracture risk.",
+          "accept": [
+            "smoking cessation and reduce alcohol",
+            "quit smoking and cut down drinking",
+            "avoid smoking and excess alcohol"
+          ]
+        },
+        {
+          "short": "Tell dentist, oral hygiene",
+          "detail": "Inform the dentist before procedures and keep regular dental check-ups to reduce ONJ risk.",
+          "accept": [
+            "tell your dentist and keep good oral hygiene",
+            "inform the dentist before procedures",
+            "good dental hygiene and regular dental check-ups"
+          ]
+        }
+      ],
+      "explanation": "Bisphosphonates work best alongside adequate calcium and vitamin D, exercise, falls prevention and risk-factor modification. A clear missed-dose rule supports weekly adherence.",
+      "provenance": "vault",
+      "sources": [
+        "Bisphosphonate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "methotrexate--mtx-indications",
+      "group": "Musculoskeletal",
+      "cluster": "Methotrexate",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are the main indications for methotrexate?",
+      "items": [
+        {
+          "short": "Rheumatoid arthritis",
+          "detail": "First-line conventional synthetic DMARD and anchor drug; low dose once weekly.",
+          "accept": [
+            "RA",
+            "rheumatoid",
+            "first-line DMARD for rheumatoid arthritis"
+          ]
+        },
+        {
+          "short": "Psoriasis and psoriatic arthritis",
+          "detail": "Moderate to severe skin disease or inflammatory arthritis.",
+          "accept": [
+            "psoriatic disease",
+            "PsA and psoriasis",
+            "psoriatic arthritis and skin psoriasis"
+          ]
+        },
+        {
+          "short": "Inflammatory bowel disease",
+          "detail": "Mainly Crohn's disease, as steroid-sparing maintenance or with biologics.",
+          "accept": [
+            "IBD",
+            "Crohn's disease",
+            "Crohn's"
+          ]
+        },
+        {
+          "short": "Other inflammatory conditions",
+          "detail": "E.g. vasculitis, polymyalgia rheumatica, SLE, as a steroid-sparing agent.",
+          "accept": [
+            "other autoimmune conditions",
+            "vasculitis",
+            "polymyalgia rheumatica",
+            "lupus",
+            "steroid-sparing agent in other inflammatory diseases"
+          ]
+        },
+        {
+          "short": "Ectopic pregnancy",
+          "detail": "Single IM dose for selected stable, unruptured ectopics with low hCG.",
+          "accept": [
+            "ectopic",
+            "medical management of ectopic pregnancy",
+            "unruptured ectopic",
+            "tubal pregnancy"
+          ]
+        },
+        {
+          "short": "Malignancy",
+          "detail": "High-dose chemotherapy, e.g. ALL, lymphoma, choriocarcinoma, with folinic acid rescue.",
+          "accept": [
+            "cancer",
+            "high-dose chemotherapy",
+            "leukaemia",
+            "lymphoma",
+            "choriocarcinoma"
+          ]
+        }
+      ],
+      "explanation": "Methotrexate is a folate antagonist that inhibits dihydrofolate reductase. Low weekly doses are immunomodulatory in autoimmune disease, while high doses are cytotoxic in cancer.",
+      "provenance": "vault",
+      "sources": [
+        "Methotrexate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "methotrexate--mtx-how-to-take",
+      "group": "Musculoskeletal",
+      "cluster": "Methotrexate",
+      "kind": "medication",
+      "yield": "high",
+      "question": "When counselling a patient on low-dose methotrexate, what do you tell them about how often to take it, folic acid, tablet strength, route, how long it takes to work and how long treatment continues?",
+      "items": [
+        {
+          "short": "Once weekly, same day",
+          "detail": "Never daily. Accidental daily dosing causes fatal overdose, so write the day on the box.",
+          "accept": [
+            "once a week",
+            "same day each week",
+            "weekly not daily",
+            "never daily",
+            "one day a week"
+          ]
+        },
+        {
+          "short": "Folic acid on another day",
+          "detail": "Usually 5 mg weekly, not on the methotrexate day. It reduces mouth ulcers, nausea and liver toxicity.",
+          "accept": [
+            "folate on a different day",
+            "folic acid on a separate day",
+            "folic acid not on the methotrexate day",
+            "folic acid 5 mg weekly on another day"
+          ]
+        },
+        {
+          "short": "Single tablet strength",
+          "detail": "Usually only 2.5 mg tablets. Mixing 2.5 mg and 10 mg tablets causes dosing errors.",
+          "accept": [
+            "only use 2.5 mg tablets",
+            "don't mix tablet strengths",
+            "one strength of tablet only",
+            "only one tablet strength"
+          ]
+        },
+        {
+          "short": "Oral or subcutaneous",
+          "detail": "Swallow tablets whole and wash hands after handling. Weekly subcut pen if oral is poorly tolerated or ineffective.",
+          "accept": [
+            "tablets or injection",
+            "oral or subcut",
+            "by mouth or weekly injection",
+            "tablets or subcutaneous pen"
+          ]
+        },
+        {
+          "short": "Takes 6–12 weeks to work",
+          "detail": "Keep taking despite no early benefit. Bridging steroids or NSAIDs may be used meanwhile.",
+          "accept": [
+            "slow onset of action",
+            "delayed effect",
+            "takes a couple of months to work",
+            "takes 6 to 12 weeks to work",
+            "not effective straight away"
+          ]
+        },
+        {
+          "short": "Long-term treatment",
+          "detail": "Continued indefinitely while effective and tolerated. Don't stop without discussing with the doctor.",
+          "accept": [
+            "long-term therapy",
+            "continued indefinitely",
+            "ongoing treatment",
+            "don't stop without talking to the doctor"
+          ]
+        }
+      ],
+      "explanation": "The single most important counselling point is ONCE WEEKLY. Daily-dosing errors are a recurrent cause of fatal methotrexate toxicity. Folic acid is taken on a different day to reduce adverse effects.",
+      "provenance": "vault",
+      "sources": [
+        "Methotrexate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "methotrexate--mtx-common-adverse-effects",
+      "group": "Musculoskeletal",
+      "cluster": "Methotrexate",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are the common adverse effects of methotrexate?",
+      "items": [
+        {
+          "short": "Nausea",
+          "detail": "Often in the 1–2 days after the dose. Helped by folic acid, a bedtime dose or switching to subcut.",
+          "accept": [
+            "feeling sick",
+            "queasiness",
+            "nauseated after the dose"
+          ]
+        },
+        {
+          "short": "Mouth ulcers",
+          "detail": "Stomatitis is common. If severe, it may signal toxicity or folate deficiency.",
+          "accept": [
+            "stomatitis",
+            "oral ulcers",
+            "sore mouth",
+            "oral ulceration"
+          ]
+        },
+        {
+          "short": "Fatigue and headache",
+          "detail": "Post-dose malaise or 'brain fog' the day after taking it.",
+          "accept": [
+            "tiredness and headache",
+            "post-dose malaise",
+            "brain fog",
+            "methotrexate fog",
+            "feeling washed out after the dose"
+          ]
+        },
+        {
+          "short": "Loss of appetite, diarrhoea",
+          "detail": "GI upset and indigestion are common and usually mild.",
+          "accept": [
+            "anorexia and diarrhoea",
+            "poor appetite and diarrhoea",
+            "reduced appetite and loose stools",
+            "GI upset like diarrhoea and indigestion"
+          ]
+        },
+        {
+          "short": "Hair thinning",
+          "detail": "Mild and reversible, unlike chemotherapy-dose alopecia.",
+          "accept": [
+            "mild hair loss",
+            "alopecia",
+            "hair loss",
+            "thinning hair"
+          ]
+        },
+        {
+          "short": "Mildly raised liver enzymes",
+          "detail": "Common and often transient. Needs monitoring and dose review if persistent.",
+          "accept": [
+            "raised LFTs",
+            "deranged LFTs",
+            "transaminitis",
+            "elevated ALT",
+            "raised transaminases"
+          ]
+        }
+      ],
+      "explanation": "Most low-dose side effects are GI or mucosal and are reduced by folic acid. Switching to subcutaneous dosing often improves tolerability.",
+      "provenance": "vault",
+      "sources": [
+        "Methotrexate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "methotrexate--mtx-serious-adverse-effects",
+      "group": "Musculoskeletal",
+      "cluster": "Methotrexate",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What serious adverse effects of methotrexate should a patient seek urgent review for?",
+      "items": [
+        {
+          "short": "Bone marrow suppression",
+          "detail": "Neutropenia or thrombocytopenia: fever, sore throat, unusual bruising, bleeding gums.",
+          "accept": [
+            "myelosuppression",
+            "pancytopenia",
+            "low blood counts",
+            "cytopenias",
+            "neutropenia or thrombocytopenia"
+          ]
+        },
+        {
+          "short": "Serious infection",
+          "detail": "Immunosuppression increases infection risk. Fever or chills need prompt assessment.",
+          "accept": [
+            "severe infection",
+            "infection from immunosuppression",
+            "opportunistic infection",
+            "sepsis"
+          ]
+        },
+        {
+          "short": "Pneumonitis",
+          "detail": "New dry cough, dyspnoea or chest pain. It is idiosyncratic, can occur anytime and is potentially fatal.",
+          "accept": [
+            "methotrexate lung",
+            "lung toxicity",
+            "pulmonary toxicity",
+            "interstitial pneumonitis",
+            "new dry cough or shortness of breath"
+          ]
+        },
+        {
+          "short": "Hepatotoxicity",
+          "detail": "Jaundice, dark urine, RUQ pain. Long-term risk of fibrosis or cirrhosis, worse with alcohol.",
+          "accept": [
+            "liver toxicity",
+            "liver damage",
+            "jaundice",
+            "liver fibrosis or cirrhosis",
+            "drug-induced hepatitis"
+          ]
+        },
+        {
+          "short": "Severe mucositis",
+          "detail": "Extensive mouth ulcers or diarrhoea may herald systemic toxicity.",
+          "accept": [
+            "severe mouth ulcers",
+            "extensive mouth ulceration",
+            "severe stomatitis",
+            "mucositis"
+          ]
+        },
+        {
+          "short": "Severe skin reactions",
+          "detail": "Blistering rash or mucosal involvement suggests SJS/TEN. Stop the drug immediately.",
+          "accept": [
+            "SJS/TEN",
+            "Stevens-Johnson syndrome",
+            "toxic epidermal necrolysis",
+            "blistering rash"
+          ]
+        }
+      ],
+      "explanation": "The red flags are marrow suppression, infection, pneumonitis and liver toxicity. Patients should stop and seek urgent review for fever, sore throat, bruising, new cough or breathlessness, or jaundice.",
+      "provenance": "vault",
+      "sources": [
+        "Methotrexate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "methotrexate--mtx-baseline-tests",
+      "group": "Musculoskeletal",
+      "cluster": "Methotrexate",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What baseline investigations are needed before starting methotrexate?",
+      "items": [
+        {
+          "short": "FBC",
+          "detail": "Baseline counts to detect later marrow suppression. Exclude existing cytopenias.",
+          "accept": [
+            "full blood count",
+            "CBC",
+            "complete blood count",
+            "blood count"
+          ]
+        },
+        {
+          "short": "Renal function (EUC/eGFR)",
+          "detail": "Methotrexate is renally cleared. Impairment increases toxicity, so reduce dose or avoid.",
+          "accept": [
+            "kidney function",
+            "EUC",
+            "U&Es",
+            "creatinine and eGFR",
+            "eGFR"
+          ]
+        },
+        {
+          "short": "LFTs",
+          "detail": "Baseline liver function. Avoid if significant liver disease.",
+          "accept": [
+            "liver function tests",
+            "liver function",
+            "liver enzymes"
+          ]
+        },
+        {
+          "short": "Hepatitis B, C ± HIV serology",
+          "detail": "Risk of viral reactivation and additive hepatotoxicity. HIV if risk factors.",
+          "accept": [
+            "hepatitis serology",
+            "viral hepatitis screen",
+            "hep B and C serology",
+            "blood-borne virus screen",
+            "BBV screen"
+          ]
+        },
+        {
+          "short": "Chest X-ray",
+          "detail": "Baseline for pre-existing lung disease and comparison if pneumonitis is suspected.",
+          "accept": [
+            "CXR",
+            "baseline chest film",
+            "chest radiograph"
+          ]
+        },
+        {
+          "short": "Pregnancy test",
+          "detail": "Exclude pregnancy in people who could become pregnant. Methotrexate is teratogenic.",
+          "accept": [
+            "beta-hCG",
+            "hCG",
+            "urine pregnancy test",
+            "exclude pregnancy"
+          ]
+        },
+        {
+          "short": "Immunity and vaccination status",
+          "detail": "Varicella serology and vaccine review. Give any needed live vaccines at least 4 weeks before starting.",
+          "accept": [
+            "vaccination status",
+            "varicella serology",
+            "VZV immunity",
+            "check immunisations",
+            "vaccine review"
+          ]
+        }
+      ],
+      "explanation": "Baseline FBC, renal function and LFTs set the reference point for ongoing monitoring. Viral serology, CXR and a pregnancy test screen for contraindications.",
+      "provenance": "vault",
+      "sources": [
+        "Methotrexate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "methotrexate--mtx-ongoing-monitoring",
+      "group": "Musculoskeletal",
+      "cluster": "Methotrexate",
+      "kind": "medication",
+      "yield": "high",
+      "question": "For a patient on methotrexate, which blood tests are monitored, how often (initially and once stable), and what clinical review is needed?",
+      "items": [
+        {
+          "short": "FBC",
+          "detail": "Detects leucopenia, neutropenia, thrombocytopenia and macrocytosis.",
+          "accept": [
+            "full blood count",
+            "CBC",
+            "complete blood count",
+            "blood count"
+          ]
+        },
+        {
+          "short": "LFTs",
+          "detail": "Persistently raised ALT/AST (e.g. >2–3× ULN) means withhold or reduce dose.",
+          "accept": [
+            "liver function tests",
+            "liver enzymes",
+            "ALT and AST",
+            "liver function"
+          ]
+        },
+        {
+          "short": "Renal function",
+          "detail": "A declining eGFR increases toxicity risk and needs dose adjustment.",
+          "accept": [
+            "kidney function",
+            "U&Es",
+            "EUC",
+            "creatinine and eGFR",
+            "eGFR"
+          ]
+        },
+        {
+          "short": "Every 2–4 weeks initially",
+          "detail": "For the first ~3 months and after any dose increase.",
+          "accept": [
+            "fortnightly to monthly at first",
+            "every two to four weeks for the first three months",
+            "every 2 to 4 weeks after a dose increase"
+          ]
+        },
+        {
+          "short": "Then every 1–3 months",
+          "detail": "Once dose and results are stable, for the duration of therapy.",
+          "accept": [
+            "monthly to three-monthly once stable",
+            "every one to three months when stable",
+            "1 to 3 monthly once stable"
+          ]
+        },
+        {
+          "short": "Clinical review for symptoms",
+          "detail": "Ask about cough, dyspnoea, infection and mouth ulcers. New respiratory symptoms need CXR and review.",
+          "accept": [
+            "symptom review",
+            "clinical review",
+            "ask about cough, breathlessness, infection and mouth ulcers",
+            "clinical assessment for toxicity symptoms"
+          ]
+        }
+      ],
+      "explanation": "Blood monitoring (FBC, LFTs, EUC) is frequent early and after dose changes, then less frequent once stable. Results usually go to a shared-care GP and rheumatologist.",
+      "provenance": "vault",
+      "sources": [
+        "Methotrexate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "methotrexate--mtx-interactions",
+      "group": "Musculoskeletal",
+      "cluster": "Methotrexate",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the important drug interactions of methotrexate?",
+      "items": [
+        {
+          "short": "Trimethoprim/co-trimoxazole",
+          "detail": "Additive antifolate effect causing fatal marrow suppression. Avoid, even short courses.",
+          "accept": [
+            "trimethoprim",
+            "co-trimoxazole",
+            "Bactrim",
+            "Septrin",
+            "sulfamethoxazole-trimethoprim"
+          ]
+        },
+        {
+          "short": "NSAIDs and aspirin",
+          "detail": "Reduce renal clearance of methotrexate. Often used with low dose in RA but need monitoring; avoid OTC use.",
+          "accept": [
+            "NSAIDs",
+            "anti-inflammatories",
+            "non-steroidal anti-inflammatory drugs",
+            "ibuprofen and aspirin"
+          ]
+        },
+        {
+          "short": "Penicillins, PPIs, probenecid",
+          "detail": "Reduce renal excretion, increasing levels. Most significant with high-dose methotrexate.",
+          "accept": [
+            "proton pump inhibitors, penicillins and probenecid",
+            "amoxicillin, omeprazole, probenecid",
+            "drugs that reduce renal excretion of methotrexate"
+          ]
+        },
+        {
+          "short": "Other hepatotoxic drugs",
+          "detail": "E.g. leflunomide or isotretinoin. Additive liver toxicity, so monitor LFTs closely.",
+          "accept": [
+            "other liver-toxic drugs",
+            "leflunomide",
+            "isotretinoin",
+            "drugs toxic to the liver"
+          ]
+        },
+        {
+          "short": "Alcohol",
+          "detail": "Increases hepatotoxicity risk.",
+          "accept": [
+            "ethanol",
+            "drinking",
+            "alcohol intake"
+          ]
+        },
+        {
+          "short": "Other myelosuppressants",
+          "detail": "E.g. azathioprine, clozapine, chemotherapy. Additive marrow suppression and immunosuppression.",
+          "accept": [
+            "other marrow-suppressing drugs",
+            "azathioprine",
+            "clozapine",
+            "chemotherapy",
+            "other bone marrow suppressants"
+          ]
+        }
+      ],
+      "explanation": "Trimethoprim and co-trimoxazole are the classic dangerous interaction because double folate antagonism causes marrow failure. Drugs that impair renal clearance, such as NSAIDs and penicillins, raise methotrexate levels.",
+      "provenance": "vault",
+      "sources": [
+        "Methotrexate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "methotrexate--mtx-contraindications",
+      "group": "Musculoskeletal",
+      "cluster": "Methotrexate",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the contraindications to methotrexate?",
+      "items": [
+        {
+          "short": "Pregnancy",
+          "detail": "Teratogenic and abortifacient. Cease before conception, commonly 3 months (at least 1 month); plan with specialist.",
+          "accept": [
+            "pregnant",
+            "planning pregnancy",
+            "trying to conceive"
+          ]
+        },
+        {
+          "short": "Breastfeeding",
+          "detail": "Excreted in breast milk. Avoid.",
+          "accept": [
+            "lactation",
+            "breast feeding",
+            "nursing mothers"
+          ]
+        },
+        {
+          "short": "Severe renal impairment",
+          "detail": "E.g. CrCl <30 mL/min: drug accumulation and toxicity. Reduce dose in moderate impairment.",
+          "accept": [
+            "severe kidney disease",
+            "CrCl under 30",
+            "eGFR under 30",
+            "severe CKD",
+            "renal failure"
+          ]
+        },
+        {
+          "short": "Significant liver disease",
+          "detail": "Includes cirrhosis, active hepatitis and alcohol excess.",
+          "accept": [
+            "liver disease",
+            "cirrhosis",
+            "active hepatitis",
+            "hepatic impairment",
+            "alcohol excess"
+          ]
+        },
+        {
+          "short": "Bone marrow suppression",
+          "detail": "Pre-existing significant cytopenias or blood dyscrasias.",
+          "accept": [
+            "pre-existing cytopenias",
+            "blood dyscrasias",
+            "myelosuppression",
+            "low blood counts"
+          ]
+        },
+        {
+          "short": "Active serious infection",
+          "detail": "Includes untreated TB or active hepatitis B. Withhold until treated.",
+          "accept": [
+            "active infection",
+            "severe infection",
+            "untreated TB",
+            "active hepatitis B"
+          ]
+        },
+        {
+          "short": "Significant lung disease",
+          "detail": "Relative contraindication due to pneumonitis risk and reduced reserve.",
+          "accept": [
+            "pre-existing lung disease",
+            "interstitial lung disease",
+            "ILD",
+            "poor respiratory reserve"
+          ]
+        }
+      ],
+      "explanation": "Pregnancy is the headline contraindication. Renal impairment is the commonest reason for toxicity because methotrexate is renally cleared.",
+      "provenance": "vault",
+      "sources": [
+        "Methotrexate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "methotrexate--mtx-supplementary-advice",
+      "group": "Musculoskeletal",
+      "cluster": "Methotrexate",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What additional safety advice should be given to a patient starting methotrexate?",
+      "items": [
+        {
+          "short": "Effective contraception",
+          "detail": "For people who could become pregnant, ideally LARC. Plan pregnancy with the specialist.",
+          "accept": [
+            "reliable contraception",
+            "contraception",
+            "LARC",
+            "avoid getting pregnant"
+          ]
+        },
+        {
+          "short": "Limit alcohol",
+          "detail": "Keep within low limits, ideally minimal, to reduce liver toxicity.",
+          "accept": [
+            "minimise alcohol",
+            "reduce alcohol",
+            "avoid alcohol",
+            "cut down on drinking"
+          ]
+        },
+        {
+          "short": "Avoid live vaccines",
+          "detail": "E.g. MMR, varicella, yellow fever. Recommend influenza, pneumococcal, COVID-19 and Shingrix.",
+          "accept": [
+            "no live vaccines",
+            "avoid live attenuated vaccines",
+            "no MMR, varicella or yellow fever vaccine"
+          ]
+        },
+        {
+          "short": "Missed dose plan",
+          "detail": "Take if remembered within 2 days; otherwise seek advice. Never double up.",
+          "accept": [
+            "what to do if you miss a dose",
+            "missed dose advice",
+            "never double up",
+            "take within 2 days if missed"
+          ]
+        },
+        {
+          "short": "Withhold if acutely unwell",
+          "detail": "Pause during significant infection or dehydration and see the doctor.",
+          "accept": [
+            "sick day rules",
+            "stop if unwell",
+            "pause it during infection or dehydration",
+            "hold it when sick"
+          ]
+        },
+        {
+          "short": "Carry an alert card",
+          "detail": "Tell all health professionals, including dentists and pharmacists, that you take methotrexate.",
+          "accept": [
+            "patient alert card",
+            "medication alert card",
+            "tell all health professionals you take methotrexate",
+            "inform dentists and pharmacists"
+          ]
+        },
+        {
+          "short": "Sun protection",
+          "detail": "Photosensitivity can occur. Use sunscreen and protective clothing.",
+          "accept": [
+            "sunscreen",
+            "photosensitivity",
+            "avoid sun exposure",
+            "sun-smart"
+          ]
+        }
+      ],
+      "explanation": "Beyond weekly dosing, patients need contraception, minimal alcohol, inactivated vaccines (not live) and a plan for missed doses and intercurrent illness.",
+      "provenance": "vault",
+      "sources": [
+        "Methotrexate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "physicalexam_upper_limb_neuro",
+  "name": "Physical Examination — Upper Limb Neurological Examination",
+  "type": "structured",
+  "trigger_keywords": [
+    "upper limb neuro exam",
+    "upper limb neurological examination",
+    "arm weakness",
+    "tone power reflexes sensation",
+    "peripheral neuropathy",
+    "stroke examination",
+    "cervical radiculopathy",
+    "tremor",
+    "numbness in hands",
+    "coordination testing"
+  ],
+  "items": [
+    {
+      "label": "Initiating the examination",
+      "items": [
+        "Introduces self; identifies patient name and age",
+        "Obtains consent",
+        "Hand hygiene",
+        "Positions patient and ensures adequate exposure for upper limb examination (ie shoulders exposed)"
+      ]
+    },
+    {
+      "label": "General Inspection",
+      "items": [
+        "Addresses importance of vital signs"
+      ]
+    },
+    {
+      "label": "Inspection",
+      "items": [
+        "Inspects for posturing",
+        "Inspects for muscle wasting and fasiculations",
+        "Inspects for tremor and involuntary movements"
+      ]
+    },
+    {
+      "label": "Tone",
+      "items": [
+        "Appropriately assesses tone bilaterally through elbow flexion and extension",
+        "Assesses tone through pronation and supination",
+        "Assesses tone through wrist flexion and extension",
+        "Reports findings as normal, hypertonic or hypotonic"
+      ]
+    },
+    {
+      "label": "Power",
+      "items": [
+        {
+          "label": "Assesses resisted movements",
+          "items": [
+            "Shoulder abduction and adduction (L&R)",
+            "Elbow flexion and extension (L&R)",
+            "Wrist flexion and extension (L&R)",
+            "Finger flexion and extension (L&R)",
+            "Finger abduction and adduction (L&R)"
+          ]
+        },
+        "Scores power according to 1 to 5 scale [5 - normal, 4 - reduced, 3 - over gravity, 2 - movement, 1 - absent]"
+      ]
+    },
+    {
+      "label": "Reflexes",
+      "items": [
+        "Biceps (L&R)",
+        "Triceps (L&R)",
+        "Brachioradialis (L&R)",
+        "Augments as needed",
+        "Reports findings as normal, hyper-reflexic or hypo-reflexic"
+      ]
+    },
+    {
+      "label": "Coordination",
+      "items": [
+        "Finger-nose testing",
+        "Dysdiadochokinesis"
+      ]
+    },
+    {
+      "label": "Sensation",
+      "items": [
+        "Assesses light touch and sharp discrimination bilaterally across dermatomes",
+        "Assesses joint vibration and proprioception bilaterally starting distal"
+      ]
+    },
+    {
+      "label": "Concluding the examination",
+      "items": [
+        "Thank patient. Be sensitive to patient exposure.",
+        "Hand hygiene"
+      ]
+    },
+    {
+      "label": "Assessed domains (marksheet)",
+      "items": [
+        "Introduction, Identification and Hand Hygiene; General Inspection and Vital Signs; Inspection",
+        "Tone and Reflexes",
+        "Power and Co-ordination",
+        "Sensation",
+        "Professionalism and Respect; Empathy and Humility",
+        "Confidence and Report of Findings; Structure and Technique"
+      ]
+    }
+  ]
+}

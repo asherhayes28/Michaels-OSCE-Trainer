@@ -1,0 +1,110 @@
+{
+  "id": "physicalexam_mse",
+  "name": "Mental State Examination (MSE) — ABCAPCIJR (VERIFY/EDIT — confirm this matches your own structure)",
+  "type": "structured",
+  "trigger_keywords": [
+    "mental state examination",
+    "mse",
+    "psychiatric assessment",
+    "psychosis",
+    "mania",
+    "depression",
+    "risk assessment",
+    "suicide risk",
+    "self-harm"
+  ],
+  "items": [
+    {
+      "letter": "A",
+      "label": "Appearance",
+      "items": [
+        "General appearance — grooming, hygiene, dress appropriate to setting/weather",
+        "Apparent age vs stated age",
+        "Eye contact",
+        "Physical markers — scars, tattoos, evidence of self-neglect or self-harm",
+        "Objects/items on person (relevant to risk, e.g. weapons)"
+      ]
+    },
+    {
+      "letter": "B",
+      "label": "Behaviour",
+      "items": [
+        "Psychomotor activity — agitation vs retardation",
+        "Abnormal movements — tremor, tics, akathisia, dyskinesia",
+        "Rapport and engagement with interviewer",
+        "Cooperation with the assessment",
+        "Eye contact and non-verbal behaviour"
+      ]
+    },
+    {
+      "letter": "C",
+      "label": "Conversation (Speech & Thought Form)",
+      "items": [
+        "Rate — pressured vs slowed",
+        "Rhythm and volume",
+        "Tone and spontaneity",
+        "Quantity — poverty of speech vs overproductive",
+        "Thought form — logical/linear vs flight of ideas, tangentiality, loosening of associations, thought blocking"
+      ]
+    },
+    {
+      "letter": "A",
+      "label": "Affect (Mood & Affect)",
+      "items": [
+        "Mood — patient's own words (subjective)",
+        "Affect — range (restricted/blunted/flat vs full)",
+        "Affect reactivity",
+        "Congruence of affect with mood and with thought content",
+        "Appropriateness of affect to context"
+      ]
+    },
+    {
+      "letter": "P",
+      "label": "Perception (incl. Thought Content)",
+      "items": [
+        "Hallucinations — auditory, visual, tactile, olfactory, gustatory",
+        "Illusions",
+        "Depersonalisation / derealisation",
+        "Thought content — delusions (persecutory, grandiose, referential, etc.), overvalued ideas",
+        "Preoccupations or obsessions"
+      ]
+    },
+    {
+      "letter": "C",
+      "label": "Cognition",
+      "items": [
+        "Orientation — time, place, person",
+        "Attention and concentration",
+        "Short-term and long-term memory",
+        "Higher cognitive function if indicated (e.g. MMSE/MoCA-style screening)"
+      ]
+    },
+    {
+      "letter": "I",
+      "label": "Insight",
+      "items": [
+        "Patient's understanding that their experience represents an illness",
+        "Acceptance of need for treatment/follow-up"
+      ]
+    },
+    {
+      "letter": "J",
+      "label": "Judgement",
+      "items": [
+        "Capacity to make sound decisions about everyday/hypothetical situations",
+        "Judgement regarding safety of self and others"
+      ]
+    },
+    {
+      "letter": "R",
+      "label": "Risk",
+      "items": [
+        "Risk to self — suicidal ideation, plan, intent, means, self-harm history",
+        "Risk to others — violence/aggression, specific threats",
+        "Risk from others — vulnerability, exploitation",
+        "Access to means (weapons, medications, etc.)",
+        "Protective factors"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "physicalexam_hand_msk_screen",
+  "name": "Physical Examination — Hand and MSK Screen (GALS-style)",
+  "type": "structured",
+  "trigger_keywords": [
+    "hand examination",
+    "GALS screen",
+    "musculoskeletal screen",
+    "rheumatoid arthritis",
+    "psoriatic arthritis",
+    "carpal tunnel syndrome",
+    "joint pain",
+    "hand and wrist exam",
+    "inflammatory arthritis",
+    "MSK exam"
+  ],
+  "items": [
+    {
+      "label": "Introduction",
+      "items": [
+        "Introduces self, obtains consent, performs hand hygiene",
+        "Addresses the importance of vital signs"
+      ]
+    },
+    {
+      "label": "Hands Examination",
+      "items": [
+        {
+          "label": "Inspection (Bilateral)",
+          "items": [
+            "Inspects for scars and swelling/erythema",
+            "Inspects for muscle wasting",
+            "Inspects for psoriatic nail disease and palmar erythema",
+            {
+              "label": "Specific Deformities",
+              "items": [
+                "Ulnar deviation at MCPs",
+                "Boutonniere deformity",
+                "Swan-Neck deformity",
+                "Z-thumb deformity"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Palpation (Bilateral)",
+          "items": [
+            "Palpates for warmth of skin and swelling over the wrist, hands, and digits",
+            "Wrist: palpates the wrist including the ulnar styloid and radio-carpal joint",
+            "Carpals: palpates the region of the 8 carpal bones (scaphoid, lunate, triquetrum, pisiform, hamate, capitate, trapezoid, trapezium)",
+            "Joints/Tendons: palpates carpo-metacarpal (CMC) joints, meta-carpal bones, flexor tendons, metacarpo-phalangeal (MCP) joints, and inter-phalangeal (IP) joints"
+          ]
+        },
+        {
+          "label": "Movement (Bilateral: Active and Passive)",
+          "items": [
+            {
+              "label": "Active movements",
+              "items": [
+                "Wrist flexion/extension and wrist lateral flexion (radial and ulnar)",
+                "Flexion/extension of MCP and IP joints",
+                "Thumb adduction/abduction, flexion/extension",
+                "Thumb opposition"
+              ]
+            },
+            {
+              "label": "Passive movements",
+              "items": [
+                "Wrist flexion/extension and wrist lateral flexion (radial and ulnar)",
+                "Flexion/extension of MCP and IP joints",
+                "Thumb adduction/abduction, flexion/extension"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Special Tests",
+          "items": [
+            "Assesses Power Grip and Precision Grip",
+            "Performs the Median Nerve Compression test",
+            "Performs Motor and Sensory Peripheral Nerve Screen"
+          ]
+        },
+        {
+          "label": "Further Comments (Additional Examination to Consider)",
+          "items": [
+            "Examination of skin for rash",
+            "Examination of other joints",
+            "Examination of eyes",
+            "Examination of lungs"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Musculoskeletal Screen",
+      "items": [
+        {
+          "label": "Inspection (Standing)",
+          "items": [
+            {
+              "label": "Anteriorly",
+              "items": [
+                "Symmetry of shoulders",
+                "Deformity at upper/lower limbs",
+                "Symmetry at the pelvis",
+                "Symmetry of weight distribution"
+              ]
+            },
+            {
+              "label": "Laterally",
+              "items": [
+                "Inspects for Lordoses and Kyphoses of the Vertebral Column"
+              ]
+            },
+            {
+              "label": "Posteriorly",
+              "items": [
+                "Symmetry of scapulae",
+                "Evidence of scoliosis"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Gait Assessment",
+          "items": [
+            "Assesses symmetry of stride",
+            "Assesses ease of direction change at the turn"
+          ]
+        },
+        {
+          "label": "Compound Movements (Function)",
+          "items": [
+            "Performs Hands on head (shoulder abduction/external rotation)",
+            "Performs Arms out forward and straight (testing supination and pronation)",
+            "Performs Squat (hip, knee, ankle ROM and lower limb strength)",
+            "Performs Standing up on toes (calf strength/ankle plantarflexion)",
+            "Performs Lumbar flexion"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Conclusion",
+      "items": [
+        "Thanks patient and performs hand hygiene",
+        "Summarises findings and considers further examination as indicated"
+      ]
+    }
+  ]
+}

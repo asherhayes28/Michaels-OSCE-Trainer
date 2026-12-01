@@ -1,0 +1,363 @@
+{
+  "id": "infectious_diseases-diabeticfoot-01-796f0a",
+  "domain": "infectious_diseases",
+  "station_type": "physical_exam",
+  "door_stem": "You are a surgical resident in the Emergency Department. Mr. Tony Russo, a 64-year-old man with type 2 diabetes, presents with a painful, swollen right foot that has been worsening over 4 days. He is noted to be febrile. Take a focused history, perform a focused verbal examination of the diabetic foot describing each step and expected findings, and outline your immediate management plan.",
+  "reading_time_sec": 150,
+  "station_time_sec": 600,
+  "hidden_brief": {
+    "patient_facts": [
+      "Symptoms started 4 days ago with a small blister on the sole of his right foot after wearing new work boots, which he did not notice due to reduced sensation in his feet.",
+      "The foot has become progressively red, swollen, and malodorous with pus discharge over the last 2 days.",
+      "He has felt feverish and shivery for the past 24 hours with generalised malaise.",
+      "He has had type 2 diabetes for 12 years, poorly controlled, last HbA1c was 9.8% three months ago.",
+      "He rarely checks his blood glucose at home and has missed several GP follow-up appointments.",
+      "He has known peripheral neuropathy (numbness in both feet) and has not noticed foot wounds before due to reduced sensation.",
+      "He is a current smoker, 20 cigarettes/day for 30 years.",
+      "No known peripheral vascular disease work-up has ever been done.",
+      "He has not tried any home remedies or antibiotics himself.",
+      "No history of trauma other than the boot rubbing; no recent travel.",
+      "No known drug allergies.",
+      "He lives alone and self-cares poorly for his feet, does not use podiatry services regularly."
+    ],
+    "examiner_notes": "If the candidate fails to ask about glycaemic control, smoking, or neuropathy by the 3-minute mark, examiner may prompt: 'Is there anything about his diabetes history that might be relevant?' On examination, if the candidate does not systematically describe inspection, palpation (temperature, pulses), sensation testing, and probe-to-bone assessment, examiner prompts: 'What else would you check on this foot?' If the candidate does not mention escalation/surgical review for possible necrotising infection or the need for imaging, examiner prompts: 'What is your immediate next step given his fever?'"
+  },
+  "checklist": [
+    {
+      "id": "t1-hx-onset",
+      "task": "Task 1 - History",
+      "section": "Presenting complaint",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-hx-onset-1",
+          "item": "Establishes onset and duration of foot symptoms",
+          "detection": "Candidate asks when the foot problem started or how long it has been going on",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-hx-onset-2",
+          "item": "Identifies preceding trigger (new boots/blister)",
+          "detection": "Candidate asks about any injury, new footwear, or blister before symptoms began",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-hx-onset-3",
+          "item": "Characterises progression of redness/swelling/discharge",
+          "detection": "Candidate asks how the redness, swelling, or discharge has changed over the days",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-hx-onset-4",
+          "item": "Asks about systemic symptoms (fever, rigors, malaise)",
+          "detection": "Candidate asks about fever, chills, rigors, or feeling generally unwell",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t1-hx-onset-5",
+          "item": "Asks about pain severity and character",
+          "detection": "Candidate asks about pain intensity or nature of the pain in the foot",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-hx-diabetes",
+      "task": "Task 1 - History",
+      "section": "Diabetes control and risk factors",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-hx-diab-1",
+          "item": "Asks duration and control of diabetes (e.g. recent HbA1c)",
+          "detection": "Candidate asks how long the patient has had diabetes and/or asks about recent blood sugar control or HbA1c",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t1-hx-diab-2",
+          "item": "Asks about known peripheral neuropathy or numbness in feet",
+          "detection": "Candidate asks whether the patient has numbness, tingling, or reduced sensation in his feet",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-hx-diab-3",
+          "item": "Asks about known peripheral vascular disease or claudication symptoms",
+          "detection": "Candidate asks about leg pain on walking, cold feet, or known circulation problems",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-hx-diab-4",
+          "item": "Asks about smoking history",
+          "detection": "Candidate asks whether the patient smokes or has smoked",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-hx-diab-5",
+          "item": "Asks about foot care habits and podiatry/GP follow-up",
+          "detection": "Candidate asks about how the patient cares for his feet or whether he sees a podiatrist/GP regularly",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-hx-diab-6",
+          "item": "Asks about self-treatment or antibiotic use prior to presentation",
+          "detection": "Candidate asks whether the patient has tried any home treatment or taken any antibiotics himself",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t2-exam-inspect",
+      "task": "Task 2 - Examination",
+      "section": "Inspection",
+      "domain": "examination",
+      "items": [
+        {
+          "id": "t2-exam-insp-1",
+          "item": "States they would inspect the wound/ulcer for size, depth, and colour",
+          "detection": "Candidate verbally describes inspecting the wound for its size, depth, and appearance/colour",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-exam-insp-2",
+          "item": "States they would look for spreading erythema and mark its margin",
+          "detection": "Candidate states they would assess the extent of redness/cellulitis and mark or note the border for monitoring",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-exam-insp-3",
+          "item": "Looks for signs of necrosis, crepitus, or bullae suggesting necrotising infection",
+          "detection": "Candidate mentions checking for black/necrotic tissue, skin crepitus, or bullae",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t2-exam-insp-4",
+          "item": "States they would inspect for pus/discharge and its character",
+          "detection": "Candidate states they would look at any discharge, describing colour, amount, or odour",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t2-exam-palp",
+      "task": "Task 2 - Examination",
+      "section": "Palpation and vascular assessment",
+      "domain": "examination",
+      "items": [
+        {
+          "id": "t2-exam-palp-1",
+          "item": "States they would palpate for local warmth compared to the contralateral foot",
+          "detection": "Candidate says they would check the temperature of the foot and compare to the other side",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-exam-palp-2",
+          "item": "Checks peripheral pulses (dorsalis pedis and posterior tibial)",
+          "detection": "Candidate names checking dorsalis pedis and/or posterior tibial pulses",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t2-exam-palp-3",
+          "item": "Assesses capillary refill time",
+          "detection": "Candidate mentions checking capillary refill in the toes",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-exam-palp-4",
+          "item": "Performs/describes probe-to-bone test if ulcer present",
+          "detection": "Candidate mentions probing the ulcer to assess if bone is palpable, indicating possible osteomyelitis",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t2-exam-neuro",
+      "task": "Task 2 - Examination",
+      "section": "Neurological and systemic assessment",
+      "domain": "examination",
+      "items": [
+        {
+          "id": "t2-exam-neuro-1",
+          "item": "Tests sensation with monofilament or light touch",
+          "detection": "Candidate mentions testing sensation using a monofilament test or light touch/pinprick on the foot",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-exam-neuro-2",
+          "item": "Assesses range of movement/tenderness of ankle and toe joints",
+          "detection": "Candidate mentions checking joint movement or tenderness around the ankle or toes",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-exam-neuro-3",
+          "item": "States they would check vital signs (temperature, heart rate, blood pressure, respiratory rate)",
+          "detection": "Candidate mentions checking or reviewing the patient's vital signs including temperature and heart rate",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t2-exam-neuro-4",
+          "item": "Checks for regional lymphadenopathy (groin/popliteal nodes)",
+          "detection": "Candidate mentions checking for enlarged lymph nodes in the groin or behind the knee",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t3-problem",
+      "task": "Task 3 - Problem formulation and management",
+      "section": "Problem formulation",
+      "domain": "management",
+      "items": [
+        {
+          "id": "t3-prob-1",
+          "item": "Identifies diagnosis of diabetic foot infection/cellulitis with possible deep-space or bone involvement",
+          "detection": "Candidate states a diagnosis such as diabetic foot infection, cellulitis, or suspected osteomyelitis",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t3-prob-2",
+          "item": "Recognises systemic sepsis/features of severe infection given fever",
+          "detection": "Candidate explicitly identifies the patient as being septic or having a severe/systemic infection requiring urgent treatment",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t3-prob-3",
+          "item": "Lists likely causative organisms (e.g. Staphylococcus aureus, Streptococcus, polymicrobial/anaerobes)",
+          "detection": "Candidate names likely organisms such as Staph aureus, Streptococcus species, or mentions polymicrobial/anaerobic infection",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t3-investigations",
+      "task": "Task 3 - Problem formulation and management",
+      "section": "Investigations",
+      "domain": "management",
+      "items": [
+        {
+          "id": "t3-inv-1",
+          "item": "Orders bloods including FBC, CRP/ESR, blood cultures, and glucose/HbA1c",
+          "detection": "Candidate lists ordering blood tests such as full blood count, CRP or ESR, blood cultures, and blood glucose or HbA1c",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-inv-2",
+          "item": "Orders wound swab/deep tissue culture",
+          "detection": "Candidate mentions taking a wound swab or deep tissue sample for culture",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-inv-3",
+          "item": "Requests imaging (X-ray of foot to assess for osteomyelitis/gas)",
+          "detection": "Candidate mentions ordering an X-ray of the foot to look for bone involvement or gas in tissues",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-inv-4",
+          "item": "Considers vascular imaging/ABI given risk factors",
+          "detection": "Candidate mentions assessing peripheral circulation with ankle-brachial index or vascular imaging",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t3-management",
+      "task": "Task 3 - Problem formulation and management",
+      "section": "Immediate management and escalation",
+      "domain": "management",
+      "items": [
+        {
+          "id": "t3-mgmt-1",
+          "item": "Commences IV broad-spectrum antibiotics promptly covering likely organisms",
+          "detection": "Candidate states starting IV antibiotics (e.g. flucloxacillin, piperacillin-tazobactam, or similar broad-spectrum agent) urgently",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t3-mgmt-2",
+          "item": "Arranges IV fluids and analgesia as needed",
+          "detection": "Candidate mentions giving IV fluids and appropriate analgesia",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-mgmt-3",
+          "item": "Refers urgently to surgical team for possible debridement given signs of severe/necrotising infection",
+          "detection": "Candidate states they would urgently escalate to or involve the surgical team for possible surgical debridement",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t3-mgmt-4",
+          "item": "Involves diabetes/endocrine team for glycaemic optimisation",
+          "detection": "Candidate mentions involving the diabetes team or optimising blood glucose control as part of management",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-mgmt-5",
+          "item": "Plans for admission and multidisciplinary input (podiatry, vascular surgery, wound care)",
+          "detection": "Candidate mentions admitting the patient and involving a multidisciplinary team such as podiatry, vascular surgery, or wound care",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    }
+  ],
+  "persona": "Tony is a stoic 64-year-old tradesman who tends to downplay his symptoms and diabetes control. He answers in short sentences unless prompted with specific questions, and admits to poor foot care and infrequent glucose monitoring only if directly asked.",
+  "discipline": "surgery",
+  "exam_domains": [
+    "management",
+    "history_taking",
+    "examination"
+  ],
+  "tasks": [
+    {
+      "label": "Take a focused history of the presenting complaint, diabetes control, and risk factors for limb-threatening infection",
+      "recommended_minutes": 4
+    },
+    {
+      "label": "Perform and narrate a focused examination of the diabetic foot, describing each step and expected findings out loud",
+      "recommended_minutes": 3
+    },
+    {
+      "label": "Outline your problem formulation and immediate management plan, including escalation",
+      "recommended_minutes": 3
+    }
+  ],
+  "media": [
+    {
+      "id": "diabetic_foot_ulcer",
+      "reveal_condition": "Candidate examines the diabetic foot (inspection of skin/pressure points) and describes looking for ulcers or skin breakdown"
+    }
+  ]
+}

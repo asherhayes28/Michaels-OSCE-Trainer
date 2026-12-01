@@ -1,0 +1,129 @@
+{
+  "id": "emergency_copd",
+  "key": "copd",
+  "name": "Infective exacerbation of COPD with hypercapnia",
+  "type": "structured",
+  "group": "Cardiorespiratory",
+  "stems": [
+    "A 68-year-old man with severe COPD (FEV1 35% predicted) comes to ED after 3 days of worsening breathlessness and more green sputum. He is drowsy, using his accessory muscles and has a widespread wheeze. RR 28, SpO2 84% on room air, HR 112, BP 138/82, T 38.1°C. Assess and manage him using an A–E approach.",
+    "A 72-year-old woman with known COPD and a cough productive of purulent sputum arrives by ambulance on 8 L/min oxygen by Hudson mask. She is confused, GCS 13, with a flapping tremor. RR 24, SpO2 99%, HR 104, BP 150/90, T 37.9°C. Assess and manage her using an A–E approach.",
+    "You are the ward intern. A 65-year-old man, admitted overnight with an infective exacerbation of COPD, is becoming more drowsy. His arterial blood gas shows pH 7.28 and PaCO2 72 mmHg. RR 30, SpO2 90% on 2 L/min nasal prongs, HR 118, BP 128/76. Assess and manage him using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is a life-threatening hypercapnic COPD exacerbation",
+        "MET call or senior doctor now",
+        "Continuous SpO2, ECG and BP monitoring"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Airway patent? Can they speak full sentences?",
+        "Drowsiness from rising CO2 threatens the airway"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "Check RR, work of breathing, accessory muscles and wheeze",
+        "Target SpO2 88–92%",
+        "Titrate oxygen via nasal prongs, 0.5–2 L/min",
+        "Turn oxygen down if SpO2 above 92%",
+        "Arterial blood gas now, not venous",
+        "Chest X-ray to look for pneumonia or pneumothorax"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "Heart rate, BP and perfusion",
+        "IV cannula",
+        "Bloods: FBC, UEC, CRP",
+        "Blood cultures if febrile",
+        "Sputum for MCS",
+        "12-lead ECG"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "GCS: confusion or drowsiness suggests CO2 retention",
+        "Look for a flapping tremor (asterixis)",
+        "Check BGL"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Temperature: fever suggests infection",
+        "Check for peripheral oedema"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Salbutamol 400–800 mcg by MDI-spacer, or 2.5–5 mg air-driven nebuliser",
+        "Ipratropium 80 mcg by MDI and spacer",
+        "Prednisolone 30–50 mg orally daily for 5 days",
+        "Amoxicillin 1 g 12-hourly or doxycycline 100 mg daily, 5 days",
+        "NIV if pH below 7.35 and PaCO2 above 45",
+        "Repeat ABG 1 hour after starting NIV"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "ICU review if pH worsens on optimised NIV",
+        "Discuss goals of care and the ceiling of treatment",
+        "Admit to a ward or HDU that can provide NIV",
+        "Refer to pulmonary rehab, starting within 2 weeks of discharge",
+        "Smoking cessation support",
+        "Written COPD action plan before discharge"
+      ]
+    }
+  ],
+  "pearls": [
+    "Target SpO2 88–92%. Too much oxygen raises mortality, so turn it down if SpO2 is 99%.",
+    "Decide on NIV from an ABG (pH below 7.35 and PaCO2 above 45 mmHg), not a VBG.",
+    "Give bronchodilators by MDI and spacer or an air-driven nebuliser, never oxygen-driven, in hypercapnia.",
+    "Prednisolone is only 5 days, and pulmonary rehab after admission cuts readmissions and deaths."
+  ],
+  "sources": [
+    {
+      "url": "https://www.mja.com.au/journal/2022/217/8/copd-x-australian-guidelines-diagnosis-and-management-chronic-obstructive",
+      "title": "COPD-X Australian guidelines for the diagnosis and management of COPD: 2022 update (MJA)",
+      "quote": "NIV leads to reductions in mortality, length of stay and endotracheal intubation rates"
+    },
+    {
+      "url": "https://copdx.org.au/copd-x-plan/x-manage-exacerbations/x2-copd-acute-exacerbation-plan/x22-optimise-treatment/",
+      "title": "COPD-X X2.2 Optimise treatment",
+      "quote": "In summary, a 5-day course of oral prednisolone of 30mg to 50mg is adequate."
+    },
+    {
+      "url": "https://copdx.org.au/copd-x-plan/x-manage-exacerbations/",
+      "title": "COPD-X X: Manage eXacerbations",
+      "quote": "Consider prescribing antibiotic therapy (amoxycillin or doxycycline for 5 days)"
+    },
+    {
+      "url": "https://copdx.org.au/copd-x-plan/x-manage-exacerbations/x3-refer-appropriately-to-prevent-further-deterioration-p/x36-pulmonary-rehabilitation/",
+      "title": "COPD-X X3.6 Pulmonary rehabilitation",
+      "quote": "Pulmonary rehabilitation should be offered to people with COPD following hospitalisation for an exacerbation of COPD."
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0008/456434/NIV-in-COPD.pdf",
+      "title": "NSW ACI – Non-Invasive Ventilation in COPD",
+      "quote": "Commence NIV if not for intubation"
+    },
+    {
+      "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0024/1271850/25.Chronic-Obstructive-Pulmonary-Disease-COPD.pdf",
+      "title": "Queensland Health – COPD clinical pathway",
+      "quote": "Doxycycline 100mg orally daily for 5 days"
+    }
+  ],
+  "version_note": "This checklist follows the COPD-X Plan (Lung Foundation Australia/TSANZ), checked against the online version linked to v2.77 (May 2025) and the 2022 MJA summary. The 88–92% oxygen target and the 'air-driven nebuliser' wording come from COPD-X and the TSANZ acute oxygen guideline and flowchart. NIV starting points and when to escalate to intubation come from the NSW ACI NIV-in-COPD resource. COPD-X names amoxicillin or doxycycline for 5 days but gives no doses. The doses here come from a Queensland Health pathway for aged-care residents, not a hospital or ED guideline, and I didn't check them against eTG. Ask your hospital which doses they expect. The dose and frequency differ between sources, and I didn't confirm whether doxycycline starts with a loading dose. The nebulised ipratropium dose was cut off in the source text, so only the MDI dose is listed. I didn't retrieve an SA Health acute COPD pathway; its search result was an outpatient referral page.",
+  "searches": 14,
+  "dropped_citations": []
+}

@@ -1,0 +1,128 @@
+{
+  "id": "emergency_sepsis",
+  "key": "sepsis",
+  "name": "Septic shock",
+  "type": "structured",
+  "group": "Medicine",
+  "stems": [
+    "A 68-year-old man comes to a metropolitan Adelaide ED with 2 days of dysuria and fever. He is now confused. T 39.1°C, HR 124, BP 82/48, RR 26, SpO2 94% on room air, BGL 7.2. VBG lactate 4.8 mmol/L. Assess and manage him using an A–E approach.",
+    "You are the ward intern at a MET call for a 55-year-old woman on day 3 after bowel resection. She has rigors and worsening abdominal pain. T 38.7°C, HR 132, BP 78/40 after 1 L of IV fluid, RR 28, SpO2 91% on room air, GCS 14. Assess and manage her using an A–E approach.",
+    "A 74-year-old nursing-home resident with a productive cough is brought in by ambulance. She is drowsy, mottled and peripherally cool. T 35.2°C, HR 118, BP 85/50, RR 30, SpO2 88% on room air. Assess and manage her using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is septic shock: a time-critical emergency",
+        "Red flags: SBP under 90, lactate 2 or more, confusion",
+        "Activate the Adult Sepsis Pathway",
+        "Call a MET (rapid response)",
+        "Continuous ECG, SpO2 and BP monitoring"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Airway patent: talking, no added sounds",
+        "Falling GCS or tiring: get ICU for airway"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "RR and SpO2: RR 25 or more is red flag",
+        "Oxygen to keep SpO2 above 94%",
+        "Auscultate chest for a pneumonia source"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "HR, BP, capillary refill, mottling",
+        "Two large-bore IV cannulas, IO if this fails",
+        "Blood cultures, two sets, before antibiotics",
+        "VBG lactate: 4 or more is red zone",
+        "FBC, UEC, LFT, coags, CRP",
+        "500 mL crystalloid bolus stat, then reassess"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "GCS or AVPU: look for new confusion",
+        "Check BGL"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Temperature: 38.5 or above, or below 35.5",
+        "Full skin check for non-blanching rash",
+        "Find the source: wounds, lines, abdomen, urine",
+        "IDC: aim for urine output above 0.5 mL/kg/h"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Within 60 minutes: flucloxacillin 2 g IV",
+        "Plus gentamicin 7 mg/kg IV, single dose",
+        "Add vancomycin if MRSA risk or central line",
+        "Repeat 500 mL boluses; senior input beyond 30 mL/kg",
+        "Noradrenaline if still hypotensive, target MAP 65 or more",
+        "Source control: drain abscess, remove infected device"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "Refer to ICU for septic shock",
+        "Repeat lactate to check it is clearing",
+        "Review cultures and antibiotics within 48 hours",
+        "Discuss goals of care with patient and family",
+        "Sepsis discharge information; follow up for post-sepsis syndrome"
+      ]
+    }
+  ],
+  "pearls": [
+    "Send blood cultures before antibiotics, but never delay antibiotics more than 60 minutes to get them.",
+    "Lactate of 4 or more is a red-zone trigger for a rapid response call, even if BP looks fine.",
+    "One bolus is not enough: give 500 mL, reassess and repeat. Get a senior before going beyond 30 mL/kg, then start noradrenaline.",
+    "Non-severe penicillin allergy: swap flucloxacillin for cefazolin 2 g IV. Always name source control (drain, debride, remove the line)."
+  ],
+  "sources": [
+    {
+      "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/Public+Content/SA+Health+Internet/Clinical+Resources/Clinical+Programs+and+Practice+Guidelines/Medical+conditions/Sepsis/Sepsis+clinical+pathways+guidelines+and+resources",
+      "title": "SA Health – Sepsis clinical pathways, guidelines and resources",
+      "quote": "IV fluids: Adults – 500ml bolus of crystalloid"
+    },
+    {
+      "url": "https://www.safetyandquality.gov.au/sites/default/files/resources/attachments/information_for_clinicians_-_sepsis_clinical_care_standard.pdf",
+      "title": "ACSQHC Sepsis Clinical Care Standard 2022 – Information for clinicians",
+      "quote": "When signs of infection-related organ dysfunction are present, appropriate antimicrobials are started within 60 minutes."
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/sepsis",
+      "title": "NSW ACI ECAT – Sepsis (suspected), adult",
+      "quote": "Give flucloxacillin 2 g IV once only"
+    },
+    {
+      "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0031/1383970/SW1285-v2.pdf",
+      "title": "Queensland Health Adult Sepsis Pathway v2.00 03/2025",
+      "quote": "do NOT exceed 30mL/kg without senior medical input"
+    },
+    {
+      "url": "https://cec.health.nsw.gov.au/keep-patients-safe/sepsis/sepsis-pathways/frequently-asked-questions",
+      "title": "CEC NSW – Sepsis pathways FAQ",
+      "quote": "A lactate of ≥ 4mmol/L is a Red Zone criterion and requires a Rapid Response call"
+    },
+    {
+      "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0032/1357574/ed-adult-sepsis-pathway-tertiary.pdf",
+      "title": "Queensland Health ED Adult Sepsis Pathway (tertiary)",
+      "quote": "Consider vasopressors/inotropes for hypotension during or after fluid resuscitation"
+    }
+  ],
+  "version_note": "Main sources: the SA Health Adult Sepsis Pathway web page (with its August 2025 FAQ) and the ACSQHC Sepsis Clinical Care Standard (2022). I could not open the SA pathway PDF or eTG Antibiotic (paywalled). So the antibiotic choice comes from eTG-aligned pathways I could read: NSW ACI ECAT adult sepsis protocol (flucloxacillin 2 g plus gentamicin 7 mg/kg, adding vancomycin for MRSA risk or a central line) and the Queensland Adult Sepsis Pathway/antimicrobial guideline (v2.00 2025, flucloxacillin 4-hourly). Red-flag criteria come from the Queensland pathway; the lactate trigger from the CEC NSW 2024 pathway FAQ. The MAP 65 target is standard practice and not stated in the pages I retrieved. Check your local SA Health antimicrobial guideline before the exam.",
+  "searches": 14,
+  "dropped_citations": []
+}

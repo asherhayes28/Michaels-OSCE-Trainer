@@ -1,0 +1,126 @@
+{
+  "id": "emergency_pe",
+  "key": "pe",
+  "name": "Massive pulmonary embolism",
+  "type": "structured",
+  "group": "Cardiorespiratory",
+  "stems": [
+    "A 64-year-old woman on the orthopaedic ward, day 4 after a total knee replacement, suddenly becomes breathless and briefly collapses. HR 128, BP 78/50, RR 32, SpO2 84% on room air, GCS 14, JVP raised, chest clear, right calf swollen. Assess and manage her using an A–E approach.",
+    "A 45-year-old man is brought to ED after fainting at the airport following a 14-hour flight. He has pleuritic chest pain and is now pale and sweaty. HR 135, BP 82/56, RR 30, SpO2 86% on room air, cool peripheries. ECG shows sinus tachycardia with a new RBBB. Assess and manage him using an A–E approach.",
+    "A 32-year-old woman, 10 days postpartum after a caesarean section, presents to ED with sudden dyspnoea and dizziness. HR 140, BP 85/60 despite 500 mL saline from the paramedics, RR 34, SpO2 88% on 6 L/min oxygen, GCS 15, temperature 37.2 °C. Assess and manage her using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is suspected massive PE with shock",
+        "MET call: senior ED doctor and ICU",
+        "Continuous cardiac monitoring and SpO2",
+        "Non-invasive BP every 5 minutes",
+        "Defibrillator pads on"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Assess airway patency",
+        "Avoid intubation if possible: risks RV collapse"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "Respiratory rate, work of breathing, SpO2",
+        "Oxygen, target SpO2 92–96%",
+        "Auscultate chest: often clear in PE"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "HR and BP: SBP under 90 means massive",
+        "Look for raised JVP",
+        "Two large-bore IV cannulas",
+        "Bloods: FBC, UEC, coags, group and hold, troponin, lactate",
+        "12-lead ECG: RV strain, RBBB, S1Q3T3",
+        "Bedside echo: dilated RV, D-shaped LV"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "GCS",
+        "Blood glucose level",
+        "Ask about recent stroke, head injury or neurosurgery"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Examine legs for DVT",
+        "Look for bleeding or fresh surgical wounds",
+        "Temperature"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Cautious fluid bolus, maximum 500 mL",
+        "Vasopressor infusion: noradrenaline or adrenaline",
+        "Unfractionated heparin IV bolus, then infusion",
+        "Screen for thrombolysis contraindications",
+        "Alteplase 10 mg IV bolus, then 90 mg over 2 hours",
+        "If lysis contraindicated: catheter or surgical embolectomy"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "Admit to ICU",
+        "CTPA once stable enough",
+        "Respiratory, haematology or PE response team referral",
+        "Oral anticoagulant for at least 3 months",
+        "Look for provoking cause",
+        "Arrange follow-up for persisting breathlessness"
+      ]
+    }
+  ],
+  "pearls": [
+    "Shock plus a dilated RV on bedside echo in suspected PE: give thrombolysis without waiting for CTPA.",
+    "Large fluid volumes worsen a failing RV: give 500 mL at most, then start vasopressors.",
+    "Intubation and induction drugs can cause cardiac arrest in massive PE. Avoid intubating if possible; if unavoidable, a senior does it with pressors running.",
+    "In cardiac arrest from PE, give alteplase 50 mg as an IV bolus and keep CPR going."
+  ],
+  "sources": [
+    {
+      "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/respiratory/pe/pulmonary-thromboembolism-pe---evaluation-pathway",
+      "title": "Pulmonary thromboembolism - evaluation pathway (NSW ACI ECI)",
+      "quote": "r-tPA (Alteplase) – 10mg IV bolus, followed by an infusion of 90mg over 2 hours"
+    },
+    {
+      "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0015/1152213/statewide-anticoagulant-guideline.pdf",
+      "title": "Anticoagulant Guideline for Hospitalised Adult Patients (Queensland Health)",
+      "quote": "For patients with massive PE (sustained hypotension) and a low risk of bleeding, administer thrombolytic therapy"
+    },
+    {
+      "url": "https://www.mja.com.au/journal/2019/211/2/pulmonary-embolism-update-diagnosis-and-management",
+      "title": "Pulmonary embolism: update on diagnosis and management (MJA 2019)",
+      "quote": "treatment may be initiated with intravenous unfractionated heparin or low molecular weight heparin instead of a direct oral anticoagulant"
+    },
+    {
+      "url": "http://www.imagingpathways.health.wa.gov.au/index.php/image-galleries/medical-images/respiratory?id=136",
+      "title": "Diagnostic Imaging Pathways - Pulmonary Embolism (Haemodynamically Unstable)",
+      "quote": "bedside transthoracic echocardiography (TTE) is the most useful test"
+    },
+    {
+      "url": "https://www.safercare.vic.gov.au/sites/default/files/2019-02/Standardised%20inotrope%20and%20vasopressor%20guidelines_Learning%20package%20FINAL.pdf",
+      "title": "Standardised inotrope and vasopressor guidelines Learning package (Safer Care Victoria)",
+      "quote": "Vasoconstriction, with noradrenaline (increases mean arterial pressure and right ventricular coronary perfusion (for pulmonary embolus)."
+    }
+  ],
+  "version_note": "Main sources: the current online NSW ACI Emergency Care Institute PE evaluation pathway (alteplase dosing, SBP <90 cut-off, 50 mg bolus in cardiac arrest), the Queensland Health Anticoagulant Guideline for Hospitalised Adult Patients (current version), and the MJA 2019 PE review, which follows THANZ 2019 and ESC/ERS 2019. Bedside echo is from WA Diagnostic Imaging Pathways and noradrenaline from Safer Care Victoria's 2019 inotrope/vasopressor guidelines. I couldn't find an SA Health adult PE guideline or open eTG text. The 500 mL fluid limit and the advice to avoid intubation are standard practice from ESC 2019; I didn't retrieve the guideline text itself. The 92–96% oxygen target is the usual Australian adult target; my source only gives the threshold for starting oxygen (SpO2 <90%). Check heparin and alteplase doses against your hospital's protocol.",
+  "searches": 14,
+  "dropped_citations": [
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9409943/"
+  ]
+}

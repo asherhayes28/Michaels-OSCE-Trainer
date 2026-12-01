@@ -1,0 +1,61 @@
+{
+  "id": "sssss",
+  "name": "SSSSS — general psychiatric history (VERIFY/EDIT)",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "psychiatric history",
+    "mental state",
+    "psych hx"
+  ],
+  "items": [
+    {
+      "letter": "S",
+      "label": "Symptoms",
+      "items": ["Presenting Complaint - Onset, progression, triggers, exacerbating/alleviating factors, associated symptoms, impact", "Past Psychiatric History - past diagnosis and admissions",
+      "Past Medical History"]
+    },
+    {
+      "letter": "S",
+      "label": "Social",
+      "items": [
+        "Housing - where, who, children involved (safe-guarding)",
+        "Relationships - partners",
+        "Family - Familial component to mental health problems",
+        "Job/Schooing - impact of symptoms",
+        "Forensic History - involvement with police or jail time"
+    ]
+    },
+    {
+      "letter": "S",
+      "label": "Substances",
+      "items": [
+        "Regular Medication + compliance",
+        "Smoking + Alcohol",
+        "Illicit/recreational drug use",
+        "Sustenence (food habits) - purging/binging habits"
+      ]
+    },
+    {
+      "letter": "S",
+      "label": "Psychosis - Significant alterations to a persons sense of reality",
+      "items": [{
+        "label": "Positive Symptoms",
+        "items": [        "Hallucinations - hearing voices or commands. Can include visual, olfactory, or touch sensations",
+        "Delusions - fixed false belief. Thought insertion, withdrawal, broadcasting. TV person talking directly to them.",
+        "Disorganised speech/behaviour"
+      ]}, 
+      {
+      "label": "Negative Symptoms",
+      "items": [
+        "Reduced speech",
+        "Emotional blunting",
+        "Self-neglect"
+      ]}
+      ]
+    },
+    {
+      "letter": "S",
+      "label": "Self-Harm/Suicide - include RISK. Access to weapons/firearms at home. Past attempts."
+    }
+  ]
+}

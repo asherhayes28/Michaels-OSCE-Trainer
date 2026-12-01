@@ -1,0 +1,5321 @@
+{
+  "group": "Abdominal & endocrine",
+  "cards": [
+    {
+      "id": "carbimazole-and-ptu--carbimazole-agranulocytosis-counselling",
+      "group": "Abdominal & endocrine",
+      "cluster": "Carbimazole and PTU",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What is the key safety counselling for a patient starting carbimazole or PTU?",
+      "items": [
+        {
+          "short": "Risk of agranulocytosis",
+          "detail": "Rare (~0.2–0.5%), idiosyncratic, usually within first 3 months but can occur anytime.",
+          "accept": [
+            "severe neutropenia",
+            "can wipe out the white cells",
+            "dangerously low neutrophils",
+            "very low white cell count"
+          ]
+        },
+        {
+          "short": "Report sore throat, fever, mouth ulcers",
+          "detail": "Any infective symptoms are the warning signs of neutropenia.",
+          "accept": [
+            "seek help if they get a sore throat or fever",
+            "report any signs of infection",
+            "come back urgently if sore throat or temperature"
+          ]
+        },
+        {
+          "short": "Stop the drug immediately",
+          "detail": "Withhold until neutropenia excluded; do not restart either drug if agranulocytosis confirmed.",
+          "accept": [
+            "stop the carbimazole",
+            "withhold the drug",
+            "stop taking the tablets straight away",
+            "hold the medication"
+          ]
+        },
+        {
+          "short": "Urgent FBC with differential",
+          "detail": "Same day; agranulocytosis is neutrophils <0.5 ×10⁹/L. Treat febrile neutropenia urgently.",
+          "accept": [
+            "urgent full blood count",
+            "urgent neutrophil count",
+            "same-day FBC",
+            "check white cell count urgently"
+          ]
+        }
+      ],
+      "explanation": "Agranulocytosis is sudden, so routine FBCs miss it. Patient education to stop and get an urgent FBC with any sore throat or fever is the safety net. Cross-reactivity means you don't switch carbimazole to PTU after agranulocytosis.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "carbimazole-and-ptu--antithyroid-pregnancy-choice",
+      "group": "Abdominal & endocrine",
+      "cluster": "Carbimazole and PTU",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which antithyroid drug do you use for hyperthyroidism at each stage of pregnancy, and why?",
+      "items": [
+        {
+          "short": "PTU in first trimester",
+          "detail": "Carbimazole is teratogenic in organogenesis (aplasia cutis, choanal/oesophageal atresia); switch pre-conception or when pregnancy confirmed.",
+          "accept": [
+            "propylthiouracil in the first trimester",
+            "PTU for the first three months",
+            "PTU early in pregnancy",
+            "switch to PTU when planning pregnancy"
+          ]
+        },
+        {
+          "short": "Carbimazole from second trimester",
+          "detail": "Switch back to avoid PTU's risk of severe hepatotoxicity and liver failure.",
+          "accept": [
+            "switch back to carbimazole after the first trimester",
+            "carbimazole in the second and third trimesters",
+            "methimazole from the second trimester"
+          ]
+        }
+      ],
+      "explanation": "PTU is used for organogenesis and carbimazole afterwards: teratogenicity drives the first-trimester choice and hepatotoxicity drives the switch back. Both cross the placenta, so use the lowest effective dose, aim for free T4 at the upper end of normal, and avoid block-and-replace.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "carbimazole-and-ptu--antithyroid-monitoring",
+      "group": "Abdominal & endocrine",
+      "cluster": "Carbimazole and PTU",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What monitoring is needed for a patient on carbimazole or PTU?",
+      "items": [
+        {
+          "short": "Baseline FBC",
+          "detail": "Documents baseline neutrophils, since Graves' itself can cause mild neutropenia.",
+          "accept": [
+            "baseline full blood count",
+            "baseline neutrophil count",
+            "baseline white cell count",
+            "FBC before starting"
+          ]
+        },
+        {
+          "short": "Baseline LFTs",
+          "detail": "Hepatotoxicity risk, especially PTU; Graves' can also derange LFTs.",
+          "accept": [
+            "baseline liver function tests",
+            "check liver function before starting",
+            "LFTs before starting"
+          ]
+        },
+        {
+          "short": "Free T4 and T3 every 4–6 weeks",
+          "detail": "Use for titration. TSH stays suppressed for months, so don't titrate on TSH early.",
+          "accept": [
+            "fT4 and fT3 every 4 to 6 weeks",
+            "free thyroid hormone levels every 4–6 weeks",
+            "thyroxine and T3 levels every 4–6 weeks"
+          ]
+        },
+        {
+          "short": "Urgent FBC if infective symptoms",
+          "detail": "Sore throat or fever: check immediately rather than relying on routine scheduled counts.",
+          "accept": [
+            "urgent full blood count if sore throat or fever",
+            "check neutrophils if they get an infection",
+            "FBC if signs of infection"
+          ]
+        },
+        {
+          "short": "LFTs if hepatitis symptoms",
+          "detail": "Jaundice, dark urine, abdominal pain or anorexia: stop drug and check LFTs.",
+          "accept": [
+            "liver function tests if jaundiced",
+            "check LFTs if signs of liver injury",
+            "LFTs if jaundice or dark urine"
+          ]
+        }
+      ],
+      "explanation": "Monitoring is thyroid function every 4–6 weeks for dose titration plus symptom-triggered FBC and LFTs. Early titration relies on free T4/T3 because TSH lags behind.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "carbimazole-and-ptu--antithyroid-adverse-effects",
+      "group": "Abdominal & endocrine",
+      "cluster": "Carbimazole and PTU",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are the important adverse effects of carbimazole and PTU?",
+      "items": [
+        {
+          "short": "Agranulocytosis",
+          "detail": "Most serious; presents as sore throat or fever. Shared by both drugs.",
+          "accept": [
+            "severe neutropenia",
+            "neutropenia",
+            "very low white cell count",
+            "dangerously low neutrophils"
+          ]
+        },
+        {
+          "short": "Rash and pruritus",
+          "detail": "Most common (~5%). Mild rash may be managed with antihistamine or a switch of agent.",
+          "accept": [
+            "rash and itch",
+            "itchy rash",
+            "skin rash and itching"
+          ]
+        },
+        {
+          "short": "Hepatotoxicity",
+          "detail": "PTU causes fulminant hepatocellular failure; carbimazole typically causes cholestatic jaundice.",
+          "accept": [
+            "liver damage",
+            "liver toxicity",
+            "drug-induced hepatitis",
+            "liver failure"
+          ]
+        },
+        {
+          "short": "ANCA-associated vasculitis",
+          "detail": "Mainly PTU: arthralgia, rash, glomerulonephritis.",
+          "accept": [
+            "ANCA vasculitis",
+            "ANCA-positive vasculitis",
+            "drug-induced vasculitis",
+            "vasculitis"
+          ]
+        },
+        {
+          "short": "Arthralgia",
+          "detail": "Can herald a more serious drug reaction, e.g. vasculitis or polyarthritis syndrome.",
+          "accept": [
+            "joint pain",
+            "joint aches",
+            "sore joints"
+          ]
+        },
+        {
+          "short": "Teratogenicity (carbimazole)",
+          "detail": "Carbimazole embryopathy in the first trimester.",
+          "accept": [
+            "carbimazole is teratogenic",
+            "carbimazole embryopathy",
+            "birth defects with carbimazole",
+            "fetal abnormalities"
+          ]
+        }
+      ],
+      "explanation": "Common and minor is rash; rare and serious is agranulocytosis (both drugs) and liver failure (PTU). PTU is otherwise reserved for first trimester and thyroid storm.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "proton-pump-inhibitors--ppi-long-term-adverse-effects",
+      "group": "Abdominal & endocrine",
+      "cluster": "Proton pump inhibitors",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the adverse effects of long-term proton pump inhibitor use?",
+      "items": [
+        {
+          "short": "Hypomagnesaemia",
+          "detail": "Can cause secondary hypokalaemia and hypocalcaemia; check Mg if on long-term PPI with diuretics.",
+          "accept": [
+            "low magnesium",
+            "low Mg"
+          ]
+        },
+        {
+          "short": "Clostridioides difficile infection",
+          "detail": "Reduced acid barrier also increases enteric infections, e.g. Salmonella and Campylobacter.",
+          "accept": [
+            "C. diff",
+            "C diff infection",
+            "Clostridium difficile",
+            "C diff diarrhoea"
+          ]
+        },
+        {
+          "short": "Vitamin B12 deficiency",
+          "detail": "Acid needed to release B12 from food; iron absorption also reduced.",
+          "accept": [
+            "low B12",
+            "B12 malabsorption",
+            "reduced B12 absorption"
+          ]
+        },
+        {
+          "short": "Osteoporotic fractures",
+          "detail": "Hip, wrist and spine; possibly via reduced calcium absorption.",
+          "accept": [
+            "increased fracture risk",
+            "fragility fractures",
+            "hip fractures",
+            "osteoporosis"
+          ]
+        },
+        {
+          "short": "Community-acquired pneumonia",
+          "detail": "Small increased risk, likely from bacterial overgrowth and aspiration.",
+          "accept": [
+            "pneumonia",
+            "CAP",
+            "increased risk of pneumonia"
+          ]
+        },
+        {
+          "short": "Acute interstitial nephritis",
+          "detail": "Idiosyncratic; may progress to chronic kidney disease if missed.",
+          "accept": [
+            "interstitial nephritis",
+            "AIN",
+            "tubulointerstitial nephritis"
+          ]
+        },
+        {
+          "short": "Rebound acid hypersecretion",
+          "detail": "On abrupt cessation; causes dependence and perpetuates unnecessary use.",
+          "accept": [
+            "rebound acid",
+            "rebound hyperacidity",
+            "rebound reflux when stopping",
+            "rebound symptoms on stopping"
+          ]
+        }
+      ],
+      "explanation": "PPIs are safe short-term, but long-term use brings infection, malabsorption (Mg, B12, iron, calcium), fracture and renal risks. That is why indication should be reviewed regularly. Hypomagnesaemia is the classic electrolyte trap and can drive refractory hypokalaemia.",
+      "provenance": "generated",
+      "sources": [
+        "Proton Pump Inhibitor"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "proton-pump-inhibitors--ppi-deprescribing-approach",
+      "group": "Abdominal & endocrine",
+      "cluster": "Proton pump inhibitors",
+      "kind": "medication",
+      "yield": "high",
+      "question": "In a patient with no ongoing indication for a proton pump inhibitor, how do you deprescribe it: what must be true before you start, how do you taper, what do you warn about, what do you use for breakthrough symptoms, what supportive advice do you give, and when do you follow up?",
+      "items": [
+        {
+          "short": "Ensure symptoms controlled",
+          "detail": "Asymptomatic for at least 4–8 weeks; explain rationale and plan with the patient.",
+          "accept": [
+            "make sure they're asymptomatic",
+            "check symptoms are controlled",
+            "symptom-free for 4 to 8 weeks"
+          ]
+        },
+        {
+          "short": "Step down dose, then on-demand use or stop",
+          "detail": "Includes: Step down dose; Then on-demand use or stop (Take only when symptomatic, or cease entirely; tapering limits rebound.)",
+          "accept": [
+            "Step down dose",
+            "halve the dose",
+            "reduce the dose",
+            "taper the dose",
+            "drop to the lowest effective dose",
+            "Then on-demand use or stop"
+          ]
+        },
+        {
+          "short": "Warn about rebound symptoms",
+          "detail": "Transient reflux for 2–4 weeks from rebound hypersecretion is not relapse.",
+          "accept": [
+            "counsel about rebound reflux",
+            "explain rebound acid",
+            "warn symptoms may come back temporarily"
+          ]
+        },
+        {
+          "short": "Antacids or alginates for breakthrough",
+          "detail": "Use as needed rather than restarting regular PPI.",
+          "accept": [
+            "Gaviscon for breakthrough symptoms",
+            "antacids as needed",
+            "alginates PRN"
+          ]
+        },
+        {
+          "short": "Lifestyle measures",
+          "detail": "Weight loss, avoid late meals, elevate bed head, reduce alcohol and smoking.",
+          "accept": [
+            "lifestyle advice",
+            "weight loss and avoiding late meals",
+            "conservative measures"
+          ]
+        },
+        {
+          "short": "Review in 4–12 weeks",
+          "detail": "Restart lowest effective dose if symptoms persist; check for alarm features.",
+          "accept": [
+            "follow up in 4 to 12 weeks",
+            "review in 1 to 3 months"
+          ]
+        }
+      ],
+      "explanation": "Deprescribing means stepping down rather than stopping abruptly, which avoids rebound acid hypersecretion. Ongoing symptoms are managed with lifestyle measures, alginates and on-demand dosing before restarting regular PPI.",
+      "provenance": "generated",
+      "sources": [
+        "Proton Pump Inhibitor"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "proton-pump-inhibitors--ppi-long-term-indications",
+      "group": "Abdominal & endocrine",
+      "cluster": "Proton pump inhibitors",
+      "kind": "medication",
+      "yield": "core",
+      "question": "In which patients should you NOT deprescribe a proton pump inhibitor?",
+      "items": [
+        {
+          "short": "Barrett's oesophagus",
+          "detail": "Long-term PPI is indicated for symptom control and possible reduction in progression.",
+          "accept": [
+            "Barrett's",
+            "Barrett oesophagus"
+          ]
+        },
+        {
+          "short": "Severe erosive oesophagitis",
+          "detail": "For example, LA grade C/D or peptic stricture.",
+          "accept": [
+            "severe oesophagitis",
+            "grade C or D oesophagitis",
+            "erosive oesophagitis or stricture"
+          ]
+        },
+        {
+          "short": "History of bleeding peptic ulcer",
+          "detail": "Especially if ongoing antithrombotic therapy is required.",
+          "accept": [
+            "previous bleeding peptic ulcer",
+            "previous GI bleed from an ulcer",
+            "past bleeding ulcer"
+          ]
+        },
+        {
+          "short": "High-risk NSAID or antithrombotic users",
+          "detail": "Gastroprotection for the elderly, dual antiplatelet therapy, anticoagulant plus antiplatelet, or corticosteroid plus NSAID.",
+          "accept": [
+            "needs gastroprotection",
+            "gastroprotection with antiplatelets or anticoagulants",
+            "on DAPT",
+            "high-risk patients on NSAIDs"
+          ]
+        },
+        {
+          "short": "Zollinger–Ellison syndrome",
+          "detail": "Gastrinoma requires lifelong high-dose acid suppression.",
+          "accept": [
+            "gastrinoma",
+            "Zollinger-Ellison",
+            "ZES"
+          ]
+        }
+      ],
+      "explanation": "Before deprescribing, confirm there is no ongoing indication for long-term acid suppression. Complicated reflux disease, prior ulcer bleeding and high-risk gastroprotection are the main ones.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "diabetic-ketoacidosis--dka-diagnostic-criteria",
+      "group": "Abdominal & endocrine",
+      "cluster": "Diabetic ketoacidosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the diagnostic criteria for diabetic ketoacidosis?",
+      "items": [
+        {
+          "short": "Hyperglycaemia or known diabetes",
+          "detail": "BGL >11 mmol/L, but euglycaemic DKA occurs, especially with SGLT2 inhibitors.",
+          "accept": [
+            "high blood sugar",
+            "glucose over 11",
+            "BGL above 11",
+            "known diabetic"
+          ]
+        },
+        {
+          "short": "Ketonaemia",
+          "detail": "Blood ketones (beta-hydroxybutyrate) ≥3 mmol/L, or urine ketones ≥2+.",
+          "accept": [
+            "ketones 3 or more",
+            "raised blood ketones",
+            "high ketones",
+            "urine ketones 2+ or more"
+          ]
+        },
+        {
+          "short": "Metabolic acidosis",
+          "detail": "Venous pH <7.3 and/or bicarbonate <15 mmol/L, with a raised anion gap.",
+          "accept": [
+            "pH below 7.3",
+            "bicarb under 15",
+            "acidosis",
+            "high anion gap acidosis"
+          ]
+        }
+      ],
+      "explanation": "DKA requires all three components: diabetes or hyperglycaemia, ketones and acidosis. Don't be falsely reassured by a normal glucose in a patient on an SGLT2 inhibitor.",
+      "provenance": "generated",
+      "sources": [
+        "Diabetic Ketoacidosis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "diabetic-ketoacidosis--dka-fluid-management",
+      "group": "Abdominal & endocrine",
+      "cluster": "Diabetic ketoacidosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In an adult with diabetic ketoacidosis, what fluid regimen do you give, what change do you make as the BGL falls, and in which patients do you modify the regimen?",
+      "items": [
+        {
+          "short": "Isotonic crystalloid, 1 L over first hour, replace deficit over 24–48 hours",
+          "detail": "Includes: Isotonic crystalloid (Sodium chloride 0.9% or a balanced crystalloid (Hartmann's or Plasma-Lyte).); 1 L over first hour (Give a faster bolus if shocked (systolic BP <90 mmHg).); Replace deficit over 24–48 hours (Typical deficit is 5–7 L; e.g. 1 L over 2 h, then 2 h, then 4 h, guided by haemodynamics.)",
+          "accept": [
+            "Isotonic crystalloid",
+            "normal saline",
+            "0.9% saline",
+            "Hartmann's",
+            "Plasma-Lyte",
+            "balanced crystalloid"
+          ]
+        },
+        {
+          "short": "Add glucose when BGL <15",
+          "detail": "Run 5–10% glucose alongside so insulin can continue to clear ketones.",
+          "accept": [
+            "start dextrose when glucose below 15",
+            "add 10% dextrose when sugar under 15",
+            "dextrose alongside once BGL under 15"
+          ]
+        },
+        {
+          "short": "Cautious in elderly or heart failure",
+          "detail": "Slower rates with close fluid balance and haemodynamic monitoring.",
+          "accept": [
+            "slower fluids in the elderly",
+            "careful with fluids in heart failure",
+            "reduced rate in cardiac failure"
+          ]
+        }
+      ],
+      "explanation": "Fluids are the first and most important treatment because they correct hypovolaemia and lower glucose. Glucose is added at BGL <15 so the insulin infusion can keep switching off ketogenesis without causing hypoglycaemia.",
+      "provenance": "generated",
+      "sources": [
+        "Diabetic Ketoacidosis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "diabetic-ketoacidosis--dka-insulin-management",
+      "group": "Abdominal & endocrine",
+      "cluster": "Diabetic ketoacidosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In an adult with diabetic ketoacidosis, what insulin regimen do you start and when, what do you do with the patient's usual basal insulin, when do you stop the infusion, and how do you transition off it?",
+      "items": [
+        {
+          "short": "IV short-acting insulin infusion only once K ≥3.5 mmol/L",
+          "detail": "Includes: IV short-acting insulin infusion (For example, Actrapid at a fixed rate of 0.1 units/kg/hour; no bolus needed.); Only once K ≥3.5 mmol/L (Insulin drives potassium into cells and can precipitate fatal hypokalaemia.)",
+          "accept": [
+            "IV short-acting insulin infusion",
+            "fixed rate insulin infusion",
+            "FRIII",
+            "IV Actrapid infusion",
+            "insulin at 0.1 units per kg per hour",
+            "Only once K ≥3.5 mmol/L"
+          ]
+        },
+        {
+          "short": "Continue usual basal insulin",
+          "detail": "Keep long-acting subcutaneous insulin going to ease transition and prevent rebound ketosis.",
+          "accept": [
+            "continue long-acting insulin",
+            "keep their glargine going",
+            "continue background insulin"
+          ]
+        },
+        {
+          "short": "Continue until DKA resolved; don't stop when glucose normalises",
+          "detail": "Includes: Don't stop when glucose normalises (Ketone clearance is the target; add glucose rather than cutting insulin.); Continue until DKA resolved (Ketones <0.6 mmol/L and pH >7.3, with the patient eating and drinking.)",
+          "accept": [
+            "Don't stop when glucose normalises",
+            "keep insulin going even if sugar is normal",
+            "don't reduce insulin when glucose falls",
+            "treat the ketones not the glucose",
+            "Continue until DKA resolved",
+            "until ketones below 0.6 and pH over 7.3"
+          ]
+        },
+        {
+          "short": "Overlap with subcut insulin",
+          "detail": "Give subcutaneous short-acting insulin with a meal 30–60 min before stopping the infusion.",
+          "accept": [
+            "give subcut insulin before stopping the infusion",
+            "overlap SC and IV insulin",
+            "give mealtime insulin before stopping the drip"
+          ]
+        }
+      ],
+      "explanation": "Insulin is given to clear ketones, not just to lower glucose. Keep the infusion running with dextrose until ketones and pH resolve. Always check potassium first.",
+      "provenance": "generated",
+      "sources": [
+        "Diabetic Ketoacidosis",
+        "Insulin"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "diabetic-ketoacidosis--dka-potassium-management",
+      "group": "Abdominal & endocrine",
+      "cluster": "Diabetic ketoacidosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In diabetic ketoacidosis, what total-body potassium status should you assume, what do you check before starting insulin, at what serum K levels do you add or withhold potassium replacement, and how do you monitor potassium?",
+      "items": [
+        {
+          "short": "Assume total body depletion",
+          "detail": "Serum K is often normal or high from acidosis and hyperosmolality, despite large losses from osmotic diuresis.",
+          "accept": [
+            "total body potassium is low",
+            "they're potassium depleted overall",
+            "whole body potassium deficit"
+          ]
+        },
+        {
+          "short": "Check K before insulin",
+          "detail": "Delay insulin and replace K first if <3.5 mmol/L.",
+          "accept": [
+            "check potassium before starting insulin",
+            "replace potassium first if under 3.5",
+            "delay insulin if K under 3.5"
+          ]
+        },
+        {
+          "short": "Add KCl to fluids once K <5.5",
+          "detail": "Provided the patient is passing urine; typically 10–20 mmol/h via infusion pump.",
+          "accept": [
+            "add potassium to the fluids when below 5.5",
+            "potassium replacement if K under 5.5",
+            "add potassium chloride if less than 5.5 and passing urine"
+          ]
+        },
+        {
+          "short": "Withhold K if >5.5",
+          "detail": "Recheck within 1–2 hours, as K falls rapidly once insulin starts.",
+          "accept": [
+            "no potassium if above 5.5",
+            "don't add potassium if over 5.5",
+            "hold potassium replacement if hyperkalaemic"
+          ]
+        },
+        {
+          "short": "Monitor K 1–2 hourly",
+          "detail": "Use VBG/electrolytes, with continuous cardiac monitoring if K is abnormal.",
+          "accept": [
+            "check potassium every 1 to 2 hours",
+            "hourly potassium on VBG",
+            "1 to 2 hourly VBGs for potassium"
+          ]
+        }
+      ],
+      "explanation": "Insulin and correction of acidosis drive potassium back into cells, unmasking a large total body deficit. Hypokalaemia is a leading cause of death in DKA treatment, so potassium is checked before insulin and replaced early.",
+      "provenance": "generated",
+      "sources": [
+        "Diabetic Ketoacidosis",
+        "Insulin",
+        "Potassium"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "diabetic-ketoacidosis--dka-precipitants",
+      "group": "Abdominal & endocrine",
+      "cluster": "Diabetic ketoacidosis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the common precipitants of diabetic ketoacidosis?",
+      "items": [
+        {
+          "short": "Infection",
+          "detail": "Most common, e.g. UTI or pneumonia; look for a source and culture.",
+          "accept": [
+            "sepsis",
+            "intercurrent infection",
+            "UTI or pneumonia"
+          ]
+        },
+        {
+          "short": "Insulin omission or under-dosing",
+          "detail": "Non-adherence, pump failure, or reducing insulin when unwell and not eating.",
+          "accept": [
+            "missed insulin",
+            "insulin non-adherence",
+            "not taking their insulin",
+            "pump failure"
+          ]
+        },
+        {
+          "short": "New diagnosis of type 1 diabetes",
+          "detail": "DKA is the first presentation in a significant proportion.",
+          "accept": [
+            "first presentation of type 1 diabetes",
+            "new-onset type 1",
+            "undiagnosed type 1 diabetes"
+          ]
+        },
+        {
+          "short": "SGLT2 inhibitors",
+          "detail": "Euglycaemic DKA, especially perioperatively, fasting or unwell; withhold during acute illness or before surgery.",
+          "accept": [
+            "gliflozins",
+            "empagliflozin or dapagliflozin",
+            "SGLT2 drugs"
+          ]
+        },
+        {
+          "short": "Acute illness or stress",
+          "detail": "For example, myocardial infarction, pancreatitis, surgery, or trauma.",
+          "accept": [
+            "intercurrent illness",
+            "physiological stress such as MI or surgery",
+            "acute illness like MI or pancreatitis"
+          ]
+        },
+        {
+          "short": "Drugs and alcohol",
+          "detail": "Corticosteroids, alcohol excess, and cocaine or other substance use.",
+          "accept": [
+            "steroids",
+            "alcohol excess",
+            "cocaine",
+            "substance use"
+          ]
+        }
+      ],
+      "explanation": "Always find and treat the precipitant as well as the metabolic derangement. Sick-day rules (never stop basal insulin, check ketones) are key education to prevent recurrence.",
+      "provenance": "generated",
+      "sources": [
+        "Diabetic Ketoacidosis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hepatitis-b-serology--hbv-vaccine-immunity-pattern",
+      "group": "Abdominal & endocrine",
+      "cluster": "Hepatitis B serology",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What hepatitis B serology pattern indicates immunity from vaccination?",
+      "items": [
+        {
+          "short": "HBsAg negative",
+          "detail": "No current infection.",
+          "accept": [
+            "surface antigen negative",
+            "hep B surface antigen negative",
+            "no surface antigen"
+          ]
+        },
+        {
+          "short": "Anti-HBs positive",
+          "detail": "Protective level is ≥10 mIU/mL; check 4–8 weeks post-course in at-risk groups such as healthcare workers.",
+          "accept": [
+            "surface antibody positive",
+            "hep B surface antibody positive",
+            "HBsAb positive",
+            "anti-HBs above 10"
+          ]
+        },
+        {
+          "short": "Anti-HBc negative",
+          "detail": "Vaccine contains surface antigen only, so no core antibody forms. Its absence excludes past natural infection.",
+          "accept": [
+            "core antibody negative",
+            "hep B core antibody negative",
+            "HBcAb negative",
+            "no core antibody"
+          ]
+        }
+      ],
+      "explanation": "Anti-HBs alone means vaccinated. Anti-HBs plus anti-HBc means immunity from past natural infection. Anti-HBc is the marker that tells you the person has ever met the virus.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hepatitis-b-serology--hbv-acute-infection-pattern",
+      "group": "Abdominal & endocrine",
+      "cluster": "Hepatitis B serology",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What serology pattern indicates acute hepatitis B infection?",
+      "items": [
+        {
+          "short": "HBsAg positive",
+          "detail": "First serological marker, about 1–10 weeks after exposure. Indicates current infection.",
+          "accept": [
+            "surface antigen positive",
+            "hep B surface antigen positive",
+            "HBsAg detected"
+          ]
+        },
+        {
+          "short": "IgM anti-HBc positive",
+          "detail": "The defining marker of acute (recent) infection. Can also rise during severe flares of chronic HBV.",
+          "accept": [
+            "IgM core antibody positive",
+            "core IgM positive",
+            "IgM anti-core positive",
+            "IgM HBcAb positive"
+          ]
+        },
+        {
+          "short": "Anti-HBs negative",
+          "detail": "Appears only after HBsAg clears, which signals recovery.",
+          "accept": [
+            "surface antibody negative",
+            "HBsAb negative",
+            "no surface antibody"
+          ]
+        },
+        {
+          "short": "HBeAg usually positive",
+          "detail": "Reflects high viral replication and infectivity early in the illness.",
+          "accept": [
+            "e antigen positive",
+            "HBeAg positive",
+            "hep B e antigen positive"
+          ]
+        },
+        {
+          "short": "High HBV DNA",
+          "detail": "Confirms active replication. ALT is usually markedly raised.",
+          "accept": [
+            "high viral load",
+            "high hep B DNA",
+            "HBV DNA elevated"
+          ]
+        }
+      ],
+      "explanation": "IgM anti-HBc is the key to calling an infection acute. In the 'window period', HBsAg has cleared but anti-HBs has not yet appeared, so IgM anti-HBc may be the only positive marker.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hepatitis-b-serology--hbv-chronic-infection-pattern",
+      "group": "Abdominal & endocrine",
+      "cluster": "Hepatitis B serology",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What serology pattern indicates chronic hepatitis B infection?",
+      "items": [
+        {
+          "short": "HBsAg positive >6 months",
+          "detail": "Persistence beyond 6 months defines chronic infection.",
+          "accept": [
+            "surface antigen positive for more than six months",
+            "HBsAg persisting beyond six months",
+            "persistent surface antigen over 6 months"
+          ]
+        },
+        {
+          "short": "Total (IgG) anti-HBc positive",
+          "detail": "Indicates infection at some point. Persists lifelong.",
+          "accept": [
+            "IgG core antibody positive",
+            "total core antibody positive",
+            "anti-HBc IgG positive",
+            "core antibody positive"
+          ]
+        },
+        {
+          "short": "IgM anti-HBc negative",
+          "detail": "Distinguishes chronic from acute infection.",
+          "accept": [
+            "IgM core antibody negative",
+            "core IgM negative",
+            "IgM anti-core negative"
+          ]
+        },
+        {
+          "short": "Anti-HBs negative",
+          "detail": "The infection has not been cleared.",
+          "accept": [
+            "surface antibody negative",
+            "HBsAb negative",
+            "no surface antibody"
+          ]
+        },
+        {
+          "short": "HBeAg and HBV DNA variable",
+          "detail": "Together with ALT, these determine the disease phase and the need for antivirals.",
+          "accept": [
+            "e antigen and viral load vary",
+            "HBeAg and viral load depend on the phase",
+            "e antigen and DNA variable"
+          ]
+        }
+      ],
+      "explanation": "Chronic HBV is HBsAg plus anti-HBc without anti-HBs, persisting beyond 6 months. HBeAg, HBV DNA and ALT then stage the disease. Patients need lifelong monitoring, and those at risk need HCC surveillance.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hepatitis-b-serology--hbv-resolved-infection-pattern",
+      "group": "Abdominal & endocrine",
+      "cluster": "Hepatitis B serology",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What serology pattern indicates past hepatitis B infection that has resolved?",
+      "items": [
+        {
+          "short": "HBsAg negative",
+          "detail": "Virus surface antigen has been cleared.",
+          "accept": [
+            "surface antigen negative",
+            "HBsAg cleared",
+            "hep B surface antigen negative"
+          ]
+        },
+        {
+          "short": "Anti-HBc positive",
+          "detail": "IgG anti-HBc is lifelong evidence of past natural infection.",
+          "accept": [
+            "core antibody positive",
+            "IgG anti-HBc positive",
+            "HBcAb positive",
+            "IgG core antibody positive"
+          ]
+        },
+        {
+          "short": "Anti-HBs positive",
+          "detail": "Indicates natural immunity. It may wane over time, leaving isolated anti-HBc.",
+          "accept": [
+            "surface antibody positive",
+            "HBsAb positive",
+            "hep B surface antibody positive"
+          ]
+        }
+      ],
+      "explanation": "Anti-HBc plus anti-HBs means natural immunity after infection. These patients can reactivate with immunosuppression (e.g. rituximab, chemotherapy), so they need screening and prophylaxis or monitoring.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hepatitis-b-serology--hbv-hbeag-significance",
+      "group": "Abdominal & endocrine",
+      "cluster": "Hepatitis B serology",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What is the clinical significance of HBeAg status in chronic hepatitis B?",
+      "items": [
+        {
+          "short": "HBeAg positive: high replication",
+          "detail": "Usually associated with high HBV DNA and active viral replication.",
+          "accept": [
+            "e antigen positive means high viral replication",
+            "active viral replication",
+            "high viral load",
+            "high HBV DNA"
+          ]
+        },
+        {
+          "short": "HBeAg positive: high infectivity",
+          "detail": "Highest risk of sexual, blood-borne and mother-to-child transmission.",
+          "accept": [
+            "e antigen positive means highly infectious",
+            "highly infectious",
+            "high transmission risk"
+          ]
+        },
+        {
+          "short": "Anti-HBe seroconversion",
+          "detail": "Usually marks reduced replication, lower DNA and a better prognosis.",
+          "accept": [
+            "e antigen seroconversion",
+            "HBeAg seroconversion",
+            "loss of e antigen and gain of e antibody",
+            "developing anti-HBe"
+          ]
+        },
+        {
+          "short": "HBeAg-negative hepatitis",
+          "detail": "Precore or core promoter mutants can still replicate actively. Check HBV DNA and ALT.",
+          "accept": [
+            "e antigen negative chronic hepatitis",
+            "precore mutant",
+            "core promoter mutant",
+            "HBeAg-negative chronic hepatitis B"
+          ]
+        }
+      ],
+      "explanation": "HBeAg is a marker of replication and infectivity, but HBeAg negativity does not guarantee inactive disease. HBV DNA and ALT are always needed to define the phase and guide treatment, including tenofovir in pregnancy when viral load is high.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "type-2-diabetes-monitoring--t2dm-hba1c-target",
+      "group": "Abdominal & endocrine",
+      "cluster": "Type 2 diabetes monitoring",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In type 2 diabetes, what HbA1c target do you aim for in most adults, in younger patients early in disease with low hypoglycaemia risk, and in elderly or frail patients — and what principle guides the choice of target?",
+      "items": [
+        {
+          "short": "≤53 mmol/mol (7%)",
+          "detail": "General target for most adults with type 2 diabetes (RACGP).",
+          "accept": [
+            "7 percent or less",
+            "53 mmol/mol",
+            "HbA1c under 7%",
+            "53 millimoles per mole"
+          ]
+        },
+        {
+          "short": "≤48 mmol/mol (6.5%) if appropriate",
+          "detail": "Tighter target for younger patients early in disease with low hypoglycaemia risk, to reduce microvascular complications.",
+          "accept": [
+            "6.5 percent in younger patients",
+            "48 mmol/mol",
+            "tighter target of 6.5%",
+            "48 millimoles per mole if low hypo risk"
+          ]
+        },
+        {
+          "short": "Up to 64 mmol/mol (8%) if frail",
+          "detail": "Relaxed target for elderly, frail, limited life expectancy, recurrent hypoglycaemia or hypoglycaemia unawareness.",
+          "accept": [
+            "8 percent in the frail elderly",
+            "64 mmol/mol if frail",
+            "relaxed target of 8%",
+            "64 millimoles per mole in elderly"
+          ]
+        },
+        {
+          "short": "Individualise the target",
+          "detail": "Weigh hypoglycaemia risk, comorbidities, life expectancy and patient preference; review as circumstances change.",
+          "accept": [
+            "individualised target",
+            "tailor the target to the patient",
+            "personalised target"
+          ]
+        }
+      ],
+      "explanation": "The default is 53 mmol/mol (7%), tightened in the young and healthy and loosened in the frail. Avoiding hypoglycaemia matters more than a number in older patients.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "type-2-diabetes-monitoring--t2dm-annual-cycle-of-care",
+      "group": "Abdominal & endocrine",
+      "cluster": "Type 2 diabetes monitoring",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the components of the annual cycle of care for a patient with type 2 diabetes?",
+      "items": [
+        {
+          "short": "HbA1c",
+          "detail": "At least once per cycle; in practice every 3–6 months, or 3-monthly if above target or therapy changed.",
+          "accept": [
+            "A1c",
+            "glycated haemoglobin",
+            "HbA1c check"
+          ]
+        },
+        {
+          "short": "Blood pressure",
+          "detail": "Every 6 months; general target <130/80 mmHg.",
+          "accept": [
+            "BP",
+            "BP check"
+          ]
+        },
+        {
+          "short": "Weight, BMI, waist circumference",
+          "detail": "Every 6 months.",
+          "accept": [
+            "weight, BMI and waist",
+            "anthropometric measurements",
+            "weight, height and waist measurement"
+          ]
+        },
+        {
+          "short": "Foot examination",
+          "detail": "At least annually; more often if moderate or high risk (neuropathy, PAD, deformity, previous ulcer).",
+          "accept": [
+            "foot check",
+            "diabetic foot screen",
+            "feet exam",
+            "foot assessment"
+          ]
+        },
+        {
+          "short": "Eye examination",
+          "detail": "At least every 2 years; annually if high risk.",
+          "accept": [
+            "eye check",
+            "retinal screening",
+            "retinopathy screening",
+            "fundoscopy"
+          ]
+        },
+        {
+          "short": "Fasting lipids",
+          "detail": "Annually; contributes to absolute CVD risk assessment and statin decisions.",
+          "accept": [
+            "lipid profile",
+            "cholesterol",
+            "lipid panel",
+            "fasting cholesterol"
+          ]
+        },
+        {
+          "short": "Urine ACR and eGFR",
+          "detail": "Annually to screen for diabetic kidney disease.",
+          "accept": [
+            "albumin creatinine ratio and kidney function",
+            "ACR and eGFR",
+            "urine albumin and renal function"
+          ]
+        },
+        {
+          "short": "Medication review and lifestyle",
+          "detail": "Annually: medications, smoking, nutrition, physical activity, self-care education.",
+          "accept": [
+            "medication and lifestyle review",
+            "review meds plus diet, exercise and smoking",
+            "review medicines and lifestyle factors"
+          ]
+        }
+      ],
+      "explanation": "Think of the cycle as glycaemic control plus cardiovascular risk plus micro- and macrovascular complication screening: eyes, kidneys and feet. It is the MBS-linked framework GPs use to structure diabetes review.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "type-2-diabetes-monitoring--t2dm-retinopathy-screening",
+      "group": "Abdominal & endocrine",
+      "cluster": "Type 2 diabetes monitoring",
+      "kind": "condition",
+      "yield": "high",
+      "question": "For diabetic retinopathy screening in type 2 diabetes, when should screening start, how often should it be repeated in low-risk patients with no retinopathy and in high-risk patients, and by what method?",
+      "items": [
+        {
+          "short": "At diagnosis",
+          "detail": "Retinopathy may already be present at diagnosis because type 2 diabetes is often longstanding before detection.",
+          "accept": [
+            "at time of diagnosis",
+            "when diagnosed",
+            "baseline eye check at diagnosis"
+          ]
+        },
+        {
+          "short": "Every 2 years if no retinopathy",
+          "detail": "Applies to low-risk patients with no retinopathy on previous screening.",
+          "accept": [
+            "two-yearly if normal",
+            "biennially if no retinopathy",
+            "every two years if low risk"
+          ]
+        },
+        {
+          "short": "Annually if high risk",
+          "detail": "High risk includes Aboriginal and Torres Strait Islander people, poor glycaemic control, hypertension, hyperlipidaemia and long duration.",
+          "accept": [
+            "yearly if high risk",
+            "every year for high-risk patients",
+            "annual screening if high risk"
+          ]
+        },
+        {
+          "short": "Dilated fundoscopy or retinal photography",
+          "detail": "Performed by an optometrist or ophthalmologist, or by retinal camera with grading. Includes visual acuity.",
+          "accept": [
+            "dilated eye exam",
+            "retinal camera",
+            "fundus photography",
+            "fundoscopy with dilated pupils"
+          ]
+        }
+      ],
+      "explanation": "Screen at diagnosis, then every 2 years, or yearly if high risk. Once retinopathy is found, review frequency is set by the ophthalmologist.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "type-2-diabetes-monitoring--t2dm-kidney-screening",
+      "group": "Abdominal & endocrine",
+      "cluster": "Type 2 diabetes monitoring",
+      "kind": "condition",
+      "yield": "core",
+      "question": "In type 2 diabetes, which tests do you use to screen for diabetic kidney disease, how often, and how do you confirm an abnormal result?",
+      "items": [
+        {
+          "short": "Urine albumin:creatinine ratio",
+          "detail": "Spot urine, ideally first morning. Elevated if ≥2.5 mg/mmol in men or ≥3.5 mg/mmol in women.",
+          "accept": [
+            "ACR",
+            "urine ACR",
+            "albumin creatinine ratio",
+            "UACR"
+          ]
+        },
+        {
+          "short": "eGFR",
+          "detail": "Serum creatinine-derived eGFR stages CKD alongside ACR.",
+          "accept": [
+            "estimated GFR",
+            "kidney function",
+            "serum creatinine",
+            "renal function"
+          ]
+        },
+        {
+          "short": "Annually",
+          "detail": "Both tests at least yearly from diagnosis; more often if abnormal.",
+          "accept": [
+            "yearly",
+            "every year",
+            "once a year"
+          ]
+        },
+        {
+          "short": "Confirm with repeat ACR",
+          "detail": "Albuminuria confirmed if 2 of 3 samples are abnormal over 3–6 months. Exclude UTI, exercise, fever and menstruation.",
+          "accept": [
+            "repeat ACR",
+            "two out of three abnormal samples",
+            "repeat the urine test to confirm"
+          ]
+        }
+      ],
+      "explanation": "Screening needs both ACR and eGFR, because either can be abnormal alone. Confirmed albuminuria prompts ACE inhibitor/ARB and SGLT2 inhibitor therapy for renoprotection.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "type-2-diabetes-monitoring--t2dm-foot-screening",
+      "group": "Abdominal & endocrine",
+      "cluster": "Type 2 diabetes monitoring",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the components of a diabetic foot screening examination, and how do you act on the findings to set follow-up?",
+      "items": [
+        {
+          "short": "Inspection",
+          "detail": "Skin integrity, ulcers, calluses, nails, interdigital spaces, deformity (claw toes, bunions, Charcot foot).",
+          "accept": [
+            "look at the feet",
+            "inspect skin and nails",
+            "look for ulcers, calluses and deformity"
+          ]
+        },
+        {
+          "short": "10 g monofilament",
+          "detail": "Tests loss of protective sensation, the key neuropathy screen.",
+          "accept": [
+            "monofilament",
+            "monofilament test",
+            "protective sensation testing"
+          ]
+        },
+        {
+          "short": "128 Hz tuning fork",
+          "detail": "Vibration sense at the hallux; an alternative or adjunct neuropathy test.",
+          "accept": [
+            "tuning fork",
+            "vibration sense",
+            "vibration testing"
+          ]
+        },
+        {
+          "short": "Foot pulses",
+          "detail": "Palpate dorsalis pedis and posterior tibial pulses; consider ABI or toe pressures if peripheral arterial disease is suspected.",
+          "accept": [
+            "pedal pulses",
+            "peripheral pulses",
+            "dorsalis pedis and posterior tibial pulses",
+            "palpate pulses"
+          ]
+        },
+        {
+          "short": "Footwear assessment",
+          "detail": "Ill-fitting shoes are a common ulcer precipitant.",
+          "accept": [
+            "check shoes",
+            "footwear",
+            "look at their shoes"
+          ]
+        },
+        {
+          "short": "Risk stratification",
+          "detail": "Low risk: annual review. Moderate or high risk: every 1–6 months plus podiatry referral.",
+          "accept": [
+            "risk category",
+            "classify foot risk",
+            "low, moderate or high risk"
+          ]
+        }
+      ],
+      "explanation": "Neuropathy, peripheral arterial disease and deformity are the triad that predicts ulceration. The risk category determines how often the feet are reviewed and whether podiatry is involved.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hypothyroidism-and-hyperthyroidism--hypothyroid-symptoms",
+      "group": "Abdominal & endocrine",
+      "cluster": "Hypothyroidism and hyperthyroidism",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the symptoms of hypothyroidism?",
+      "items": [
+        {
+          "short": "Fatigue and lethargy",
+          "detail": "The most common symptom; non-specific and insidious.",
+          "accept": [
+            "tiredness",
+            "tired all the time",
+            "lethargy",
+            "fatigue"
+          ]
+        },
+        {
+          "short": "Weight gain",
+          "detail": "Modest gain despite reduced appetite, partly from fluid retention.",
+          "accept": [
+            "putting on weight",
+            "gaining weight"
+          ]
+        },
+        {
+          "short": "Cold intolerance",
+          "detail": "Reflects reduced metabolic rate.",
+          "accept": [
+            "feeling cold",
+            "can't tolerate the cold",
+            "sensitivity to cold"
+          ]
+        },
+        {
+          "short": "Constipation",
+          "detail": "Due to slowed gut motility.",
+          "accept": [
+            "slow bowels",
+            "reduced bowel movements"
+          ]
+        },
+        {
+          "short": "Dry skin and hair loss",
+          "detail": "Coarse, dry skin with brittle, thinning hair.",
+          "accept": [
+            "dry skin and thinning hair",
+            "dry skin and brittle hair",
+            "coarse skin and hair loss"
+          ]
+        },
+        {
+          "short": "Low mood, cognitive slowing",
+          "detail": "Depression, poor memory and concentration; can mimic dementia in the elderly.",
+          "accept": [
+            "depression",
+            "poor memory",
+            "brain fog",
+            "poor concentration"
+          ]
+        },
+        {
+          "short": "Menorrhagia",
+          "detail": "Menstrual irregularity, sometimes with subfertility.",
+          "accept": [
+            "heavy periods",
+            "heavy menstrual bleeding",
+            "menstrual irregularity"
+          ]
+        }
+      ],
+      "explanation": "Everything slows down. Symptoms are vague and gradual, so screen with TSH in fatigue, depression, weight gain and dyslipidaemia.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hypothyroidism-and-hyperthyroidism--hypothyroid-signs",
+      "group": "Abdominal & endocrine",
+      "cluster": "Hypothyroidism and hyperthyroidism",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What signs might you find on examination of a patient with hypothyroidism?",
+      "items": [
+        {
+          "short": "Bradycardia",
+          "detail": "May also have diastolic hypertension or a pericardial effusion.",
+          "accept": [
+            "slow heart rate",
+            "slow pulse",
+            "low heart rate"
+          ]
+        },
+        {
+          "short": "Delayed reflex relaxation",
+          "detail": "Slow-relaxing ankle reflexes are a classic sign.",
+          "accept": [
+            "slow-relaxing reflexes",
+            "slow relaxing ankle jerks",
+            "hung-up reflexes",
+            "delayed ankle reflexes"
+          ]
+        },
+        {
+          "short": "Dry, coarse skin",
+          "detail": "Cool to touch, sometimes yellowish from carotenaemia.",
+          "accept": [
+            "dry skin",
+            "rough skin",
+            "cool dry skin"
+          ]
+        },
+        {
+          "short": "Periorbital puffiness",
+          "detail": "Non-pitting oedema (myxoedema) of the face and hands.",
+          "accept": [
+            "puffy eyes",
+            "puffy face",
+            "myxoedema",
+            "facial puffiness"
+          ]
+        },
+        {
+          "short": "Goitre",
+          "detail": "Seen in Hashimoto's thyroiditis or iodine deficiency; absent in atrophic thyroiditis.",
+          "accept": [
+            "enlarged thyroid",
+            "thyroid swelling",
+            "thyroid enlargement"
+          ]
+        },
+        {
+          "short": "Hoarse voice, slow speech",
+          "detail": "From mucopolysaccharide deposition in the vocal cords.",
+          "accept": [
+            "hoarseness",
+            "croaky voice",
+            "slow hoarse speech"
+          ]
+        },
+        {
+          "short": "Carpal tunnel syndrome",
+          "detail": "Median nerve compression from soft tissue deposition.",
+          "accept": [
+            "carpal tunnel",
+            "CTS",
+            "median nerve compression"
+          ]
+        }
+      ],
+      "explanation": "Slow pulse, slow reflexes, slow speech, plus myxoedematous skin changes. Hashimoto's thyroiditis is the commonest cause in Australia.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hypothyroidism-and-hyperthyroidism--hyperthyroid-features",
+      "group": "Abdominal & endocrine",
+      "cluster": "Hypothyroidism and hyperthyroidism",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the clinical features of hyperthyroidism (thyrotoxicosis)?",
+      "items": [
+        {
+          "short": "Weight loss, increased appetite",
+          "detail": "Hypermetabolic state; weight loss despite eating more.",
+          "accept": [
+            "losing weight despite eating more",
+            "weight loss with hyperphagia",
+            "weight loss despite a good appetite"
+          ]
+        },
+        {
+          "short": "Heat intolerance, sweating",
+          "detail": "Warm, moist skin.",
+          "accept": [
+            "can't tolerate heat",
+            "feeling hot and sweaty",
+            "excessive sweating",
+            "warm sweaty skin"
+          ]
+        },
+        {
+          "short": "Palpitations, tachycardia",
+          "detail": "Sinus tachycardia or atrial fibrillation, especially in the elderly. Check TSH in new AF.",
+          "accept": [
+            "fast heart rate",
+            "racing heart",
+            "pounding heart",
+            "atrial fibrillation"
+          ]
+        },
+        {
+          "short": "Fine tremor",
+          "detail": "Seen with outstretched hands.",
+          "accept": [
+            "shaky hands",
+            "fine postural tremor",
+            "tremor of the outstretched hands"
+          ]
+        },
+        {
+          "short": "Anxiety, irritability",
+          "detail": "Also insomnia and emotional lability.",
+          "accept": [
+            "nervousness",
+            "agitation",
+            "restlessness",
+            "feeling on edge",
+            "emotional lability"
+          ]
+        },
+        {
+          "short": "Diarrhoea",
+          "detail": "Increased bowel frequency from gut hypermotility.",
+          "accept": [
+            "increased bowel frequency",
+            "loose stools",
+            "frequent bowel motions"
+          ]
+        },
+        {
+          "short": "Lid lag and lid retraction",
+          "detail": "Sympathetic overactivity; occurs in any cause of thyrotoxicosis.",
+          "accept": [
+            "lid lag",
+            "lid retraction",
+            "eyelid retraction",
+            "staring appearance"
+          ]
+        },
+        {
+          "short": "Proximal myopathy",
+          "detail": "Weakness rising from a chair or climbing stairs.",
+          "accept": [
+            "proximal muscle weakness",
+            "difficulty getting up from a chair",
+            "trouble climbing stairs",
+            "weak thighs and shoulders"
+          ]
+        }
+      ],
+      "explanation": "Everything speeds up, driven by thyroid hormone excess and sympathetic sensitisation. The elderly may present apathetically with only AF or weight loss.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hypothyroidism-and-hyperthyroidism--graves-specific-signs",
+      "group": "Abdominal & endocrine",
+      "cluster": "Hypothyroidism and hyperthyroidism",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What signs are specific to Graves' disease rather than other causes of hyperthyroidism?",
+      "items": [
+        {
+          "short": "Exophthalmos/proptosis",
+          "detail": "Thyroid eye disease from retro-orbital inflammation; worsened by smoking.",
+          "accept": [
+            "exophthalmos",
+            "proptosis",
+            "bulging eyes",
+            "protruding eyes",
+            "eyes sticking out"
+          ]
+        },
+        {
+          "short": "Ophthalmoplegia",
+          "detail": "Restricted eye movements with diplopia from extraocular muscle involvement.",
+          "accept": [
+            "restricted eye movements",
+            "double vision",
+            "diplopia",
+            "extraocular muscle weakness"
+          ]
+        },
+        {
+          "short": "Pretibial myxoedema",
+          "detail": "Raised, non-pitting, orange-peel plaques on the shins.",
+          "accept": [
+            "thyroid dermopathy",
+            "plaques on the shins",
+            "orange-peel skin on the shins"
+          ]
+        },
+        {
+          "short": "Thyroid acropachy",
+          "detail": "Finger clubbing with periosteal new bone formation; rare.",
+          "accept": [
+            "acropachy",
+            "finger clubbing",
+            "clubbing"
+          ]
+        },
+        {
+          "short": "Diffuse goitre with bruit",
+          "detail": "Smooth, symmetrical enlargement with increased vascularity.",
+          "accept": [
+            "smooth goitre with a bruit",
+            "diffusely enlarged thyroid with a bruit",
+            "vascular goitre with bruit"
+          ]
+        }
+      ],
+      "explanation": "Lid lag and lid retraction occur in any thyrotoxicosis, but proptosis, ophthalmoplegia, pretibial myxoedema and acropachy are autoimmune features unique to Graves' disease. TSH receptor antibodies confirm the diagnosis.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hypothyroidism-and-hyperthyroidism--tft-patterns",
+      "group": "Abdominal & endocrine",
+      "cluster": "Hypothyroidism and hyperthyroidism",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Give the TSH and free T4/T3 pattern seen in each of: primary hypothyroidism, subclinical hypothyroidism, primary hyperthyroidism, subclinical hyperthyroidism, T3 toxicosis, central (secondary) hypothyroidism, and sick euthyroid syndrome.",
+      "items": [
+        {
+          "short": "Primary hypothyroidism",
+          "detail": "TSH high, free T4 low.",
+          "accept": [
+            "high TSH, low T4",
+            "raised TSH with low free T4"
+          ]
+        },
+        {
+          "short": "Subclinical hypothyroidism",
+          "detail": "TSH high, free T4 normal.",
+          "accept": [
+            "high TSH, normal T4",
+            "raised TSH with normal free T4"
+          ]
+        },
+        {
+          "short": "Primary hyperthyroidism",
+          "detail": "TSH suppressed, free T4 and/or free T3 high.",
+          "accept": [
+            "low TSH, high T4",
+            "suppressed TSH with raised T4 or T3",
+            "overt hyperthyroidism"
+          ]
+        },
+        {
+          "short": "Subclinical hyperthyroidism",
+          "detail": "TSH low, free T4 and T3 normal.",
+          "accept": [
+            "low TSH, normal T4 and T3",
+            "suppressed TSH with normal thyroid hormones"
+          ]
+        },
+        {
+          "short": "T3 toxicosis",
+          "detail": "TSH suppressed, free T4 normal, free T3 high.",
+          "accept": [
+            "T3 thyrotoxicosis",
+            "low TSH, normal T4, high T3"
+          ]
+        },
+        {
+          "short": "Central (secondary) hypothyroidism",
+          "detail": "TSH low or inappropriately normal, free T4 low. Suggests pituitary disease.",
+          "accept": [
+            "central hypothyroidism",
+            "secondary hypothyroidism",
+            "pituitary hypothyroidism",
+            "low T4 with low or normal TSH"
+          ]
+        },
+        {
+          "short": "Sick euthyroid syndrome",
+          "detail": "Low T3, normal or low T4 and TSH during acute illness; don't treat, recheck after recovery.",
+          "accept": [
+            "euthyroid sick syndrome",
+            "non-thyroidal illness",
+            "low T3 syndrome"
+          ]
+        }
+      ],
+      "explanation": "TSH is the first-line test because it moves in the opposite direction to T4 in primary disease. If TSH and T4 move together, think pituitary disease, assay interference or non-thyroidal illness.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "adrenal-insufficiency--steroid-sick-day-rules",
+      "group": "Abdominal & endocrine",
+      "cluster": "Adrenal insufficiency",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the steroid sick day rules for a patient with adrenal insufficiency?",
+      "items": [
+        {
+          "short": "Double or triple glucocorticoid dose",
+          "detail": "During fever or acute illness, until recovered (usually 2–3 days), then return to the usual dose.",
+          "accept": [
+            "double the steroids when unwell",
+            "double the hydrocortisone dose",
+            "increase the steroid dose during illness",
+            "triple the dose"
+          ]
+        },
+        {
+          "short": "IM hydrocortisone if vomiting",
+          "detail": "Give hydrocortisone 100 mg IM if unable to keep tablets down or diarrhoea is severe, then seek urgent medical review.",
+          "accept": [
+            "intramuscular hydrocortisone if vomiting",
+            "inject hydrocortisone if can't keep tablets down",
+            "IM hydrocortisone 100 mg"
+          ]
+        },
+        {
+          "short": "Never stop steroids abruptly",
+          "detail": "Missing doses can precipitate adrenal crisis.",
+          "accept": [
+            "don't stop steroids suddenly",
+            "don't miss doses",
+            "don't skip steroid doses"
+          ]
+        },
+        {
+          "short": "Steroid card / medical alert bracelet",
+          "detail": "Alerts clinicians to give stress-dose hydrocortisone if the patient is unwell or unconscious.",
+          "accept": [
+            "steroid alert card",
+            "MedicAlert bracelet",
+            "medical ID bracelet",
+            "steroid emergency card"
+          ]
+        },
+        {
+          "short": "Emergency injection kit",
+          "detail": "Patient and family trained to give IM hydrocortisone.",
+          "accept": [
+            "hydrocortisone emergency kit",
+            "emergency hydrocortisone injection at home",
+            "train family to inject hydrocortisone"
+          ]
+        },
+        {
+          "short": "Extra cover for procedures",
+          "detail": "Stress-dose steroids for surgery, labour, endoscopy and dental procedures.",
+          "accept": [
+            "stress-dose steroids for surgery",
+            "extra steroids before procedures",
+            "steroid cover for operations"
+          ]
+        }
+      ],
+      "explanation": "The body cannot mount a cortisol stress response, so the patient must supply it by increasing the dose when sick. Fludrocortisone does not need adjusting.",
+      "provenance": "generated",
+      "sources": [
+        "Adrenal Insufficiency"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "adrenal-insufficiency--adrenal-crisis-management",
+      "group": "Abdominal & endocrine",
+      "cluster": "Adrenal insufficiency",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How do you manage an adrenal crisis?",
+      "items": [
+        {
+          "short": "Hydrocortisone 100 mg IV/IM + Ongoing hydrocortisone",
+          "detail": "Includes: Hydrocortisone 100 mg IV/IM (Give immediately; draw cortisol and ACTH first only if it doesn't delay treatment.); Ongoing hydrocortisone (50 mg IV 6-hourly (or 200 mg/24 h infusion), weaned to oral once stable.)",
+          "accept": [
+            "Hydrocortisone 100 mg IV/IM",
+            "IV hydrocortisone 100 mg",
+            "stat hydrocortisone",
+            "immediate hydrocortisone 100 mg",
+            "Ongoing hydrocortisone",
+            "hydrocortisone 50 mg six-hourly"
+          ]
+        },
+        {
+          "short": "IV 0.9% sodium chloride",
+          "detail": "Rapid resuscitation, e.g. 1 L over the first hour, then guided by haemodynamics.",
+          "accept": [
+            "IV normal saline",
+            "IV saline",
+            "fluid resuscitation with saline",
+            "saline bolus"
+          ]
+        },
+        {
+          "short": "Treat hypoglycaemia",
+          "detail": "IV glucose (e.g. 50 mL of 50% or 150–250 mL of 10%) with regular BGL monitoring.",
+          "accept": [
+            "IV glucose",
+            "give dextrose",
+            "correct low blood sugar"
+          ]
+        },
+        {
+          "short": "Monitor electrolytes",
+          "detail": "Correct hyponatraemia slowly and monitor hyperkalaemia; consider cardiac monitoring.",
+          "accept": [
+            "check sodium and potassium",
+            "monitor U&Es",
+            "monitor sodium and potassium"
+          ]
+        },
+        {
+          "short": "Treat the precipitant",
+          "detail": "Look for infection (most common), missed steroids, surgery or trauma.",
+          "accept": [
+            "treat the underlying cause",
+            "find and treat the trigger",
+            "identify the precipitating cause"
+          ]
+        },
+        {
+          "short": "HDU/ICU and endocrine input",
+          "detail": "Critical care support for shock; endocrinology to adjust ongoing replacement.",
+          "accept": [
+            "ICU and endocrinology review",
+            "involve intensive care and endocrinology",
+            "critical care and endocrine referral"
+          ]
+        }
+      ],
+      "explanation": "Never delay hydrocortisone for testing in a shocked patient. High-dose hydrocortisone provides enough mineralocorticoid effect, so fludrocortisone isn't needed acutely.",
+      "provenance": "generated",
+      "sources": [
+        "Adrenal Insufficiency"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "adrenal-insufficiency--adrenal-insufficiency-biochemistry",
+      "group": "Abdominal & endocrine",
+      "cluster": "Adrenal insufficiency",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What biochemical abnormalities are typical of primary adrenal insufficiency?",
+      "items": [
+        {
+          "short": "Hyponatraemia",
+          "detail": "From aldosterone and cortisol deficiency; the most common abnormality.",
+          "accept": [
+            "low sodium",
+            "low Na"
+          ]
+        },
+        {
+          "short": "Hyperkalaemia",
+          "detail": "From aldosterone deficiency; absent in secondary adrenal insufficiency.",
+          "accept": [
+            "high potassium",
+            "raised K"
+          ]
+        },
+        {
+          "short": "Hypoglycaemia",
+          "detail": "From cortisol deficiency; especially in children and during crisis.",
+          "accept": [
+            "low blood sugar",
+            "low glucose"
+          ]
+        },
+        {
+          "short": "Raised urea",
+          "detail": "Pre-renal impairment from volume depletion.",
+          "accept": [
+            "high urea",
+            "pre-renal impairment",
+            "pre-renal kidney injury"
+          ]
+        },
+        {
+          "short": "Low cortisol with high ACTH",
+          "detail": "High ACTH distinguishes primary disease and causes hyperpigmentation.",
+          "accept": [
+            "low cortisol, high ACTH",
+            "raised ACTH with low cortisol"
+          ]
+        },
+        {
+          "short": "High renin",
+          "detail": "Reflects mineralocorticoid deficiency.",
+          "accept": [
+            "raised renin",
+            "elevated plasma renin activity"
+          ]
+        },
+        {
+          "short": "Mild hypercalcaemia",
+          "detail": "Less common but a classic clue; resolves with glucocorticoid replacement.",
+          "accept": [
+            "high calcium",
+            "raised calcium"
+          ]
+        }
+      ],
+      "explanation": "Hyperkalaemia and hyperpigmentation point to primary disease, because aldosterone is preserved and ACTH is low in secondary adrenal insufficiency. Autoimmune adrenalitis is the commonest cause in Australia; TB is commonest worldwide.",
+      "provenance": "generated",
+      "sources": [
+        "Adrenal Insufficiency"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "adrenal-insufficiency--adrenal-insufficiency-diagnosis",
+      "group": "Abdominal & endocrine",
+      "cluster": "Adrenal insufficiency",
+      "kind": "condition",
+      "yield": "core",
+      "question": "How do you investigate suspected adrenal insufficiency in a stable patient?",
+      "items": [
+        {
+          "short": "Early morning (8–9 am) cortisol",
+          "detail": "Very low levels are strongly suggestive; high levels make the diagnosis unlikely.",
+          "accept": [
+            "9 am cortisol",
+            "8 am cortisol",
+            "morning serum cortisol"
+          ]
+        },
+        {
+          "short": "Short Synacthen test",
+          "detail": "250 micrograms tetracosactide; an inadequate cortisol rise confirms adrenal insufficiency.",
+          "accept": [
+            "Synacthen test",
+            "ACTH stimulation test",
+            "tetracosactide test",
+            "cosyntropin stimulation test"
+          ]
+        },
+        {
+          "short": "Plasma ACTH",
+          "detail": "High in primary, low or inappropriately normal in secondary disease.",
+          "accept": [
+            "ACTH level",
+            "serum ACTH"
+          ]
+        },
+        {
+          "short": "Renin and aldosterone",
+          "detail": "Renin high and aldosterone low in primary disease.",
+          "accept": [
+            "plasma renin and aldosterone",
+            "renin and aldosterone levels"
+          ]
+        },
+        {
+          "short": "Adrenal autoantibodies",
+          "detail": "21-hydroxylase antibodies support autoimmune adrenalitis; consider adrenal CT if negative.",
+          "accept": [
+            "21-hydroxylase antibodies",
+            "anti-adrenal antibodies",
+            "adrenal antibodies"
+          ]
+        }
+      ],
+      "explanation": "First confirm cortisol deficiency (morning cortisol, then Synacthen test), then localise it with ACTH, then find the cause. Do not delay treatment of a crisis for testing.",
+      "provenance": "generated",
+      "sources": [
+        "Adrenal Insufficiency"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "adrenal-insufficiency--adrenal-insufficiency-maintenance",
+      "group": "Abdominal & endocrine",
+      "cluster": "Adrenal insufficiency",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What is the long-term hormone replacement for primary adrenal insufficiency?",
+      "items": [
+        {
+          "short": "Hydrocortisone",
+          "detail": "About 15–25 mg/day in 2–3 divided doses, largest dose on waking, to mimic the diurnal rhythm.",
+          "accept": [
+            "glucocorticoid replacement",
+            "cortisol replacement",
+            "Cortef"
+          ]
+        },
+        {
+          "short": "Fludrocortisone",
+          "detail": "50–200 micrograms daily, primary only. Titrate to BP, postural symptoms, electrolytes and renin.",
+          "accept": [
+            "mineralocorticoid replacement",
+            "Florinef",
+            "fludro"
+          ]
+        }
+      ],
+      "explanation": "Primary adrenal insufficiency needs both glucocorticoid and mineralocorticoid replacement. Secondary disease needs glucocorticoid only, because the renin–aldosterone axis is intact.",
+      "provenance": "generated",
+      "sources": [
+        "Adrenal Insufficiency"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "insulin--insulin-types-timing",
+      "group": "Abdominal & endocrine",
+      "cluster": "Insulin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the main types of insulin, and when is each given?",
+      "items": [
+        {
+          "short": "Rapid-acting",
+          "detail": "Aspart, lispro, glulisine; onset 10–15 min, inject 0–15 min before meals (bolus).",
+          "accept": [
+            "rapid-acting analogue",
+            "NovoRapid",
+            "Humalog",
+            "aspart or lispro"
+          ]
+        },
+        {
+          "short": "Short-acting (neutral)",
+          "detail": "Actrapid, Humulin R; onset ~30 min, inject 30 min before meals; used in IV insulin infusions.",
+          "accept": [
+            "short-acting",
+            "neutral insulin",
+            "regular insulin",
+            "soluble insulin",
+            "Actrapid"
+          ]
+        },
+        {
+          "short": "Intermediate-acting (isophane/NPH)",
+          "detail": "Protaphane, Humulin NPH; peaks 4–12 h; once or twice daily basal; peak causes hypo risk.",
+          "accept": [
+            "intermediate-acting",
+            "NPH insulin",
+            "isophane insulin",
+            "Protaphane"
+          ]
+        },
+        {
+          "short": "Long-acting",
+          "detail": "Glargine, degludec; flat ~24 h basal profile, given once daily at the same time.",
+          "accept": [
+            "long-acting basal analogue",
+            "glargine",
+            "Lantus",
+            "degludec",
+            "Tresiba"
+          ]
+        },
+        {
+          "short": "Premixed",
+          "detail": "NovoMix 30, Humalog Mix 25/50, Ryzodeg 70/30; given with breakfast and/or evening meal.",
+          "accept": [
+            "mixed insulin",
+            "biphasic insulin",
+            "NovoMix"
+          ]
+        }
+      ],
+      "explanation": "Basal-bolus regimens pair long-acting basal insulin with rapid-acting mealtime boluses. Timing relative to meals depends on onset: rapid-acting with meals, neutral 30 minutes before.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "insulin--insulin-hypo-recognition",
+      "group": "Abdominal & endocrine",
+      "cluster": "Insulin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "How do you recognise hypoglycaemia in a patient on insulin?",
+      "items": [
+        {
+          "short": "BGL below 4.0 mmol/L",
+          "detail": "'Four is the floor'; treat at this threshold even without symptoms.",
+          "accept": [
+            "blood sugar under 4",
+            "glucose less than 4",
+            "four is the floor"
+          ]
+        },
+        {
+          "short": "Adrenergic symptoms",
+          "detail": "Sweating, tremor, palpitations, hunger, anxiety, pallor; usually the early warning signs.",
+          "accept": [
+            "autonomic symptoms",
+            "sympathetic symptoms",
+            "sweating, shaking and palpitations"
+          ]
+        },
+        {
+          "short": "Neuroglycopenic symptoms",
+          "detail": "Confusion, slurred speech, behaviour change, irritability, drowsiness, poor concentration.",
+          "accept": [
+            "neuroglycopenia",
+            "confusion, slurred speech and behaviour change",
+            "cognitive symptoms like confusion"
+          ]
+        },
+        {
+          "short": "Seizures or reduced consciousness",
+          "detail": "Features of severe hypoglycaemia needing third-party assistance.",
+          "accept": [
+            "fitting",
+            "loss of consciousness",
+            "unconscious",
+            "low GCS"
+          ]
+        },
+        {
+          "short": "Nocturnal clues",
+          "detail": "Nightmares, sweaty sheets, morning headache, or unexplained high fasting BGL.",
+          "accept": [
+            "signs of nocturnal hypos",
+            "nightmares and night sweats",
+            "morning headaches"
+          ]
+        },
+        {
+          "short": "Hypoglycaemia unawareness",
+          "detail": "Blunted warning signs with long-standing T1DM, recurrent hypos, elderly, beta-blockers.",
+          "accept": [
+            "hypo unawareness",
+            "impaired awareness of hypoglycaemia",
+            "loss of warning symptoms"
+          ]
+        }
+      ],
+      "explanation": "Adrenergic warning symptoms come first, then neuroglycopenia. Patients with hypoglycaemia unawareness may go straight to confusion or collapse, so check a BGL in any unwell or confused insulin user.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "insulin--insulin-hypo-treatment",
+      "group": "Abdominal & endocrine",
+      "cluster": "Insulin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Outline the step-by-step management of hypoglycaemia in a patient on insulin: what you do if they are conscious and able to swallow (including what follows), what you do if they are unconscious or unable to swallow (in the community and in hospital), and what you do once they have recovered.",
+      "items": [
+        {
+          "short": "15 g fast-acting carbohydrate",
+          "detail": "If conscious and able to swallow, e.g. glucose tablets, 6–7 jellybeans, or 150 mL juice or regular soft drink.",
+          "accept": [
+            "15 grams of quick-acting sugar",
+            "glucose tablets",
+            "jellybeans or juice",
+            "oral fast-acting glucose"
+          ]
+        },
+        {
+          "short": "Recheck BGL in 15 minutes",
+          "detail": "Repeat fast-acting carbohydrate if BGL is still below 4.0 mmol/L.",
+          "accept": [
+            "repeat the sugar after 15 minutes",
+            "recheck glucose in 15 minutes",
+            "check blood sugar again after 15 minutes"
+          ]
+        },
+        {
+          "short": "Follow with longer-acting carbohydrate",
+          "detail": "E.g. slice of bread, fruit or glass of milk, if the next meal is not due soon.",
+          "accept": [
+            "complex carbohydrate",
+            "slow-release carbs",
+            "a slice of bread or glass of milk"
+          ]
+        },
+        {
+          "short": "Glucagon 1 mg IM/SC",
+          "detail": "If unconscious or unable to swallow. Give 0.5 mg in children under 25 kg. Nothing by mouth.",
+          "accept": [
+            "IM glucagon",
+            "glucagon injection",
+            "GlucaGen"
+          ]
+        },
+        {
+          "short": "Recovery position, call 000",
+          "detail": "Applies to severe hypoglycaemia in the community.",
+          "accept": [
+            "recovery position and call an ambulance",
+            "call an ambulance",
+            "call 000"
+          ]
+        },
+        {
+          "short": "IV glucose in hospital",
+          "detail": "E.g. glucose 10% or 50% via a large vein, then reassess and start ongoing glucose/feeding.",
+          "accept": [
+            "IV dextrose",
+            "IV 10% glucose",
+            "50% dextrose"
+          ]
+        },
+        {
+          "short": "Identify the cause",
+          "detail": "Missed meal, exercise, alcohol, dosing error, injection site issue; adjust insulin dose.",
+          "accept": [
+            "find the trigger",
+            "identify the precipitant",
+            "work out why it happened"
+          ]
+        }
+      ],
+      "explanation": "Use the 'rule of 15': 15 g fast carbohydrate, recheck at 15 minutes, then a longer-acting carbohydrate. Never give oral glucose to a patient who cannot protect their airway; use glucagon or IV glucose instead.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "insulin--insulin-sick-day-rules",
+      "group": "Abdominal & endocrine",
+      "cluster": "Insulin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the sick day rules for a patient with type 1 diabetes on insulin?",
+      "items": [
+        {
+          "short": "Never stop insulin",
+          "detail": "Illness raises insulin requirements even when not eating; basal insulin must continue.",
+          "accept": [
+            "keep taking insulin",
+            "don't stop insulin",
+            "continue basal insulin"
+          ]
+        },
+        {
+          "short": "Check BGL every 2 hours",
+          "detail": "Continue around the clock while unwell.",
+          "accept": [
+            "two-hourly blood sugars",
+            "check glucose every 2 hours",
+            "2-hourly BGLs"
+          ]
+        },
+        {
+          "short": "Check blood ketones",
+          "detail": "Every 2 hours if BGL above 15 mmol/L or if unwell; above 0.6 is elevated.",
+          "accept": [
+            "monitor ketones",
+            "ketone testing",
+            "measure capillary ketones"
+          ]
+        },
+        {
+          "short": "Extra rapid-acting insulin",
+          "detail": "Corrective doses per the written sick day plan, guided by BGL and ketones.",
+          "accept": [
+            "correction doses",
+            "supplemental insulin",
+            "extra NovoRapid"
+          ]
+        },
+        {
+          "short": "Maintain fluids",
+          "detail": "About 250 mL hourly; sugar-free if BGL high, carbohydrate-containing if not eating.",
+          "accept": [
+            "stay hydrated",
+            "drink plenty of fluids",
+            "250 mL of fluid every hour"
+          ]
+        },
+        {
+          "short": "Seek urgent help",
+          "detail": "Ketones above 1.5, persistent vomiting, BGL persistently high, drowsiness, abdominal pain, rapid breathing.",
+          "accept": [
+            "get urgent medical help",
+            "go to the emergency department",
+            "present to ED"
+          ]
+        }
+      ],
+      "explanation": "The biggest error is stopping insulin because the patient isn't eating, which precipitates DKA. Every insulin user should have a written sick day plan and a ketone meter.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "insulin--insulin-injection-sites",
+      "group": "Abdominal & endocrine",
+      "cluster": "Insulin",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What would you teach a patient about insulin injection sites and technique?",
+      "items": [
+        {
+          "short": "Abdomen preferred",
+          "detail": "Fastest, most consistent absorption; stay about 5 cm away from the umbilicus.",
+          "accept": [
+            "tummy",
+            "stomach",
+            "abdominal wall",
+            "inject into the belly"
+          ]
+        },
+        {
+          "short": "Thighs and buttocks",
+          "detail": "Slower absorption; often used for basal insulin.",
+          "accept": [
+            "legs and bottom",
+            "thigh and buttock",
+            "upper legs and bum",
+            "outer thighs and buttocks"
+          ]
+        },
+        {
+          "short": "Upper outer arms",
+          "detail": "Acceptable, but higher risk of intramuscular injection if thin.",
+          "accept": [
+            "back of the upper arm",
+            "outer arm",
+            "upper arm"
+          ]
+        },
+        {
+          "short": "Rotate sites",
+          "detail": "Move within an area each injection to prevent lipohypertrophy.",
+          "accept": [
+            "site rotation",
+            "change injection sites",
+            "move the injection spot each time",
+            "don't inject in the same spot"
+          ]
+        },
+        {
+          "short": "Avoid lipohypertrophy",
+          "detail": "Lumpy areas give erratic absorption causing unexplained hypos and hyperglycaemia; inspect sites.",
+          "accept": [
+            "avoid lumpy areas",
+            "don't inject into lumps",
+            "check sites for fatty lumps",
+            "inspect for lipohypertrophy",
+            "lipos"
+          ]
+        },
+        {
+          "short": "4 mm needle at 90°",
+          "detail": "Usually no skin pinch needed; hold for 10 seconds before withdrawing.",
+          "accept": [
+            "short needle at a right angle",
+            "4 mil needle straight in",
+            "4 mm pen needle perpendicular to the skin",
+            "short needle at 90 degrees"
+          ]
+        }
+      ],
+      "explanation": "Consistent site use with rotation keeps absorption predictable. Lipohypertrophy is a common, examinable cause of erratic glucose control, so always examine injection sites.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "sglt2-inhibitors--sglt2-benefits",
+      "group": "Abdominal & endocrine",
+      "cluster": "SGLT2 inhibitors",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the benefits of SGLT2 inhibitors beyond lowering glucose?",
+      "items": [
+        {
+          "short": "Fewer heart failure hospitalisations",
+          "detail": "Benefit in HFrEF and HFpEF; dapagliflozin and empagliflozin are used even without diabetes.",
+          "accept": [
+            "reduce heart failure admissions",
+            "fewer HF admissions",
+            "reduced HF hospitalisation",
+            "heart failure benefit"
+          ]
+        },
+        {
+          "short": "Slow CKD progression",
+          "detail": "Reduce eGFR decline and albuminuria; indicated in CKD with or without diabetes.",
+          "accept": [
+            "renoprotective",
+            "kidney protection",
+            "slow decline in kidney function",
+            "slow eGFR decline",
+            "reduce albuminuria"
+          ]
+        },
+        {
+          "short": "Reduced cardiovascular death",
+          "detail": "Shown in T2DM with established cardiovascular disease, e.g. empagliflozin.",
+          "accept": [
+            "lower CV mortality",
+            "reduce cardiovascular mortality",
+            "fewer cardiac deaths",
+            "reduced CV death"
+          ]
+        },
+        {
+          "short": "Low hypoglycaemia risk",
+          "detail": "Insulin-independent action; hypo risk only with insulin or sulfonylureas.",
+          "accept": [
+            "don't cause hypos",
+            "low risk of hypos",
+            "no hypoglycaemia on their own",
+            "minimal hypo risk"
+          ]
+        },
+        {
+          "short": "Weight loss",
+          "detail": "Around 2–3 kg from urinary glucose (calorie) loss.",
+          "accept": [
+            "lose weight",
+            "weight reduction",
+            "reduce weight"
+          ]
+        },
+        {
+          "short": "Lower blood pressure",
+          "detail": "Systolic falls about 3–5 mmHg via osmotic diuresis and natriuresis.",
+          "accept": [
+            "reduce BP",
+            "lower BP",
+            "antihypertensive effect",
+            "drop in systolic pressure"
+          ]
+        }
+      ],
+      "explanation": "Australian T2DM guidelines favour an SGLT2 inhibitor (or GLP-1 RA) in patients with cardiovascular disease, heart failure or CKD, independent of HbA1c. Glucose-lowering wanes at low eGFR, but cardiorenal benefit persists.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "sglt2-inhibitors--sglt2-adverse-effects",
+      "group": "Abdominal & endocrine",
+      "cluster": "SGLT2 inhibitors",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the adverse effects of SGLT2 inhibitors?",
+      "items": [
+        {
+          "short": "Genital mycotic infections",
+          "detail": "Thrush/balanitis in about 5–10%, more common in women; counsel on genital hygiene.",
+          "accept": [
+            "genital thrush",
+            "genital fungal infections",
+            "genital candidiasis",
+            "balanitis",
+            "vulvovaginal thrush"
+          ]
+        },
+        {
+          "short": "Urinary tract infections",
+          "detail": "Due to glycosuria.",
+          "accept": [
+            "UTIs",
+            "urine infections",
+            "bladder infections"
+          ]
+        },
+        {
+          "short": "Euglycaemic DKA",
+          "detail": "Ketoacidosis with near-normal BGL; rare but life-threatening.",
+          "accept": [
+            "DKA with normal glucose",
+            "euglycaemic ketoacidosis",
+            "normoglycaemic DKA",
+            "ketoacidosis with normal sugars",
+            "euDKA"
+          ]
+        },
+        {
+          "short": "Volume depletion",
+          "detail": "Polyuria, postural hypotension, dizziness; higher risk in elderly or on diuretics.",
+          "accept": [
+            "dehydration",
+            "hypovolaemia",
+            "postural hypotension",
+            "dizziness on standing"
+          ]
+        },
+        {
+          "short": "Fournier's gangrene",
+          "detail": "Rare necrotising perineal infection; seek urgent review for perineal pain or swelling.",
+          "accept": [
+            "Fournier's",
+            "necrotising fasciitis of the perineum",
+            "perineal necrotising fasciitis"
+          ]
+        },
+        {
+          "short": "Initial eGFR dip",
+          "detail": "Expected, haemodynamic and reversible; not a reason to stop.",
+          "accept": [
+            "initial drop in kidney function",
+            "creatinine rise when starting",
+            "early fall in eGFR",
+            "transient eGFR drop"
+          ]
+        }
+      ],
+      "explanation": "Genital thrush is the most common side effect; euglycaemic DKA is the most dangerous. Counsel on hygiene, hydration and stopping the drug when acutely unwell.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "sglt2-inhibitors--sglt2-euglycaemic-dka-diagnosis",
+      "group": "Abdominal & endocrine",
+      "cluster": "SGLT2 inhibitors",
+      "kind": "medication",
+      "yield": "high",
+      "question": "How do you diagnose euglycaemic DKA in a patient taking an SGLT2 inhibitor?",
+      "items": [
+        {
+          "short": "High index of suspicion",
+          "detail": "Any unwell patient on an SGLT2i: nausea, vomiting, abdominal pain, malaise, tachypnoea.",
+          "accept": [
+            "suspect it in any unwell patient on an SGLT2i",
+            "low threshold to test",
+            "think of it in anyone unwell on a gliflozin"
+          ]
+        },
+        {
+          "short": "BGL normal or mildly raised",
+          "detail": "Often below 14 mmol/L, so normal glucose does not exclude DKA.",
+          "accept": [
+            "normal glucose",
+            "near-normal blood sugar",
+            "glucose under 14",
+            "BSL not very high",
+            "normal sugars don't exclude it"
+          ]
+        },
+        {
+          "short": "Elevated blood ketones",
+          "detail": "Blood beta-hydroxybutyrate above 1.5 mmol/L (often above 3); prefer blood to urine testing.",
+          "accept": [
+            "raised ketones",
+            "high beta-hydroxybutyrate",
+            "ketonaemia",
+            "ketones above 1.5",
+            "high serum ketones"
+          ]
+        },
+        {
+          "short": "Metabolic acidosis",
+          "detail": "Venous pH below 7.3 or bicarbonate below 15 mmol/L on VBG.",
+          "accept": [
+            "low pH",
+            "low bicarbonate",
+            "acidotic on VBG",
+            "acidaemia"
+          ]
+        },
+        {
+          "short": "Raised anion gap",
+          "detail": "Reflects ketoacid accumulation.",
+          "accept": [
+            "high anion gap",
+            "increased anion gap",
+            "HAGMA",
+            "high anion gap metabolic acidosis"
+          ]
+        }
+      ],
+      "explanation": "Check ketones and a VBG in any unwell SGLT2i user, whatever the glucose. Treat by ceasing the SGLT2i and giving IV fluids, an insulin infusion with IV glucose to clear ketones, and potassium replacement.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "sglt2-inhibitors--sglt2-periop",
+      "group": "Abdominal & endocrine",
+      "cluster": "SGLT2 inhibitors",
+      "kind": "medication",
+      "yield": "high",
+      "question": "For a patient on an SGLT2 inhibitor having surgery, when would you withhold it (for surgery needing a hospital stay or bowel preparation, and for day procedures), what would you monitor perioperatively and when would you postpone, when would you restart it, and how would you manage glucose while it is withheld?",
+      "items": [
+        {
+          "short": "Withhold 2 days before and day of surgery",
+          "detail": "For surgery needing at least one day in hospital or bowel preparation (e.g. colonoscopy).",
+          "accept": [
+            "stop 2 days before surgery",
+            "cease 48 hours pre-op",
+            "hold for two days before and on the day",
+            "stop two days prior including bowel prep"
+          ]
+        },
+        {
+          "short": "Day procedures: withhold on the day",
+          "detail": "E.g. gastroscopy with a short fast.",
+          "accept": [
+            "day surgery: stop on the day only",
+            "omit on the day of a day procedure",
+            "hold just on the day for short procedures"
+          ]
+        },
+        {
+          "short": "Check blood ketones perioperatively",
+          "detail": "On admission and post-op even if BGL is normal.",
+          "accept": [
+            "check ketones before and after surgery",
+            "monitor ketones peri-op",
+            "measure ketones on admission and post-op"
+          ]
+        },
+        {
+          "short": "Postpone if ketones raised",
+          "detail": "Elective surgery: discuss or defer if ketones are above about 1.0 mmol/L.",
+          "accept": [
+            "delay surgery if ketones high",
+            "defer elective surgery if ketotic",
+            "cancel if ketones above 1"
+          ]
+        },
+        {
+          "short": "Restart when eating and drinking normally",
+          "detail": "Usually 24–72 h post-op; don't restart while fasting or acutely unwell.",
+          "accept": [
+            "restart once back on a normal diet",
+            "resume when oral intake is normal",
+            "recommence when eating normally"
+          ]
+        },
+        {
+          "short": "Temporary glucose cover",
+          "detail": "Use insulin if hyperglycaemic while the SGLT2i is withheld.",
+          "accept": [
+            "insulin cover while withheld",
+            "use insulin if sugars high",
+            "bridging insulin",
+            "insulin for hyperglycaemia meanwhile"
+          ]
+        }
+      ],
+      "explanation": "Fasting, surgical stress and reduced insulin all provoke euglycaemic DKA, so ADS-ANZCA guidance is to withhold the drug in advance. Restart only once oral intake is normal.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "sglt2-inhibitors--sglt2-sick-day",
+      "group": "Abdominal & endocrine",
+      "cluster": "SGLT2 inhibitors",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What sick day advice would you give a patient on an SGLT2 inhibitor?",
+      "items": [
+        {
+          "short": "Stop the SGLT2 inhibitor",
+          "detail": "If vomiting, diarrhoea, febrile, or not eating and drinking normally.",
+          "accept": [
+            "withhold the SGLT2i",
+            "hold the gliflozin",
+            "stop the empagliflozin or dapagliflozin",
+            "don't take it while unwell"
+          ]
+        },
+        {
+          "short": "Maintain fluid intake",
+          "detail": "Prevents dehydration and AKI from ongoing osmotic diuresis.",
+          "accept": [
+            "keep hydrated",
+            "drink plenty of fluids",
+            "stay well hydrated",
+            "keep drinking fluids"
+          ]
+        },
+        {
+          "short": "Check ketones regardless of BGL",
+          "detail": "DKA can occur with normal glucose; monitor BGL too.",
+          "accept": [
+            "check ketones even if glucose is normal",
+            "test blood ketones",
+            "monitor ketones",
+            "measure ketones even with normal sugars"
+          ]
+        },
+        {
+          "short": "Seek urgent medical review",
+          "detail": "If ketones raised, persistent vomiting, abdominal pain, breathlessness or drowsiness.",
+          "accept": [
+            "see a doctor urgently",
+            "go to ED",
+            "present to hospital",
+            "get urgent medical help"
+          ]
+        },
+        {
+          "short": "Restart after 24–48 h of normal intake",
+          "detail": "Once eating and drinking normally again.",
+          "accept": [
+            "restart once eating and drinking normally for a day or two",
+            "resume when back to a normal diet",
+            "restart after a day or two of normal eating"
+          ]
+        }
+      ],
+      "explanation": "SGLT2 inhibitors are part of the 'SADMANS' sick day list (sulfonylureas, ACEi, diuretics, metformin, ARBs, NSAIDs, SGLT2i). Withholding them during dehydrating illness prevents euglycaemic DKA and AKI.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "sulfonylureas--su-adverse-effects",
+      "group": "Abdominal & endocrine",
+      "cluster": "Sulfonylureas",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the adverse effects of sulfonylureas?",
+      "items": [
+        {
+          "short": "Hypoglycaemia",
+          "detail": "Most important; can be prolonged and recurrent, especially with long-acting agents.",
+          "accept": [
+            "hypos",
+            "low blood sugar",
+            "low glucose"
+          ]
+        },
+        {
+          "short": "Weight gain",
+          "detail": "Typically about 2 kg; insulin secretagogue effect.",
+          "accept": [
+            "put on weight",
+            "increased weight",
+            "gain weight"
+          ]
+        },
+        {
+          "short": "GI upset",
+          "detail": "Nausea, diarrhoea, abdominal discomfort.",
+          "accept": [
+            "gastrointestinal side effects",
+            "stomach upset",
+            "nausea",
+            "diarrhoea"
+          ]
+        },
+        {
+          "short": "Rash/photosensitivity",
+          "detail": "Hypersensitivity skin reactions; sulfonamide-related.",
+          "accept": [
+            "skin rash",
+            "skin reactions",
+            "sun sensitivity",
+            "allergic skin reaction"
+          ]
+        },
+        {
+          "short": "Cholestatic jaundice",
+          "detail": "Rare hepatotoxicity.",
+          "accept": [
+            "jaundice",
+            "cholestasis",
+            "hepatotoxicity",
+            "liver toxicity"
+          ]
+        },
+        {
+          "short": "Haemolysis in G6PD deficiency",
+          "detail": "Rare; use with caution in G6PD deficiency.",
+          "accept": [
+            "haemolytic anaemia in G6PD",
+            "G6PD haemolysis",
+            "caution in G6PD deficiency"
+          ]
+        }
+      ],
+      "explanation": "Sulfonylureas stimulate insulin release regardless of glucose level, so hypoglycaemia and weight gain are the key problems. These distinguish them from metformin, SGLT2 inhibitors and DPP-4 inhibitors.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "sulfonylureas--su-hypo-risk-factors",
+      "group": "Abdominal & endocrine",
+      "cluster": "Sulfonylureas",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What increases the risk of hypoglycaemia in a patient taking a sulfonylurea?",
+      "items": [
+        {
+          "short": "Older age",
+          "detail": "Reduced clearance, frailty, erratic intake, blunted warning symptoms.",
+          "accept": [
+            "elderly",
+            "advanced age",
+            "frailty",
+            "older patients"
+          ]
+        },
+        {
+          "short": "Renal impairment",
+          "detail": "Accumulation of drug and active metabolites.",
+          "accept": [
+            "CKD",
+            "kidney disease",
+            "poor renal function",
+            "low eGFR"
+          ]
+        },
+        {
+          "short": "Hepatic impairment",
+          "detail": "Reduced metabolism and impaired gluconeogenesis.",
+          "accept": [
+            "liver disease",
+            "liver failure",
+            "cirrhosis",
+            "poor liver function"
+          ]
+        },
+        {
+          "short": "Missed or irregular meals",
+          "detail": "Insulin release continues without carbohydrate intake.",
+          "accept": [
+            "skipping meals",
+            "poor oral intake",
+            "not eating",
+            "fasting"
+          ]
+        },
+        {
+          "short": "Alcohol",
+          "detail": "Inhibits gluconeogenesis and masks hypo symptoms.",
+          "accept": [
+            "drinking alcohol",
+            "alcohol use",
+            "binge drinking"
+          ]
+        },
+        {
+          "short": "Long-acting agent",
+          "detail": "Glibenclamide carries the highest risk.",
+          "accept": [
+            "glibenclamide",
+            "long-acting sulfonylurea",
+            "using a long-acting SU"
+          ]
+        },
+        {
+          "short": "Interacting drugs",
+          "detail": "E.g. fluconazole, co-trimoxazole; also combination with insulin.",
+          "accept": [
+            "drug interactions",
+            "fluconazole",
+            "co-trimoxazole",
+            "combining with insulin"
+          ]
+        }
+      ],
+      "explanation": "The frail elderly patient with CKD who eats poorly is the classic sulfonylurea hypo. Consider dose reduction or deprescribing in that setting.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "sulfonylureas--su-elderly-renal-choice",
+      "group": "Abdominal & endocrine",
+      "cluster": "Sulfonylureas",
+      "kind": "medication",
+      "yield": "high",
+      "question": "If a sulfonylurea is needed in an elderly patient with CKD, which agent would you choose and which would you avoid, how would you dose it, and what glycaemic target approach would you take?",
+      "items": [
+        {
+          "short": "Gliclazide",
+          "detail": "Shorter-acting, hepatically metabolised to inactive metabolites; preferred agent.",
+          "accept": [
+            "use gliclazide",
+            "Diamicron",
+            "gliclazide MR"
+          ]
+        },
+        {
+          "short": "Avoid glibenclamide",
+          "detail": "Long-acting with renally cleared active metabolites, causing prolonged hypoglycaemia.",
+          "accept": [
+            "not glibenclamide",
+            "don't use glyburide",
+            "avoid long-acting sulfonylureas like glibenclamide"
+          ]
+        },
+        {
+          "short": "Start low, titrate slowly",
+          "detail": "E.g. gliclazide MR 30 mg with breakfast; reduce dose as eGFR falls.",
+          "accept": [
+            "start low go slow",
+            "low starting dose",
+            "lowest dose and titrate up slowly",
+            "reduce dose as kidney function falls"
+          ]
+        },
+        {
+          "short": "Relax glycaemic targets",
+          "detail": "Higher HbA1c target in frail elderly; deprescribe if HbA1c low or hypos occur.",
+          "accept": [
+            "less tight HbA1c target",
+            "higher HbA1c target",
+            "looser glucose control",
+            "less strict targets"
+          ]
+        }
+      ],
+      "explanation": "Gliclazide is the sulfonylurea of choice in older and renally impaired patients, and glibenclamide should be avoided. Often a DPP-4 inhibitor is a safer alternative.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "sulfonylureas--su-counselling",
+      "group": "Abdominal & endocrine",
+      "cluster": "Sulfonylureas",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What counselling points would you give a patient starting gliclazide?",
+      "items": [
+        {
+          "short": "Take with breakfast",
+          "detail": "MR formulation once daily with the morning meal.",
+          "accept": [
+            "take with the morning meal",
+            "take in the morning with food",
+            "once daily with breakfast"
+          ]
+        },
+        {
+          "short": "Don't skip meals",
+          "detail": "Regular carbohydrate intake prevents hypoglycaemia.",
+          "accept": [
+            "eat regular meals",
+            "don't miss meals",
+            "regular carbohydrate intake"
+          ]
+        },
+        {
+          "short": "Recognise and treat hypos",
+          "detail": "Know symptoms; carry fast-acting glucose; use the 15 g rule.",
+          "accept": [
+            "know the signs of low sugar and how to treat it",
+            "hypo awareness and treatment",
+            "carry jelly beans or glucose tablets",
+            "rule of 15"
+          ]
+        },
+        {
+          "short": "Limit alcohol",
+          "detail": "Increases and masks hypoglycaemia.",
+          "accept": [
+            "reduce alcohol",
+            "avoid excess alcohol",
+            "drink in moderation",
+            "be careful with alcohol"
+          ]
+        },
+        {
+          "short": "'Above 5 to drive'",
+          "detail": "Check BGL before driving; don't drive if below 5 mmol/L (Austroads).",
+          "accept": [
+            "five to drive",
+            "check sugar before driving",
+            "don't drive if BGL under 5",
+            "test glucose before driving"
+          ]
+        },
+        {
+          "short": "Withhold on sick days",
+          "detail": "Stop if not eating or drinking; part of SADMANS.",
+          "accept": [
+            "sick day rules",
+            "stop if unwell and not eating",
+            "SADMANS",
+            "hold it when sick"
+          ]
+        }
+      ],
+      "explanation": "Counselling centres on hypoglycaemia prevention and response. Unlike metformin or SGLT2 inhibitors, sulfonylureas carry driving implications under Austroads standards.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "sulfonylureas--su-hypo-management",
+      "group": "Abdominal & endocrine",
+      "cluster": "Sulfonylureas",
+      "kind": "medication",
+      "yield": "core",
+      "question": "In sulfonylurea-induced hypoglycaemia, what is the immediate treatment, where should the patient be managed, what ongoing treatment and monitoring is needed, what would you add if hypoglycaemia recurs, and what would you do about the sulfonylurea?",
+      "items": [
+        {
+          "short": "Immediate glucose",
+          "detail": "Oral if conscious and able to swallow; otherwise IV glucose.",
+          "accept": [
+            "give glucose",
+            "fast-acting carbohydrate",
+            "IV dextrose",
+            "treat the hypo straight away",
+            "oral glucose or IV glucose"
+          ]
+        },
+        {
+          "short": "Admit for observation",
+          "detail": "Hypoglycaemia can recur for 24–72 h, especially with long-acting agents or CKD.",
+          "accept": [
+            "admit",
+            "observe in hospital",
+            "admission for monitoring",
+            "don't discharge from ED"
+          ]
+        },
+        {
+          "short": "Ongoing glucose and frequent BGL",
+          "detail": "IV glucose 10% infusion plus feeding, with hourly BGL initially.",
+          "accept": [
+            "dextrose infusion",
+            "10% dextrose infusion",
+            "hourly BSLs",
+            "regular glucose monitoring and feeding"
+          ]
+        },
+        {
+          "short": "Octreotide",
+          "detail": "For recurrent hypoglycaemia; suppresses further insulin release.",
+          "accept": [
+            "somatostatin analogue",
+            "Sandostatin"
+          ]
+        },
+        {
+          "short": "Review the sulfonylurea",
+          "detail": "Withhold, reduce dose or deprescribe; address precipitant such as AKI or poor intake.",
+          "accept": [
+            "stop the sulfonylurea",
+            "withhold gliclazide",
+            "deprescribe the SU",
+            "reduce the dose"
+          ]
+        }
+      ],
+      "explanation": "Unlike insulin hypos, sulfonylurea hypos are prolonged and recurrent, so the patient shouldn't be sent home after one glucose dose. Octreotide is the antidote for refractory cases.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "inflammatory-bowel-disease--uc-vs-crohns-features",
+      "group": "Abdominal & endocrine",
+      "cluster": "Inflammatory bowel disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How do you distinguish ulcerative colitis from Crohn's disease?",
+      "items": [
+        {
+          "short": "Distribution",
+          "detail": "UC: rectum, extending continuously proximally, colon only. Crohn's: mouth to anus, skip lesions, terminal ileum commonest.",
+          "accept": [
+            "continuous vs skip lesions",
+            "location of disease",
+            "UC colon only, Crohn's mouth to anus",
+            "skip lesions",
+            "extent of disease"
+          ]
+        },
+        {
+          "short": "Depth of inflammation",
+          "detail": "UC is mucosal only; Crohn's is transmural, causing fistulae, strictures and abscesses.",
+          "accept": [
+            "mucosal vs transmural",
+            "transmural inflammation",
+            "depth of involvement"
+          ]
+        },
+        {
+          "short": "Histology",
+          "detail": "UC: crypt abscesses, goblet cell depletion. Crohn's: non-caseating granulomas.",
+          "accept": [
+            "biopsy findings",
+            "granulomas",
+            "crypt abscesses",
+            "pathology"
+          ]
+        },
+        {
+          "short": "Perianal disease",
+          "detail": "Fistulae, abscesses and skin tags suggest Crohn's.",
+          "accept": [
+            "perianal fistulae",
+            "perianal involvement",
+            "anal fistulas and skin tags"
+          ]
+        },
+        {
+          "short": "Symptom pattern",
+          "detail": "UC: bloody diarrhoea, urgency, tenesmus. Crohn's: abdominal pain, weight loss, non-bloody diarrhoea, RIF mass.",
+          "accept": [
+            "clinical presentation",
+            "presenting symptoms",
+            "bloody diarrhoea vs abdominal pain and weight loss"
+          ]
+        },
+        {
+          "short": "Smoking",
+          "detail": "Smoking is protective in UC but worsens Crohn's and increases relapse; cessation is key in Crohn's.",
+          "accept": [
+            "smoking status",
+            "smoking protects in UC",
+            "smoking worsens Crohn's"
+          ]
+        }
+      ],
+      "explanation": "UC is continuous mucosal colonic disease starting at the rectum. Crohn's is patchy transmural disease anywhere in the gut, hence fistulae, strictures and perianal disease. Both raise colorectal cancer risk with longstanding colonic involvement.",
+      "provenance": "generated",
+      "sources": [
+        "Inflammatory Bowel Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "inflammatory-bowel-disease--acute-severe-uc-criteria",
+      "group": "Abdominal & endocrine",
+      "cluster": "Inflammatory bowel disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What criteria define an acute severe flare of ulcerative colitis?",
+      "items": [
+        {
+          "short": "Six or more bloody stools a day",
+          "detail": "Required criterion (Truelove and Witts), plus at least one systemic feature below.",
+          "accept": [
+            "≥6 bloody stools/day",
+            "at least six bloody stools per day",
+            "six or more bloody bowel motions daily",
+            "six-plus bloody diarrhoea episodes a day"
+          ]
+        },
+        {
+          "short": "Tachycardia",
+          "detail": "Heart rate >90 bpm.",
+          "accept": [
+            "heart rate over 90",
+            "pulse greater than 90",
+            "fast heart rate",
+            "HR >90"
+          ]
+        },
+        {
+          "short": "Fever",
+          "detail": "Temperature >37.8°C.",
+          "accept": [
+            "temperature over 37.8",
+            "pyrexia",
+            "febrile",
+            "raised temperature"
+          ]
+        },
+        {
+          "short": "Anaemia",
+          "detail": "Haemoglobin <105 g/L.",
+          "accept": [
+            "haemoglobin under 105",
+            "low haemoglobin",
+            "low Hb",
+            "Hb <105"
+          ]
+        },
+        {
+          "short": "Raised inflammatory markers",
+          "detail": "ESR >30 mm/h; CRP >30 mg/L is commonly used in practice.",
+          "accept": [
+            "raised ESR",
+            "ESR over 30",
+            "raised CRP",
+            "CRP over 30",
+            "elevated inflammatory markers"
+          ]
+        }
+      ],
+      "explanation": "Truelove and Witts: six or more bloody stools a day plus any sign of systemic toxicity means acute severe UC. This needs hospital admission, as it is a medical emergency with risk of toxic megacolon and colectomy.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "inflammatory-bowel-disease--ibd-extraintestinal",
+      "group": "Abdominal & endocrine",
+      "cluster": "Inflammatory bowel disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the extraintestinal manifestations of inflammatory bowel disease?",
+      "items": [
+        {
+          "short": "Arthritis",
+          "detail": "Commonest. Peripheral large-joint arthritis tracks disease activity; sacroiliitis/ankylosing spondylitis is independent of activity.",
+          "accept": [
+            "enteropathic arthritis",
+            "inflammatory arthropathy",
+            "peripheral arthritis",
+            "sacroiliitis",
+            "ankylosing spondylitis"
+          ]
+        },
+        {
+          "short": "Erythema nodosum",
+          "detail": "Tender red shin nodules; parallels disease activity.",
+          "accept": [
+            "EN",
+            "tender red nodules on the shins"
+          ]
+        },
+        {
+          "short": "Pyoderma gangrenosum",
+          "detail": "Painful necrotic ulcer with violaceous edge; often independent of activity.",
+          "accept": [
+            "PG",
+            "necrotic skin ulcer with a violaceous edge"
+          ]
+        },
+        {
+          "short": "Episcleritis and uveitis",
+          "detail": "Episcleritis follows flares; anterior uveitis is independent and needs urgent ophthalmology.",
+          "accept": [
+            "episcleritis and anterior uveitis",
+            "episcleritis and iritis",
+            "inflammatory eye disease such as episcleritis and uveitis"
+          ]
+        },
+        {
+          "short": "Primary sclerosing cholangitis",
+          "detail": "Mostly with UC; independent of activity; raises cholangiocarcinoma and colorectal cancer risk.",
+          "accept": [
+            "PSC",
+            "sclerosing cholangitis"
+          ]
+        },
+        {
+          "short": "Aphthous mouth ulcers",
+          "detail": "Especially Crohn's; follow disease activity.",
+          "accept": [
+            "mouth ulcers",
+            "oral ulcers",
+            "aphthous ulcers",
+            "aphthous stomatitis"
+          ]
+        },
+        {
+          "short": "Venous thromboembolism",
+          "detail": "Two- to threefold risk, highest during flares; give prophylaxis when admitted.",
+          "accept": [
+            "VTE",
+            "DVT and PE",
+            "venous blood clots",
+            "venous thrombosis"
+          ]
+        },
+        {
+          "short": "Osteoporosis",
+          "detail": "From steroids, inflammation and malabsorption; check BMD and vitamin D.",
+          "accept": [
+            "reduced bone mineral density",
+            "low bone density",
+            "bone loss",
+            "thin bones"
+          ]
+        }
+      ],
+      "explanation": "Remember joints, skin, eyes, liver and clots. Erythema nodosum, episcleritis, peripheral arthritis and mouth ulcers track flares. Axial arthritis, uveitis and PSC run independently of gut activity.",
+      "provenance": "generated",
+      "sources": [
+        "Inflammatory Bowel Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "inflammatory-bowel-disease--acute-severe-uc-management",
+      "group": "Abdominal & endocrine",
+      "cluster": "Inflammatory bowel disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In acute severe ulcerative colitis, what initial treatment, investigations and supportive care do you give, and how do you escalate if the patient fails to respond?",
+      "items": [
+        {
+          "short": "Admit, IV corticosteroids",
+          "detail": "Hydrocortisone 100 mg IV 6-hourly (or methylprednisolone IV); avoid oral steroids at this severity.",
+          "accept": [
+            "admit for IV steroids",
+            "IV hydrocortisone",
+            "IV methylprednisolone",
+            "intravenous steroids"
+          ]
+        },
+        {
+          "short": "VTE prophylaxis",
+          "detail": "Enoxaparin even with rectal bleeding; flares are highly prothrombotic.",
+          "accept": [
+            "DVT prophylaxis",
+            "thromboprophylaxis",
+            "prophylactic enoxaparin",
+            "prophylactic low molecular weight heparin",
+            "Clexane"
+          ]
+        },
+        {
+          "short": "Exclude infection",
+          "detail": "Stool culture and C. difficile toxin; look for CMV on flexible sigmoidoscopy biopsies.",
+          "accept": [
+            "rule out infective colitis",
+            "stool culture and C diff",
+            "send stool for MCS and C. difficile toxin",
+            "exclude infective causes including CMV"
+          ]
+        },
+        {
+          "short": "Abdominal X-ray",
+          "detail": "Look for toxic megacolon (transverse colon >5.5 cm) or perforation; repeat if deteriorating.",
+          "accept": [
+            "AXR",
+            "plain abdominal film",
+            "X-ray to look for toxic megacolon"
+          ]
+        },
+        {
+          "short": "Fluids, electrolytes, avoid precipitants",
+          "detail": "Correct K+ and Mg2+. Avoid opioids, antidiarrhoeals, anticholinergics and NSAIDs, as they precipitate megacolon.",
+          "accept": [
+            "IV fluids, replace potassium and magnesium, and stop drugs that cause megacolon",
+            "fluid and electrolyte replacement and avoid opioids and antidiarrhoeals",
+            "correct electrolytes and avoid loperamide, opioids, anticholinergics and NSAIDs"
+          ]
+        },
+        {
+          "short": "Joint gastro–surgical care",
+          "detail": "Involve the colorectal surgeons early; monitor stool chart, obs and CRP daily.",
+          "accept": [
+            "involve colorectal surgeons early",
+            "early surgical review",
+            "joint care between gastroenterology and surgery",
+            "joint medical and surgical management"
+          ]
+        },
+        {
+          "short": "Rescue therapy",
+          "detail": "If failing steroids by day 3, give infliximab or ciclosporin.",
+          "accept": [
+            "salvage therapy",
+            "infliximab or ciclosporin",
+            "second-line medical therapy if steroids fail"
+          ]
+        },
+        {
+          "short": "Colectomy",
+          "detail": "If rescue fails, or with toxic megacolon, perforation or massive haemorrhage.",
+          "accept": [
+            "subtotal colectomy",
+            "emergency colectomy",
+            "surgical removal of the colon"
+          ]
+        }
+      ],
+      "explanation": "Give IV steroids, clot prophylaxis, exclude infection and watch for megacolon. Reassess at day 3: persistent >8 stools/day, or 3–8 stools with CRP >45, predicts colectomy and triggers rescue therapy or surgery.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "inflammatory-bowel-disease--mild-moderate-uc-flare",
+      "group": "Abdominal & endocrine",
+      "cluster": "Inflammatory bowel disease",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What is the first-line treatment of a mild to moderate flare of ulcerative colitis, and what do you add if there is no response?",
+      "items": [
+        {
+          "short": "Oral mesalazine",
+          "detail": "High-dose oral 5-aminosalicylate, once daily, for extensive or left-sided disease.",
+          "accept": [
+            "oral 5-ASA",
+            "oral aminosalicylate",
+            "high-dose oral 5-aminosalicylate",
+            "oral mesalamine"
+          ]
+        },
+        {
+          "short": "Topical mesalazine",
+          "detail": "Suppositories for proctitis, enemas for left-sided colitis. Combined oral plus rectal therapy beats either alone.",
+          "accept": [
+            "rectal mesalazine",
+            "mesalazine suppositories",
+            "mesalazine enemas",
+            "topical 5-ASA",
+            "rectal 5-ASA"
+          ]
+        },
+        {
+          "short": "Oral prednisolone",
+          "detail": "Add if no response in 2–4 weeks; around 40 mg daily, tapered over about 8 weeks.",
+          "accept": [
+            "oral steroids",
+            "oral corticosteroids",
+            "prednisolone 40 mg"
+          ]
+        }
+      ],
+      "explanation": "In UC, 5-ASA (oral plus topical) is the mainstay for induction and maintenance, with steroids only for induction. Steroid-dependent or frequently relapsing disease needs a thiopurine or biologic.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "coeliac-disease--coeliac-serology",
+      "group": "Abdominal & endocrine",
+      "cluster": "Coeliac disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the first-line blood tests for suspected coeliac disease?",
+      "items": [
+        {
+          "short": "Tissue transglutaminase IgA",
+          "detail": "Recommended screening test, highly sensitive and specific; only valid while eating gluten.",
+          "accept": [
+            "tTG-IgA",
+            "anti-tTG",
+            "anti-tissue transglutaminase antibody",
+            "transglutaminase antibodies"
+          ]
+        },
+        {
+          "short": "Total serum IgA",
+          "detail": "IgA deficiency (more common in coeliacs) causes false-negative tTG-IgA.",
+          "accept": [
+            "total IgA",
+            "serum IgA level",
+            "IgA level to exclude IgA deficiency"
+          ]
+        },
+        {
+          "short": "Deamidated gliadin peptide IgG",
+          "detail": "Use if IgA deficient (or tTG-IgG).",
+          "accept": [
+            "DGP IgG",
+            "anti-DGP IgG",
+            "deamidated gliadin antibodies",
+            "IgG-based serology such as DGP or tTG IgG"
+          ]
+        }
+      ],
+      "explanation": "Test tTG-IgA plus total IgA while on gluten (at least 6 weeks of daily gluten, about 4 slices of bread for adults), with IgG-based tests if IgA deficient. If already gluten-free, a negative HLA-DQ2/DQ8 result effectively excludes coeliac disease, but a positive one does not diagnose it.",
+      "provenance": "generated",
+      "sources": [
+        "Coeliac Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "coeliac-disease--coeliac-biopsy-findings",
+      "group": "Abdominal & endocrine",
+      "cluster": "Coeliac disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What findings on duodenal biopsy confirm coeliac disease?",
+      "items": [
+        {
+          "short": "Intraepithelial lymphocytosis",
+          "detail": "Earliest change (Marsh 1); increased lymphocytes within the villous epithelium.",
+          "accept": [
+            "increased intraepithelial lymphocytes",
+            "raised IELs",
+            "lymphocytes infiltrating the epithelium",
+            "Marsh 1 change"
+          ]
+        },
+        {
+          "short": "Crypt hyperplasia",
+          "detail": "Elongated, hyperplastic crypts (Marsh 2).",
+          "accept": [
+            "hyperplastic crypts",
+            "elongated crypts",
+            "crypt elongation"
+          ]
+        },
+        {
+          "short": "Villous atrophy",
+          "detail": "Partial to total villous blunting (Marsh 3); can recover on a gluten-free diet.",
+          "accept": [
+            "blunted villi",
+            "flattened villi",
+            "villous blunting",
+            "loss of villi"
+          ]
+        }
+      ],
+      "explanation": "Gastroscopy with multiple duodenal biopsies (about 4 from D2 plus 1–2 from the bulb), taken while on gluten, confirms the diagnosis in adults. Changes can be patchy, hence multiple biopsies. Some paediatric patients with very high tTG and positive EMA may be diagnosed without biopsy under specialist care.",
+      "provenance": "generated",
+      "sources": [
+        "Coeliac Disease",
+        "Biopsy"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "coeliac-disease--coeliac-associations",
+      "group": "Abdominal & endocrine",
+      "cluster": "Coeliac disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What conditions are associated with coeliac disease (i.e. who should you test)?",
+      "items": [
+        {
+          "short": "Type 1 diabetes",
+          "detail": "Roughly 5–10% have coeliac disease; screen at diagnosis and periodically.",
+          "accept": [
+            "type 1 diabetes mellitus",
+            "T1DM",
+            "insulin-dependent diabetes"
+          ]
+        },
+        {
+          "short": "Autoimmune thyroid disease",
+          "detail": "Hashimoto's and Graves' are both associated.",
+          "accept": [
+            "Hashimoto's thyroiditis",
+            "Graves' disease",
+            "autoimmune thyroiditis",
+            "thyroid autoimmunity"
+          ]
+        },
+        {
+          "short": "Dermatitis herpetiformis",
+          "detail": "Itchy vesicles on extensor surfaces; skin form of coeliac disease, essentially diagnostic.",
+          "accept": [
+            "DH",
+            "itchy blistering rash on elbows and knees",
+            "skin form of coeliac disease"
+          ]
+        },
+        {
+          "short": "First-degree relatives",
+          "detail": "About 10% risk; offer serology (or HLA typing).",
+          "accept": [
+            "family history of coeliac disease",
+            "parents, siblings or children with coeliac",
+            "affected first-degree family members"
+          ]
+        },
+        {
+          "short": "Selective IgA deficiency",
+          "detail": "Increased prevalence; also causes false-negative IgA serology.",
+          "accept": [
+            "IgA deficiency",
+            "low IgA"
+          ]
+        },
+        {
+          "short": "Down and Turner syndromes",
+          "detail": "Increased prevalence; screen these patients.",
+          "accept": [
+            "Down syndrome and Turner syndrome",
+            "trisomy 21 and Turner syndrome",
+            "Down's and Turner's"
+          ]
+        },
+        {
+          "short": "Autoimmune liver disease",
+          "detail": "Autoimmune hepatitis, PBC; also unexplained raised transaminases.",
+          "accept": [
+            "autoimmune hepatitis",
+            "primary biliary cholangitis",
+            "PBC",
+            "unexplained raised transaminases",
+            "unexplained raised LFTs"
+          ]
+        }
+      ],
+      "explanation": "Coeliac disease clusters with other autoimmune diseases, chromosomal syndromes and family members, all sharing HLA-DQ2/DQ8 susceptibility. Many cases are silent, so have a low threshold to test these groups.",
+      "provenance": "generated",
+      "sources": [
+        "Coeliac Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "coeliac-disease--coeliac-complications",
+      "group": "Abdominal & endocrine",
+      "cluster": "Coeliac disease",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the complications of untreated coeliac disease?",
+      "items": [
+        {
+          "short": "Iron deficiency anaemia",
+          "detail": "Proximal small bowel malabsorption; also folate and B12 deficiency.",
+          "accept": [
+            "iron deficiency",
+            "IDA",
+            "low iron anaemia"
+          ]
+        },
+        {
+          "short": "Osteoporosis",
+          "detail": "Calcium and vitamin D malabsorption; check BMD at diagnosis in adults.",
+          "accept": [
+            "low bone density",
+            "reduced BMD",
+            "metabolic bone disease",
+            "bone loss"
+          ]
+        },
+        {
+          "short": "Enteropathy-associated T-cell lymphoma",
+          "detail": "Main malignancy risk; consider if symptoms return despite a strict gluten-free diet.",
+          "accept": [
+            "EATL",
+            "small bowel lymphoma",
+            "intestinal T-cell lymphoma",
+            "T-cell lymphoma of the gut"
+          ]
+        },
+        {
+          "short": "Small bowel adenocarcinoma",
+          "detail": "Rare but increased risk.",
+          "accept": [
+            "small bowel cancer",
+            "small intestinal adenocarcinoma",
+            "adenocarcinoma of the small intestine"
+          ]
+        },
+        {
+          "short": "Hyposplenism",
+          "detail": "Offer pneumococcal vaccination.",
+          "accept": [
+            "functional hyposplenism",
+            "splenic atrophy",
+            "reduced splenic function",
+            "functional asplenia"
+          ]
+        },
+        {
+          "short": "Infertility and pregnancy complications",
+          "detail": "Subfertility, miscarriage, low birth weight.",
+          "accept": [
+            "subfertility",
+            "reduced fertility and adverse pregnancy outcomes",
+            "miscarriage and low birth weight"
+          ]
+        }
+      ],
+      "explanation": "Most complications come from malabsorption, chronic inflammation or hyposplenism. A strict lifelong gluten-free diet reduces the risks, including lymphoma.",
+      "provenance": "generated",
+      "sources": [
+        "Coeliac Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "coeliac-disease--coeliac-management",
+      "group": "Abdominal & endocrine",
+      "cluster": "Coeliac disease",
+      "kind": "condition",
+      "yield": "core",
+      "question": "How is newly diagnosed coeliac disease managed?",
+      "items": [
+        {
+          "short": "Lifelong strict gluten-free diet",
+          "detail": "Avoid wheat, barley, rye and (in Australia) oats; watch for cross-contamination.",
+          "accept": [
+            "gluten-free diet",
+            "GFD",
+            "avoid wheat, barley and rye",
+            "cut out gluten for life"
+          ]
+        },
+        {
+          "short": "Dietitian referral",
+          "detail": "Education on hidden gluten and nutritional adequacy; Coeliac Australia membership.",
+          "accept": [
+            "refer to a dietitian",
+            "see a dietitian",
+            "dietetic review",
+            "dietitian education"
+          ]
+        },
+        {
+          "short": "Correct deficiencies",
+          "detail": "Iron, folate, B12, calcium and vitamin D; check bone density.",
+          "accept": [
+            "treat nutritional deficiencies",
+            "replace iron, folate and B12",
+            "supplement calcium and vitamin D",
+            "vitamin and mineral replacement"
+          ]
+        },
+        {
+          "short": "Pneumococcal vaccination",
+          "detail": "Because of functional hyposplenism.",
+          "accept": [
+            "pneumococcal vaccine",
+            "Pneumovax",
+            "vaccinate against pneumococcus"
+          ]
+        },
+        {
+          "short": "Monitor serology",
+          "detail": "Repeat tTG-IgA at 6–12 months; consider repeat biopsy to confirm mucosal healing.",
+          "accept": [
+            "repeat tTG",
+            "repeat coeliac serology at 6 to 12 months",
+            "follow-up antibody levels",
+            "recheck tTG-IgA"
+          ]
+        },
+        {
+          "short": "Screen first-degree relatives",
+          "detail": "Serology (or HLA typing) for parents, siblings and children.",
+          "accept": [
+            "test family members",
+            "screen parents, siblings and children",
+            "family screening",
+            "offer serology to first-degree relatives"
+          ]
+        }
+      ],
+      "explanation": "The gluten-free diet is the only treatment. Falling tTG titres show adherence, and persistent symptoms usually mean ongoing gluten exposure before refractory disease or lymphoma is considered.",
+      "provenance": "generated",
+      "sources": [
+        "Coeliac Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cirrhosis--cirrhosis-decompensation",
+      "group": "Abdominal & endocrine",
+      "cluster": "Cirrhosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the features of decompensated cirrhosis?",
+      "items": [
+        {
+          "short": "Ascites",
+          "detail": "Commonest decompensating event; from portal hypertension, sodium retention and hypoalbuminaemia.",
+          "accept": [
+            "fluid in the abdomen",
+            "abdominal fluid",
+            "free fluid in the peritoneum"
+          ]
+        },
+        {
+          "short": "Variceal haemorrhage",
+          "detail": "Haematemesis or melaena from oesophageal or gastric varices; high mortality.",
+          "accept": [
+            "variceal bleed",
+            "bleeding varices",
+            "bleeding oesophageal varices",
+            "upper GI bleed from varices"
+          ]
+        },
+        {
+          "short": "Hepatic encephalopathy",
+          "detail": "Confusion, asterixis, drowsiness through to coma.",
+          "accept": [
+            "HE",
+            "encephalopathy",
+            "portosystemic encephalopathy",
+            "confusion from liver failure"
+          ]
+        },
+        {
+          "short": "Jaundice",
+          "detail": "Reflects failing hepatocellular synthetic and excretory function.",
+          "accept": [
+            "icterus",
+            "yellow skin and eyes",
+            "hyperbilirubinaemia",
+            "raised bilirubin"
+          ]
+        },
+        {
+          "short": "Spontaneous bacterial peritonitis",
+          "detail": "Ascitic neutrophils >250 cells/microlitre; may be subtle, so tap any admitted patient with ascites.",
+          "accept": [
+            "SBP",
+            "infected ascites",
+            "bacterial infection of ascitic fluid"
+          ]
+        },
+        {
+          "short": "Hepatorenal syndrome",
+          "detail": "AKI in advanced cirrhosis without another cause; poor prognosis.",
+          "accept": [
+            "HRS",
+            "HRS-AKI",
+            "kidney failure caused by liver disease",
+            "renal failure in cirrhosis without another cause"
+          ]
+        }
+      ],
+      "explanation": "Decompensation is defined by ascites, variceal bleeding, encephalopathy or jaundice. It marks a sharp drop in survival and should prompt transplant consideration.",
+      "provenance": "generated",
+      "sources": [
+        "Cirrhosis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cirrhosis--cirrhosis-causes",
+      "group": "Abdominal & endocrine",
+      "cluster": "Cirrhosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the causes of cirrhosis?",
+      "items": [
+        {
+          "short": "Alcohol-related liver disease",
+          "detail": "Leading cause in Australia.",
+          "accept": [
+            "alcohol",
+            "alcoholic liver disease",
+            "ARLD",
+            "chronic alcohol excess"
+          ]
+        },
+        {
+          "short": "MASLD",
+          "detail": "Metabolic dysfunction-associated steatotic liver disease (formerly NAFLD); obesity, diabetes, dyslipidaemia.",
+          "accept": [
+            "NAFLD",
+            "non-alcoholic fatty liver disease",
+            "metabolic dysfunction-associated steatotic liver disease",
+            "MASH",
+            "NASH"
+          ]
+        },
+        {
+          "short": "Chronic hepatitis B",
+          "detail": "Higher prevalence in people born in Asia-Pacific and in Aboriginal and Torres Strait Islander people.",
+          "accept": [
+            "hepatitis B",
+            "hep B",
+            "HBV"
+          ]
+        },
+        {
+          "short": "Chronic hepatitis C",
+          "detail": "Curable with direct-acting antivirals; injecting drug use is the main risk.",
+          "accept": [
+            "hepatitis C",
+            "hep C",
+            "HCV"
+          ]
+        },
+        {
+          "short": "Haemochromatosis",
+          "detail": "Check ferritin and transferrin saturation; HFE C282Y homozygosity.",
+          "accept": [
+            "hereditary haemochromatosis",
+            "HFE haemochromatosis",
+            "genetic iron overload"
+          ]
+        },
+        {
+          "short": "Autoimmune liver disease",
+          "detail": "Autoimmune hepatitis, primary biliary cholangitis, primary sclerosing cholangitis.",
+          "accept": [
+            "autoimmune hepatitis",
+            "primary biliary cholangitis",
+            "PBC",
+            "primary sclerosing cholangitis",
+            "PSC"
+          ]
+        },
+        {
+          "short": "Wilson disease and alpha-1 antitrypsin deficiency",
+          "detail": "Consider in young patients; check caeruloplasmin and alpha-1 antitrypsin level.",
+          "accept": [
+            "Wilson disease, alpha-1 antitrypsin",
+            "Wilson's disease and A1AT deficiency",
+            "Wilson's and alpha-1 antitrypsin deficiency",
+            "copper overload and alpha-1 antitrypsin deficiency"
+          ]
+        }
+      ],
+      "explanation": "Alcohol, MASLD and viral hepatitis cause most cirrhosis. A full liver screen looks for the treatable rest: iron studies, autoantibodies, immunoglobulins, caeruloplasmin and alpha-1 antitrypsin.",
+      "provenance": "generated",
+      "sources": [
+        "Cirrhosis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cirrhosis--cirrhosis-surveillance",
+      "group": "Abdominal & endocrine",
+      "cluster": "Cirrhosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What ongoing surveillance does a patient with cirrhosis need?",
+      "items": [
+        {
+          "short": "HCC surveillance",
+          "detail": "Liver ultrasound every 6 months, with or without AFP.",
+          "accept": [
+            "six-monthly liver ultrasound",
+            "hepatocellular carcinoma surveillance",
+            "liver cancer screening",
+            "HCC screening"
+          ]
+        },
+        {
+          "short": "Variceal screening",
+          "detail": "Gastroscopy at diagnosis; skip if elastography <20 kPa and platelets >150 × 10⁹/L.",
+          "accept": [
+            "screening gastroscopy",
+            "endoscopy to look for varices",
+            "OGD for varices",
+            "screening for oesophageal varices"
+          ]
+        },
+        {
+          "short": "Bone mineral density",
+          "detail": "Osteoporosis is common in cirrhosis; DEXA scan.",
+          "accept": [
+            "DEXA scan",
+            "DXA",
+            "bone density scan",
+            "osteoporosis screening"
+          ]
+        },
+        {
+          "short": "Prognostic scoring",
+          "detail": "Regular Child-Pugh and MELD to guide transplant referral.",
+          "accept": [
+            "Child-Pugh score",
+            "MELD score",
+            "Child-Pugh and MELD",
+            "severity scoring to guide transplant referral"
+          ]
+        }
+      ],
+      "explanation": "Six-monthly ultrasound for hepatocellular carcinoma is the classic answer. Variceal screening identifies patients who need a non-selective beta-blocker (carvedilol) or band ligation.",
+      "provenance": "generated",
+      "sources": [
+        "Cirrhosis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cirrhosis--hepatic-encephalopathy-precipitants",
+      "group": "Abdominal & endocrine",
+      "cluster": "Cirrhosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What precipitates hepatic encephalopathy in a patient with cirrhosis?",
+      "items": [
+        {
+          "short": "Infection",
+          "detail": "Including SBP, UTI and pneumonia; do a septic screen and ascitic tap.",
+          "accept": [
+            "sepsis",
+            "infections",
+            "infective precipitant"
+          ]
+        },
+        {
+          "short": "GI bleeding",
+          "detail": "Blood protein load in the gut increases ammonia production.",
+          "accept": [
+            "gastrointestinal bleed",
+            "GI haemorrhage",
+            "upper GI bleed",
+            "variceal bleed"
+          ]
+        },
+        {
+          "short": "Constipation",
+          "detail": "Increased gut ammonia absorption; ensure adequate lactulose.",
+          "accept": [
+            "not opening bowels",
+            "reduced bowel movements",
+            "bowels not moving"
+          ]
+        },
+        {
+          "short": "Electrolyte disturbance and dehydration",
+          "detail": "Hypokalaemia, hyponatraemia, overdiuresis, AKI.",
+          "accept": [
+            "electrolyte imbalance and dehydration",
+            "fluid and electrolyte imbalance",
+            "hypokalaemia or hyponatraemia",
+            "overdiuresis"
+          ]
+        },
+        {
+          "short": "Sedatives and opioids",
+          "detail": "Benzodiazepines are a classic culprit.",
+          "accept": [
+            "benzodiazepines",
+            "sedating drugs",
+            "opiates",
+            "CNS depressant drugs"
+          ]
+        },
+        {
+          "short": "Alcohol",
+          "detail": "Ongoing intake, binge or withdrawal.",
+          "accept": [
+            "alcohol binge",
+            "alcohol withdrawal",
+            "ongoing drinking"
+          ]
+        },
+        {
+          "short": "TIPS insertion",
+          "detail": "Shunts portal blood past the liver, so ammonia bypasses hepatic clearance.",
+          "accept": [
+            "TIPS",
+            "TIPSS",
+            "transjugular intrahepatic portosystemic shunt",
+            "portosystemic shunt procedure"
+          ]
+        }
+      ],
+      "explanation": "Encephalopathy is almost always precipitated, so find and treat the trigger. Treat with lactulose titrated to 2–3 soft stools daily, adding rifaximin for recurrence.",
+      "provenance": "generated",
+      "sources": [
+        "Cirrhosis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cirrhosis--child-pugh-components",
+      "group": "Abdominal & endocrine",
+      "cluster": "Cirrhosis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the components of the Child-Pugh score?",
+      "items": [
+        {
+          "short": "Bilirubin",
+          "detail": "Rising bilirubin reflects excretory failure.",
+          "accept": [
+            "serum bilirubin",
+            "bili"
+          ]
+        },
+        {
+          "short": "Albumin",
+          "detail": "Low albumin reflects synthetic failure.",
+          "accept": [
+            "serum albumin"
+          ]
+        },
+        {
+          "short": "INR",
+          "detail": "Prolonged INR reflects synthetic failure of clotting factors.",
+          "accept": [
+            "prothrombin time",
+            "PT",
+            "international normalised ratio"
+          ]
+        },
+        {
+          "short": "Ascites",
+          "detail": "Graded none, mild or moderate–severe.",
+          "accept": [
+            "fluid in the abdomen",
+            "abdominal fluid"
+          ]
+        },
+        {
+          "short": "Encephalopathy",
+          "detail": "Graded none, grade 1–2, or grade 3–4.",
+          "accept": [
+            "hepatic encephalopathy",
+            "HE"
+          ]
+        }
+      ],
+      "explanation": "Remember ABCDE: albumin, bilirubin, clotting (INR), distension (ascites), encephalopathy. Class A, B or C predicts survival. MELD (bilirubin, INR, creatinine, plus sodium) is used for transplant prioritisation.",
+      "provenance": "generated",
+      "sources": [
+        "Cirrhosis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "levothyroxine--levothyroxine-action-indications",
+      "group": "Abdominal & endocrine",
+      "cluster": "Levothyroxine",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are the indications for levothyroxine?",
+      "items": [
+        {
+          "short": "Primary hypothyroidism",
+          "detail": "Most commonly Hashimoto's thyroiditis; restores euthyroid state and relieves symptoms.",
+          "accept": [
+            "Hashimoto's thyroiditis",
+            "autoimmune hypothyroidism",
+            "primary underactive thyroid",
+            "primary thyroid failure"
+          ]
+        },
+        {
+          "short": "After thyroidectomy or radioiodine",
+          "detail": "Replacement once the gland has been removed or ablated.",
+          "accept": [
+            "post-thyroidectomy",
+            "after thyroid surgery",
+            "after radioactive iodine",
+            "post-ablation hypothyroidism"
+          ]
+        },
+        {
+          "short": "Central (secondary) hypothyroidism",
+          "detail": "Pituitary/hypothalamic disease; replace glucocorticoid first if ACTH deficient.",
+          "accept": [
+            "central hypothyroidism",
+            "secondary hypothyroidism",
+            "pituitary hypothyroidism",
+            "hypothalamic hypothyroidism",
+            "TSH deficiency"
+          ]
+        },
+        {
+          "short": "Selected subclinical hypothyroidism",
+          "detail": "E.g. pregnancy/planning pregnancy, TSH persistently >10 mU/L, or symptomatic patients.",
+          "accept": [
+            "subclinical hypothyroidism",
+            "some cases of subclinical hypothyroidism",
+            "raised TSH with normal T4"
+          ]
+        },
+        {
+          "short": "TSH suppression in thyroid cancer",
+          "detail": "Higher doses after differentiated thyroid cancer treatment, specialist-directed.",
+          "accept": [
+            "thyroid cancer",
+            "differentiated thyroid cancer",
+            "suppressing TSH after thyroid cancer"
+          ]
+        }
+      ],
+      "explanation": "Levothyroxine is synthetic T4, converted peripherally to active T3. It is used whenever the thyroid can't make enough hormone, and at higher doses to suppress TSH in differentiated thyroid cancer.",
+      "provenance": "vault",
+      "sources": [
+        "Levothyroxine"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "levothyroxine--levothyroxine-how-to-take",
+      "group": "Abdominal & endocrine",
+      "cluster": "Levothyroxine",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What instructions should a patient be given on taking levothyroxine: how often, relation to food and drink, timing consistency, spacing from other medicines, and how long to continue?",
+      "items": [
+        {
+          "short": "Once daily",
+          "detail": "Long half-life (about 7 days) gives stable levels with a single daily dose.",
+          "accept": [
+            "once a day",
+            "single daily dose",
+            "OD"
+          ]
+        },
+        {
+          "short": "Empty stomach with water",
+          "detail": "30–60 minutes before breakfast; food, coffee and milk reduce absorption.",
+          "accept": [
+            "on an empty stomach",
+            "before breakfast",
+            "30 to 60 minutes before food",
+            "away from food and coffee"
+          ]
+        },
+        {
+          "short": "Same time every day",
+          "detail": "Consistency matters; bedtime dosing at least 2–3 hours after the last meal is an alternative.",
+          "accept": [
+            "same time daily",
+            "consistent timing",
+            "at the same time each day"
+          ]
+        },
+        {
+          "short": "Separate from binding drugs",
+          "detail": "Calcium, iron, antacids at least 4 hours apart.",
+          "accept": [
+            "separate from calcium and iron",
+            "4 hours apart from antacids",
+            "don't take with calcium or iron"
+          ]
+        },
+        {
+          "short": "Lifelong treatment",
+          "detail": "Thyroid is unlikely to recover. Don't stop or change the dose without medical advice.",
+          "accept": [
+            "for life",
+            "lifelong",
+            "indefinitely",
+            "don't stop taking it"
+          ]
+        }
+      ],
+      "explanation": "Take it once daily on an empty stomach, consistently, and away from calcium and iron. For most patients it is lifelong.",
+      "provenance": "vault",
+      "sources": [
+        "Levothyroxine"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "levothyroxine--levothyroxine-expected-effects",
+      "group": "Abdominal & endocrine",
+      "cluster": "Levothyroxine",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What time course of benefit should a patient starting levothyroxine expect?",
+      "items": [
+        {
+          "short": "Early improvement in 2–6 weeks",
+          "detail": "Energy, mood, cold intolerance and constipation improve gradually over the first weeks.",
+          "accept": [
+            "feel better within a few weeks",
+            "symptoms improve over 2 to 6 weeks",
+            "starts working in a few weeks"
+          ]
+        },
+        {
+          "short": "Steady state at about 6 weeks",
+          "detail": "Reflects the ~7-day half-life; TSH is rechecked then and the dose adjusted.",
+          "accept": [
+            "levels stabilise at 6 weeks",
+            "takes about 6 weeks to reach steady state",
+            "TSH rechecked at 6 weeks"
+          ]
+        },
+        {
+          "short": "Full effect takes months",
+          "detail": "Skin, hair and weight changes may take several months to settle.",
+          "accept": [
+            "full benefit after several months",
+            "hair and skin take months to improve",
+            "weight takes months to settle"
+          ]
+        },
+        {
+          "short": "Some symptoms may persist early on",
+          "detail": "Usually mean the dose is still being titrated, not that treatment is failing.",
+          "accept": [
+            "early persisting symptoms expected",
+            "symptoms may not go straight away",
+            "ongoing symptoms while the dose is titrated"
+          ]
+        }
+      ],
+      "explanation": "Benefit is gradual because T4 takes about 6 weeks to reach steady state. Set expectations so patients don't stop or self-adjust early.",
+      "provenance": "vault",
+      "sources": [
+        "Levothyroxine"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "levothyroxine--levothyroxine-adverse-effects",
+      "group": "Abdominal & endocrine",
+      "cluster": "Levothyroxine",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the adverse effects of levothyroxine?",
+      "items": [
+        {
+          "short": "Palpitations and tachycardia",
+          "detail": "From over-replacement. May precipitate atrial fibrillation, especially in older patients.",
+          "accept": [
+            "palpitations",
+            "fast heart rate",
+            "racing heart",
+            "tachycardia"
+          ]
+        },
+        {
+          "short": "Angina",
+          "detail": "Increased myocardial oxygen demand in ischaemic heart disease, so start low.",
+          "accept": [
+            "cardiac chest pain",
+            "chest pain",
+            "myocardial ischaemia"
+          ]
+        },
+        {
+          "short": "Tremor, anxiety, insomnia",
+          "detail": "Hyperthyroid symptoms signal the dose is too high.",
+          "accept": [
+            "tremor",
+            "shakiness",
+            "jittery and anxious",
+            "nervousness and poor sleep"
+          ]
+        },
+        {
+          "short": "Heat intolerance and sweating",
+          "detail": "Classic over-replacement symptom.",
+          "accept": [
+            "feeling hot",
+            "excessive sweating",
+            "heat intolerance"
+          ]
+        },
+        {
+          "short": "Weight loss and diarrhoea",
+          "detail": "Increased metabolic rate and gut motility from excess dose.",
+          "accept": [
+            "losing weight",
+            "loose stools",
+            "weight loss"
+          ]
+        },
+        {
+          "short": "Osteoporosis",
+          "detail": "Long-term over-replacement (suppressed TSH) accelerates bone loss, especially in postmenopausal women.",
+          "accept": [
+            "bone loss",
+            "reduced bone density",
+            "increased fracture risk"
+          ]
+        },
+        {
+          "short": "Hypersensitivity (rare)",
+          "detail": "Rash, pruritus or urticaria, usually to tablet excipients.",
+          "accept": [
+            "allergic reaction",
+            "rash",
+            "urticaria",
+            "itching"
+          ]
+        }
+      ],
+      "explanation": "Adverse effects are almost all dose-related, so they look like hyperthyroidism. Chronic over-replacement risks AF and osteoporosis.",
+      "provenance": "vault",
+      "sources": [
+        "Levothyroxine"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "levothyroxine--levothyroxine-monitoring",
+      "group": "Abdominal & endocrine",
+      "cluster": "Levothyroxine",
+      "kind": "medication",
+      "yield": "high",
+      "question": "For monitoring levothyroxine therapy, give the main test and its target, when to recheck after starting or changing the dose, how often once stable, what to measure instead in central hypothyroidism, and what to review clinically.",
+      "items": [
+        {
+          "short": "TSH",
+          "detail": "Main test in primary hypothyroidism; aim for TSH within the reference range.",
+          "accept": [
+            "thyroid stimulating hormone",
+            "serum TSH",
+            "TFTs",
+            "thyroid function tests"
+          ]
+        },
+        {
+          "short": "Recheck 6 weeks after starting or changing the dose",
+          "detail": "Time for T4 to reach steady state before reassessing.",
+          "accept": [
+            "6 weeks after start/dose change",
+            "recheck at 6 weeks",
+            "six weeks after any dose adjustment"
+          ]
+        },
+        {
+          "short": "Annually once stable",
+          "detail": "Repeat TSH every 12 months, or sooner if symptoms or circumstances change.",
+          "accept": [
+            "yearly",
+            "once a year",
+            "every 12 months when stable"
+          ]
+        },
+        {
+          "short": "Free T4 in central hypothyroidism",
+          "detail": "TSH is unreliable in pituitary disease, so titrate to free T4.",
+          "accept": [
+            "free T4 in pituitary disease",
+            "fT4 in secondary hypothyroidism",
+            "use T4 not TSH in central disease"
+          ]
+        },
+        {
+          "short": "Clinical review",
+          "detail": "Symptoms, heart rate, weight. Recheck TSH in pregnancy, after a brand change or with new interacting drugs.",
+          "accept": [
+            "symptom review",
+            "clinical assessment",
+            "check heart rate and weight"
+          ]
+        }
+      ],
+      "explanation": "Titrate to TSH, checked about 6 weeks after any change and then yearly once stable. Use free T4 when the pituitary is the problem.",
+      "provenance": "vault",
+      "sources": [
+        "Levothyroxine"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "levothyroxine--levothyroxine-interactions",
+      "group": "Abdominal & endocrine",
+      "cluster": "Levothyroxine",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the important drug interactions of levothyroxine?",
+      "items": [
+        {
+          "short": "Calcium and iron supplements",
+          "detail": "Bind levothyroxine in the gut; separate by at least 4 hours.",
+          "accept": [
+            "calcium and iron",
+            "calcium carbonate and ferrous sulfate",
+            "iron tablets and calcium"
+          ]
+        },
+        {
+          "short": "Antacids, sucralfate, bile acid binders",
+          "detail": "Aluminium/magnesium antacids and cholestyramine reduce absorption; separate doses.",
+          "accept": [
+            "antacids",
+            "cholestyramine",
+            "bile acid sequestrants",
+            "sucralfate"
+          ]
+        },
+        {
+          "short": "Proton pump inhibitors",
+          "detail": "Reduced gastric acid impairs absorption; may need a higher dose.",
+          "accept": [
+            "PPIs",
+            "omeprazole",
+            "lansoprazole"
+          ]
+        },
+        {
+          "short": "Enzyme inducers",
+          "detail": "Carbamazepine, phenytoin, rifampicin increase clearance, so the dose requirement rises.",
+          "accept": [
+            "liver enzyme inducers",
+            "CYP450 inducers",
+            "carbamazepine",
+            "phenytoin",
+            "rifampicin"
+          ]
+        },
+        {
+          "short": "Warfarin",
+          "detail": "Increased anticoagulant effect as thyroid status normalises; monitor INR.",
+          "accept": [
+            "warfarin raises INR",
+            "increased warfarin effect"
+          ]
+        },
+        {
+          "short": "Oestrogens",
+          "detail": "Oral contraceptives and HRT raise binding globulin, increasing dose requirement.",
+          "accept": [
+            "oral contraceptive pill",
+            "the pill",
+            "HRT",
+            "estrogen"
+          ]
+        },
+        {
+          "short": "Amiodarone",
+          "detail": "Can cause hypo- or hyperthyroidism; monitor thyroid function.",
+          "accept": [
+            "amio"
+          ]
+        }
+      ],
+      "explanation": "Absorption interactions (calcium, iron, antacids, PPIs) are the most common, so separate doses. Enzyme inducers and oestrogens raise requirements, and warfarin effect increases.",
+      "provenance": "vault",
+      "sources": [
+        "Levothyroxine"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "levothyroxine--levothyroxine-precautions-contraindications",
+      "group": "Abdominal & endocrine",
+      "cluster": "Levothyroxine",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the contraindications and precautions for levothyroxine?",
+      "items": [
+        {
+          "short": "Untreated adrenal insufficiency",
+          "detail": "Start corticosteroids first; thyroxine alone can precipitate adrenal crisis.",
+          "accept": [
+            "adrenal insufficiency",
+            "Addison's disease",
+            "hypoadrenalism",
+            "give steroids before thyroxine"
+          ]
+        },
+        {
+          "short": "Thyrotoxicosis",
+          "detail": "Contraindicated in untreated hyperthyroidism.",
+          "accept": [
+            "hyperthyroidism",
+            "overactive thyroid",
+            "untreated hyperthyroidism"
+          ]
+        },
+        {
+          "short": "Ischaemic heart disease or elderly",
+          "detail": "Start low (e.g. 25 microgram daily) and titrate slowly to avoid angina, MI or arrhythmia.",
+          "accept": [
+            "IHD or elderly",
+            "coronary artery disease or older patients",
+            "start low and go slow in heart disease",
+            "cardiac disease or elderly"
+          ]
+        },
+        {
+          "short": "Pregnancy",
+          "detail": "Requirement rises 25–30%; increase dose when pregnancy is confirmed and monitor TSH 4-weekly.",
+          "accept": [
+            "pregnant women",
+            "increase dose in pregnancy"
+          ]
+        },
+        {
+          "short": "Osteoporosis and AF risk",
+          "detail": "Avoid over-replacement, especially in older or postmenopausal patients.",
+          "accept": [
+            "bone loss and atrial fibrillation risk",
+            "fracture and AF risk with over-replacement",
+            "avoid over-replacement"
+          ]
+        }
+      ],
+      "explanation": "Exclude adrenal insufficiency before starting. Start low and go slow in cardiac disease and older people, and increase the dose early in pregnancy.",
+      "provenance": "vault",
+      "sources": [
+        "Levothyroxine"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "levothyroxine--levothyroxine-supplementary-advice",
+      "group": "Abdominal & endocrine",
+      "cluster": "Levothyroxine",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What additional advice should you give a patient starting levothyroxine?",
+      "items": [
+        {
+          "short": "Missed dose",
+          "detail": "Take when remembered unless close to the next dose, then skip; never double up.",
+          "accept": [
+            "don't double up",
+            "take it when you remember",
+            "skip if near the next dose"
+          ]
+        },
+        {
+          "short": "Stay on the same brand",
+          "detail": "Brands aren't always interchangeable. Recheck TSH about 6 weeks after any switch.",
+          "accept": [
+            "don't switch brands",
+            "keep the same manufacturer",
+            "brand consistency"
+          ]
+        },
+        {
+          "short": "Tell doctor if pregnant or planning",
+          "detail": "Dose usually needs increasing early in pregnancy.",
+          "accept": [
+            "tell us if pregnant or trying for a baby",
+            "let the doctor know about pregnancy plans",
+            "inform doctor if planning pregnancy"
+          ]
+        },
+        {
+          "short": "Report over-replacement symptoms",
+          "detail": "Palpitations, chest pain, tremor or weight loss mean seek review.",
+          "accept": [
+            "report palpitations or chest pain",
+            "seek help if symptoms of too high a dose",
+            "report hyperthyroid symptoms"
+          ]
+        },
+        {
+          "short": "Tell prescribers and pharmacists",
+          "detail": "New medicines or supplements (calcium, iron) may affect absorption or dose.",
+          "accept": [
+            "tell the pharmacist you take it",
+            "mention it before starting new medicines",
+            "check before taking new supplements"
+          ]
+        },
+        {
+          "short": "Store as labelled",
+          "detail": "Keep in the original blister pack, below 25 °C, away from heat and moisture.",
+          "accept": [
+            "keep in original packaging",
+            "store below 25 degrees",
+            "keep away from heat and moisture"
+          ]
+        }
+      ],
+      "explanation": "Key safety-netting covers missed doses, brand consistency, pregnancy and when to seek review. Most problems come from altered absorption or dose changes.",
+      "provenance": "vault",
+      "sources": [
+        "Levothyroxine"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "metformin--metformin-indications",
+      "group": "Abdominal & endocrine",
+      "cluster": "Metformin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the indications for metformin?",
+      "items": [
+        {
+          "short": "Type 2 diabetes",
+          "detail": "First-line glucose-lowering drug unless contraindicated or not tolerated; continued when other agents are added.",
+          "accept": [
+            "T2DM",
+            "type 2 diabetes mellitus",
+            "non-insulin-dependent diabetes"
+          ]
+        },
+        {
+          "short": "Polycystic ovary syndrome",
+          "detail": "Off-label; improves insulin resistance and menstrual regularity, and may help weight and ovulation.",
+          "accept": [
+            "PCOS",
+            "polycystic ovaries"
+          ]
+        },
+        {
+          "short": "Gestational diabetes",
+          "detail": "Used in pregnancy as an alternative or adjunct to insulin when diet alone fails.",
+          "accept": [
+            "GDM",
+            "gestational diabetes mellitus"
+          ]
+        },
+        {
+          "short": "Prediabetes",
+          "detail": "Off-label for high-risk patients when lifestyle measures are insufficient.",
+          "accept": [
+            "impaired glucose tolerance",
+            "impaired fasting glucose",
+            "non-diabetic hyperglycaemia",
+            "pre-diabetes"
+          ]
+        },
+        {
+          "short": "Antipsychotic-induced weight gain",
+          "detail": "Off-label adjunct to limit weight gain and metabolic effects, e.g. with clozapine or olanzapine.",
+          "accept": [
+            "weight gain on antipsychotics",
+            "clozapine-induced weight gain",
+            "olanzapine weight gain"
+          ]
+        }
+      ],
+      "explanation": "Metformin is the cornerstone first-line drug for type 2 diabetes. Its insulin-sensitising action explains its off-label use in PCOS, prediabetes and antipsychotic metabolic syndrome.",
+      "provenance": "vault",
+      "sources": [
+        "Metformin"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "metformin--metformin-mechanism",
+      "group": "Abdominal & endocrine",
+      "cluster": "Metformin",
+      "kind": "medication",
+      "yield": "core",
+      "question": "How does metformin work?",
+      "items": [
+        {
+          "short": "Reduces hepatic glucose output",
+          "detail": "Inhibits hepatic gluconeogenesis; this is the main glucose-lowering effect.",
+          "accept": [
+            "inhibits gluconeogenesis",
+            "reduces liver glucose production",
+            "decreases hepatic gluconeogenesis"
+          ]
+        },
+        {
+          "short": "Increases insulin sensitivity",
+          "detail": "Improves peripheral glucose uptake and use, mainly in muscle.",
+          "accept": [
+            "insulin sensitiser",
+            "reduces insulin resistance",
+            "increases peripheral glucose uptake"
+          ]
+        },
+        {
+          "short": "Doesn't stimulate insulin secretion",
+          "detail": "So it does not cause hypoglycaemia when used alone, unlike sulfonylureas or insulin.",
+          "accept": [
+            "not an insulin secretagogue",
+            "doesn't increase insulin release",
+            "doesn't cause hypos on its own"
+          ]
+        }
+      ],
+      "explanation": "Metformin is a biguanide. It lowers glucose by cutting hepatic glucose production and improving insulin sensitivity, not by raising insulin. This is why it causes no hypoglycaemia alone and is weight-neutral or causes modest weight loss.",
+      "provenance": "vault",
+      "sources": [
+        "Metformin"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "metformin--metformin-how-taken",
+      "group": "Abdominal & endocrine",
+      "cluster": "Metformin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "How should metformin be taken? Give the route and relation to meals, the starting dose and titration, the maximum dose, the alternative formulation, the daily timing, and the duration of treatment.",
+      "items": [
+        {
+          "short": "Oral, with or after meals",
+          "detail": "Taking it with food reduces GI upset.",
+          "accept": [
+            "by mouth with food",
+            "take it with food",
+            "orally with meals",
+            "take it after meals"
+          ]
+        },
+        {
+          "short": "Start low, go slow",
+          "detail": "Start 500 mg once or twice daily, increasing by 500 mg every 1–2 weeks as tolerated.",
+          "accept": [
+            "start at a low dose and titrate up",
+            "gradual dose titration",
+            "start at 500 mg and increase slowly",
+            "titrate up slowly"
+          ]
+        },
+        {
+          "short": "Immediate-release max 3 g/day",
+          "detail": "Given in divided doses two or three times daily with meals.",
+          "accept": [
+            "maximum 3 grams a day",
+            "max dose 3 g daily",
+            "standard release up to 3 g a day",
+            "IR max 3 g"
+          ]
+        },
+        {
+          "short": "Modified-release option",
+          "detail": "Once daily with the evening meal, max 2 g; better GI tolerability. Swallow whole, don't crush.",
+          "accept": [
+            "extended-release",
+            "XR metformin",
+            "slow-release metformin",
+            "once-daily modified release",
+            "MR metformin"
+          ]
+        },
+        {
+          "short": "Same time each day",
+          "detail": "Regular dosing with regular meals.",
+          "accept": [
+            "take it at regular times",
+            "same times daily",
+            "consistent timing each day"
+          ]
+        },
+        {
+          "short": "Long-term",
+          "detail": "Usually lifelong. Dose is adjusted to HbA1c and renal function over time.",
+          "accept": [
+            "lifelong",
+            "indefinitely",
+            "ongoing long-term therapy",
+            "for life"
+          ]
+        }
+      ],
+      "explanation": "Slow titration with food, or switching to modified-release, prevents most GI intolerance, which is the main reason patients stop metformin. Treatment is usually lifelong.",
+      "provenance": "vault",
+      "sources": [
+        "Metformin"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "metformin--metformin-common-adverse",
+      "group": "Abdominal & endocrine",
+      "cluster": "Metformin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the common adverse effects of metformin?",
+      "items": [
+        {
+          "short": "Diarrhoea",
+          "detail": "The most common adverse effect. It is dose-related and usually settles within weeks of starting.",
+          "accept": [
+            "loose stools",
+            "diarrhea",
+            "runny stools",
+            "the runs"
+          ]
+        },
+        {
+          "short": "Nausea and vomiting",
+          "detail": "Most likely at initiation or after a dose increase.",
+          "accept": [
+            "feeling sick and being sick",
+            "N and V",
+            "nausea and being sick"
+          ]
+        },
+        {
+          "short": "Abdominal pain and bloating",
+          "detail": "Minimised by taking with food and titrating slowly.",
+          "accept": [
+            "stomach pain and bloating",
+            "tummy ache and bloating",
+            "abdominal cramps and bloating",
+            "abdominal discomfort and bloating"
+          ]
+        },
+        {
+          "short": "Metallic taste",
+          "detail": "Common early on and usually resolves.",
+          "accept": [
+            "metallic taste in the mouth",
+            "metal taste",
+            "dysgeusia"
+          ]
+        },
+        {
+          "short": "Anorexia and modest weight loss",
+          "detail": "Often a desirable effect in type 2 diabetes.",
+          "accept": [
+            "loss of appetite and weight loss",
+            "reduced appetite and weight loss",
+            "decreased appetite with mild weight loss"
+          ]
+        }
+      ],
+      "explanation": "GI effects dominate and are mostly transient and dose-related. They are managed by slow titration, taking with meals, or switching to the modified-release form.",
+      "provenance": "vault",
+      "sources": [
+        "Metformin"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "metformin--metformin-serious-adverse",
+      "group": "Abdominal & endocrine",
+      "cluster": "Metformin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the serious adverse effects of metformin?",
+      "items": [
+        {
+          "short": "Lactic acidosis",
+          "detail": "Rare but potentially fatal. Risk rises with renal impairment, dehydration, hypoxia, sepsis, liver disease or alcohol.",
+          "accept": [
+            "metformin-associated lactic acidosis",
+            "MALA",
+            "high lactate acidosis"
+          ]
+        },
+        {
+          "short": "Vitamin B12 deficiency",
+          "detail": "Occurs with long-term or high-dose use. Can cause anaemia, fatigue and peripheral neuropathy.",
+          "accept": [
+            "low B12",
+            "B12 deficiency",
+            "cobalamin deficiency",
+            "low vitamin B12"
+          ]
+        }
+      ],
+      "explanation": "Metformin is renally cleared, so renal impairment causes accumulation. Hypoxia, sepsis and liver disease raise lactate production or impair its clearance, and together these precipitate lactic acidosis, which presents with malaise, myalgia, abdominal pain, vomiting, breathlessness and drowsiness. Long-term use can cause B12 deficiency neuropathy, which may be mistaken for diabetic neuropathy.",
+      "provenance": "vault",
+      "sources": [
+        "Metformin"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "metformin--metformin-monitoring",
+      "group": "Abdominal & endocrine",
+      "cluster": "Metformin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What monitoring is required for a patient on metformin?",
+      "items": [
+        {
+          "short": "Renal function (eGFR)",
+          "detail": "Check at baseline and at least annually; every 3–6 months if eGFR <60 or at risk.",
+          "accept": [
+            "kidney function",
+            "U and Es",
+            "eGFR",
+            "creatinine and eGFR",
+            "renal function tests"
+          ]
+        },
+        {
+          "short": "HbA1c",
+          "detail": "Check 3-monthly until stable at target, then every 6–12 months.",
+          "accept": [
+            "A1c",
+            "glycated haemoglobin",
+            "glycosylated haemoglobin",
+            "HbA1c levels"
+          ]
+        },
+        {
+          "short": "Vitamin B12",
+          "detail": "Check periodically with long-term use, or if anaemia or neuropathy develops.",
+          "accept": [
+            "B12 levels",
+            "serum B12",
+            "cobalamin levels"
+          ]
+        },
+        {
+          "short": "Liver function",
+          "detail": "Check at baseline; avoid in severe hepatic impairment.",
+          "accept": [
+            "LFTs",
+            "liver function tests",
+            "liver enzymes"
+          ]
+        }
+      ],
+      "explanation": "eGFR drives dosing. Reduce the dose if eGFR is 30–60 and do not use below 30. HbA1c measures efficacy, and B12 checks catch a common long-term complication.",
+      "provenance": "vault",
+      "sources": [
+        "Metformin"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "metformin--metformin-contraindications",
+      "group": "Abdominal & endocrine",
+      "cluster": "Metformin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the contraindications to metformin?",
+      "items": [
+        {
+          "short": "eGFR <30",
+          "detail": "Accumulation risk. Reduce the dose if eGFR is 30–60, e.g. max 1 g/day at eGFR 30–44.",
+          "accept": [
+            "eGFR less than 30",
+            "GFR below 30",
+            "severe renal impairment",
+            "severe kidney disease",
+            "CKD stage 4 or 5"
+          ]
+        },
+        {
+          "short": "Acute kidney injury or dehydration",
+          "detail": "Includes vomiting, diarrhoea, hypovolaemia or shock. Withhold until resolved.",
+          "accept": [
+            "AKI or dehydration",
+            "acute renal failure or dehydration",
+            "AKI or volume depletion"
+          ]
+        },
+        {
+          "short": "Tissue hypoxia",
+          "detail": "Includes acute heart failure, respiratory failure, recent MI, sepsis or shock.",
+          "accept": [
+            "hypoxic states",
+            "conditions causing hypoxia",
+            "poor tissue oxygenation",
+            "hypoxia"
+          ]
+        },
+        {
+          "short": "Severe hepatic impairment",
+          "detail": "Reduced lactate clearance.",
+          "accept": [
+            "severe liver disease",
+            "severe liver impairment",
+            "liver failure"
+          ]
+        },
+        {
+          "short": "Diabetic ketoacidosis",
+          "detail": "Also other metabolic acidosis; these need insulin.",
+          "accept": [
+            "DKA",
+            "ketoacidosis",
+            "metabolic acidosis"
+          ]
+        },
+        {
+          "short": "Alcohol excess or intoxication",
+          "detail": "Increases lactic acidosis risk.",
+          "accept": [
+            "alcohol abuse",
+            "heavy drinking",
+            "acute alcohol intoxication",
+            "alcohol dependence"
+          ]
+        }
+      ],
+      "explanation": "Every contraindication is a lactic acidosis risk: poor renal clearance, hypoxia, impaired hepatic lactate clearance or acidosis. Use caution in the elderly and with nephrotoxic drugs.",
+      "provenance": "vault",
+      "sources": [
+        "Metformin"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "metformin--metformin-interactions",
+      "group": "Abdominal & endocrine",
+      "cluster": "Metformin",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are the important interactions of metformin?",
+      "items": [
+        {
+          "short": "Iodinated IV contrast",
+          "detail": "If eGFR <30 or AKI, withhold for 48 hours after contrast and recheck renal function.",
+          "accept": [
+            "IV contrast",
+            "contrast dye",
+            "iodinated contrast media",
+            "radiological contrast"
+          ]
+        },
+        {
+          "short": "Alcohol",
+          "detail": "Increases lactic acidosis risk. Avoid binge drinking.",
+          "accept": [
+            "drinking alcohol",
+            "ethanol",
+            "alcohol intake"
+          ]
+        },
+        {
+          "short": "Nephrotoxic drugs",
+          "detail": "NSAIDs, and ACE inhibitors, ARBs or diuretics during dehydration, can cause AKI and metformin accumulation.",
+          "accept": [
+            "drugs that damage the kidneys",
+            "kidney-toxic drugs",
+            "NSAIDs, ACE inhibitors and diuretics",
+            "triple whammy drugs"
+          ]
+        },
+        {
+          "short": "Insulin or sulfonylureas",
+          "detail": "Increased hypoglycaemia risk in combination.",
+          "accept": [
+            "insulin or sulphonylureas",
+            "insulin or gliclazide",
+            "sulfonylureas and insulin"
+          ]
+        },
+        {
+          "short": "Hyperglycaemic drugs",
+          "detail": "Corticosteroids and thiazides raise glucose and may need a dose increase.",
+          "accept": [
+            "drugs that raise blood sugar",
+            "steroids and thiazides",
+            "corticosteroids",
+            "glucose-raising drugs"
+          ]
+        },
+        {
+          "short": "Dolutegravir or cimetidine",
+          "detail": "These reduce renal clearance and raise metformin levels; consider a dose reduction.",
+          "accept": [
+            "cimetidine or dolutegravir",
+            "drugs that reduce metformin's renal clearance",
+            "drugs that block metformin excretion"
+          ]
+        }
+      ],
+      "explanation": "Most important interactions either impair renal clearance, raising lactic acidosis risk, or alter glucose control. Under Australian radiology guidance, metformin can continue with contrast if eGFR ≥30 and there is no AKI.",
+      "provenance": "vault",
+      "sources": [
+        "Metformin"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "metformin--metformin-counselling-advice",
+      "group": "Abdominal & endocrine",
+      "cluster": "Metformin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What supplementary advice would you give a patient starting metformin?",
+      "items": [
+        {
+          "short": "Sick day rules",
+          "detail": "Withhold if vomiting, diarrhoea, dehydrated or acutely unwell; restart once eating and drinking normally.",
+          "accept": [
+            "stop it when you're unwell",
+            "withhold if vomiting or dehydrated",
+            "sick day guidance",
+            "hold it during acute illness"
+          ]
+        },
+        {
+          "short": "Missed dose",
+          "detail": "Skip it if near the next dose. Never double up.",
+          "accept": [
+            "don't double up",
+            "missed dose advice",
+            "skip the missed dose if it's nearly time for the next"
+          ]
+        },
+        {
+          "short": "Report lactic acidosis symptoms",
+          "detail": "Seek urgent care for unusual muscle pain, breathlessness, abdominal pain, vomiting or drowsiness.",
+          "accept": [
+            "warning signs of lactic acidosis",
+            "seek help for muscle pain or breathlessness",
+            "red flag symptoms of lactic acidosis"
+          ]
+        },
+        {
+          "short": "Tell doctors before procedures",
+          "detail": "Usually withheld on the day of surgery and may be withheld around contrast scans.",
+          "accept": [
+            "inform doctors before surgery",
+            "stop it before operations or contrast scans",
+            "tell the surgeon or radiologist you're on metformin"
+          ]
+        },
+        {
+          "short": "Limit alcohol",
+          "detail": "Follow NHMRC limits: no more than 10 standard drinks a week and 4 on any day. Avoid binges.",
+          "accept": [
+            "reduce alcohol",
+            "cut down on drinking",
+            "avoid binge drinking",
+            "drink in moderation"
+          ]
+        },
+        {
+          "short": "Diet and exercise",
+          "detail": "High-fibre, low-GI diet, regular meals, and at least 150 minutes of moderate activity weekly.",
+          "accept": [
+            "lifestyle advice",
+            "lifestyle modification",
+            "healthy eating and physical activity",
+            "diet and physical activity"
+          ]
+        },
+        {
+          "short": "Annual cycle of care",
+          "detail": "Includes foot checks, eye screening, BP, lipids, eGFR, urine ACR and HbA1c.",
+          "accept": [
+            "annual diabetes review",
+            "yearly diabetes check-up",
+            "annual complication screening"
+          ]
+        }
+      ],
+      "explanation": "Sick day rules and lactic acidosis warning signs are the key safety messages. Lifestyle change and regular diabetes review remain central to type 2 diabetes management alongside metformin.",
+      "provenance": "vault",
+      "sources": [
+        "Metformin"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "emergency_apo",
+  "key": "apo",
+  "name": "Acute pulmonary oedema",
+  "type": "structured",
+  "group": "Cardiorespiratory",
+  "stems": [
+    "A 78-year-old woman with ischaemic heart disease is brought to ED at 3 am with sudden severe breathlessness. She is sweaty and sitting forward, coughing pink frothy sputum. RR 32, SpO2 84% on room air, HR 118 regular, BP 182/98, crackles to the mid-zones on both sides, GCS 15. Assess and manage her using an A–E approach.",
+    "You are the ward intern. A nurse calls you about a 70-year-old man on day 2 after a hip replacement who still has maintenance IV fluids running. He is acutely short of breath and anxious. RR 30, SpO2 88% on 2 L nasal prongs, HR 146 irregularly irregular, BP 150/90, JVP raised, crackles on both sides, ankle oedema. Assess and manage him.",
+    "A 64-year-old man with diabetes presents to a rural ED after 2 hours of central chest pressure. He is now breathless. RR 28, SpO2 89% on room air, HR 104, BP 112/70, cool peripheries, crackles at both bases. Assess and manage him using an A–E approach, and identify the precipitant."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is acute pulmonary oedema, a life-threatening emergency",
+        "Call a MET call and senior help",
+        "Sit the patient fully upright",
+        "Continuous cardiac monitoring, SpO2 and frequent BP"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Airway patent? Is the patient talking?",
+        "Suction frothy secretions if needed"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "RR, work of breathing, SpO2",
+        "Auscultate for crackles on both sides and wheeze",
+        "Oxygen, titrated to SpO2 above 93%",
+        "CPAP about 10 cmH2O if still distressed or hypoxic",
+        "ABG for hypercapnia and acidosis",
+        "Portable chest X-ray"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "HR, rhythm and BP (SBP decides on GTN)",
+        "Perfusion: cool peripheries, cap refill, signs of shock",
+        "Raised JVP and peripheral oedema",
+        "IV cannula",
+        "Bloods: troponin, EUC, FBC, BNP, LFTs",
+        "12-lead ECG: look for STEMI, ischaemia, AF"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "GCS (drowsiness suggests hypercapnia or exhaustion)",
+        "Blood glucose level"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Temperature: look for sepsis as the precipitant",
+        "Urinary catheter with hourly urine output"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "GTN 300–600 microg sublingual, repeat every 5 min",
+        "Withhold GTN if SBP below 90 or severe aortic stenosis",
+        "Frusemide 40 mg IV, more if already taking it",
+        "STEMI on ECG: urgent reperfusion, activate cath lab",
+        "Unstable arrhythmia: synchronised DC cardioversion",
+        "Hypotension with hypoperfusion: dobutamine, think cardiogenic shock"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "Admit under cardiology to CCU",
+        "ICU if CPAP fails, intubation needed or shock",
+        "Echocardiogram",
+        "Daily weight and EUC monitoring",
+        "Optimise heart failure medicines once stable and euvolaemic",
+        "Heart failure program referral with early follow-up"
+      ]
+    }
+  ],
+  "pearls": [
+    "Sit them up, give GTN if SBP is over 100 and start CPAP early. Nitrates and non-invasive ventilation have the strongest evidence.",
+    "Don't give routine morphine. Australian Prescriber advises against it because of its adverse effects.",
+    "Always find the precipitant: get an ECG for STEMI or ischaemia and arrhythmia such as AF, and look for valve problems, fluid overload, infection or missed medicines.",
+    "No GTN if SBP is below 90, the patient has severe aortic stenosis or has recently taken sildenafil. If the patient has COPD, target SpO2 88–92%."
+  ],
+  "sources": [
+    {
+      "url": "https://australianprescriber.tg.org.au/articles/managing-acute-pulmonary-oedema.html",
+      "title": "Managing acute pulmonary oedema - Australian Prescriber",
+      "quote": "Routine use of morphine is not recommended because of its adverse effects."
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/shortness-of-breath-cardiac-disease",
+      "title": "Shortness of breath with a history of cardiac disease (NSW ACI ECAT)",
+      "quote": "Repeat once after 5 minutes, if SBP is over 100 mmHg."
+    },
+    {
+      "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0033/961467/heart-failure-guidelines-2018.pdf",
+      "title": "NHFA/CSANZ Guidelines for the Prevention, Detection, and Management of Heart Failure in Australia 2018",
+      "quote": "Intravenous loop diuretics such as furosemide (frusemide) are first-line therapy in acute heart failure"
+    },
+    {
+      "url": "http://m.health.vic.gov.au/intern/Pulmonary%20oedema.html",
+      "title": "Intern manual 3rd edition - Pulmonary oedema",
+      "quote": "Give IV frusemide 40 mg (if patient on regular dose of frusemide then double it"
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/networks/cardiac/resources/heart-failure-standards/acute-symptoms-treatment",
+      "title": "Standard 3. Treating acute symptoms of heart failure (NSW ACI)",
+      "quote": "Activate CERS and escalate to senior medical officer, cardiology ± ICU"
+    },
+    {
+      "url": "https://www.racgp.org.au/getattachment/c2e80c4f-7c6a-4134-8fa7-bcdb494c506b/Acute-pulmonary-oedema.aspx",
+      "title": "Acute pulmonary oedema – Australian Family Physician 2010",
+      "quote": "Acute pulmonary oedema is a life threatening emergency requiring immediate intervention"
+    }
+  ],
+  "version_note": "This checklist follows the NHFA/CSANZ Heart Failure Guidelines 2018 (the MJA 2022 consensus update covers chronic therapy). Doses come from Australian Prescriber's 'Managing acute pulmonary oedema' (eTG-aligned) and the NSW ACI ECAT protocol for shortness of breath with cardiac disease (current online version). Escalation steps are from the NSW ACI Heart Failure Standard 3. Frusemide dosing is also from the Victorian intern manual. I found no SA Health acute pulmonary oedema pathway. The SA Health Heart Failure CPC only covers red flags for emergency referral. Oxygen targets differ between sources: ECAT says above 93%, ACI says start if below 90% in hospital, and the target is 88–92% in COPD. Check your local protocol.",
+  "searches": 13,
+  "dropped_citations": []
+}

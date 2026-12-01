@@ -1,0 +1,558 @@
+{
+  "group": "Women's health",
+  "cards": [
+    {
+      "id": "sti--chlamydia-uncomplicated-nonpregnant",
+      "group": "Women's health",
+      "cluster": "Chlamydia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 22-year-old man has a positive first-pass urine chlamydia NAAT, no symptoms of epididymitis, no allergies: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Doxycycline",
+          "detail": "100 mg orally 12-hourly for 7 days; abstain from sex for 7 days and until partners treated.",
+          "accept": [
+            "Oral doxycycline"
+          ],
+          "dose": {
+            "text": "100 mg orally 12-hourly for 7 days",
+            "quote": "100 mg orally 12-hourly for 7 days",
+            "accept": [
+              "100 mg PO twice daily for 7 days",
+              "100 mg oral BD for a week",
+              "100 mg orally twice a day for 7 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Doxycycline has replaced single-dose azithromycin as first-line because it is more effective, especially for rectal chlamydia; azithromycin 1 g is reserved for pregnancy, contraindication or adherence concerns, and partners need contact tracing.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/chlamydia/",
+          "title": "Chlamydia",
+          "quote": "Uncomplicated genital or pharyngeal infection | Doxycycline 100 mg PO, BD 7 days"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0014/1215032/7.Sexual-and-reproductive-health.pdf",
+          "title": "7 Sexual and reproductive health",
+          "quote": "Doxycycline 100 mg bd for 7 days (preferred)"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "sti",
+      "format": "scenario"
+    },
+    {
+      "id": "sti--chlamydia-pregnancy",
+      "group": "Women's health",
+      "cluster": "Chlamydia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A woman at 14 weeks' gestation has a positive antenatal chlamydia NAAT, no allergies: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Azithromycin",
+          "detail": "1 g orally as a single dose; test of cure 4 weeks after treatment.",
+          "accept": [
+            "Oral azithromycin"
+          ],
+          "dose": {
+            "text": "1 g orally, single dose",
+            "quote": "1 g orally as a single dose",
+            "accept": [
+              "1 g PO stat",
+              "1 gram oral once"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Doxycycline is contraindicated in pregnancy (tooth discolouration, bone effects), so azithromycin is used, with a test of cure and retesting in the third trimester.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/chlamydia/",
+          "title": "Chlamydia",
+          "quote": "Pregnant people  | Azithromycin 1 g PO, stat."
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Sexually-Transmitted-Infections-Chlamydia-in-Pregnancy.pdf?thn=0",
+          "title": "Sexually Transmitted Infections: Chlamydia in Pregnancy",
+          "quote": "Test of cure is recommended in pregnancy and  where non-azithromycin treatments are used"
+        },
+        {
+          "url": "https://sti.guidelines.org.au/syndromes/cervicitis/?print=pdf",
+          "title": "Cervicitis",
+          "quote": "Use azithromycin 1g stat as first-line Chlamydia trachomatis treatment in pregnancy"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "sti",
+      "format": "scenario"
+    },
+    {
+      "id": "sti--gonorrhoea-uncomplicated",
+      "group": "Women's health",
+      "cluster": "Gonorrhoea",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 25-year-old woman has a positive endocervical gonorrhoea NAAT and is clinically well with no signs of PID: first-line antibiotic regimen?",
+      "items": [
+        {
+          "short": "Ceftriaxone",
+          "detail": "500 mg IM (in 2 mL 1% lidocaine) as a single dose.",
+          "accept": [
+            "IM ceftriaxone"
+          ],
+          "dose": {
+            "text": "500 mg IM, single dose",
+            "quote": "500 mg IM (in 2 mL 1% lidocaine) as a single dose",
+            "accept": [
+              "500 mg intramuscular stat",
+              "500 mg IM once"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Azithromycin",
+          "detail": "1 g orally as a single dose, given with the ceftriaxone.",
+          "accept": [
+            "Oral azithromycin"
+          ],
+          "dose": {
+            "text": "1 g orally, single dose",
+            "quote": "1 g orally as a single dose",
+            "accept": [
+              "1 g PO stat",
+              "1 gram oral once"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Oral regimens alone (e.g. amoxicillin or ciprofloxacin) are a trap because of widespread resistance; take a culture before treatment and do a test of cure, especially for pharyngeal infection.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/gonorrhoea/",
+          "title": "Gonorrhoea",
+          "quote": "Ceftriaxone 500 mg IMI, stat. in 2 mL 1% lignocaine PLUS Azithromycin 1 g PO, stat."
+        },
+        {
+          "url": "https://www.health.nsw.gov.au/Infectious/alerts/Documents/20260202-mdr%20gono-alert.pdf",
+          "title": "multidrug resistant gonorrhoea",
+          "quote": "For anogenital gonorrhoea, treat with IM ceftriaxone 500mg (in 2mL of 1% lignocaine) and oral  azithromycin 1g stat."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "sti",
+      "format": "scenario"
+    },
+    {
+      "id": "sti--pid-mild-moderate-outpatient",
+      "group": "Women's health",
+      "cluster": "Pelvic inflammatory disease",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 20-year-old non-pregnant woman has lower abdominal pain and cervical motion tenderness, afebrile and well enough for outpatient care, no allergies: first-line antibiotics?",
+      "items": [
+        {
+          "short": "Ceftriaxone",
+          "detail": "500 mg IM or IV as a single dose.",
+          "accept": [
+            "IM ceftriaxone"
+          ],
+          "dose": {
+            "text": "500 mg IM or IV, single dose",
+            "quote": "500 mg IM or IV as a single dose",
+            "accept": [
+              "500 mg IM stat",
+              "500 mg IV once"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Doxycycline",
+          "detail": "100 mg orally 12-hourly for 14 days.",
+          "accept": [
+            "Oral doxycycline"
+          ],
+          "dose": {
+            "text": "100 mg orally 12-hourly for 14 days",
+            "quote": "100 mg orally 12-hourly for 14 days",
+            "accept": [
+              "100 mg PO twice daily for 14 days",
+              "100 mg orally twice a day for a fortnight"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Metronidazole",
+          "detail": "400 mg orally 12-hourly for 14 days.",
+          "accept": [
+            "Oral metronidazole"
+          ],
+          "dose": {
+            "text": "400 mg orally 12-hourly for 14 days",
+            "quote": "400 mg orally 12-hourly for 14 days",
+            "accept": [
+              "400 mg PO twice daily for 14 days",
+              "400 mg orally twice a day for a fortnight"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Start treatment on clinical suspicion without waiting for swab results, review at 48-72 hours and admit for IV therapy if not improving, pregnant, severely unwell or a tubo-ovarian abscess is suspected.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/syndromes/pelvic-inflammatory-diseases-pid/",
+          "title": "Pelvic inflammatory diseases (PID)",
+          "quote": "Ceftriaxone 500 mg in 2 mL of 1% lignocaine IMI, or 500 mg IV, stat PLUS Metronidazole 400 mg PO, BD for 14 days PLUS Doxycycline 100 mg PO, BD for 14 days"
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Pelvic-Inflammatory-Disease.pdf?thn=0",
+          "title": "Pelvic inflammatory disease (acute)",
+          "quote": "Metronidazole 400 mg orally, 12 hourly for 14 days"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "sti",
+      "format": "scenario"
+    },
+    {
+      "id": "sti--pid-severe-admitted",
+      "group": "Women's health",
+      "cluster": "Pelvic inflammatory disease",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 24-year-old non-pregnant woman with PID is febrile, vomiting and needs admission for IV therapy, no allergies: first-line empirical antibiotics?",
+      "items": [
+        {
+          "short": "Ceftriaxone",
+          "detail": "2 g IV daily.",
+          "accept": [
+            "IV ceftriaxone"
+          ],
+          "dose": {
+            "text": "2 g IV daily",
+            "quote": "2 g IV daily",
+            "accept": [
+              "2 g IV once daily"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Cefotaxime",
+              "accept": [],
+              "dose": {
+                "text": "2 g IV three times daily",
+                "quote": "Cefotaxime 2 g IV, TDS",
+                "accept": []
+              }
+            }
+          ]
+        },
+        {
+          "short": "Azithromycin",
+          "detail": "500 mg IV daily.",
+          "accept": [
+            "IV azithromycin"
+          ],
+          "dose": {
+            "text": "500 mg IV daily",
+            "quote": "500 mg IV daily",
+            "accept": [
+              "500 mg IV once daily"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Metronidazole",
+          "detail": "500 mg IV 12-hourly, switch to oral once improving.",
+          "accept": [
+            "IV metronidazole"
+          ],
+          "dose": {
+            "text": "500 mg IV 12-hourly",
+            "quote": "500 mg IV 12-hourly",
+            "accept": [
+              "500 mg IV twice daily",
+              "500 mg intravenously BD",
+              "500 mg IV every 12 hours"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Once clinically improved, step down to oral doxycycline plus metronidazole to complete 14 days total, and image for tubo-ovarian abscess if not responding.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/syndromes/pelvic-inflammatory-diseases-pid/",
+          "title": "Pelvic inflammatory diseases (PID)",
+          "quote": "Ceftriaxone 2 g IV, daily OR Cefotaxime 2 g IV, TDS PLUS Azithromycin 500 mg IV, daily PLUS Metronidazole 500 mg IV, BD"
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Pelvic-Inflammatory-Disease.pdf?thn=0",
+          "title": "Pelvic inflammatory disease (acute)",
+          "quote": "ceftriaxone 2 g intravenously, daily"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "sti",
+      "format": "scenario"
+    },
+    {
+      "id": "sti--syphilis-early",
+      "group": "Women's health",
+      "cluster": "Syphilis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 30-year-old man who has sex with men has a painless genital ulcer and positive syphilis serology, consistent with primary syphilis, no allergies: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Benzathine benzylpenicillin",
+          "detail": "2.4 million units (1.8 g) IM as a single dose, split between both buttocks.",
+          "accept": [
+            "Benzathine penicillin",
+            "Benzathine penicillin G",
+            "BPG"
+          ],
+          "dose": {
+            "text": "2.4 million units IM, single dose",
+            "quote": "2.4 million units (1.8 g) IM as a single dose, split between both buttocks",
+            "accept": [
+              "1.8 g IM single dose",
+              "2.4 million units intramuscular stat, split between buttocks",
+              "2.4 MU IM once"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Warn about the Jarisch-Herxheimer reaction within 24 hours, follow up RPR titres, and remember late latent syphilis needs three weekly doses while neurosyphilis needs IV benzylpenicillin.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/syphilis/",
+          "title": "Syphilis",
+          "quote": "Benzathine benzylpenicillin 2.4 MU (1.8 g) IMI, Stat, given as 2 injections containing 1.2 MU (0.9 g)"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "sti",
+      "format": "scenario"
+    },
+    {
+      "id": "sti--bacterial-vaginosis-symptomatic",
+      "group": "Women's health",
+      "cluster": "Bacterial vaginosis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 28-year-old non-pregnant woman has a thin grey fishy-smelling discharge, pH above 4.5 and clue cells on microscopy: first-line treatment?",
+      "items": [
+        {
+          "short": "Metronidazole",
+          "detail": "400 mg orally 12-hourly with food for 7 days; avoid alcohol during treatment.",
+          "accept": [
+            "Oral metronidazole",
+            "Metronidazole gel",
+            "Intravaginal metronidazole"
+          ],
+          "dose": {
+            "text": "400 mg orally 12-hourly for 7 days",
+            "quote": "400 mg orally 12-hourly with food for 7 days",
+            "accept": [
+              "400 mg PO twice daily for 7 days",
+              "400 mg oral BD for a week",
+              "400 mg orally twice a day with food for 7 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Recurrence is common; current Australian guidance now supports treating a regular partner with a penis at the same time, and clindamycin 2% vaginal cream is an equal alternative.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/bacterial-vaginosis/",
+          "title": "Bacterial vaginosis",
+          "quote": "Metronidazole 400 mg PO, BD with food for 7 days."
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/Reports-and-publications/Silverbook/quick-reference-to-sti-management.pdf",
+          "title": "Infection First line treatment Quick guide to STI and BBV management 2026",
+          "quote": "Metronidazole 400 mg orally, 12-hourly with food for 7 days"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "sti",
+      "format": "scenario"
+    },
+    {
+      "id": "sti--trichomoniasis",
+      "group": "Women's health",
+      "cluster": "Trichomoniasis",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 32-year-old non-pregnant woman has a frothy yellow-green vaginal discharge and a positive Trichomonas vaginalis NAAT: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Metronidazole",
+          "detail": "400 mg orally 12-hourly with food for 7 days (alternative 2 g single dose); avoid alcohol.",
+          "accept": [
+            "Oral metronidazole"
+          ],
+          "dose": {
+            "text": "400 mg orally 12-hourly for 7 days",
+            "quote": "400 mg orally 12-hourly with food for 7 days (alternative 2 g single dose)",
+            "accept": [
+              "400 mg PO twice daily for 7 days",
+              "400 mg oral BD for a week",
+              "2 g orally single dose"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Trichomoniasis is sexually transmitted, so treat sexual partners at the same time and screen for other STIs, or reinfection and treatment failure follow.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/trichomoniasis/",
+          "title": "Trichomoniasis",
+          "quote": "Metronidazole 400 mg PO with food, BD for 7 days"
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/Reports-and-publications/Silverbook/quick-reference-to-sti-management.pdf",
+          "title": "Infection First line treatment Quick guide to STI and BBV management 2026",
+          "quote": "Metronidazole 2 g orally, as a single dose. OR metronidazole 400 mg orally, 12-hourly for 7 days."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "sti",
+      "format": "scenario"
+    },
+    {
+      "id": "sti--postpartum-endometritis-mild-oral",
+      "group": "Women's health",
+      "cluster": "Postpartum endometritis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Non-severe postpartum endometritis 4 days after vaginal birth: breastfeeding, systemically well, no penicillin allergy. First-line oral antibiotic?",
+      "items": [
+        {
+          "short": "Amoxicillin-clavulanate",
+          "detail": "875/125 mg orally 12-hourly for 7 days; safe in breastfeeding. Ultrasound for retained products if not settling.",
+          "accept": [
+            "Amoxicillin with clavulanic acid",
+            "Amoxicillin + clavulanate",
+            "Amoxycillin-clavulanate",
+            "Amoxicillin-clavulanic acid"
+          ],
+          "dose": {
+            "text": "875/125 mg orally 12-hourly for 7 days",
+            "quote": "875/125 mg orally 12-hourly for 7 days",
+            "accept": [
+              "875/125 mg PO twice daily for 7 days",
+              "875/125 mg orally BD for a week",
+              "875/125 mg oral every 12 hours for 7 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If she is systemically unwell, switch to IV amoxicillin + gentamicin + metronidazole; with non-severe penicillin allergy use cefalexin + metronidazole; retained products need evacuation.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Amoxicillin---Amoxycillin---with-Clavulanic-acid.pdf?thn=0",
+          "title": "ADULT MEDICATION GUIDELINE AMOXICILLIN + CLAVULANIC ACID",
+          "quote": "875 + 125 mg 12 hourly for 7 days."
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Infection-Postnatal-Infection-Treatment.pdf",
+          "title": "Intra-amniotic chorioamnionitis and postpartum infection",
+          "quote": "Amoxicillin plus clavulanic acid 875mg/125mg orally 12 hourly for 7 days"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/84d20f804ee559c1a8baadd150ce4f37/Antibiotics+in+the+Peripartum+Period_PPG_v8_0.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-84d20f804ee559c1a8baadd150ce4f37-nxzpzWG",
+          "title": "South Australian Perinatal Practice Guideline Antibiotics in the",
+          "quote": "only require oral antibiotic treatment"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "sti",
+      "format": "scenario"
+    },
+    {
+      "id": "sti--gbs-intrapartum-nonsevere-penicillin-allergy",
+      "group": "Women's health",
+      "cluster": "Group B streptococcus intrapartum prophylaxis",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A woman in labour at 39 weeks had GBS on her 36-week vaginorectal swab. She reports a mild non-urticarial rash with amoxicillin years ago, no anaphylaxis or severe reaction. Intrapartum prophylaxis: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Cefazolin",
+          "detail": "2 g IV 8-hourly until birth; ideally started ≥4 hours before birth.",
+          "accept": [
+            "Cephazolin",
+            "IV cefazolin"
+          ],
+          "dose": {
+            "text": "2 g IV 8-hourly until birth",
+            "quote": "2 g IV 8-hourly until birth",
+            "accept": [
+              "2 g IV every 8 hours until delivery",
+              "2 g intravenously three times daily until birth",
+              "2 g IV TDS until delivery"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "With no allergy, give benzylpenicillin 3 g IV then 1.8 g 4-hourly; with severe or immediate penicillin allergy, give clindamycin if the isolate is susceptible, otherwise vancomycin.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0027/626733/s-gbs.pdf",
+          "title": "Refer to online version, destroy printed copies after use Page 1 of 20",
+          "quote": "Cefazolin 2 g IV every 8 hours until birth"
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Group-B-Streptococcal-Disease.pdf?thn=0",
+          "title": "OBSTETRICS AND GYNAECOLOGY CLINICAL PRACTICE GUIDELINE",
+          "quote": "Cefazolin 2 g intravenously 8-hourly until birth"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/84d20f804ee559c1a8baadd150ce4f37/Antibiotics+in+the+Peripartum+Period_PPG_v8_0.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-84d20f804ee559c1a8baadd150ce4f37-nxzpzWG",
+          "title": "South Australian Perinatal Practice Guideline Antibiotics in the",
+          "quote": "Penicillins not recommended but cephalosporins safe"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "sti",
+      "format": "scenario"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "plimpp",
+  "name": "PPLIMP — suicide risk assessment",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "suicide",
+    "suicidal",
+    "self-harm",
+    "overdose",
+    "risk assessment",
+    "depression",
+    "psychiatry"
+  ],
+  "items": [
+    {
+      "letter": "P",
+      "label": "Past attempts"
+    },
+    {
+      "letter": "P",
+      "label": "Plan"
+    },
+    {
+      "letter": "L",
+      "label": "Lethality"
+    },
+    {
+      "letter": "I",
+      "label": "Intent"
+    },
+    {
+      "letter": "M",
+      "label": "Means"
+    },
+    {
+      "letter": "P",
+      "label": "Protective factors"
+    }
+  ]
+}

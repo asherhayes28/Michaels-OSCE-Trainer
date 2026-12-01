@@ -1,0 +1,38 @@
+{
+  "id": "worry_warts",
+  "name": "WWARTS (Worry WARTS) — generalised anxiety screen",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "anxiety",
+    "generalised anxiety",
+    "gad",
+    "worry",
+    "psychiatry"
+  ],
+  "items": [
+    {
+      "letter": "W",
+      "label": "Worry — excessive and hard to control, most days for 6 months"
+    },
+    {
+      "letter": "W",
+      "label": "Wound up (on edge)"
+    },
+    {
+      "letter": "A",
+      "label": "Absent-minded (poor concentration)"
+    },
+    {
+      "letter": "R",
+      "label": "Restless"
+    },
+    {
+      "letter": "T",
+      "label": "Touchy (irritable) and tense muscles"
+    },
+    {
+      "letter": "S",
+      "label": "Sleepless (sleep disturbance)"
+    }
+  ]
+}

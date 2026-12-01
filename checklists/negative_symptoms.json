@@ -1,0 +1,33 @@
+{
+  "id": "negative_symptoms",
+  "name": "AAAAA — negative symptoms of schizophrenia",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "schizophrenia",
+    "negative symptoms",
+    "psychosis",
+    "psychiatry"
+  ],
+  "items": [
+    {
+      "letter": "A",
+      "label": "Affective flattening (blunted affect)"
+    },
+    {
+      "letter": "A",
+      "label": "Alogia (poverty of speech)"
+    },
+    {
+      "letter": "A",
+      "label": "Avolition"
+    },
+    {
+      "letter": "A",
+      "label": "Anhedonia"
+    },
+    {
+      "letter": "A",
+      "label": "Asociality (social withdrawal)"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "physicalexam_knee_ankle",
+  "name": "Physical Examination — Knee and Ankle",
+  "type": "structured",
+  "trigger_keywords": [
+    "knee exam",
+    "ankle exam",
+    "foot and ankle exam",
+    "knee pain",
+    "ankle pain",
+    "joint examination",
+    "musculoskeletal exam",
+    "meniscal tear",
+    "ligament injury",
+    "ankle sprain",
+    "gait assessment"
+  ],
+  "items": [
+    {
+      "label": "Initiating the Examination",
+      "items": [
+        "Introduces self",
+        "Obtains consent",
+        "Hand hygiene",
+        "Adequate exposure",
+        "Addresses importance of vital signs"
+      ]
+    },
+    {
+      "label": "Knee Inspection",
+      "items": [
+        "Inspects anteriorly, posteriorly, laterally and medially (standing and lying)",
+        "Inspects for symmetry with patient standing",
+        "Inspects for scars, deformity, erythema and swelling"
+      ]
+    },
+    {
+      "label": "Gait (Knee)",
+      "items": [
+        "Stride length; walking pace",
+        "Symmetry of weight transfer",
+        "Ability to turn around comfortably"
+      ]
+    },
+    {
+      "label": "Knee Palpation",
+      "items": [
+        "Palpates surrounding muscles including quadriceps, hamstrings and gastrocnemius",
+        "Palpates supra and infra patellar bursae",
+        "Palpates patella and popliteal fossa",
+        "Palpates medial and lateral joint lines"
+      ]
+    },
+    {
+      "label": "Knee Movement (Active and Passive)",
+      "items": [
+        "Assesses knee flexion and extension"
+      ]
+    },
+    {
+      "label": "Knee Special Tests",
+      "items": [
+        "Performs bulge and patella tap tests for knee effusion",
+        "Assesses integrity of anterior and posterior cruciate ligaments",
+        "Assesses integrity of collateral ligaments",
+        "Tests for meniscal pain"
+      ]
+    },
+    {
+      "label": "Foot and Ankle Inspection",
+      "items": [
+        "Inspects anteriorly, posteriorly, laterally, medially",
+        "Inspects for symmetry standing",
+        "Inspects for scars, deformity, erythema and swelling with patient lying"
+      ]
+    },
+    {
+      "label": "Gait Including Arch Collapse",
+      "items": [
+        "Inspects for arch collapse during stance phase",
+        "Stride length; walking pace",
+        "Symmetry of weight transfer",
+        "Ability to turn around comfortably"
+      ]
+    },
+    {
+      "label": "Foot and Ankle Palpation",
+      "items": [
+        "Palpates surrounding muscles including gastrocnemius, soleus, tibialis anterior",
+        "Palpates achilles tendon; palpates plantar fascia",
+        "Palpates bony structures of talar dome plus medial and lateral malleoli",
+        "Palpates sub-talar joint and calcaneus",
+        "Palpates mid-foot and tarsal bones",
+        "Palpates meta-tarso-phalangeal joints and inter-phalangeal joints"
+      ]
+    },
+    {
+      "label": "Foot and Ankle Range of Motion (Active and Passive)",
+      "items": [
+        "Assesses for dorsi-flexion and plantar flexion",
+        "Assesses for inversion and eversion",
+        "Assesses for mid-foot rotation (passive only)"
+      ]
+    },
+    {
+      "label": "Concluding the Examination",
+      "items": [
+        "Thanks patient",
+        "Hand hygiene"
+      ]
+    }
+  ]
+}

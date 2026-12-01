@@ -1,0 +1,125 @@
+{
+  "id": "physicalexam_respiratory",
+  "name": "Physical Examination — Respiratory",
+  "type": "structured",
+  "trigger_keywords": [
+    "respiratory exam",
+    "chest exam",
+    "lung examination",
+    "dyspnoea",
+    "cough",
+    "shortness of breath",
+    "COPD",
+    "pleural effusion",
+    "pneumonia",
+    "chest signs"
+  ],
+  "items": [
+    {
+      "label": "Introduction",
+      "items": [
+        "Identified self & role / Identified patient / Informed consent",
+        "Hand hygiene",
+        "Positions patient sitting on edge of bed, chest exposed"
+      ]
+    },
+    {
+      "label": "General Inspection",
+      "items": [
+        "Looks well/unwell",
+        "Colour, body habitus",
+        "Dyspnoea, use of accessory muscles, pursed lip breathing"
+      ]
+    },
+    {
+      "label": "Vital Signs",
+      "items": [
+        "Pulse rate AND rhythm",
+        "Respiratory rate",
+        "Ask for temperature, pulse oximetry, BP"
+      ]
+    },
+    {
+      "label": "Hands and Arms",
+      "items": [
+        "Tobacco stains",
+        "Clubbing (both hands) and HPOA",
+        "Cyanosis - peripheral",
+        "Wasting small muscles of hand and weakness of finger abduction",
+        "Metabolic flap (15 secs) - arms outstretched, wrists cocked, fingers spread"
+      ]
+    },
+    {
+      "label": "Face",
+      "items": [
+        "Eyes - conjunctival pallor",
+        "Horner's syndrome: partial ptosis, miosis and anhydrosis",
+        "Mouth: central cyanosis, dentition, tonsillar enlargement"
+      ]
+    },
+    {
+      "label": "Neck",
+      "items": [
+        "Tracheal position",
+        "Cervical lymph nodes - palpate bilaterally: submental, submandibular, tonsillar, pre- and post-auricular, occipital, anterior cervical chain, posterior cervical chain, supraclavicular nodes",
+        "Pemberton's sign"
+      ]
+    },
+    {
+      "label": "Posterior Chest",
+      "items": [
+        "Inspection: chest (shape, scars, symmetry)",
+        "Palpation: chest expansion (observes for symmetry, measures with hands at correct level, correct instructions to patient)",
+        {
+          "label": "Percussion",
+          "items": [
+            "Patient sitting up with scapulae out of the way",
+            "Good percussion note obtained",
+            "Comparing L to R, upper and lower zones",
+            "Can do lateral chest here or wait until examining anteriorly - comparing L to R"
+          ]
+        },
+        {
+          "label": "Auscultation",
+          "items": [
+            "Patient sitting up, scapulae out of the way",
+            "Upper and lower zones - comments on air entry, quality of breath sounds, added sounds comparing L to R, upper and lower lobes",
+            "Can do lateral chest here - comments on air entry, quality of breath sounds, added sounds comparing L to R axillary areas"
+          ]
+        },
+        {
+          "label": "Vocal Resonance",
+          "items": [
+            "Asks patient to say '99' L & R upper and lower lobes",
+            "Can do lateral chest here or do anteriorly - comparing L to R"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Anterior Chest",
+      "items": [
+        "Inspection: in the sitting position OR asks patient to lie back at 45 degrees",
+        "Inspection: chest (shape, scars, symmetry)",
+        "Palpation: chest expansion, observes for symmetry (with or without hands)",
+        "Percussion: percussion L&R (incl RML) - can do lateral chest here",
+        "Auscultation: L&R chest incl RML and apices (using bell) - comments on air entry, quality of breath sounds, added sounds comparing L to R, upper & lower lobes - can do lateral chest here",
+        "Vocal resonance: asks patient to say '99' L&R (incl RML and apices) - can do lateral chest here"
+      ]
+    },
+    {
+      "label": "Conclusion",
+      "items": [
+        "Thanks the patient, suggests getting dressed, hand hygiene"
+      ]
+    },
+    {
+      "label": "Overall Assessment",
+      "items": [
+        "Overall professionalism",
+        "Attends to patient comfort",
+        "Overall structure"
+      ]
+    }
+  ]
+}

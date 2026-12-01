@@ -1,0 +1,115 @@
+{
+  "id": "emergency_varices",
+  "key": "varices",
+  "name": "Ruptured oesophageal varices",
+  "type": "structured",
+  "group": "Abdominal & endocrine",
+  "stems": [
+    "A 54-year-old man with known alcohol-related cirrhosis is brought to ED after vomiting large amounts of bright red blood. He looks pale and sweaty. HR 128, BP 84/50, RR 24, SpO2 94% on room air, T 36.1 °C, GCS 14, BGL 5.2 mmol/L. He has spider naevi and a tense, distended abdomen. Assess and manage him using an A–E approach.",
+    "You are the ward intern called to a 61-year-old woman with hepatitis C cirrhosis, admitted for ascites, who has had two large haematemeses and is passing melaena. HR 118, BP 92/58, RR 22, SpO2 95% on room air, GCS 13 with asterixis. Her platelets are 68 and her last Hb was 78 g/L. Assess and manage her using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is a life-threatening variceal bleed",
+        "MET call, move to resus bay",
+        "Early gastroenterology call for urgent endoscopy",
+        "Continuous ECG, SpO2 and BP monitoring"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Assess airway: gurgling, ongoing haematemesis",
+        "Yankauer suction to clear blood",
+        "Call ICU/anaesthetics: intubate if airway threatened"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "RR, SpO2, auscultate for aspiration",
+        "Oxygen to target SpO2 92–96%"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "HR, BP, capillary refill, shock signs",
+        "Two large-bore IV cannulas",
+        "Bloods: FBC, coags, EUC, LFTs, crossmatch",
+        "Crystalloid 500 mL bolus, avoid over 1 L",
+        "Activate massive transfusion protocol if unstable",
+        "Correct coagulopathy with blood products"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "GCS: look for hepatic encephalopathy",
+        "Check BGL",
+        "Lactulose if encephalopathic"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Look for stigmata of chronic liver disease and ascites",
+        "PR exam for melaena",
+        "Prevent hypothermia: use a blood warmer"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Vasoactive drug now: terlipressin 2 mg IV or octreotide IV",
+        "Ceftriaxone 1 g IV daily",
+        "Pantoprazole 80 mg IV until endoscopy",
+        "Restrictive transfusion: transfuse only if Hb below 70 g/L",
+        "Endoscopic band ligation within 12 hours",
+        "If uncontrolled: balloon tamponade, bridging to TIPS"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "Admit to ICU or HDU under gastroenterology",
+        "Non-selective beta-blocker once stable",
+        "Repeat banding until varices are gone",
+        "Alcohol cessation and hepatology follow-up"
+      ]
+    }
+  ],
+  "pearls": [
+    "Start terlipressin (or octreotide) and ceftriaxone as soon as you suspect varices. Don't wait for endoscopy to confirm it.",
+    "Avoid over-transfusion. Too much blood or crystalloid raises portal pressure and causes rebleeding, so transfuse only when Hb is below 70 g/L (unless the patient is unstable and needs the massive transfusion protocol).",
+    "Every cirrhotic patient with a GI bleed gets antibiotics (ceftriaxone 1 g IV daily); this lowers mortality.",
+    "Balloon tamponade is a last resort and only after the airway is secured. It buys time until endoscopy or TIPS."
+  ],
+  "sources": [
+    {
+      "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/upper-gastrointestinal-bleeding",
+      "title": "Upper gastrointestinal bleeding clinical tool (NSW ACI Emergency Care Institute)",
+      "quote": "Acute bleeding is typically managed with endoscopic variceal ligation within 12 hours"
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/395131/ACI-ECI-Emergency-management-upper-gastrointestinal-haemorrhage-flowchart.pdf",
+      "title": "Emergency Management of Upper Gastrointestinal Haemorrhage (NSW ACI ECI flowchart)",
+      "quote": "Hb < 70 in remainder (Avoid over transfusion – esp in Variceal bleeding)"
+    },
+    {
+      "url": "https://metronorth.health.qld.gov.au/wp-content/uploads/2025/10/io-gastro-hep-ws-plenary-sess-gl-bleeding.pdf",
+      "title": "Inside Out: Gastroenterology & Hepatology – GI bleeding (Metro North Health, Qld, 2025)",
+      "quote": "Ceftriaxone 1g IV daily for 5 days"
+    },
+    {
+      "url": "https://www.safetyandquality.gov.au/medicine-finder/glypressin-solution",
+      "title": "Glypressin Solution (terlipressin) – Australian product information via ACSQHC Medicine Finder",
+      "quote": "Initially an IV injection of 1.7 mg terlipressin is given every 4 hours."
+    }
+  ],
+  "version_note": "Main sources: the NSW ACI Emergency Care Institute upper GI bleeding clinical tool and its emergency management flowchart (the flowchart is cited by the current NSW ECAT GI bleeding protocol). These gave the 2 large-bore IVs, 500 mL crystalloid boluses (avoid more than 1 L), Hb under 70 g/L transfusion threshold, 1:1:1 massive transfusion, pantoprazole 80 mg IV, ceftriaxone, early terlipressin or octreotide, band ligation within 12 h, and balloon tamponade only after intubation, bridging to TIPS. Ceftriaxone 1 g IV daily for 5 days comes from Metro North Health (Qld), 2025. The terlipressin dose comes from the Australian product information: 2 mg terlipressin acetate (= 1.7 mg terlipressin) IV every 4 h. I could not find a variceal-specific guideline from SA Health or GESA before the search limit ran out. Four steps are standard practice rather than taken from a retrieved source: the SpO2 92–96% target, lactulose for encephalopathy, beta-blocker secondary prophylaxis and repeat banding. Check octreotide dosing in your local guideline, eTG or the AMH. The flowchart lists tranexamic acid as optional with massive transfusion; I left it out because the evidence for it in GI bleeding is uncertain.",
+  "searches": 14,
+  "dropped_citations": []
+}

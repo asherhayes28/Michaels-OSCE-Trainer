@@ -1,0 +1,43 @@
+{
+  "id": "digfast",
+  "name": "DIG FAST — mania screen",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "mania",
+    "bipolar",
+    "elevated mood",
+    "manic",
+    "hypomania",
+    "psychiatry"
+  ],
+  "items": [
+    {
+      "letter": "D",
+      "label": "Distractibility"
+    },
+    {
+      "letter": "I",
+      "label": "Impulsivity / irresponsibility (reckless spending, sex, driving)"
+    },
+    {
+      "letter": "G",
+      "label": "Grandiosity (inflated self-esteem)"
+    },
+    {
+      "letter": "F",
+      "label": "Flight of ideas / racing thoughts"
+    },
+    {
+      "letter": "A",
+      "label": "Activity increased (goal-directed) or psychomotor agitation"
+    },
+    {
+      "letter": "S",
+      "label": "Sleep need decreased (feels rested on little sleep)"
+    },
+    {
+      "letter": "T",
+      "label": "Talkativeness / pressured speech"
+    }
+  ]
+}

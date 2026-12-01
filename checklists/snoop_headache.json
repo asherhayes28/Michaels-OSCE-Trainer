@@ -1,0 +1,34 @@
+{
+  "id": "snoop_headache",
+  "name": "SNOOP — headache red flags",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "headache",
+    "migraine",
+    "head pain",
+    "subarachnoid",
+    "papilloedema"
+  ],
+  "items": [
+    {
+      "letter": "S",
+      "label": "Systemic symptoms or illness (fever, weight loss, cancer, immunosuppression)"
+    },
+    {
+      "letter": "N",
+      "label": "Neurological symptoms or signs (focal deficit, confusion, reduced consciousness)"
+    },
+    {
+      "letter": "O",
+      "label": "Onset sudden (thunderclap)"
+    },
+    {
+      "letter": "O",
+      "label": "Older age at onset (over 50)"
+    },
+    {
+      "letter": "P",
+      "label": "Pattern change, positional, precipitated by Valsalva, papilloedema, progressive"
+    }
+  ]
+}

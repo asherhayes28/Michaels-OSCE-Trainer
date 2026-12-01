@@ -1,0 +1,678 @@
+{
+  "group": "Musculoskeletal",
+  "cards": [
+    {
+      "id": "skin--cellulitis-mild-oral-adult",
+      "group": "Musculoskeletal",
+      "cluster": "Cellulitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 45-year-old woman has 2 days of spreading warm erythema on her shin. She is afebrile and well, with no abscess and no penicillin allergy. First-line oral antibiotic?",
+      "items": [
+        {
+          "short": "Cefalexin",
+          "detail": "500 mg orally 6-hourly for 5 days; mark the margin and review at 48 hours.",
+          "accept": [
+            "Cephalexin"
+          ],
+          "dose": {
+            "text": "500 mg orally 6-hourly for 5 days",
+            "quote": "500 mg orally 6-hourly for 5 days",
+            "accept": [
+              "500 mg PO four times a day for 5 days",
+              "500 mg oral QID for 5 days",
+              "500 mg orally every 6 hours for 5 days"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Flucloxacillin",
+              "accept": [
+                "Oral flucloxacillin"
+              ],
+              "dose": {
+                "text": "500 mg orally 6-hourly for 5 days",
+                "quote": "Dicloxacillin or Flucloxacillin 500mg orally every 6 hours for 5 days",
+                "accept": []
+              }
+            }
+          ]
+        }
+      ],
+      "explanation": "With non-severe penicillin allergy cefalexin is still fine, but with severe (immediate) allergy use clindamycin or trimethoprim-sulfamethoxazole, and don't mistake bilateral leg erythema (usually venous stasis) for cellulitis.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/clinical-practice/guidelines-procedures/clinical-pathways/residential-aged-care-clinical-pathways/all-pathways/cellulitis",
+          "title": "Cellulitis",
+          "quote": "Cefalexin 500mg orally every 6 hours for 5 days"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0029/1138871/23.Cellulitis.pdf",
+          "title": "Cellulitis",
+          "quote": "Dicloxacillin or Flucloxacillin 500mg orally every 6 hours for 5 days"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "skin",
+      "format": "scenario"
+    },
+    {
+      "id": "skin--cellulitis-severe-iv",
+      "group": "Musculoskeletal",
+      "cluster": "Cellulitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 60-year-old man is admitted with rapidly spreading leg cellulitis, fever and rigors. He is not shocked, has no MRSA risk and no penicillin allergy. Empirical IV antibiotic?",
+      "items": [
+        {
+          "short": "IV flucloxacillin",
+          "detail": "2 g IV 6-hourly; switch to oral once improving, for a total of about 5–10 days.",
+          "accept": [
+            "Flucloxacillin"
+          ],
+          "dose": {
+            "text": "2 g IV 6-hourly",
+            "quote": "2 g IV 6-hourly",
+            "accept": [
+              "2 g IV every 6 hours",
+              "2 g IV four times a day",
+              "2 g IV QID"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Cefazolin",
+              "accept": [
+                "IV cefazolin"
+              ],
+              "dose": {
+                "text": "2 g IV 8-hourly",
+                "quote": "Cefazolin 2g IV, 8 hourly",
+                "accept": []
+              }
+            }
+          ]
+        }
+      ],
+      "explanation": "Use cefazolin for non-severe penicillin allergy and vancomycin for severe allergy or MRSA risk. Pain out of proportion or systemic toxicity should make you think of necrotising fasciitis.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0031/1383970/SW1285-v2.pdf",
+          "title": "v2.00 - 03/2025 Senior medical review attended",
+          "quote": "Cellulitis | Flucloxacillin 2g IV, 6 hourly | Cefazolin 2g IV, 8 hourly"
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Flucloxacillin.pdf?thn=0",
+          "title": "ADULT MEDICATION GUIDELINE Flucloxacillin",
+          "quote": "2 g every 6 hours until condition improved significantly then step down to oral"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "skin",
+      "format": "scenario"
+    },
+    {
+      "id": "skin--dog-cat-bite-antibiotic",
+      "group": "Musculoskeletal",
+      "cluster": "Animal bite",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 35-year-old woman has a deep cat bite to the hand, cleaned and irrigated in ED. Antibiotics are indicated and she has no penicillin allergy. First-line antibiotic?",
+      "items": [
+        {
+          "short": "Amoxicillin-clavulanate",
+          "detail": "875/125 mg orally 12-hourly for 5 days; longer if established or deep infection.",
+          "accept": [
+            "Amoxicillin with clavulanic acid",
+            "Amoxycillin-clavulanate",
+            "Co-amoxiclav"
+          ],
+          "dose": {
+            "text": "875/125 mg orally 12-hourly for 5 days",
+            "quote": "875/125 mg orally 12-hourly for 5 days",
+            "accept": [
+              "875/125 mg PO twice daily for 5 days",
+              "875/125 mg orally BD for 5 days",
+              "875/125 mg every 12 hours for 5 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "With penicillin allergy, give doxycycline or trimethoprim-sulfamethoxazole, each plus metronidazole, to cover Pasteurella and anaerobes. Don't forget tetanus status, and avoid primary closure of hand bites.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/getattachment/6d326a0b-e2a4-433d-b691-b814e9617ccd/Mammalian-bites.aspx",
+          "title": "Management of mammalian bites",
+          "quote": "Amoxycillin + clavulanate (child: 22.5 + 3.2 mg/kg up to 875 + 125 mg) orally, 12 hourly for 5 days"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Animal_and_human_bites/",
+          "title": "Clinical Practice Guidelines : Animal and human bites",
+          "quote": "In penicillin hypersensitivity: Metronidazole 10mg/kg (max 400mg) oral BD for 5 days PLUS Trimethoprim-sulfamethoxazole"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "skin",
+      "format": "scenario"
+    },
+    {
+      "id": "skin--diabetic-foot-mild",
+      "group": "Musculoskeletal",
+      "cluster": "Diabetic foot infection",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 62-year-old man with type 2 diabetes has a plantar ulcer with less than 2 cm of surrounding cellulitis. There is no deep involvement, no systemic features and no recent antibiotics, and he has no penicillin allergy. First-line oral antibiotic?",
+      "items": [
+        {
+          "short": "Cefalexin",
+          "detail": "1 g orally 6-hourly for 5–7 days, plus wound care, offloading and debridement.",
+          "accept": [
+            "Cephalexin"
+          ],
+          "dose": {
+            "text": "1 g orally 6-hourly for 5–7 days",
+            "quote": "1 g orally 6-hourly for 5–7 days",
+            "accept": [
+              "1 g PO four times a day for 5 to 7 days",
+              "1 g orally every 6 hours for 5–7 days"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Flucloxacillin",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Switch to amoxicillin-clavulanate if the ulcer is chronic or he has had recent antibiotics, and probe to bone or X-ray to exclude osteomyelitis.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/00478589-52f4-44ac-8fee-72aedb088cfa/Clinical_Guideline_Diabetic_Foot+Infections_Antibiotic_Management_v1.0_11.04.19.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-00478589-52f4-44ac-8fee-72aedb088cfa-mMq4A6c",
+          "title": "Clinical Guideline No: CG304 Diabetic Foot Infections: Antibiotic Management",
+          "quote": "for patients with mild infection 5-7 days of antibiotic therapy in conjunction with wound care, is usually adequate to resolve infection"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "skin",
+      "format": "scenario"
+    },
+    {
+      "id": "skin--diabetic-foot-severe-iv",
+      "group": "Musculoskeletal",
+      "cluster": "Diabetic foot infection",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 70-year-old woman with diabetes has an infected foot ulcer with extensive cellulitis, deep tissue involvement and fever, and is admitted for IV therapy. She has no MRSA risk and no penicillin allergy. Empirical IV antibiotic?",
+      "items": [
+        {
+          "short": "IV amoxicillin-clavulanate",
+          "detail": "1.2 g IV 6-hourly; urgent surgical review for debridement.",
+          "accept": [
+            "Amoxicillin-clavulanate",
+            "Amoxicillin with clavulanic acid",
+            "Co-amoxiclav"
+          ],
+          "dose": {
+            "text": "1.2 g IV 6-hourly",
+            "quote": "1.2 g IV 6-hourly",
+            "accept": [
+              "1.2 g IV every 6 hours",
+              "1.2 g IV four times a day"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Piperacillin-tazobactam",
+              "accept": [],
+              "dose": {
+                "text": "4.5 g IV 6-hourly",
+                "quote": "piperacillin/tazobactam 4.5g IV 6-hourly",
+                "accept": []
+              }
+            }
+          ]
+        }
+      ],
+      "explanation": "Use piperacillin-tazobactam if Pseudomonas is likely, and add vancomycin if there is MRSA risk. The trap is relying on antibiotics alone when there is abscess, gas or necrosis needing urgent surgical drainage or debridement.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/00478589-52f4-44ac-8fee-72aedb088cfa/Clinical_Guideline_Diabetic_Foot+Infections_Antibiotic_Management_v1.0_11.04.19.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-00478589-52f4-44ac-8fee-72aedb088cfa-mMq4A6c",
+          "title": "Clinical Guideline No: CG304 Diabetic Foot Infections: Antibiotic Management",
+          "quote": "Replace IV amoxicillin / clavulanic acid with piperacillin/tazobactam 4.5g IV 6-hourly"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "skin",
+      "format": "scenario"
+    },
+    {
+      "id": "skin--necrotising-fasciitis-empirical",
+      "group": "Musculoskeletal",
+      "cluster": "Necrotising fasciitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 55-year-old man has severe thigh pain out of proportion to mild erythema, is hypotensive, and the surgeons are on their way. Suspected necrotising fasciitis: empirical IV antibiotics?",
+      "items": [
+        {
+          "short": "Piperacillin-tazobactam",
+          "detail": "4 g + 0.5 g IV 6-hourly for broad Gram-negative and anaerobic cover.",
+          "accept": [
+            "Pip-tazo",
+            "Piperacillin with tazobactam"
+          ],
+          "dose": {
+            "text": "4 g + 0.5 g IV 6-hourly",
+            "quote": "4 g + 0.5 g IV 6-hourly",
+            "accept": [
+              "4 g/0.5 g IV four times a day"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Meropenem",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        },
+        {
+          "short": "Vancomycin",
+          "detail": "IV loading dose 25–30 mg/kg (max 3 g), then dosed to levels, for MRSA cover.",
+          "accept": [
+            "IV vancomycin"
+          ],
+          "dose": {
+            "text": "25–30 mg/kg IV loading dose (max 3 g), then dosed to levels",
+            "quote": "IV loading dose 25–30 mg/kg (max 3 g), then dosed to levels",
+            "accept": [
+              "25 to 30 mg/kg IV load, max 3 g, then by levels",
+              "IV load 25–30 mg/kg up to 3 g, then level-guided dosing"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Clindamycin",
+          "detail": "600 mg IV 8-hourly to suppress toxin production.",
+          "accept": [
+            "IV clindamycin"
+          ],
+          "dose": {
+            "text": "600 mg IV 8-hourly",
+            "quote": "600 mg IV 8-hourly",
+            "accept": [
+              "600 mg IV every 8 hours",
+              "600 mg IV three times a day",
+              "600 mg IV TDS"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Antibiotics are only an adjunct: urgent surgical debridement is the definitive treatment. If group A strep is confirmed, rationalise to benzylpenicillin plus clindamycin, and consider IV immunoglobulin.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0030/1446627/adult-sepsis-antimicrobial-prescribing-guideline.pdf",
+          "title": "Adult sepsis antimicrobial guidelines digital downtime form",
+          "quote": "Arrange immediate surgical consultation regarding debridement**  Piperacillin-Tazobactam 4/0.5 g IV, 6 hourly"
+        },
+        {
+          "url": "https://pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/ChAMP-Guidelines/Skin-and-Soft-Tissue-Infections.pdf",
+          "title": "Perth Children's Hospital Children's Antimicrobial Management Program (ChAMP)",
+          "quote": "IV clindamycin 15 mg/kg/dose (to a maximum of 600 mg) 8 hourly"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "skin",
+      "format": "scenario"
+    },
+    {
+      "id": "skin--impetigo-localised-child",
+      "group": "Musculoskeletal",
+      "cluster": "Impetigo",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 5-year-old has one or two small honey-crusted lesions around the nostrils. He is otherwise well, with no widespread lesions, and lives in an urban area. First-line treatment?",
+      "items": [
+        {
+          "short": "Topical mupirocin",
+          "detail": "2% ointment 8-hourly for 5 days after gently removing crusts.",
+          "accept": [
+            "Mupirocin",
+            "Mupirocin 2% ointment"
+          ],
+          "dose": {
+            "text": "2% ointment 8-hourly for 5 days",
+            "quote": "2% ointment 8-hourly for 5 days",
+            "accept": [
+              "2% ointment three times a day for 5 days",
+              "2% topically every 8 hours for 5 days",
+              "2% ointment TDS for 5 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "For widespread lesions, give oral cefalexin or flucloxacillin for 5 days. In remote Aboriginal communities, use oral trimethoprim-sulfamethoxazole or IM benzathine benzylpenicillin because of acute rheumatic fever and post-streptococcal glomerulonephritis risk.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/cellulitis_and_skin_infections/",
+          "title": "Clinical Practice Guidelines : Cellulitis and other bacterial skin infections",
+          "quote": "Topical mupirocin appropriate for non-recurrent, limited, non-bullous impetigo (up to 2 sores)"
+        },
+        {
+          "url": "https://www.health.vic.gov.au/sites/default/files/2025-12/protocol-for-management-of-impetigo-december-2025.pdf",
+          "title": "protocol-for-management-of-impetigo-december-2025.pdf",
+          "quote": "Mupirocin 2% ointment or cream topically to crusted  areas, every 8 hours for 5 days"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "skin",
+      "format": "scenario"
+    },
+    {
+      "id": "skin--lactational-mastitis-oral",
+      "group": "Musculoskeletal",
+      "cluster": "Lactational mastitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Breastfeeding woman, 3 weeks postpartum, with a hot, tender, red wedge of breast and fever despite good milk removal, no penicillin allergy: first-line oral antibiotic?",
+      "items": [
+        {
+          "short": "Dicloxacillin",
+          "detail": "500 mg orally 6-hourly for 5 days; extend if response is slow. Continue breastfeeding.",
+          "accept": [
+            "Di/flucloxacillin"
+          ],
+          "dose": {
+            "text": "500 mg orally 6-hourly for 5 days",
+            "quote": "500 mg orally 6-hourly for 5 days",
+            "accept": [
+              "500 mg PO QID for 5 days",
+              "500 mg orally four times a day for 5 days",
+              "500 mg oral every 6 hours for 5 days"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Flucloxacillin",
+              "accept": [],
+              "dose": {
+                "text": "500 mg orally 6-hourly",
+                "quote": "Flucloxacillin or Dicloxacillin 500mg orally, 6-hourly",
+                "accept": []
+              }
+            }
+          ]
+        }
+      ],
+      "explanation": "Non-severe penicillin allergy: cefalexin. Severe allergy: clindamycin. A fluctuant lump means an abscess, which needs ultrasound-guided drainage; breastfeeding should continue.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2025/may/skin-changes-of-the-female-breast-a-guide-to-asses",
+          "title": "Skin changes of the female breast A guide to assessment and management",
+          "quote": "first-line antibiotic recommendations are flucloxacillin or dicloxacillin 500 mg qid for five days"
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/antiguideobstetrics.pdf",
+          "title": "LOCAL OPERATING PROCEDURE CLINICAL POLICIES, PROCEDURES & GUIDELINES",
+          "quote": "Flucloxacillin or Dicloxacillin 500mg orally, 6-hourly"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "skin",
+      "format": "scenario"
+    },
+    {
+      "id": "skin--septic-arthritis-adult-empirical",
+      "group": "Musculoskeletal",
+      "cluster": "Septic arthritis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 55-year-old man with an acutely hot, swollen native shoulder, aspirate already sent, no MRSA risk factors, no penicillin allergy: empirical IV antibiotic?",
+      "items": [
+        {
+          "short": "Flucloxacillin",
+          "detail": "2 g IV 6-hourly; switch to oral once improving, total duration per specialist advice.",
+          "accept": [
+            "IV flucloxacillin",
+            "Fluclox"
+          ],
+          "dose": {
+            "text": "2 g IV 6-hourly",
+            "quote": "2 g IV 6-hourly",
+            "accept": [
+              "2 g IV every 6 hours",
+              "2 g IV QID",
+              "2 grams intravenously four times daily"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Non-severe penicillin allergy: cefazolin. MRSA risk or severe allergy: vancomycin. Suspected gonococcal arthritis: ceftriaxone. Aspirate before antibiotics unless the patient is septic.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Empirical-Antibiotics-for-Common-Conditions-in-Adult-Patients-Guideline---Goldfields.pdf?thn=0",
+          "title": "Empirical Antibiotics for Common Conditions in Adult Patients ...",
+          "quote": "Flucloxacillin 2g IV QID"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/450f0b80469722d7b4bdf6b0ec6dccc9/Clinical+Guideline_Staphylococcus+aureus+Bacteraemia+(SAB)+Management+Guideline+(Adult)_Dec2014.pdf?MOD=AJPERES&CACHEID=450f0b80469722d7b4bdf6b0ec6dccc9",
+          "title": "SA Health Staphylococcus aureus Bacteraemia (SAB) Management Clinical",
+          "quote": "Osteomyelitis / septic arthritis\n\n**Flucloxacillin*** 2g IV 6-hourly"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "skin",
+      "format": "scenario"
+    },
+    {
+      "id": "skin--osteomyelitis-child-empirical",
+      "group": "Musculoskeletal",
+      "cluster": "Acute osteomyelitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Previously well 8-year-old with fever and acute osteomyelitis of the distal tibia, blood cultures taken, no MRSA risk, no penicillin allergy: empirical IV antibiotic?",
+      "items": [
+        {
+          "short": "Flucloxacillin",
+          "detail": "50 mg/kg up to 2 g IV 6-hourly; early oral switch when improving, usually about 3 weeks in total.",
+          "accept": [
+            "IV flucloxacillin"
+          ],
+          "dose": {
+            "text": "50 mg/kg (max 2 g) IV 6-hourly",
+            "quote": "50 mg/kg up to 2 g IV 6-hourly",
+            "accept": [
+              "50 mg/kg IV every 6 hours, max 2 g",
+              "50 mg/kg up to 2 g IV QID",
+              "50 mg/kg IV four times daily, maximum 2 g per dose"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Cefazolin",
+              "accept": [],
+              "dose": {
+                "text": "50 mg/kg (max 2 g) IV 8-hourly",
+                "quote": "Cefazolin 50 mg/kg (max 2 g) intravenous every 8 hours",
+                "accept": []
+              }
+            }
+          ]
+        }
+      ],
+      "explanation": "Under 5 years, use cefazolin to cover Kingella kingae. If MRSA is suspected, add or switch to vancomycin, or clindamycin if susceptible.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0037/176878/Antibiocard.pdf",
+          "title": "Guideline Paediatric Antibiocard: Empirical Antibiotic Guidelines Document ID",
+          "quote": "Over 5 years of age: Flucloxacillin IV 50 mg/kg/dose every 6 hours (maximum 2 g/dose)."
+        },
+        {
+          "url": "https://pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/ChAMP-Guidelines/Bone-and-joint-infections.pdf",
+          "title": "Bone and Joint Infections",
+          "quote": "IV flucloxacillin 50 mg/kg/dose. (to a maximum of 2 grams) 6. hourly."
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Osteomyelitis_Septic_Arthritis/",
+          "title": "Clinical Practice Guidelines : Bone and joint infection",
+          "quote": "In uncomplicated cases of both osteomyelitis and septic arthritis, commence: Cefazolin 50 mg/kg (max 2 g) intravenous every 8 hours"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "skin",
+      "format": "scenario"
+    },
+    {
+      "id": "skin--preseptal-cellulitis-child-oral",
+      "group": "Musculoskeletal",
+      "cluster": "Periorbital cellulitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "5-year-old with a red, swollen upper eyelid complicating acute sinusitis. Eye movements, vision and globe position are normal, no skin wound, well enough for oral treatment, no penicillin allergy: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Amoxicillin–clavulanate",
+          "detail": "22.5+3.2 mg/kg up to 875+125 mg orally 12-hourly for 7 days; review within 24 hours.",
+          "accept": [
+            "Amoxicillin-clavulanic acid",
+            "Augmentin",
+            "Amoxicillin with clavulanate",
+            "Co-amoxiclav"
+          ],
+          "dose": {
+            "text": "22.5+3.2 mg/kg (max 875+125 mg) orally 12-hourly for 7 days",
+            "quote": "22.5+3.2 mg/kg up to 875+125 mg orally 12-hourly for 7 days",
+            "accept": [
+              "22.5 mg/kg amoxicillin component, max 875 mg, orally twice daily for 7 days",
+              "22.5+3.2 mg/kg PO BD for 7 days, max 875+125 mg",
+              "22.5/3.2 mg/kg orally every 12 hours for 7 days, up to 875/125 mg"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Proptosis, painful or restricted eye movements, or reduced acuity means orbital cellulitis. That needs admission, IV antibiotics and CT. If the preseptal cellulitis follows a skin wound, use cefalexin instead.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/ChAMP-Guidelines/Eye-Infections.pdf?sc_lang=en",
+          "title": "[Insert Document Title] Perth Children’s Hospital",
+          "quote": "WITH** **sinusitis**\n\n7\n\ndays\n\nOral amoxicillin/clavulanic acid"
+        },
+        {
+          "url": "https://pch.health.wa.gov.au/For-health-professionals/Emergency-Department-Guidelines/Cellulitis-periobital-and-orbital",
+          "title": "Cellulitis periobital and orbital - Perth Children's Hospital",
+          "quote": "Mild: Oral - Amoxycillin/clavulanic acid ED/GP review within 24 hours."
+        },
+        {
+          "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0037/176878/Antibiocard.pdf",
+          "title": "Guideline Paediatric Antibiocard: Empirical Antibiotic Guidelines Document ID",
+          "quote": "Amoxicillin/ Clavulanic acid** 22.5 mg/kg/dose orally twice daily"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "skin",
+      "format": "scenario"
+    },
+    {
+      "id": "skin--orbital-cellulitis-iv",
+      "group": "Musculoskeletal",
+      "cluster": "Orbital cellulitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 30-year-old with painful proptosis and restricted eye movements after sinusitis, admitted, no penicillin allergy, no MRSA risk: empirical IV antibiotics?",
+      "items": [
+        {
+          "short": "Ceftriaxone",
+          "detail": "2 g IV daily.",
+          "accept": [
+            "IV ceftriaxone"
+          ],
+          "dose": {
+            "text": "2 g IV daily",
+            "quote": "2 g IV daily",
+            "accept": [
+              "2 g IV once daily",
+              "2 g IV OD"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Cefotaxime",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        },
+        {
+          "short": "Flucloxacillin",
+          "detail": "2 g IV 6-hourly.",
+          "accept": [
+            "IV flucloxacillin"
+          ],
+          "dose": {
+            "text": "2 g IV 6-hourly",
+            "quote": "2 g IV 6-hourly",
+            "accept": [
+              "2 g IV every 6 hours",
+              "2 g IV QID",
+              "2 grams intravenously four times daily"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Dicloxacillin",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "If MRSA is suspected, vancomycin replaces flucloxacillin. Get an urgent CT and an ophthalmology/ENT review; a subperiosteal or orbital abscess or falling vision needs surgical drainage.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2025/june/orbital-cellulitis-in-the-paediatric-population",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "a third-generation cephalosporin (cefotaxime or ceftriaxone) plus flucloxacillin for the management of orbital cellulitis"
+        },
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2012-7004.pdf",
+          "title": "Policy No: 2012-7004 v4 Policy: Empiric Antibiotic Guidelines - SCH",
+          "quote": "ceftriaxone IV 50 mg/kg (2g) 24-hourly) AND flucloxacillin IV 50 mg/kg (2g) 6-hourly"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "skin",
+      "format": "scenario"
+    }
+  ]
+}

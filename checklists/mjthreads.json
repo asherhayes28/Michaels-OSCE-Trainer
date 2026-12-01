@@ -1,0 +1,48 @@
+{
+  "id": "mjthreads",
+  "name": "MJ THREADS — past medical history screen",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "past medical history",
+    "pmhx",
+    "medical history"
+  ],
+  "items": [
+    {
+      "letter": "M",
+      "label": "Myocardial infarction (heart disease)"
+    },
+    {
+      "letter": "J",
+      "label": "Jaundice (liver disease)"
+    },
+    {
+      "letter": "T",
+      "label": "Tuberculosis"
+    },
+    {
+      "letter": "H",
+      "label": "Hypertension"
+    },
+    {
+      "letter": "R",
+      "label": "Rheumatic fever"
+    },
+    {
+      "letter": "E",
+      "label": "Epilepsy"
+    },
+    {
+      "letter": "A",
+      "label": "Asthma / COPD"
+    },
+    {
+      "letter": "D",
+      "label": "Diabetes"
+    },
+    {
+      "letter": "S",
+      "label": "Stroke / TIA"
+    }
+  ]
+}

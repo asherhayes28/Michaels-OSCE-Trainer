@@ -1,0 +1,4955 @@
+{
+  "group": "Medicine",
+  "cards": [
+    {
+      "id": "acute-kidney-injury--aki-kdigo-staging",
+      "group": "Medicine",
+      "cluster": "Acute kidney injury",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Using the KDIGO criteria, what are the creatinine and urine output thresholds for AKI stage 1, stage 2 and stage 3?",
+      "items": [
+        {
+          "short": "Stage 1",
+          "detail": "Creatinine 1.5–1.9× baseline or rise ≥26.5 µmol/L in 48 h; UO <0.5 mL/kg/h for 6–12 h.",
+          "accept": [
+            "KDIGO stage 1",
+            "stage one",
+            "creatinine 1.5 to 1.9 times baseline",
+            "creatinine rise of 26.5 micromoles in 48 hours"
+          ]
+        },
+        {
+          "short": "Stage 2",
+          "detail": "Creatinine 2.0–2.9× baseline; urine output <0.5 mL/kg/h for ≥12 h.",
+          "accept": [
+            "KDIGO stage 2",
+            "stage two",
+            "creatinine 2 to 2.9 times baseline",
+            "creatinine doubled"
+          ]
+        },
+        {
+          "short": "Stage 3",
+          "detail": "Creatinine ≥3× baseline, ≥354 µmol/L, or RRT started; UO <0.3 mL/kg/h ≥24 h or anuria ≥12 h.",
+          "accept": [
+            "KDIGO stage 3",
+            "stage three",
+            "creatinine three times baseline",
+            "needing dialysis",
+            "renal replacement therapy started"
+          ]
+        }
+      ],
+      "explanation": "AKI is a creatinine rise ≥26.5 µmol/L within 48 h, ≥1.5× baseline within 7 days, or oliguria <0.5 mL/kg/h for 6 h. Stage by whichever criterion (creatinine or urine output) gives the higher stage.",
+      "provenance": "generated",
+      "sources": [
+        "Acute Kidney Injury"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-kidney-injury--aki-prerenal-causes",
+      "group": "Medicine",
+      "cluster": "Acute kidney injury",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the prerenal causes of acute kidney injury?",
+      "items": [
+        {
+          "short": "Hypovolaemia",
+          "detail": "Haemorrhage, vomiting/diarrhoea, burns, overdiuresis, poor oral intake.",
+          "accept": [
+            "volume depletion",
+            "dehydration",
+            "low circulating volume",
+            "fluid loss"
+          ]
+        },
+        {
+          "short": "Hypotension/shock",
+          "detail": "Sepsis, anaphylaxis, cardiogenic shock reduce renal perfusion pressure.",
+          "accept": [
+            "low blood pressure",
+            "shock",
+            "hypotension",
+            "septic shock"
+          ]
+        },
+        {
+          "short": "Cardiorenal syndrome",
+          "detail": "Low cardiac output plus venous congestion in heart failure.",
+          "accept": [
+            "heart failure",
+            "congestive cardiac failure",
+            "low cardiac output state",
+            "cardiorenal"
+          ]
+        },
+        {
+          "short": "Hepatorenal syndrome",
+          "detail": "Decompensated cirrhosis: splanchnic vasodilation, RAAS activation, renal vasoconstriction.",
+          "accept": [
+            "HRS",
+            "hepatorenal",
+            "liver failure",
+            "decompensated cirrhosis"
+          ]
+        },
+        {
+          "short": "NSAIDs and ACE inhibitors/ARBs",
+          "detail": "NSAIDs constrict the afferent arteriole; ACE inhibitors/ARBs dilate the efferent arteriole.",
+          "accept": [
+            "drug-induced haemodynamic change",
+            "NSAIDs",
+            "ACE inhibitors or ARBs",
+            "drugs affecting renal blood flow",
+            "NSAIDs and ACE inhibitors"
+          ]
+        },
+        {
+          "short": "Renal artery stenosis",
+          "detail": "Atherosclerosis in older patients, fibromuscular dysplasia in younger women. Often unmasked by ACE inhibitors.",
+          "accept": [
+            "RAS",
+            "renovascular disease",
+            "renal artery narrowing",
+            "bilateral renal artery stenosis"
+          ]
+        }
+      ],
+      "explanation": "Prerenal AKI means the kidney is structurally normal but underperfused. Expect a high urea:creatinine ratio, urine Na <20 mmol/L and bland sediment. It reverses with restored perfusion; prolonged hypoperfusion leads to ischaemic ATN.",
+      "provenance": "generated",
+      "sources": [
+        "Acute Kidney Injury"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-kidney-injury--aki-intrinsic-causes",
+      "group": "Medicine",
+      "cluster": "Acute kidney injury",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the intrinsic renal causes of acute kidney injury?",
+      "items": [
+        {
+          "short": "Acute tubular necrosis",
+          "detail": "Most common intrinsic cause; ischaemic (prolonged prerenal) or nephrotoxic. Muddy brown granular casts.",
+          "accept": [
+            "ATN",
+            "tubular necrosis",
+            "ischaemic ATN"
+          ]
+        },
+        {
+          "short": "Nephrotoxins",
+          "detail": "Aminoglycosides, vancomycin, IV contrast, rhabdomyolysis (myoglobin), tumour lysis, myeloma light chains.",
+          "accept": [
+            "nephrotoxic drugs",
+            "nephrotoxic agents",
+            "toxic kidney injury"
+          ]
+        },
+        {
+          "short": "Acute interstitial nephritis",
+          "detail": "Drug-induced (PPIs, penicillins, NSAIDs); white cell casts, eosinophiluria, rash, fever.",
+          "accept": [
+            "AIN",
+            "interstitial nephritis",
+            "tubulointerstitial nephritis",
+            "drug-induced interstitial nephritis"
+          ]
+        },
+        {
+          "short": "Glomerulonephritis",
+          "detail": "Rapidly progressive GN (ANCA vasculitis, anti-GBM, lupus); haematuria, red cell casts, proteinuria.",
+          "accept": [
+            "GN",
+            "rapidly progressive glomerulonephritis",
+            "RPGN",
+            "nephritic syndrome"
+          ]
+        },
+        {
+          "short": "Vascular causes",
+          "detail": "HUS/TTP, malignant hypertension, cholesterol emboli after angiography, renal vein thrombosis.",
+          "accept": [
+            "renovascular causes",
+            "HUS or TTP",
+            "thrombotic microangiopathy",
+            "cholesterol emboli",
+            "renal vascular disease"
+          ]
+        }
+      ],
+      "explanation": "Classify intrinsic AKI by compartment: tubules, interstitium, glomeruli and vessels. Urinalysis and microscopy are key: casts and blood point to GN, while muddy brown casts point to ATN.",
+      "provenance": "generated",
+      "sources": [
+        "Acute Kidney Injury"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-kidney-injury--aki-postrenal-causes",
+      "group": "Medicine",
+      "cluster": "Acute kidney injury",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the postrenal causes of acute kidney injury?",
+      "items": [
+        {
+          "short": "Benign prostatic hyperplasia",
+          "detail": "Commonest cause in older men; retention often precipitated by anticholinergics or opioids.",
+          "accept": [
+            "BPH",
+            "enlarged prostate",
+            "prostatic enlargement",
+            "prostatic obstruction"
+          ]
+        },
+        {
+          "short": "Blocked catheter",
+          "detail": "Always check and flush the IDC in sudden oliguria.",
+          "accept": [
+            "blocked IDC",
+            "catheter obstruction",
+            "kinked catheter",
+            "blocked indwelling catheter"
+          ]
+        },
+        {
+          "short": "Bilateral ureteric stones",
+          "detail": "Or a stone in a single functioning kidney.",
+          "accept": [
+            "bilateral ureteric calculi",
+            "stones in both ureters",
+            "stone in a single kidney",
+            "obstructing stones on both sides"
+          ]
+        },
+        {
+          "short": "Pelvic malignancy",
+          "detail": "Prostate, bladder, cervical or colorectal cancer compressing the ureters or outlet.",
+          "accept": [
+            "pelvic cancer",
+            "pelvic tumour",
+            "tumour compressing the ureters",
+            "prostate or bladder cancer"
+          ]
+        },
+        {
+          "short": "Urethral stricture",
+          "detail": "After instrumentation, trauma or urethritis; causes bladder outlet obstruction.",
+          "accept": [
+            "stricture",
+            "narrowing of the urethra",
+            "urethral narrowing"
+          ]
+        },
+        {
+          "short": "Retroperitoneal fibrosis",
+          "detail": "Encases the ureters; IgG4 disease, drugs, malignancy.",
+          "accept": [
+            "RPF",
+            "fibrosis encasing the ureters",
+            "retroperitoneal fibrosis from IgG4 disease"
+          ]
+        },
+        {
+          "short": "Neurogenic bladder",
+          "detail": "Spinal cord injury, multiple sclerosis or diabetic autonomic neuropathy causing retention.",
+          "accept": [
+            "neuropathic bladder",
+            "neurogenic retention",
+            "neurological bladder dysfunction"
+          ]
+        }
+      ],
+      "explanation": "Obstruction must be bilateral, or affect a single kidney, to cause AKI. Do a bladder scan and renal tract ultrasound (hydronephrosis) early, because relieving the obstruction is rapidly curative. Watch for post-obstructive diuresis.",
+      "provenance": "generated",
+      "sources": [
+        "Acute Kidney Injury"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-kidney-injury--aki-drugs-withhold",
+      "group": "Medicine",
+      "cluster": "Acute kidney injury",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which medications should be withheld or reviewed in a patient with acute kidney injury?",
+      "items": [
+        {
+          "short": "NSAIDs",
+          "detail": "Afferent vasoconstriction; also cause AIN. Includes COX-2 inhibitors.",
+          "accept": [
+            "anti-inflammatories",
+            "non-steroidals",
+            "ibuprofen",
+            "COX-2 inhibitors"
+          ]
+        },
+        {
+          "short": "ACE inhibitors/ARBs",
+          "detail": "Reduce glomerular pressure; also raise the hyperkalaemia risk.",
+          "accept": [
+            "ACE inhibitors",
+            "ARBs",
+            "angiotensin receptor blockers",
+            "ramipril",
+            "sartans"
+          ]
+        },
+        {
+          "short": "Diuretics",
+          "detail": "Worsen volume depletion; withhold unless the patient is fluid overloaded.",
+          "accept": [
+            "frusemide",
+            "furosemide",
+            "loop diuretics",
+            "water tablets"
+          ]
+        },
+        {
+          "short": "Metformin",
+          "detail": "Accumulates, risking lactic acidosis.",
+          "accept": [
+            "biguanide"
+          ]
+        },
+        {
+          "short": "SGLT2 inhibitors",
+          "detail": "Volume depletion and euglycaemic ketoacidosis risk; withhold when acutely unwell.",
+          "accept": [
+            "gliflozins",
+            "flozins",
+            "empagliflozin",
+            "dapagliflozin"
+          ]
+        },
+        {
+          "short": "Sulfonylureas",
+          "detail": "Accumulate, causing prolonged hypoglycaemia.",
+          "accept": [
+            "sulphonylureas",
+            "gliclazide",
+            "glipizide"
+          ]
+        },
+        {
+          "short": "Aminoglycosides/vancomycin",
+          "detail": "Directly nephrotoxic; avoid or dose by levels.",
+          "accept": [
+            "gentamicin",
+            "vancomycin",
+            "nephrotoxic antibiotics",
+            "aminoglycosides"
+          ]
+        },
+        {
+          "short": "IV iodinated contrast",
+          "detail": "Avoid if possible; hydrate if essential.",
+          "accept": [
+            "contrast",
+            "iodinated contrast",
+            "CT contrast",
+            "radiocontrast"
+          ]
+        }
+      ],
+      "explanation": "The SADMANS mnemonic covers sick-day drugs: Sulfonylureas, ACE inhibitors, Diuretics, Metformin, ARBs, NSAIDs and SGLT2 inhibitors. Also dose-adjust renally cleared drugs, e.g. enoxaparin, opioids like morphine, gabapentinoids, lithium and digoxin.",
+      "provenance": "generated",
+      "sources": [
+        "Acute Kidney Injury"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hyponatraemia-workup--hypona-initial-ix",
+      "group": "Medicine",
+      "cluster": "Hyponatraemia workup",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the initial investigations in a patient with hyponatraemia?",
+      "items": [
+        {
+          "short": "Serum osmolality",
+          "detail": "Confirms hypotonic hyponatraemia (<275 mOsm/kg). Excludes pseudohyponatraemia and hyperglycaemia/mannitol.",
+          "accept": [
+            "plasma osmolality",
+            "serum osmo",
+            "serum osmolarity"
+          ]
+        },
+        {
+          "short": "Urine osmolality",
+          "detail": "<100 mOsm/kg suggests primary polydipsia or low solute intake; >100 means ADH is acting.",
+          "accept": [
+            "urine osmo",
+            "urine osmolarity",
+            "urinary osmolality"
+          ]
+        },
+        {
+          "short": "Urine sodium",
+          "detail": "<30 mmol/L suggests low effective volume; >30 suggests SIADH, diuretics, adrenal insufficiency or renal loss.",
+          "accept": [
+            "urinary sodium",
+            "spot urine sodium",
+            "urine Na"
+          ]
+        },
+        {
+          "short": "Glucose, lipids, protein",
+          "detail": "Hyperglycaemia causes translocational hyponatraemia; high lipids/paraprotein cause pseudohyponatraemia.",
+          "accept": [
+            "BSL, lipids and protein",
+            "blood glucose, triglycerides and paraprotein",
+            "sugar, lipids and protein levels"
+          ]
+        },
+        {
+          "short": "TSH",
+          "detail": "Exclude hypothyroidism.",
+          "accept": [
+            "thyroid function tests",
+            "TFTs",
+            "thyroid function"
+          ]
+        },
+        {
+          "short": "Morning cortisol",
+          "detail": "Exclude adrenal insufficiency before diagnosing SIADH.",
+          "accept": [
+            "9am cortisol",
+            "8am cortisol",
+            "early morning cortisol",
+            "serum cortisol"
+          ]
+        },
+        {
+          "short": "UEC and LFTs",
+          "detail": "Look for renal failure, cirrhosis and potassium (high in Addison's).",
+          "accept": [
+            "EUC and LFTs",
+            "U&Es and LFTs",
+            "urea, electrolytes, creatinine and liver function tests",
+            "renal and liver function"
+          ]
+        }
+      ],
+      "explanation": "Workup follows the sequence of serum osmolality, then urine osmolality, then volume status plus urine sodium. A careful medication review (thiazides, SSRIs, carbamazepine) and clinical volume assessment are part of every workup.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hyponatraemia-workup--hypona-siadh-criteria",
+      "group": "Medicine",
+      "cluster": "Hyponatraemia workup",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the diagnostic criteria for SIADH?",
+      "items": [
+        {
+          "short": "Low serum osmolality",
+          "detail": "<275 mOsm/kg with hyponatraemia.",
+          "accept": [
+            "hypotonic hyponatraemia",
+            "serum osmolality under 275",
+            "low plasma osmolality"
+          ]
+        },
+        {
+          "short": "Inappropriately concentrated urine",
+          "detail": "Urine osmolality >100 mOsm/kg, usually higher than serum.",
+          "accept": [
+            "urine osmolality over 100",
+            "high urine osmolality",
+            "concentrated urine",
+            "inappropriately high urine osmolality"
+          ]
+        },
+        {
+          "short": "High urine sodium",
+          "detail": ">30 mmol/L on normal salt and water intake.",
+          "accept": [
+            "urine sodium over 30",
+            "raised urinary sodium",
+            "high urinary sodium"
+          ]
+        },
+        {
+          "short": "Clinical euvolaemia",
+          "detail": "No oedema, no signs of dehydration.",
+          "accept": [
+            "euvolaemic",
+            "normal fluid status",
+            "no oedema or dehydration",
+            "clinically euvolaemic"
+          ]
+        },
+        {
+          "short": "Normal thyroid and adrenal function",
+          "detail": "TSH and cortisol must be normal.",
+          "accept": [
+            "normal TSH and cortisol",
+            "normal TFTs and cortisol",
+            "exclude hypothyroidism and adrenal insufficiency"
+          ]
+        },
+        {
+          "short": "No recent diuretic use",
+          "detail": "Thiazides mimic the SIADH biochemistry.",
+          "accept": [
+            "not on diuretics",
+            "no thiazides",
+            "exclude diuretic use"
+          ]
+        }
+      ],
+      "explanation": "SIADH is a diagnosis of exclusion: euvolaemic hypotonic hyponatraemia with concentrated, sodium-rich urine. Other supportive features are low urea and uric acid. Always exclude hypothyroidism and glucocorticoid deficiency first.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hyponatraemia-workup--hypona-siadh-causes",
+      "group": "Medicine",
+      "cluster": "Hyponatraemia workup",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the causes of SIADH?",
+      "items": [
+        {
+          "short": "CNS disorders",
+          "detail": "Stroke, subarachnoid haemorrhage, head injury, meningitis/encephalitis.",
+          "accept": [
+            "neurological causes",
+            "brain causes",
+            "intracranial pathology",
+            "CNS causes"
+          ]
+        },
+        {
+          "short": "Pulmonary disease",
+          "detail": "Pneumonia (especially Legionella), TB, lung abscess, positive pressure ventilation.",
+          "accept": [
+            "lung disease",
+            "respiratory disease",
+            "chest pathology",
+            "lung causes"
+          ]
+        },
+        {
+          "short": "Malignancy",
+          "detail": "Small cell lung cancer classically (ectopic ADH); also head and neck, pancreatic cancers.",
+          "accept": [
+            "cancer",
+            "tumours",
+            "small cell lung cancer",
+            "ectopic ADH secretion"
+          ]
+        },
+        {
+          "short": "Drugs",
+          "detail": "SSRIs, carbamazepine/oxcarbazepine, antipsychotics, cyclophosphamide, vincristine, opioids, MDMA.",
+          "accept": [
+            "medications",
+            "drug-induced",
+            "SSRIs"
+          ]
+        },
+        {
+          "short": "Postoperative state",
+          "detail": "Pain, nausea and stress drive ADH release.",
+          "accept": [
+            "post-surgery",
+            "after surgery",
+            "postoperative",
+            "postop"
+          ]
+        }
+      ],
+      "explanation": "Remember SIADH causes as CNS, lungs, cancer, drugs and post-op/pain/nausea. In an older smoker with new SIADH, think small cell lung cancer and get a chest X-ray or CT.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hyponatraemia-workup--hypona-euvol-non-siadh",
+      "group": "Medicine",
+      "cluster": "Hyponatraemia workup",
+      "kind": "condition",
+      "yield": "core",
+      "question": "Apart from SIADH, what are the causes of euvolaemic hyponatraemia?",
+      "items": [
+        {
+          "short": "Hypothyroidism",
+          "detail": "Usually severe/myxoedema; check TSH.",
+          "accept": [
+            "myxoedema",
+            "underactive thyroid",
+            "low thyroid"
+          ]
+        },
+        {
+          "short": "Glucocorticoid deficiency",
+          "detail": "Secondary adrenal insufficiency, or abrupt cessation of long-term steroids; raised ADH.",
+          "accept": [
+            "cortisol deficiency",
+            "secondary adrenal insufficiency",
+            "hypocortisolism",
+            "steroid withdrawal"
+          ]
+        },
+        {
+          "short": "Primary polydipsia",
+          "detail": "Excess water intake overwhelms excretion; urine osmolality <100. Seen in psychiatric illness.",
+          "accept": [
+            "psychogenic polydipsia",
+            "excess water drinking",
+            "compulsive water drinking"
+          ]
+        },
+        {
+          "short": "Low solute intake",
+          "detail": "Beer potomania, 'tea and toast' diet; urine osmolality <100.",
+          "accept": [
+            "beer potomania",
+            "tea and toast diet",
+            "poor solute intake"
+          ]
+        },
+        {
+          "short": "Thiazide diuretics",
+          "detail": "Often clinically euvolaemic; urine sodium high, mimicking SIADH.",
+          "accept": [
+            "thiazides",
+            "hydrochlorothiazide",
+            "indapamide"
+          ]
+        }
+      ],
+      "explanation": "Euvolaemic hyponatraemia is not automatically SIADH. Exclude endocrine causes (TSH, cortisol) and diuretics, and use urine osmolality <100 to identify excess water or low solute intake.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "iron-deficiency-anaemia--ida-iron-studies",
+      "group": "Medicine",
+      "cluster": "Iron deficiency anaemia",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What iron studies pattern is seen in iron deficiency?",
+      "items": [
+        {
+          "short": "Low ferritin",
+          "detail": "<30 µg/L confirms iron deficiency. Ferritin up to ~100 may still be deficient if inflammation present.",
+          "accept": [
+            "reduced ferritin",
+            "ferritin under 30",
+            "depleted iron stores"
+          ]
+        },
+        {
+          "short": "Low transferrin saturation",
+          "detail": "Usually <16–20%.",
+          "accept": [
+            "low TSAT",
+            "low transferrin sats",
+            "low iron saturation"
+          ]
+        },
+        {
+          "short": "High transferrin/TIBC",
+          "detail": "Liver upregulates transferrin when stores are depleted.",
+          "accept": [
+            "raised TIBC",
+            "high total iron binding capacity",
+            "high transferrin",
+            "raised transferrin"
+          ]
+        },
+        {
+          "short": "Low serum iron",
+          "detail": "Non-specific; fluctuates diurnally and with meals.",
+          "accept": [
+            "low iron level",
+            "low plasma iron",
+            "reduced serum iron"
+          ]
+        }
+      ],
+      "explanation": "Ferritin is the most useful marker but is an acute phase reactant, so check CRP. In anaemia of chronic disease, ferritin is normal or high with low or normal transferrin. FBE shows microcytic hypochromic anaemia, high RDW and often reactive thrombocytosis.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "iron-deficiency-anaemia--ida-causes",
+      "group": "Medicine",
+      "cluster": "Iron deficiency anaemia",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the causes of iron deficiency anaemia?",
+      "items": [
+        {
+          "short": "GI blood loss",
+          "detail": "Colorectal or gastric cancer, peptic ulcer, NSAIDs/anticoagulants, angiodysplasia, IBD.",
+          "accept": [
+            "gastrointestinal bleeding",
+            "GI bleed",
+            "occult GI bleeding",
+            "bleeding from the gut"
+          ]
+        },
+        {
+          "short": "Menstrual loss",
+          "detail": "Heavy menstrual bleeding; commonest cause in premenopausal women.",
+          "accept": [
+            "menorrhagia",
+            "heavy periods",
+            "heavy menstrual bleeding"
+          ]
+        },
+        {
+          "short": "Malabsorption",
+          "detail": "Coeliac disease, gastrectomy/bariatric surgery, H. pylori, atrophic gastritis, long-term PPI.",
+          "accept": [
+            "poor absorption",
+            "reduced iron absorption",
+            "impaired absorption"
+          ]
+        },
+        {
+          "short": "Inadequate intake",
+          "detail": "Vegan/vegetarian diets, toddlers drinking excess cow's milk, elderly.",
+          "accept": [
+            "poor diet",
+            "dietary deficiency",
+            "low dietary iron",
+            "nutritional deficiency"
+          ]
+        },
+        {
+          "short": "Increased requirements",
+          "detail": "Pregnancy, infancy and adolescent growth spurts.",
+          "accept": [
+            "increased demand",
+            "increased iron requirement",
+            "pregnancy and growth"
+          ]
+        },
+        {
+          "short": "Other blood loss",
+          "detail": "Frequent blood donation, haematuria, hookworm in endemic or remote communities.",
+          "accept": [
+            "non-GI blood loss",
+            "frequent blood donation",
+            "haematuria",
+            "hookworm"
+          ]
+        }
+      ],
+      "explanation": "Iron deficiency is a symptom, not a diagnosis; always find the cause. In men and postmenopausal women, assume GI blood loss, possibly colorectal cancer, until proven otherwise.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "iron-deficiency-anaemia--ida-when-to-scope",
+      "group": "Medicine",
+      "cluster": "Iron deficiency anaemia",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Which patients with iron deficiency anaemia should be referred for gastroscopy and colonoscopy?",
+      "items": [
+        {
+          "short": "Adult men",
+          "detail": "All, unless a clear non-GI cause is found.",
+          "accept": [
+            "all men",
+            "all adult males",
+            "men of any age"
+          ]
+        },
+        {
+          "short": "Postmenopausal women",
+          "detail": "All; GI malignancy must be excluded.",
+          "accept": [
+            "all postmenopausal women",
+            "women after menopause",
+            "post-menopausal females"
+          ]
+        },
+        {
+          "short": "Premenopausal women with GI symptoms",
+          "detail": "Altered bowel habit, rectal bleeding, dyspepsia, weight loss, abdominal pain.",
+          "accept": [
+            "younger women with GI symptoms",
+            "menstruating women with bowel symptoms",
+            "premenopausal women with red flags"
+          ]
+        },
+        {
+          "short": "Family history of colorectal cancer",
+          "detail": "Strong family history, e.g. first-degree relative diagnosed under 55.",
+          "accept": [
+            "family history of bowel cancer",
+            "strong family history of colorectal cancer",
+            "first-degree relative with bowel cancer"
+          ]
+        },
+        {
+          "short": "Refractory or recurrent IDA",
+          "detail": "Fails oral iron, or recurs despite treatment and controlled menstrual loss.",
+          "accept": [
+            "not responding to oral iron",
+            "recurrent iron deficiency",
+            "persistent iron deficiency despite treatment",
+            "treatment-resistant IDA"
+          ]
+        }
+      ],
+      "explanation": "Bidirectional endoscopy (gastroscopy plus colonoscopy) is standard because dual pathology occurs. Do coeliac serology in everyone; positive serology needs duodenal biopsy at gastroscopy. Do not use FOBT to decide whether to scope.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "post-streptococcal-glomerulonephritis--psgn-clinical-features",
+      "group": "Medicine",
+      "cluster": "Post-streptococcal glomerulonephritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the typical presenting features of post-streptococcal glomerulonephritis?",
+      "items": [
+        {
+          "short": "Preceding streptococcal infection",
+          "detail": "Group A strep pharyngitis 1–3 weeks before, or skin sores/impetigo 3–6 weeks before.",
+          "accept": [
+            "recent strep throat or skin infection",
+            "preceding group A strep infection",
+            "history of recent strep infection",
+            "recent pharyngitis or impetigo"
+          ]
+        },
+        {
+          "short": "Haematuria",
+          "detail": "Macroscopic 'coke' or tea-coloured urine, or microscopic haematuria.",
+          "accept": [
+            "blood in the urine",
+            "coke-coloured urine",
+            "cola-coloured urine",
+            "tea-coloured urine"
+          ]
+        },
+        {
+          "short": "Oedema",
+          "detail": "Periorbital and facial puffiness, often worse in the morning; from salt and water retention.",
+          "accept": [
+            "periorbital oedema",
+            "puffy face",
+            "facial swelling",
+            "puffy eyes",
+            "periorbital swelling"
+          ]
+        },
+        {
+          "short": "Hypertension",
+          "detail": "Due to volume overload; can be severe enough to cause headache.",
+          "accept": [
+            "high blood pressure",
+            "raised BP",
+            "high BP"
+          ]
+        },
+        {
+          "short": "Oliguria",
+          "detail": "Reduced urine output reflecting a fall in GFR.",
+          "accept": [
+            "reduced urine output",
+            "low urine output",
+            "passing less urine",
+            "decreased urine output"
+          ]
+        },
+        {
+          "short": "Typically a child",
+          "detail": "Usually aged 5–12 years. In Australia, most common in remote Aboriginal and Torres Strait Islander communities.",
+          "accept": [
+            "children aged 5 to 12",
+            "school-age children",
+            "usually affects children",
+            "paediatric patients"
+          ]
+        }
+      ],
+      "explanation": "PSGN is the classic nephritic syndrome: haematuria, oedema, hypertension and oliguria after a latent period following strep infection. In Australia, skin sores are a major trigger. A latent period distinguishes it from IgA nephropathy, where haematuria occurs within days of a URTI.",
+      "provenance": "generated",
+      "sources": [
+        "Post-Streptococcal Glomerulonephritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "post-streptococcal-glomerulonephritis--psgn-investigations",
+      "group": "Medicine",
+      "cluster": "Post-streptococcal glomerulonephritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What investigations would you order for a child with suspected post-streptococcal glomerulonephritis?",
+      "items": [
+        {
+          "short": "Urinalysis and microscopy",
+          "detail": "Dipstick shows blood and protein. Microscopy shows dysmorphic red cells and red cell casts, confirming a glomerular source.",
+          "accept": [
+            "urine dipstick and microscopy",
+            "urine MCS",
+            "urinalysis",
+            "urine microscopy for red cell casts"
+          ]
+        },
+        {
+          "short": "Urine protein:creatinine ratio",
+          "detail": "Quantifies proteinuria; nephrotic-range proteinuria is atypical.",
+          "accept": [
+            "UPCR",
+            "urine PCR",
+            "spot urine protein creatinine ratio",
+            "quantify the proteinuria"
+          ]
+        },
+        {
+          "short": "UEC",
+          "detail": "Assesses creatinine/AKI, hyperkalaemia and sodium.",
+          "accept": [
+            "urea, electrolytes and creatinine",
+            "EUC",
+            "U and Es",
+            "renal function and electrolytes"
+          ]
+        },
+        {
+          "short": "Complement C3 and C4",
+          "detail": "Low C3 with normal C4 supports PSGN.",
+          "accept": [
+            "complement levels",
+            "C3 and C4",
+            "serum complement",
+            "complement studies"
+          ]
+        },
+        {
+          "short": "ASOT and anti-DNase B",
+          "detail": "Evidence of recent strep infection. Anti-DNase B is more useful after skin infection.",
+          "accept": [
+            "anti-streptolysin O titre",
+            "ASO titre",
+            "streptococcal serology",
+            "strep antibodies"
+          ]
+        },
+        {
+          "short": "Throat or skin swab",
+          "detail": "Group A strep culture; often negative by the time nephritis presents.",
+          "accept": [
+            "throat culture",
+            "skin swab for culture",
+            "swab for group A strep",
+            "swab of skin sores"
+          ]
+        },
+        {
+          "short": "FBC",
+          "detail": "May show dilutional anaemia; thrombocytopenia or haemolysis would suggest an alternative such as HUS.",
+          "accept": [
+            "full blood count",
+            "FBE",
+            "full blood examination",
+            "complete blood count",
+            "CBC"
+          ]
+        }
+      ],
+      "explanation": "Investigations aim to confirm glomerular haematuria, assess renal function and complications, and prove recent streptococcal infection plus low C3. A negative swab does not exclude PSGN, which is why serology matters.",
+      "provenance": "generated",
+      "sources": [
+        "Post-Streptococcal Glomerulonephritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "post-streptococcal-glomerulonephritis--psgn-complement-pattern",
+      "group": "Medicine",
+      "cluster": "Post-streptococcal glomerulonephritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the characteristic complement pattern in post-streptococcal glomerulonephritis, and how does it evolve?",
+      "items": [
+        {
+          "short": "Low C3",
+          "detail": "Reflects alternative pathway activation; present in over 90% of cases.",
+          "accept": [
+            "reduced C3",
+            "decreased C3",
+            "C3 is low",
+            "depressed C3"
+          ]
+        },
+        {
+          "short": "Normal C4",
+          "detail": "Classical pathway is largely spared. Low C4 suggests lupus nephritis or MPGN instead.",
+          "accept": [
+            "C4 is normal",
+            "C4 unaffected",
+            "C4 preserved",
+            "normal C4 level"
+          ]
+        },
+        {
+          "short": "Normalises within 6–8 weeks",
+          "detail": "Persistent low C3 beyond 8 weeks suggests C3 glomerulopathy, MPGN or lupus and warrants a biopsy.",
+          "accept": [
+            "C3 returns to normal within 8 weeks",
+            "C3 recovers by 6 to 8 weeks",
+            "complement normalises in about two months",
+            "C3 should normalise by 8 weeks"
+          ]
+        }
+      ],
+      "explanation": "Transiently low C3 with normal C4 is the serological signature of PSGN. Always recheck C3 at around 6–8 weeks, because a persistently low C3 means the diagnosis is probably wrong.",
+      "provenance": "generated",
+      "sources": [
+        "Post-Streptococcal Glomerulonephritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "post-streptococcal-glomerulonephritis--psgn-biopsy-indications",
+      "group": "Medicine",
+      "cluster": "Post-streptococcal glomerulonephritis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "When is a renal biopsy indicated in suspected post-streptococcal glomerulonephritis?",
+      "items": [
+        {
+          "short": "Persistently low C3",
+          "detail": "Still low beyond 8 weeks.",
+          "accept": [
+            "C3 still low after 8 weeks",
+            "low C3 beyond 8 weeks",
+            "C3 not normalising",
+            "persistent hypocomplementaemia"
+          ]
+        },
+        {
+          "short": "Rapidly progressive renal failure",
+          "detail": "Rising creatinine raises concern for crescentic glomerulonephritis.",
+          "accept": [
+            "rapidly rising creatinine",
+            "rapidly worsening kidney function",
+            "RPGN",
+            "rapidly progressive glomerulonephritis",
+            "rapidly deteriorating renal function"
+          ]
+        },
+        {
+          "short": "Nephrotic-range proteinuria",
+          "detail": "Persistent heavy proteinuria is atypical for PSGN.",
+          "accept": [
+            "heavy proteinuria",
+            "nephrotic picture",
+            "nephrotic syndrome",
+            "nephrotic-level proteinuria"
+          ]
+        },
+        {
+          "short": "No evidence of strep infection",
+          "detail": "Negative ASOT/anti-DNase B and no compatible history.",
+          "accept": [
+            "negative ASOT",
+            "negative strep serology",
+            "no preceding strep infection",
+            "no history of strep infection"
+          ]
+        },
+        {
+          "short": "No latent period",
+          "detail": "Haematuria at the same time as the infection suggests IgA nephropathy.",
+          "accept": [
+            "synpharyngitic haematuria",
+            "haematuria at the same time as the sore throat",
+            "no gap between infection and haematuria",
+            "haematuria concurrent with the infection"
+          ]
+        },
+        {
+          "short": "Persistent haematuria or proteinuria",
+          "detail": "Macroscopic haematuria beyond about 4 weeks, or proteinuria beyond about 6 months.",
+          "accept": [
+            "haematuria beyond 4 weeks",
+            "proteinuria persisting beyond 6 months",
+            "haematuria or proteinuria not resolving",
+            "prolonged haematuria or proteinuria"
+          ]
+        }
+      ],
+      "explanation": "PSGN is a clinical and serological diagnosis, so biopsy is reserved for atypical or non-resolving cases. If biopsied, it shows diffuse proliferative GN with granular IgG/C3 deposits and subepithelial 'humps'.",
+      "provenance": "generated",
+      "sources": [
+        "Post-Streptococcal Glomerulonephritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "post-streptococcal-glomerulonephritis--psgn-acute-complications",
+      "group": "Medicine",
+      "cluster": "Post-streptococcal glomerulonephritis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What acute complications of post-streptococcal glomerulonephritis must you look for at presentation?",
+      "items": [
+        {
+          "short": "Hypertensive encephalopathy",
+          "detail": "Headache, vomiting, visual disturbance, confusion or seizures.",
+          "accept": [
+            "PRES",
+            "posterior reversible encephalopathy syndrome",
+            "seizures from high blood pressure",
+            "hypertensive emergency with neurological symptoms"
+          ]
+        },
+        {
+          "short": "Pulmonary oedema / heart failure",
+          "detail": "Fluid overload causing dyspnoea, crackles and raised JVP.",
+          "accept": [
+            "pulmonary oedema",
+            "heart failure",
+            "congestive cardiac failure",
+            "fluid on the lungs",
+            "circulatory overload"
+          ]
+        },
+        {
+          "short": "Hyperkalaemia",
+          "detail": "Due to reduced GFR and oliguria; check UEC and ECG.",
+          "accept": [
+            "high potassium",
+            "raised potassium",
+            "high K"
+          ]
+        },
+        {
+          "short": "Acute kidney injury",
+          "detail": "Rarely severe enough to need dialysis; rapid deterioration suggests crescentic GN.",
+          "accept": [
+            "AKI",
+            "acute renal failure",
+            "acute kidney failure"
+          ]
+        }
+      ],
+      "explanation": "Most children recover fully, but morbidity comes from volume overload and hypertension. So check BP, fluid status, neuro symptoms and potassium. Management is supportive: fluid and salt restriction, furosemide, and antihypertensives, plus penicillin to eradicate strep.",
+      "provenance": "generated",
+      "sources": [
+        "Post-Streptococcal Glomerulonephritis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "primary-hyperaldosteronism--pa-biochemical-features",
+      "group": "Medicine",
+      "cluster": "Primary hyperaldosteronism",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What biochemical findings would you expect in primary hyperaldosteronism?",
+      "items": [
+        {
+          "short": "Raised plasma aldosterone",
+          "detail": "Autonomous secretion that is inappropriately high for the sodium and volume status.",
+          "accept": [
+            "high aldosterone",
+            "elevated aldosterone",
+            "inappropriately high aldosterone"
+          ]
+        },
+        {
+          "short": "Suppressed renin",
+          "detail": "Volume expansion suppresses renin, which separates PA from secondary hyperaldosteronism (high renin).",
+          "accept": [
+            "low renin",
+            "reduced renin",
+            "renin is suppressed"
+          ]
+        },
+        {
+          "short": "Hypokalaemia",
+          "detail": "Present in only about a third to half of cases. Normokalaemia does not exclude PA.",
+          "accept": [
+            "low potassium",
+            "low K"
+          ]
+        },
+        {
+          "short": "Metabolic alkalosis",
+          "detail": "Caused by increased distal H+ excretion alongside K+ loss.",
+          "accept": [
+            "alkalosis",
+            "high bicarbonate",
+            "raised bicarb"
+          ]
+        },
+        {
+          "short": "High-normal sodium",
+          "detail": "Sodium retention with aldosterone escape, so there is usually no oedema.",
+          "accept": [
+            "sodium at the upper end of normal",
+            "normal to high sodium",
+            "mildly raised sodium",
+            "mild hypernatraemia"
+          ]
+        },
+        {
+          "short": "Inappropriate urinary K+ loss",
+          "detail": "Urine K+ above 20-30 mmol/day despite hypokalaemia.",
+          "accept": [
+            "kaliuresis",
+            "high urinary potassium despite low serum potassium",
+            "renal potassium wasting",
+            "urinary potassium wasting"
+          ]
+        }
+      ],
+      "explanation": "The classic pattern is high aldosterone with suppressed renin, giving a raised ARR. Most patients with PA are normokalaemic, so a normal potassium shouldn't stop you screening.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "primary-hyperaldosteronism--pa-who-to-screen",
+      "group": "Medicine",
+      "cluster": "Primary hyperaldosteronism",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Which patients with hypertension should be screened for primary hyperaldosteronism?",
+      "items": [
+        {
+          "short": "Hypokalaemia",
+          "detail": "Either spontaneous or diuretic-induced.",
+          "accept": [
+            "low potassium",
+            "low K"
+          ]
+        },
+        {
+          "short": "Resistant hypertension",
+          "detail": "Uncontrolled despite three drugs including a diuretic, or needing four or more drugs.",
+          "accept": [
+            "treatment-resistant hypertension",
+            "refractory hypertension",
+            "uncontrolled on three drugs",
+            "needing four or more antihypertensives"
+          ]
+        },
+        {
+          "short": "Severe hypertension",
+          "detail": "For example, sustained BP of 160/100 or higher.",
+          "accept": [
+            "BP over 160/100",
+            "very high blood pressure",
+            "sustained BP of 160 over 100 or more"
+          ]
+        },
+        {
+          "short": "Adrenal incidentaloma",
+          "detail": "Any adrenal mass found in a patient with hypertension.",
+          "accept": [
+            "incidental adrenal mass",
+            "adrenal nodule found on imaging",
+            "incidental adrenal lesion"
+          ]
+        },
+        {
+          "short": "Early-onset hypertension",
+          "detail": "Onset before age 40.",
+          "accept": [
+            "hypertension under 40",
+            "young-onset hypertension",
+            "hypertension in young people",
+            "young hypertensive"
+          ]
+        },
+        {
+          "short": "Family history",
+          "detail": "Of PA, or of early-onset hypertension or stroke before age 40.",
+          "accept": [
+            "family history of primary aldosteronism",
+            "family history of early stroke",
+            "family history of young-onset hypertension",
+            "family history of Conn's"
+          ]
+        },
+        {
+          "short": "Obstructive sleep apnoea",
+          "detail": "OSA is strongly associated with PA.",
+          "accept": [
+            "OSA",
+            "sleep apnoea"
+          ]
+        },
+        {
+          "short": "Atrial fibrillation",
+          "detail": "AF with hypertension that is otherwise unexplained.",
+          "accept": [
+            "AF",
+            "unexplained AF with hypertension"
+          ]
+        }
+      ],
+      "explanation": "PA is the most common secondary cause of hypertension, accounting for roughly 5-10% of all cases. Current guidance is moving toward screening everyone with hypertension, so screen at a low threshold.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "primary-hyperaldosteronism--pa-arr-preparation",
+      "group": "Medicine",
+      "cluster": "Primary hyperaldosteronism",
+      "kind": "condition",
+      "yield": "high",
+      "question": "To get an accurate aldosterone-renin ratio, what should be done about the patient's electrolytes, diet and medications (what to stop and what to use instead), and how should the sample be collected?",
+      "items": [
+        {
+          "short": "Correct hypokalaemia first",
+          "detail": "Hypokalaemia suppresses aldosterone and can cause a false-negative result.",
+          "accept": [
+            "replace potassium",
+            "normalise potassium",
+            "potassium supplementation first",
+            "make sure potassium is normal"
+          ]
+        },
+        {
+          "short": "Unrestricted salt intake",
+          "detail": "Salt restriction stimulates renin and lowers the ARR.",
+          "accept": [
+            "normal salt diet",
+            "liberal salt intake",
+            "don't restrict salt",
+            "normal sodium intake"
+          ]
+        },
+        {
+          "short": "Stop spironolactone, eplerenone, amiloride",
+          "detail": "Cease for 4-6 weeks because they raise renin and cause false negatives.",
+          "accept": [
+            "stop MRAs and amiloride",
+            "stop potassium-sparing diuretics",
+            "cease mineralocorticoid receptor antagonists",
+            "withhold spironolactone for 4 to 6 weeks"
+          ]
+        },
+        {
+          "short": "Withdraw interfering antihypertensives",
+          "detail": "Beta-blockers, clonidine, methyldopa and NSAIDs cause false positives. ACEi, ARBs, diuretics and dihydropyridine CCBs cause false negatives.",
+          "accept": [
+            "stop interfering medications",
+            "washout of interfering antihypertensives",
+            "stop drugs that affect renin and aldosterone",
+            "stop beta-blockers, ACE inhibitors and ARBs"
+          ]
+        },
+        {
+          "short": "Substitute neutral agents",
+          "detail": "Use verapamil SR, prazosin, doxazosin or hydralazine to control BP during washout.",
+          "accept": [
+            "switch to verapamil or prazosin",
+            "use non-interfering antihypertensives",
+            "use alpha-blockers, verapamil or hydralazine",
+            "bridge BP control with neutral drugs"
+          ]
+        },
+        {
+          "short": "Morning upright sample",
+          "detail": "Take mid-morning, after 2 hours upright and 5-15 minutes seated.",
+          "accept": [
+            "mid-morning sample",
+            "take blood mid-morning after 2 hours upright",
+            "sample after being up and about for 2 hours",
+            "seated mid-morning sample after ambulation"
+          ]
+        }
+      ],
+      "explanation": "Renin is the denominator, so anything that suppresses renin (beta-blockers, oral contraceptive pill) gives a false positive. Anything that raises renin (ACEi, ARBs, diuretics, MRAs) gives a false negative.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "primary-hyperaldosteronism--pa-workup-after-arr",
+      "group": "Medicine",
+      "cluster": "Primary hyperaldosteronism",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A patient has a raised aldosterone-renin ratio. What are the next steps in work-up?",
+      "items": [
+        {
+          "short": "Confirmatory suppression test",
+          "detail": "Seated saline suppression test (most common in Australia), fludrocortisone suppression or captopril challenge. Aldosterone fails to suppress in PA.",
+          "accept": [
+            "saline suppression test",
+            "saline infusion test",
+            "fludrocortisone suppression test",
+            "captopril challenge test",
+            "confirmatory testing"
+          ]
+        },
+        {
+          "short": "Adrenal CT",
+          "detail": "Fine-cut adrenal protocol to look for adenoma or carcinoma. It cannot reliably tell you laterality.",
+          "accept": [
+            "CT adrenals",
+            "adrenal-protocol CT",
+            "CT of the adrenal glands",
+            "fine-cut CT abdomen"
+          ]
+        },
+        {
+          "short": "Adrenal venous sampling",
+          "detail": "Gold standard for lateralisation in surgical candidates, especially those over 35 where incidental non-functioning nodules are common.",
+          "accept": [
+            "AVS",
+            "adrenal vein sampling",
+            "selective adrenal venous sampling"
+          ]
+        },
+        {
+          "short": "Endocrinology referral",
+          "detail": "Work-up and AVS are done in specialist centres.",
+          "accept": [
+            "refer to endocrinology",
+            "refer to an endocrinologist",
+            "specialist endocrine referral"
+          ]
+        }
+      ],
+      "explanation": "The sequence is screen (ARR), confirm (suppression test), then subtype (CT plus AVS). The aim is to find unilateral disease, which is surgically curable.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "primary-hyperaldosteronism--pa-management",
+      "group": "Medicine",
+      "cluster": "Primary hyperaldosteronism",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the treatment options for primary hyperaldosteronism, and in which patients is each used?",
+      "items": [
+        {
+          "short": "Laparoscopic unilateral adrenalectomy",
+          "detail": "For lateralised disease such as an aldosterone-producing adenoma. It cures hypokalaemia and improves or cures hypertension.",
+          "accept": [
+            "adrenalectomy",
+            "laparoscopic adrenalectomy",
+            "remove the affected adrenal gland",
+            "surgical removal of the adenoma"
+          ]
+        },
+        {
+          "short": "Spironolactone",
+          "detail": "First-line MRA for bilateral adrenal hyperplasia or non-surgical candidates. Watch for gynaecomastia and hyperkalaemia.",
+          "accept": [
+            "Aldactone"
+          ]
+        },
+        {
+          "short": "Eplerenone",
+          "detail": "More selective MRA with fewer antiandrogenic effects. Less potent, so higher doses are needed.",
+          "accept": [
+            "Inspra"
+          ]
+        },
+        {
+          "short": "Amiloride",
+          "detail": "ENaC blocker, used as an add-on or alternative if MRAs are not tolerated.",
+          "accept": [
+            "ENaC blocker",
+            "epithelial sodium channel blocker"
+          ]
+        },
+        {
+          "short": "Low-dose glucocorticoid",
+          "detail": "For glucocorticoid-remediable (familial type 1) aldosteronism.",
+          "accept": [
+            "low-dose dexamethasone",
+            "low-dose prednisolone",
+            "low-dose steroids",
+            "steroids for glucocorticoid-remediable aldosteronism"
+          ]
+        }
+      ],
+      "explanation": "Unilateral disease goes to surgery and bilateral disease gets an MRA. Both reverse the aldosterone-driven cardiovascular and renal harm beyond what BP lowering alone achieves.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hypercalcaemia--hypercalcaemia-causes",
+      "group": "Medicine",
+      "cluster": "Hypercalcaemia",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the causes of hypercalcaemia?",
+      "items": [
+        {
+          "short": "Primary hyperparathyroidism",
+          "detail": "Most common cause overall, especially in outpatients. Usually a parathyroid adenoma.",
+          "accept": [
+            "parathyroid adenoma",
+            "primary hyperpara",
+            "PHPT",
+            "primary HPT"
+          ]
+        },
+        {
+          "short": "Malignancy",
+          "detail": "Most common in inpatients. Mechanisms are PTHrP (squamous cell cancers), lytic bone metastases and myeloma.",
+          "accept": [
+            "cancer",
+            "humoral hypercalcaemia of malignancy",
+            "bony metastases",
+            "PTHrP-secreting tumour",
+            "myeloma"
+          ]
+        },
+        {
+          "short": "Tertiary hyperparathyroidism",
+          "detail": "Autonomous PTH secretion after long-standing CKD.",
+          "accept": [
+            "tertiary hyperpara",
+            "tertiary HPT",
+            "autonomous parathyroid after CKD"
+          ]
+        },
+        {
+          "short": "Drugs",
+          "detail": "Thiazides, lithium, and vitamin D or calcium excess (milk-alkali syndrome).",
+          "accept": [
+            "medications",
+            "thiazides",
+            "lithium",
+            "vitamin D toxicity",
+            "milk-alkali syndrome"
+          ]
+        },
+        {
+          "short": "Granulomatous disease",
+          "detail": "Sarcoidosis and TB, through extrarenal calcitriol production.",
+          "accept": [
+            "sarcoidosis",
+            "sarcoid",
+            "TB",
+            "granulomatous conditions"
+          ]
+        },
+        {
+          "short": "Thyrotoxicosis",
+          "detail": "Increased bone turnover.",
+          "accept": [
+            "hyperthyroidism",
+            "overactive thyroid"
+          ]
+        },
+        {
+          "short": "Prolonged immobilisation",
+          "detail": "Particularly in young people or those with Paget disease.",
+          "accept": [
+            "immobility",
+            "prolonged bed rest",
+            "being bedbound"
+          ]
+        },
+        {
+          "short": "Familial hypocalciuric hypercalcaemia",
+          "detail": "Benign CaSR mutation with low urinary calcium excretion. Does not need surgery.",
+          "accept": [
+            "FHH",
+            "benign familial hypercalcaemia",
+            "CaSR mutation",
+            "calcium-sensing receptor mutation"
+          ]
+        }
+      ],
+      "explanation": "Primary hyperparathyroidism and malignancy together account for about 90% of cases. PTH is the key branch point between them.",
+      "provenance": "generated",
+      "sources": [
+        "Hypercalcaemia"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hypercalcaemia--hypercalcaemia-symptoms",
+      "group": "Medicine",
+      "cluster": "Hypercalcaemia",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the clinical features of hypercalcaemia?",
+      "items": [
+        {
+          "short": "Renal stones",
+          "detail": "Nephrolithiasis and nephrocalcinosis from hypercalciuria.",
+          "accept": [
+            "kidney stones",
+            "nephrolithiasis",
+            "renal calculi",
+            "stones",
+            "nephrocalcinosis"
+          ]
+        },
+        {
+          "short": "Bone pain",
+          "detail": "Also fractures and osteoporosis, particularly in hyperparathyroidism or bone metastases.",
+          "accept": [
+            "bones",
+            "bony pain",
+            "aching bones"
+          ]
+        },
+        {
+          "short": "Abdominal pain and vomiting",
+          "detail": "Also anorexia, peptic ulcer disease and pancreatitis.",
+          "accept": [
+            "abdominal groans",
+            "tummy pain and vomiting",
+            "abdominal pain with nausea and vomiting"
+          ]
+        },
+        {
+          "short": "Constipation",
+          "detail": "Due to reduced smooth muscle tone.",
+          "accept": [
+            "reduced bowel movements",
+            "not opening bowels"
+          ]
+        },
+        {
+          "short": "Polyuria and polydipsia",
+          "detail": "Nephrogenic diabetes insipidus leads to dehydration and AKI.",
+          "accept": [
+            "excessive thirst and urination",
+            "passing lots of urine and very thirsty",
+            "nephrogenic diabetes insipidus",
+            "nephrogenic DI"
+          ]
+        },
+        {
+          "short": "Muscle weakness and fatigue",
+          "detail": "Lethargy and hyporeflexia.",
+          "accept": [
+            "lethargy",
+            "tiredness and weakness",
+            "hyporeflexia",
+            "weakness"
+          ]
+        },
+        {
+          "short": "Confusion and depression",
+          "detail": "Ranges from anxiety and low mood to delirium and coma in severe cases.",
+          "accept": [
+            "psychic moans",
+            "psychiatric overtones",
+            "delirium",
+            "low mood and confusion",
+            "altered mental state"
+          ]
+        },
+        {
+          "short": "Short QT and arrhythmias",
+          "detail": "Shortened QT on ECG, bradyarrhythmias and heart block when severe. Hypertension may occur.",
+          "accept": [
+            "shortened QT interval",
+            "short QT",
+            "heart block",
+            "bradyarrhythmias"
+          ]
+        }
+      ],
+      "explanation": "Remember 'stones, bones, abdominal groans, thrones and psychic moans'. Mild hypercalcaemia (below 3.0 mmol/L) is often asymptomatic, and symptoms scale with both the level and the rate of rise.",
+      "provenance": "generated",
+      "sources": [
+        "Hypercalcaemia"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hypercalcaemia--hypercalcaemia-investigations",
+      "group": "Medicine",
+      "cluster": "Hypercalcaemia",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What investigations would you order for a patient with hypercalcaemia?",
+      "items": [
+        {
+          "short": "Repeat corrected or ionised calcium",
+          "detail": "Confirms true hypercalcaemia after adjusting for albumin.",
+          "accept": [
+            "repeat calcium",
+            "albumin-corrected calcium",
+            "ionised calcium",
+            "recheck adjusted calcium"
+          ]
+        },
+        {
+          "short": "PTH",
+          "detail": "Key test. Raised or inappropriately normal suggests hyperparathyroidism or FHH. Suppressed points to a PTH-independent cause.",
+          "accept": [
+            "parathyroid hormone",
+            "serum PTH",
+            "PTH level"
+          ]
+        },
+        {
+          "short": "UEC",
+          "detail": "Assesses dehydration, AKI and CKD.",
+          "accept": [
+            "U and Es",
+            "EUC",
+            "urea, electrolytes and creatinine",
+            "renal function",
+            "kidney function"
+          ]
+        },
+        {
+          "short": "Phosphate and magnesium",
+          "detail": "Phosphate is low in hyperparathyroidism and with PTHrP.",
+          "accept": [
+            "phosphate and Mg",
+            "PO4 and magnesium",
+            "serum phosphate and magnesium"
+          ]
+        },
+        {
+          "short": "25-OH vitamin D",
+          "detail": "High in exogenous vitamin D toxicity. Add 1,25-dihydroxy vitamin D if granulomatous disease is suspected.",
+          "accept": [
+            "vitamin D level",
+            "25-hydroxyvitamin D",
+            "vitamin D",
+            "calcidiol"
+          ]
+        },
+        {
+          "short": "PTHrP",
+          "detail": "Request if PTH is suppressed and malignancy is suspected.",
+          "accept": [
+            "PTH-related peptide",
+            "PTH-related protein",
+            "parathyroid hormone-related peptide"
+          ]
+        },
+        {
+          "short": "Myeloma screen",
+          "detail": "Serum protein electrophoresis, serum free light chains and urine Bence Jones protein.",
+          "accept": [
+            "serum protein electrophoresis and free light chains",
+            "SPEP",
+            "urine Bence Jones protein",
+            "paraprotein screen",
+            "myeloma panel"
+          ]
+        },
+        {
+          "short": "ECG",
+          "detail": "Look for a short QT interval and arrhythmias.",
+          "accept": [
+            "electrocardiogram",
+            "12-lead ECG",
+            "ECG for short QT"
+          ]
+        }
+      ],
+      "explanation": "PTH divides the work-up. If PTH is not suppressed, think hyperparathyroidism and check the urine calcium:creatinine clearance ratio to exclude FHH. If PTH is suppressed, look for malignancy, vitamin D excess or granulomatous disease.",
+      "provenance": "generated",
+      "sources": [
+        "Hypercalcaemia"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hypercalcaemia--hypercalcaemia-acute-management",
+      "group": "Medicine",
+      "cluster": "Hypercalcaemia",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How do you manage severe symptomatic hypercalcaemia?",
+      "items": [
+        {
+          "short": "IV normal saline",
+          "detail": "Aggressive rehydration, often 3-6 L over 24 hours guided by fluid status. This is the first and most important step.",
+          "accept": [
+            "IV 0.9% sodium chloride",
+            "IV saline",
+            "aggressive IV rehydration",
+            "IV fluids"
+          ]
+        },
+        {
+          "short": "IV bisphosphonate",
+          "detail": "Zoledronic acid 4 mg IV or pamidronate. Onset takes 2-4 days, so give early. Adjust for renal function.",
+          "accept": [
+            "zoledronic acid",
+            "zoledronate",
+            "pamidronate",
+            "bisphosphonates"
+          ]
+        },
+        {
+          "short": "Calcitonin",
+          "detail": "Rapid but modest effect within hours. Tachyphylaxis develops within about 48 hours.",
+          "accept": [
+            "salmon calcitonin",
+            "subcutaneous calcitonin"
+          ]
+        },
+        {
+          "short": "Denosumab",
+          "detail": "For bisphosphonate-refractory disease or significant renal impairment. Risk of hypocalcaemia afterwards.",
+          "accept": [
+            "anti-RANKL antibody",
+            "RANKL inhibitor",
+            "Xgeva",
+            "Prolia"
+          ]
+        },
+        {
+          "short": "Glucocorticoids",
+          "detail": "Prednisolone for calcitriol-driven causes: sarcoidosis, lymphoma, vitamin D toxicity.",
+          "accept": [
+            "steroids",
+            "corticosteroids",
+            "prednisolone",
+            "prednisone"
+          ]
+        },
+        {
+          "short": "Cease contributing drugs",
+          "detail": "Thiazides, lithium, calcium and vitamin D supplements.",
+          "accept": [
+            "stop contributing drugs",
+            "stop thiazides",
+            "stop lithium",
+            "stop calcium and vitamin D supplements",
+            "withdraw offending medications"
+          ]
+        },
+        {
+          "short": "Dialysis",
+          "detail": "For life-threatening hypercalcaemia with renal failure or fluid overload.",
+          "accept": [
+            "haemodialysis",
+            "renal replacement therapy",
+            "RRT"
+          ]
+        },
+        {
+          "short": "Treat underlying cause",
+          "detail": "For example, parathyroidectomy or oncology treatment.",
+          "accept": [
+            "treat the cause",
+            "parathyroidectomy",
+            "treat the malignancy",
+            "definitive treatment of the cause"
+          ]
+        }
+      ],
+      "explanation": "Severe means corrected calcium above 3.5 mmol/L or symptomatic. Fluids come first, then a bisphosphonate. Loop diuretics are only for fluid overload after rehydration, not routine calciuresis.",
+      "provenance": "generated",
+      "sources": [
+        "Hypercalcaemia"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hypercalcaemia--hypercalcaemia-parathyroidectomy-indications",
+      "group": "Medicine",
+      "cluster": "Hypercalcaemia",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the indications for parathyroidectomy in primary hyperparathyroidism?",
+      "items": [
+        {
+          "short": "Symptomatic disease",
+          "detail": "Includes stones, fractures, and neuropsychiatric or gastrointestinal symptoms attributable to hypercalcaemia.",
+          "accept": [
+            "symptomatic hyperparathyroidism",
+            "symptomatic hypercalcaemia",
+            "if they have symptoms of hypercalcaemia"
+          ]
+        },
+        {
+          "short": "Calcium more than 0.25 above the upper limit of normal",
+          "detail": "Applies even in asymptomatic patients.",
+          "accept": [
+            "calcium >0.25 mmol/L above ULN",
+            "calcium over 0.25 above the upper limit",
+            "serum calcium 0.25 mmol/L above the reference range"
+          ]
+        },
+        {
+          "short": "Age under 50",
+          "detail": "Likely long-term progression.",
+          "accept": [
+            "younger than 50",
+            "less than 50 years old",
+            "age <50"
+          ]
+        },
+        {
+          "short": "Osteoporosis or fragility fracture",
+          "detail": "T-score -2.5 or lower at any site, or vertebral fracture on imaging.",
+          "accept": [
+            "osteoporosis",
+            "T-score -2.5 or less",
+            "vertebral fracture",
+            "fragility fracture"
+          ]
+        },
+        {
+          "short": "Renal involvement",
+          "detail": "eGFR below 60, nephrolithiasis or nephrocalcinosis, or marked hypercalciuria.",
+          "accept": [
+            "kidney involvement",
+            "eGFR below 60",
+            "nephrocalcinosis",
+            "hypercalciuria",
+            "renal impairment"
+          ]
+        }
+      ],
+      "explanation": "Surgery is the only cure, so all symptomatic patients should be referred. Asymptomatic patients who meet none of these criteria can be monitored with serial calcium, renal function and bone density.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "chronic-kidney-disease--ckd-egfr-staging",
+      "group": "Medicine",
+      "cluster": "Chronic kidney disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the eGFR stages of chronic kidney disease?",
+      "items": [
+        {
+          "short": "G1: eGFR ≥90",
+          "detail": "Normal GFR. Only counts as CKD if there are markers of kidney damage.",
+          "accept": [
+            "stage 1: eGFR 90 or above",
+            "G1 is 90 and over",
+            "stage 1 normal GFR over 90"
+          ]
+        },
+        {
+          "short": "G2: eGFR 60-89",
+          "detail": "Mildly reduced. Again needs evidence of kidney damage to be CKD.",
+          "accept": [
+            "stage 2: 60 to 89",
+            "G2 mildly reduced, 60 to 89"
+          ]
+        },
+        {
+          "short": "G3a: eGFR 45-59",
+          "detail": "Mild-moderate reduction. CKD on eGFR alone if present for 3 months or more.",
+          "accept": [
+            "stage 3a: 45 to 59",
+            "G3a is 45 to 59"
+          ]
+        },
+        {
+          "short": "G3b: eGFR 30-44",
+          "detail": "Moderate-severe reduction. Complications such as anaemia and mineral bone disease emerge.",
+          "accept": [
+            "stage 3b: 30 to 44",
+            "G3b is 30 to 44"
+          ]
+        },
+        {
+          "short": "G4: eGFR 15-29",
+          "detail": "Severe reduction. Refer to nephrology and plan for kidney replacement therapy.",
+          "accept": [
+            "stage 4: 15 to 29",
+            "G4 is 15 to 29"
+          ]
+        },
+        {
+          "short": "G5: eGFR <15",
+          "detail": "Kidney failure, on dialysis or not.",
+          "accept": [
+            "stage 5: under 15",
+            "kidney failure with eGFR below 15",
+            "end-stage kidney disease, eGFR less than 15"
+          ]
+        }
+      ],
+      "explanation": "CKD is reduced eGFR (below 60) or kidney damage for at least 3 months. It is staged by eGFR (G1-G5) combined with albuminuria (A1-A3), because both independently predict progression and cardiovascular risk.",
+      "provenance": "generated",
+      "sources": [
+        "Chronic Kidney Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "chronic-kidney-disease--ckd-albuminuria-categories",
+      "group": "Medicine",
+      "cluster": "Chronic kidney disease",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the albuminuria categories in CKD based on urine albumin:creatinine ratio, and what are the uACR thresholds for each in men and in women?",
+      "items": [
+        {
+          "short": "A1: normal",
+          "detail": "uACR below 2.5 mg/mmol in men and below 3.5 mg/mmol in women.",
+          "accept": [
+            "A1 normoalbuminuria",
+            "normal to mildly increased albuminuria",
+            "A1: below 2.5 in men and 3.5 in women"
+          ]
+        },
+        {
+          "short": "A2: microalbuminuria",
+          "detail": "uACR 2.5-25 mg/mmol in men and 3.5-35 mg/mmol in women.",
+          "accept": [
+            "A2 moderately increased albuminuria",
+            "moderately increased albuminuria",
+            "A2: 2.5 to 25 in men, 3.5 to 35 in women"
+          ]
+        },
+        {
+          "short": "A3: macroalbuminuria",
+          "detail": "uACR above 25 mg/mmol in men and above 35 mg/mmol in women.",
+          "accept": [
+            "A3 severely increased albuminuria",
+            "severely increased albuminuria",
+            "A3: above 25 in men, above 35 in women"
+          ]
+        }
+      ],
+      "explanation": "Confirm with 2 of 3 early-morning uACR samples over 3 months, since exercise, UTI and fever cause transient rises. Albuminuria predicts progression and cardiovascular events independently of eGFR.",
+      "provenance": "generated",
+      "sources": [
+        "Chronic Kidney Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "chronic-kidney-disease--ckd-kidney-protective-management",
+      "group": "Medicine",
+      "cluster": "Chronic kidney disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What interventions slow progression of chronic kidney disease?",
+      "items": [
+        {
+          "short": "ACE inhibitor or ARB",
+          "detail": "Titrate to the maximum tolerated dose, especially with albuminuria, diabetes or hypertension. Never combine the two.",
+          "accept": [
+            "ACEi or ARB",
+            "angiotensin receptor blocker",
+            "RAAS blockade",
+            "renin-angiotensin system blocker"
+          ]
+        },
+        {
+          "short": "SGLT2 inhibitor",
+          "detail": "Dapagliflozin or empagliflozin. Reduces progression and cardiovascular events, with or without diabetes.",
+          "accept": [
+            "SGLT2i",
+            "gliflozin",
+            "dapagliflozin",
+            "empagliflozin",
+            "flozin"
+          ]
+        },
+        {
+          "short": "BP control",
+          "detail": "Generally below 130/80 mmHg, with lower systolic targets if tolerated.",
+          "accept": [
+            "blood pressure control",
+            "BP under 130/80",
+            "control hypertension",
+            "treat blood pressure to target"
+          ]
+        },
+        {
+          "short": "Glycaemic control",
+          "detail": "Individualised HbA1c, usually around 53 mmol/mol (7%) or less in diabetes.",
+          "accept": [
+            "diabetes control",
+            "blood sugar control",
+            "glucose control",
+            "HbA1c around 7%"
+          ]
+        },
+        {
+          "short": "Finerenone",
+          "detail": "Consider in type 2 diabetes with persistent albuminuria despite ACEi or ARB.",
+          "accept": [
+            "non-steroidal MRA",
+            "non-steroidal mineralocorticoid receptor antagonist",
+            "Kerendia"
+          ]
+        },
+        {
+          "short": "Lifestyle measures",
+          "detail": "Smoking cessation, salt restriction, weight loss and exercise.",
+          "accept": [
+            "lifestyle modification",
+            "smoking cessation",
+            "salt restriction",
+            "low salt diet",
+            "weight loss and exercise"
+          ]
+        },
+        {
+          "short": "Avoid nephrotoxins",
+          "detail": "NSAIDs and IV contrast where possible. Use sick day rules and dose-adjust renally cleared drugs.",
+          "accept": [
+            "avoid nephrotoxic drugs",
+            "avoid NSAIDs",
+            "avoid IV contrast",
+            "sick day rules",
+            "renal dose adjustment"
+          ]
+        }
+      ],
+      "explanation": "The pillars are RAAS blockade plus an SGLT2 inhibitor, on a background of BP and glucose control and avoidance of nephrotoxins. Albuminuria reduction is a treatment target in its own right. Statins are given for cardiovascular risk, not kidney protection.",
+      "provenance": "generated",
+      "sources": [
+        "Chronic Kidney Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "chronic-kidney-disease--ckd-acei-monitoring",
+      "group": "Medicine",
+      "cluster": "Chronic kidney disease",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What monitoring is needed after starting an ACE inhibitor in a patient with CKD?",
+      "items": [
+        {
+          "short": "Serum potassium",
+          "detail": "Recheck UEC within 1-2 weeks of starting or uptitrating. Hyperkalaemia is the main dose-limiting problem.",
+          "accept": [
+            "potassium",
+            "K+",
+            "monitor for hyperkalaemia",
+            "check K"
+          ]
+        },
+        {
+          "short": "eGFR and creatinine",
+          "detail": "An eGFR fall of up to 25% is acceptable. If larger, reduce or stop and consider renal artery stenosis or hypovolaemia.",
+          "accept": [
+            "renal function",
+            "kidney function",
+            "creatinine",
+            "eGFR",
+            "watch for a rise in creatinine"
+          ]
+        },
+        {
+          "short": "Blood pressure",
+          "detail": "Including postural hypotension, especially in elderly patients and those on diuretics.",
+          "accept": [
+            "BP",
+            "postural hypotension",
+            "hypotension",
+            "lying and standing BP"
+          ]
+        },
+        {
+          "short": "uACR",
+          "detail": "Assesses antiproteinuric response to guide uptitration.",
+          "accept": [
+            "urine albumin:creatinine ratio",
+            "ACR",
+            "albuminuria",
+            "proteinuria response"
+          ]
+        }
+      ],
+      "explanation": "The early GFR dip reflects reduced intraglomerular pressure and is how the drug protects the kidney. Counsel the patient on sick day rules to withhold the ACEi when dehydrated or acutely unwell.",
+      "provenance": "generated",
+      "sources": [
+        "Chronic Kidney Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "chronic-kidney-disease--ckd-complications",
+      "group": "Medicine",
+      "cluster": "Chronic kidney disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the complications of chronic kidney disease?",
+      "items": [
+        {
+          "short": "Cardiovascular disease",
+          "detail": "Leading cause of death in CKD. Includes accelerated atherosclerosis, LVH and heart failure.",
+          "accept": [
+            "CVD",
+            "heart disease",
+            "accelerated atherosclerosis",
+            "cardiovascular events"
+          ]
+        },
+        {
+          "short": "Anaemia",
+          "detail": "Normocytic, from erythropoietin deficiency. Check iron and treat with iron or an ESA.",
+          "accept": [
+            "renal anaemia",
+            "anaemia of CKD",
+            "EPO deficiency",
+            "low haemoglobin"
+          ]
+        },
+        {
+          "short": "CKD-mineral bone disease",
+          "detail": "Hyperphosphataemia, hypocalcaemia, low calcitriol and secondary hyperparathyroidism, leading to renal osteodystrophy and vascular calcification.",
+          "accept": [
+            "CKD-MBD",
+            "renal bone disease",
+            "renal osteodystrophy",
+            "secondary hyperparathyroidism",
+            "mineral and bone disorder"
+          ]
+        },
+        {
+          "short": "Hyperkalaemia",
+          "detail": "Worsened by ACEi, ARBs, MRAs and dietary potassium. Risk of life-threatening arrhythmias.",
+          "accept": [
+            "high potassium",
+            "raised potassium",
+            "high K"
+          ]
+        },
+        {
+          "short": "Metabolic acidosis",
+          "detail": "Reduced H+ excretion and ammonia generation. Treat with sodium bicarbonate if bicarbonate is below 22.",
+          "accept": [
+            "acidosis",
+            "low bicarbonate",
+            "renal acidosis"
+          ]
+        },
+        {
+          "short": "Fluid overload and hypertension",
+          "detail": "Sodium and water retention cause oedema and pulmonary oedema.",
+          "accept": [
+            "volume overload",
+            "fluid retention",
+            "salt and water retention",
+            "oedema"
+          ]
+        },
+        {
+          "short": "Uraemia",
+          "detail": "Nausea, pruritus, pericarditis, encephalopathy and platelet dysfunction.",
+          "accept": [
+            "uraemic symptoms",
+            "uraemic pericarditis",
+            "uraemic encephalopathy",
+            "uraemic bleeding"
+          ]
+        },
+        {
+          "short": "Drug accumulation",
+          "detail": "Renally cleared drugs need dose adjustment, e.g. metformin, gabapentinoids, LMWH.",
+          "accept": [
+            "drug toxicity",
+            "reduced drug clearance",
+            "need for renal dose adjustment"
+          ]
+        }
+      ],
+      "explanation": "Most complications appear from stage G3b onwards. Cardiovascular disease, not kidney failure, is what most CKD patients die from.",
+      "provenance": "generated",
+      "sources": [
+        "Chronic Kidney Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cellulitis-and-necrotising-fasciitis--mild-cellulitis-oral-antibiotics",
+      "group": "Medicine",
+      "cluster": "Cellulitis and necrotising fasciitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Per eTG, what are the first-line oral antibiotic options for mild, non-purulent cellulitis in an adult without penicillin allergy, and for what duration?",
+      "items": [
+        {
+          "short": "Cefalexin",
+          "detail": "500 mg orally 6-hourly; well tolerated, covers Streptococcus pyogenes and MSSA.",
+          "accept": [
+            "cephalexin",
+            "Keflex",
+            "cefalexin 500 mg QID"
+          ]
+        },
+        {
+          "short": "Or dicloxacillin or flucloxacillin",
+          "detail": "500 mg orally 6-hourly; equally effective, more GI upset, take on empty stomach.",
+          "accept": [
+            "or di/flucloxacillin",
+            "flucloxacillin",
+            "dicloxacillin",
+            "fluclox"
+          ]
+        },
+        {
+          "short": "5 days duration",
+          "detail": "Extend only if not improving; redness may lag behind clinical improvement.",
+          "accept": [
+            "five days",
+            "5-day course",
+            "for 5 days"
+          ]
+        }
+      ],
+      "explanation": "Cellulitis is mostly streptococcal (with some S. aureus), so a narrow anti-staphylococcal beta-lactam for 5 days is enough. Mark the margin, elevate the limb, and treat any tinea pedis portal of entry.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cellulitis-and-necrotising-fasciitis--severe-cellulitis-iv-antibiotics",
+      "group": "Medicine",
+      "cluster": "Cellulitis and necrotising fasciitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the eTG IV antibiotic options for moderate-to-severe cellulitis requiring admission?",
+      "items": [
+        {
+          "short": "Flucloxacillin IV",
+          "detail": "2 g IV 6-hourly; first-line for hospitalised cellulitis.",
+          "accept": [
+            "IV flucloxacillin",
+            "IV fluclox",
+            "flucloxacillin 2 g 6-hourly"
+          ]
+        },
+        {
+          "short": "Cefazolin IV",
+          "detail": "2 g IV 8-hourly; alternative, or in non-severe penicillin hypersensitivity.",
+          "accept": [
+            "IV cefazolin",
+            "cephazolin",
+            "Kefzol"
+          ]
+        },
+        {
+          "short": "Clindamycin",
+          "detail": "600 mg IV 8-hourly for severe immediate penicillin hypersensitivity.",
+          "accept": [
+            "IV clindamycin",
+            "clinda"
+          ]
+        },
+        {
+          "short": "Vancomycin if MRSA",
+          "detail": "Add or substitute when MRSA risk or colonisation; dose by weight and levels.",
+          "accept": [
+            "vancomycin for MRSA",
+            "vanc if MRSA risk",
+            "IV vancomycin"
+          ]
+        }
+      ],
+      "explanation": "Flucloxacillin or cefazolin covers strep and MSSA. Reserve vancomycin for MRSA risk and clindamycin for severe penicillin allergy. Switch to oral once improving, and rethink abscess, MRSA or necrotising infection if there is no improvement within 48 hours.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cellulitis-and-necrotising-fasciitis--necrotising-fasciitis-red-flags",
+      "group": "Medicine",
+      "cluster": "Cellulitis and necrotising fasciitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What clinical red flags suggest necrotising fasciitis rather than simple cellulitis?",
+      "items": [
+        {
+          "short": "Pain out of proportion",
+          "detail": "Severe pain exceeding visible skin signs; often the earliest clue.",
+          "accept": [
+            "pain out of proportion to the signs",
+            "pain disproportionate to examination",
+            "severe pain worse than it looks"
+          ]
+        },
+        {
+          "short": "Rapid progression",
+          "detail": "Spreading over hours despite IV antibiotics.",
+          "accept": [
+            "rapidly spreading",
+            "spreading despite antibiotics",
+            "fast-spreading erythema"
+          ]
+        },
+        {
+          "short": "Systemic toxicity or shock",
+          "detail": "Tachycardia, hypotension, confusion, organ dysfunction out of keeping with the skin findings.",
+          "accept": [
+            "systemic toxicity/shock",
+            "septic shock",
+            "systemically unwell",
+            "tachycardia and hypotension",
+            "sepsis"
+          ]
+        },
+        {
+          "short": "Bullae or skin necrosis",
+          "detail": "Haemorrhagic bullae, dusky violaceous or grey skin; late signs.",
+          "accept": [
+            "haemorrhagic bullae",
+            "blistering",
+            "skin necrosis",
+            "dusky or violaceous skin",
+            "grey skin"
+          ]
+        },
+        {
+          "short": "Crepitus",
+          "detail": "Subcutaneous gas from clostridial or polymicrobial infection.",
+          "accept": [
+            "subcutaneous gas",
+            "surgical emphysema",
+            "gas in the tissues"
+          ]
+        },
+        {
+          "short": "Woody induration or skin anaesthesia",
+          "detail": "Hard oedema beyond the erythema; numb skin from cutaneous nerve destruction.",
+          "accept": [
+            "woody induration, anaesthesia",
+            "woody hard skin",
+            "hard oedema beyond the erythema",
+            "numb skin",
+            "loss of sensation over the area"
+          ]
+        },
+        {
+          "short": "Raised CK and lactate",
+          "detail": "Suggest deep tissue or muscle involvement; supports urgent surgical review.",
+          "accept": [
+            "high CK",
+            "elevated creatine kinase",
+            "high lactate",
+            "raised CK"
+          ]
+        }
+      ],
+      "explanation": "Necrotising fasciitis is a clinical diagnosis. Pain out of proportion plus systemic toxicity needs an urgent surgical call, and imaging must never delay theatre.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cellulitis-and-necrotising-fasciitis--necrotising-fasciitis-management",
+      "group": "Medicine",
+      "cluster": "Cellulitis and necrotising fasciitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the immediate management of suspected necrotising fasciitis?",
+      "items": [
+        {
+          "short": "Urgent surgical debridement",
+          "detail": "Definitive treatment; repeat look in theatre usually within 24-48 hours.",
+          "accept": [
+            "emergency debridement",
+            "take to theatre",
+            "urgent surgery",
+            "surgical exploration and debridement"
+          ]
+        },
+        {
+          "short": "Meropenem plus clindamycin plus vancomycin",
+          "detail": "Includes: Meropenem; Plus clindamycin (600 mg IV 8-hourly; suppresses streptococcal and staphylococcal toxin production.); Plus vancomycin (Empirical MRSA cover until cultures return.)",
+          "accept": [
+            "Meropenem",
+            "mero",
+            "carbapenem",
+            "piperacillin-tazobactam",
+            "pip-taz",
+            "Tazocin"
+          ]
+        },
+        {
+          "short": "Resuscitation and ICU",
+          "detail": "Sepsis bundle: IV fluids, blood cultures, lactate, vasopressors as needed.",
+          "accept": [
+            "sepsis bundle",
+            "IV fluids and vasopressors",
+            "ICU admission",
+            "intensive care"
+          ]
+        },
+        {
+          "short": "Consider IVIG",
+          "detail": "For streptococcal toxic shock syndrome, on expert advice.",
+          "accept": [
+            "IV immunoglobulin",
+            "intravenous immunoglobulin",
+            "IVIg"
+          ]
+        }
+      ],
+      "explanation": "Mortality falls with time to debridement, so antibiotics are adjunctive to surgery. If group A strep is confirmed, rationalise to benzylpenicillin plus clindamycin.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "urinary-tract-infection--cystitis-women-antibiotics",
+      "group": "Medicine",
+      "cluster": "Urinary tract infection",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the eTG empirical antibiotic options for acute uncomplicated cystitis in a non-pregnant woman?",
+      "items": [
+        {
+          "short": "Trimethoprim",
+          "detail": "300 mg orally daily for 3 days.",
+          "accept": [
+            "TMP",
+            "trimethoprim 300 mg daily for 3 days",
+            "Alprim",
+            "Triprim"
+          ]
+        },
+        {
+          "short": "Cefalexin",
+          "detail": "500 mg orally 12-hourly for 5 days.",
+          "accept": [
+            "cephalexin",
+            "Keflex",
+            "Ibilex"
+          ]
+        },
+        {
+          "short": "Nitrofurantoin",
+          "detail": "100 mg orally 6-hourly for 5 days; avoid if eGFR significantly reduced.",
+          "accept": [
+            "Macrodantin",
+            "Macrobid",
+            "nitrofurantoin 100 mg 6-hourly"
+          ]
+        },
+        {
+          "short": "Fosfomycin (reserved)",
+          "detail": "3 g single dose; only for multidrug-resistant organisms when other options are unsuitable.",
+          "accept": [
+            "fosfomycin for resistant organisms",
+            "fosfomycin for multidrug-resistant bugs",
+            "fosfomycin as a reserve option",
+            "fosfomycin for MDR organisms",
+            "Monurol reserved for resistance"
+          ]
+        }
+      ],
+      "explanation": "Australian first-line choices are trimethoprim, cefalexin or nitrofurantoin; trimethoprim-sulfamethoxazole is not first-line here. Amoxicillin-clavulanate and fosfomycin are for culture-guided or resistant cases.",
+      "provenance": "generated",
+      "sources": [
+        "Urinary Tract Infection"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "urinary-tract-infection--cystitis-men-antibiotics",
+      "group": "Medicine",
+      "cluster": "Urinary tract infection",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What is the eTG empirical antibiotic regimen for cystitis in a man?",
+      "items": [
+        {
+          "short": "Trimethoprim 7 days",
+          "detail": "300 mg orally daily for 7 days.",
+          "accept": [
+            "trimethoprim for a week",
+            "trimethoprim 300 mg daily for 7 days",
+            "TMP for 7 days",
+            "seven days of trimethoprim"
+          ]
+        },
+        {
+          "short": "Cefalexin 7 days",
+          "detail": "500 mg orally 12-hourly for 7 days.",
+          "accept": [
+            "cephalexin for 7 days",
+            "cefalexin for a week",
+            "Keflex for a week",
+            "seven days of cefalexin"
+          ]
+        },
+        {
+          "short": "Nitrofurantoin 7 days",
+          "detail": "100 mg orally 6-hourly for 7 days; does not reach prostatic tissue.",
+          "accept": [
+            "nitrofurantoin for a week",
+            "Macrodantin for 7 days",
+            "seven days of nitrofurantoin"
+          ]
+        }
+      ],
+      "explanation": "UTI in men is treated as complicated: always send urine MCS before antibiotics and give 7 days. Consider prostatitis (needs longer treatment, e.g. trimethoprim or ciprofloxacin), STIs, and an underlying cause such as obstruction.",
+      "provenance": "generated",
+      "sources": [
+        "Urinary Tract Infection"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "urinary-tract-infection--uti-pregnancy-antibiotics",
+      "group": "Medicine",
+      "cluster": "Urinary tract infection",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the eTG antibiotic options for cystitis or asymptomatic bacteriuria in pregnancy?",
+      "items": [
+        {
+          "short": "Cefalexin",
+          "detail": "500 mg orally 12-hourly for 5 days; safe throughout pregnancy, the usual first choice.",
+          "accept": [
+            "cephalexin",
+            "Keflex",
+            "Ibilex"
+          ]
+        },
+        {
+          "short": "Nitrofurantoin",
+          "detail": "100 mg 6-hourly for 5 days; avoid near term (from 38 weeks) because of neonatal haemolysis risk.",
+          "accept": [
+            "Macrodantin",
+            "Macrobid",
+            "nitrofurantoin but not near term"
+          ]
+        },
+        {
+          "short": "Trimethoprim (not 1st trimester)",
+          "detail": "300 mg daily for 3 days; folate antagonist, so avoid in first trimester and folate deficiency.",
+          "accept": [
+            "trimethoprim but not in the first trimester",
+            "trimethoprim after the first trimester",
+            "trimethoprim in the second or third trimester",
+            "TMP avoiding the first trimester"
+          ]
+        },
+        {
+          "short": "Amoxicillin-clavulanate",
+          "detail": "500/125 mg 12-hourly for 5 days if the organism is resistant to the others.",
+          "accept": [
+            "Augmentin",
+            "amoxiclav",
+            "co-amoxiclav",
+            "amoxicillin with clavulanic acid"
+          ]
+        }
+      ],
+      "explanation": "Asymptomatic bacteriuria is screened for at the first antenatal visit and treated in pregnancy because of pyelonephritis and preterm birth risk. Repeat a urine culture after treatment as a test of cure, and avoid fluoroquinolones and tetracyclines.",
+      "provenance": "generated",
+      "sources": [
+        "Urinary Tract Infection"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "urinary-tract-infection--pyelonephritis-oral-antibiotics",
+      "group": "Medicine",
+      "cluster": "Urinary tract infection",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are the eTG oral antibiotic options for mild-to-moderate acute pyelonephritis in a non-pregnant adult?",
+      "items": [
+        {
+          "short": "Amoxicillin-clavulanate",
+          "detail": "875/125 mg orally 12-hourly for 10 days.",
+          "accept": [
+            "Augmentin",
+            "amoxiclav",
+            "co-amoxiclav",
+            "amoxicillin with clavulanic acid",
+            "Augmentin Duo Forte"
+          ]
+        },
+        {
+          "short": "Cefalexin",
+          "detail": "500 mg orally 6-hourly for 10 days; an alternative empirical option.",
+          "accept": [
+            "cephalexin",
+            "Keflex",
+            "Ibilex"
+          ]
+        },
+        {
+          "short": "Trimethoprim if susceptible",
+          "detail": "300 mg daily for 10 days; only once susceptibility is confirmed on culture.",
+          "accept": [
+            "trimethoprim if sensitive",
+            "trimethoprim once culture shows susceptibility",
+            "trimethoprim guided by sensitivities",
+            "TMP if the organism is susceptible"
+          ]
+        },
+        {
+          "short": "Ciprofloxacin (reserved)",
+          "detail": "500 mg 12-hourly for 7 days; for resistance or Pseudomonas, guided by culture.",
+          "accept": [
+            "cipro for resistant organisms",
+            "ciprofloxacin for Pseudomonas or resistance",
+            "ciprofloxacin guided by culture",
+            "cipro as a reserve option"
+          ]
+        }
+      ],
+      "explanation": "Always send urine culture before starting treatment and adjust to susceptibilities. Ciprofloxacin is reserved to limit resistance; it, rather than cefalexin, is the oral option for Pseudomonas.",
+      "provenance": "generated",
+      "sources": [
+        "Urinary Tract Infection"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "urinary-tract-infection--severe-pyelonephritis-iv",
+      "group": "Medicine",
+      "cluster": "Urinary tract infection",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What is the eTG empirical IV antibiotic regimen for severe pyelonephritis in a non-pregnant adult, and what is the alternative if the first-line regimen's aminoglycoside is contraindicated?",
+      "items": [
+        {
+          "short": "Gentamicin plus amoxicillin/ampicillin",
+          "detail": "Includes: Gentamicin (Weight-based single daily dose (around 4-7 mg/kg); limit empirical use to 72 hours.); Plus amoxicillin/ampicillin (2 g IV 6-hourly; covers Enterococcus, which gentamicin misses.)",
+          "accept": [
+            "Gentamicin",
+            "gent",
+            "IV gentamicin",
+            "once-daily gentamicin",
+            "weight-based gentamicin",
+            "Plus amoxicillin/ampicillin"
+          ]
+        },
+        {
+          "short": "Ceftriaxone if gentamicin contraindicated",
+          "detail": "1 g IV daily, e.g. renal impairment.",
+          "accept": [
+            "ceftriaxone if gent can't be used",
+            "ceftriaxone instead of gentamicin",
+            "ceftriaxone in renal impairment",
+            "ceftriaxone 1 g IV daily as the alternative"
+          ]
+        }
+      ],
+      "explanation": "Gentamicin plus ampicillin gives gram-negative and enterococcal cover; ceftriaxone replaces gentamicin when it is contraindicated, as in pregnancy. Take blood and urine cultures first, step down to oral by culture once improving (total 10-14 days), and image if not improving within 48-72 hours.",
+      "provenance": "generated",
+      "sources": [
+        "Urinary Tract Infection"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "vte-prophylaxis--vte-risk-factors",
+      "group": "Medicine",
+      "cluster": "VTE prophylaxis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What factors increase a hospitalised patient's VTE risk on admission risk assessment?",
+      "items": [
+        {
+          "short": "Previous VTE",
+          "detail": "Prior DVT or PE; strongest patient-related risk factor.",
+          "accept": [
+            "prior DVT or PE",
+            "history of clots",
+            "past DVT",
+            "past PE",
+            "personal history of VTE"
+          ]
+        },
+        {
+          "short": "Active cancer",
+          "detail": "Especially metastatic disease or ongoing chemotherapy.",
+          "accept": [
+            "malignancy",
+            "current cancer",
+            "metastatic cancer",
+            "on chemotherapy"
+          ]
+        },
+        {
+          "short": "Major surgery",
+          "detail": "Especially hip/knee arthroplasty, hip fracture, and major abdominal or pelvic cancer surgery.",
+          "accept": [
+            "recent major surgery",
+            "hip or knee replacement",
+            "joint replacement surgery",
+            "hip fracture surgery",
+            "major abdominal or pelvic surgery"
+          ]
+        },
+        {
+          "short": "Reduced mobility",
+          "detail": "Bed-bound, paralysis, stroke, or prolonged immobility.",
+          "accept": [
+            "immobility",
+            "immobile",
+            "bed-bound",
+            "paralysis",
+            "prolonged bed rest"
+          ]
+        },
+        {
+          "short": "Acute medical illness",
+          "detail": "Sepsis, heart failure, respiratory failure, or inflammatory disease flare.",
+          "accept": [
+            "acutely unwell medical patient",
+            "sepsis",
+            "acute heart failure",
+            "respiratory failure",
+            "inflammatory disease flare"
+          ]
+        },
+        {
+          "short": "Age over 60",
+          "detail": "Risk rises progressively with age.",
+          "accept": [
+            "older age",
+            "elderly",
+            "age greater than 60",
+            "advancing age"
+          ]
+        },
+        {
+          "short": "Obesity",
+          "detail": "BMI over 30 increases risk.",
+          "accept": [
+            "BMI over 30",
+            "high BMI",
+            "obese"
+          ]
+        },
+        {
+          "short": "Oestrogen or pregnancy",
+          "detail": "COCP, HRT, pregnancy and the postpartum period.",
+          "accept": [
+            "the pill",
+            "COCP",
+            "HRT",
+            "pregnancy",
+            "postpartum"
+          ]
+        }
+      ],
+      "explanation": "The ACSQHC VTE Prevention Clinical Care Standard requires every admitted patient to be assessed for both VTE and bleeding risk on admission. Reassess when their condition changes.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "vte-prophylaxis--enoxaparin-prophylaxis-dosing",
+      "group": "Medicine",
+      "cluster": "VTE prophylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What is the standard prophylactic enoxaparin dose in adults, how is it adjusted in severe renal impairment and in obesity, and what alternative is used in severe renal failure (e.g. on dialysis)?",
+      "items": [
+        {
+          "short": "40 mg subcut daily",
+          "detail": "Standard prophylactic dose for medical and most surgical patients.",
+          "accept": [
+            "40 mg subcutaneously once a day",
+            "40 mg SC daily",
+            "40 milligrams sub-cut once daily",
+            "standard 40 mg once daily"
+          ]
+        },
+        {
+          "short": "20 mg daily if CrCl <30",
+          "detail": "Enoxaparin is renally cleared and accumulates in severe renal impairment.",
+          "accept": [
+            "20 mg daily in severe renal impairment",
+            "20 mg if creatinine clearance under 30",
+            "halve the dose to 20 mg in severe renal failure",
+            "reduce to 20 mg if CrCl less than 30"
+          ]
+        },
+        {
+          "short": "Higher dose in obesity",
+          "detail": "For example 40 mg 12-hourly in class III obesity (BMI over 40).",
+          "accept": [
+            "increase the dose if obese",
+            "40 mg twice daily if BMI over 40",
+            "40 mg BD in morbid obesity",
+            "weight-adjusted higher dose in obesity"
+          ]
+        },
+        {
+          "short": "Heparin if severe renal failure",
+          "detail": "Unfractionated heparin 5000 units subcut 8-12-hourly is an alternative, e.g. on dialysis.",
+          "accept": [
+            "unfractionated heparin in severe renal impairment",
+            "UFH if on dialysis",
+            "heparin 5000 units subcut BD or TDS in renal failure",
+            "switch to unfractionated heparin in renal failure"
+          ]
+        }
+      ],
+      "explanation": "Check weight, creatinine clearance and platelets before charting enoxaparin. Unfractionated heparin is preferred when renal function is very poor or rapid reversal may be needed.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "vte-prophylaxis--pharmacological-prophylaxis-contraindications",
+      "group": "Medicine",
+      "cluster": "VTE prophylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the contraindications to pharmacological VTE prophylaxis with enoxaparin?",
+      "items": [
+        {
+          "short": "Active bleeding",
+          "detail": "Including recent GI bleed or other major haemorrhage.",
+          "accept": [
+            "current bleeding",
+            "recent GI bleed",
+            "major haemorrhage",
+            "bleeding now"
+          ]
+        },
+        {
+          "short": "Thrombocytopenia",
+          "detail": "Platelets below about 50 x 10^9/L carry significant bleeding risk.",
+          "accept": [
+            "low platelets",
+            "platelets under 50",
+            "platelet count below 50"
+          ]
+        },
+        {
+          "short": "History of HIT",
+          "detail": "Avoid all heparins; use a non-heparin anticoagulant if prophylaxis is needed.",
+          "accept": [
+            "previous heparin-induced thrombocytopenia",
+            "prior HIT",
+            "known HIT",
+            "past heparin-induced thrombocytopenia"
+          ]
+        },
+        {
+          "short": "Recent intracranial haemorrhage",
+          "detail": "Also recent neurosurgery, spinal or eye surgery.",
+          "accept": [
+            "recent brain bleed",
+            "recent ICH",
+            "recent haemorrhagic stroke",
+            "recent intracerebral bleed",
+            "recent neurosurgery"
+          ]
+        },
+        {
+          "short": "Coagulopathy",
+          "detail": "For example raised INR from liver disease, or an inherited bleeding disorder such as haemophilia.",
+          "accept": [
+            "bleeding disorder",
+            "deranged clotting",
+            "raised INR",
+            "haemophilia"
+          ]
+        },
+        {
+          "short": "Neuraxial anaesthesia timing",
+          "detail": "Epidural or spinal: respect insertion and removal intervals to avoid spinal haematoma.",
+          "accept": [
+            "timing around epidurals or spinals",
+            "epidural catheter timing",
+            "epidural or spinal anaesthesia",
+            "risk of spinal haematoma with epidural"
+          ]
+        },
+        {
+          "short": "Severe uncontrolled hypertension",
+          "detail": "Raises the risk of intracranial bleeding.",
+          "accept": [
+            "uncontrolled high blood pressure",
+            "severe hypertension",
+            "uncontrolled BP"
+          ]
+        }
+      ],
+      "explanation": "If bleeding risk outweighs VTE risk, use mechanical prophylaxis (IPC) and reassess daily for when anticoagulation becomes safe.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "vte-prophylaxis--enoxaparin-adverse-effects",
+      "group": "Medicine",
+      "cluster": "VTE prophylaxis",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are the important adverse effects of enoxaparin?",
+      "items": [
+        {
+          "short": "Bleeding",
+          "detail": "Most common serious effect; risk higher in renal impairment and elderly.",
+          "accept": [
+            "haemorrhage",
+            "bleeding risk"
+          ]
+        },
+        {
+          "short": "Heparin-induced thrombocytopenia",
+          "detail": "Platelet fall over 50% at days 5-14, with paradoxical thrombosis; lower risk than with unfractionated heparin.",
+          "accept": [
+            "HIT",
+            "low platelets caused by heparin",
+            "heparin-induced thrombocytopenia and thrombosis",
+            "HITTS"
+          ]
+        },
+        {
+          "short": "Injection-site haematoma",
+          "detail": "Bruising at subcutaneous injection sites is common.",
+          "accept": [
+            "bruising at the injection site",
+            "injection-site bruising",
+            "local haematoma at injection site"
+          ]
+        },
+        {
+          "short": "Hyperkalaemia",
+          "detail": "Aldosterone suppression; watch in renal impairment or with ACE inhibitors or spironolactone.",
+          "accept": [
+            "high potassium",
+            "raised potassium",
+            "high K"
+          ]
+        },
+        {
+          "short": "Osteoporosis",
+          "detail": "With prolonged use, e.g. long-term use in pregnancy.",
+          "accept": [
+            "bone loss",
+            "reduced bone density",
+            "bone thinning"
+          ]
+        }
+      ],
+      "explanation": "Bleeding and HIT are the two to name first. If HIT is suspected, stop all heparin and switch to a non-heparin anticoagulant rather than simply stopping prophylaxis.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "vte-prophylaxis--mechanical-prophylaxis-contraindications",
+      "group": "Medicine",
+      "cluster": "VTE prophylaxis",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are the contraindications to graduated compression stockings for VTE prophylaxis?",
+      "items": [
+        {
+          "short": "Peripheral arterial disease",
+          "detail": "Risk of limb ischaemia; check pulses or ABI first.",
+          "accept": [
+            "PAD",
+            "PVD",
+            "peripheral vascular disease",
+            "arterial insufficiency in the legs",
+            "poor arterial supply to the legs"
+          ]
+        },
+        {
+          "short": "Severe peripheral neuropathy",
+          "detail": "For example diabetic neuropathy: patient cannot feel pressure injury.",
+          "accept": [
+            "diabetic neuropathy",
+            "sensory neuropathy",
+            "loss of sensation in the legs"
+          ]
+        },
+        {
+          "short": "Fragile skin, ulcers, dermatitis",
+          "detail": "Also recent skin grafts; stockings cause skin breakdown.",
+          "accept": [
+            "fragile skin",
+            "leg ulcers",
+            "dermatitis",
+            "recent skin graft",
+            "skin breakdown on the legs"
+          ]
+        },
+        {
+          "short": "Severe oedema/heart failure",
+          "detail": "Pulmonary oedema or skin damage; poor fit.",
+          "accept": [
+            "severe oedema or heart failure",
+            "severe leg oedema",
+            "pulmonary oedema",
+            "severe heart failure",
+            "decompensated heart failure"
+          ]
+        },
+        {
+          "short": "Leg deformity or wrong fit",
+          "detail": "Unusual leg shape or size prevents correct fitting.",
+          "accept": [
+            "unusual leg shape",
+            "stockings can't be fitted properly",
+            "leg size outside the stocking range",
+            "limb deformity"
+          ]
+        },
+        {
+          "short": "Acute stroke",
+          "detail": "Stockings do not reduce DVT here and increase skin harm; use IPC instead.",
+          "accept": [
+            "recent stroke",
+            "stroke patients",
+            "acute stroke, use IPC instead"
+          ]
+        }
+      ],
+      "explanation": "Mechanical prophylaxis is the fallback when bleeding risk is high, but it still has contraindications. In acute stroke, intermittent pneumatic compression is preferred over stockings.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "end-of-life-symptom-management--anticipatory-subcut-meds",
+      "group": "Medicine",
+      "cluster": "End-of-life symptom management",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which 'as needed' subcutaneous medications should be charted in advance for a patient in the terminal phase?",
+      "items": [
+        {
+          "short": "Morphine",
+          "detail": "For pain and breathlessness; e.g. 2.5–5 mg subcut prn if opioid-naive. Fentanyl or hydromorphone if renal failure.",
+          "accept": [
+            "subcut morphine",
+            "morphine prn",
+            "hydromorphone if renal failure",
+            "fentanyl in renal failure"
+          ]
+        },
+        {
+          "short": "Midazolam",
+          "detail": "For terminal agitation, anxiety or distressing breathlessness; e.g. 2.5–5 mg subcut prn.",
+          "accept": [
+            "midaz",
+            "subcut midazolam",
+            "Hypnovel"
+          ]
+        },
+        {
+          "short": "Haloperidol",
+          "detail": "For nausea/vomiting and delirium; e.g. 0.5–1 mg subcut prn.",
+          "accept": [
+            "Haldol",
+            "Serenace",
+            "subcut haloperidol"
+          ]
+        },
+        {
+          "short": "Hyoscine butylbromide",
+          "detail": "For noisy respiratory secretions; 20 mg subcut prn. Does not cross the blood–brain barrier, so non-sedating.",
+          "accept": [
+            "Buscopan",
+            "hyoscine butyl",
+            "subcut Buscopan for secretions"
+          ]
+        }
+      ],
+      "explanation": "The dying patient loses the oral route, so anticipatory subcut meds cover the four big symptoms: pain/dyspnoea, agitation, nausea, secretions. If regular doses are needed, move to a continuous subcutaneous infusion (syringe driver).",
+      "provenance": "generated",
+      "sources": [
+        "Pain",
+        "Nausea",
+        "Agitation"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "end-of-life-symptom-management--breathlessness-drugs",
+      "group": "Medicine",
+      "cluster": "End-of-life symptom management",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What drugs are used to relieve breathlessness in a dying patient?",
+      "items": [
+        {
+          "short": "Low-dose opioid",
+          "detail": "Morphine first line; reduces the sensation of breathlessness, e.g. 1–2.5 mg subcut prn in opioid-naive.",
+          "accept": [
+            "morphine",
+            "low-dose morphine",
+            "subcut morphine",
+            "opioids"
+          ]
+        },
+        {
+          "short": "Benzodiazepine",
+          "detail": "Midazolam subcut or lorazepam sublingual for the anxiety/panic component; adjunct, not first line.",
+          "accept": [
+            "benzo",
+            "midazolam",
+            "lorazepam",
+            "sublingual lorazepam"
+          ]
+        },
+        {
+          "short": "Oxygen only if hypoxaemic",
+          "detail": "No benefit over air in non-hypoxaemic patients; a fan to the face helps.",
+          "accept": [
+            "oxygen if hypoxic",
+            "oxygen only if sats are low",
+            "O2 only if hypoxaemic",
+            "oxygen only if desaturating"
+          ]
+        },
+        {
+          "short": "Furosemide",
+          "detail": "If fluid overload or heart failure contributes.",
+          "accept": [
+            "frusemide",
+            "Lasix",
+            "furosemide for fluid overload"
+          ]
+        },
+        {
+          "short": "Dexamethasone",
+          "detail": "For lymphangitis carcinomatosis, airway obstruction or SVC obstruction.",
+          "accept": [
+            "dex",
+            "dexamethasone for lymphangitis",
+            "dexamethasone for SVC obstruction"
+          ]
+        }
+      ],
+      "explanation": "Opioids are the evidence-based drug for palliative breathlessness; benzodiazepines are added for anxiety. Treat reversible contributors and use non-drug measures (fan, positioning, calm environment).",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "end-of-life-symptom-management--antiemetic-by-cause",
+      "group": "Medicine",
+      "cluster": "End-of-life symptom management",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which antiemetic would you choose for nausea in palliative care, according to the cause?",
+      "items": [
+        {
+          "short": "Haloperidol",
+          "detail": "Chemical/metabolic causes: opioids, hypercalcaemia, uraemia. Common first line.",
+          "accept": [
+            "Serenace",
+            "Haldol"
+          ]
+        },
+        {
+          "short": "Metoclopramide",
+          "detail": "Gastric stasis or ileus (prokinetic). Avoid in complete bowel obstruction—worsens colic.",
+          "accept": [
+            "Maxolon",
+            "Pramin",
+            "metoclop"
+          ]
+        },
+        {
+          "short": "Cyclizine or promethazine",
+          "detail": "Antihistamines for vestibular causes, raised ICP, bowel obstruction; cyclizine has limited availability in Australia.",
+          "accept": [
+            "cyclizine",
+            "promethazine",
+            "Phenergan",
+            "Valoid",
+            "antihistamine antiemetic"
+          ]
+        },
+        {
+          "short": "Dexamethasone",
+          "detail": "Raised intracranial pressure from brain metastases; adjunct in malignant bowel obstruction.",
+          "accept": [
+            "dex",
+            "dexa"
+          ]
+        },
+        {
+          "short": "Ondansetron",
+          "detail": "Chemotherapy/radiotherapy-induced nausea; constipating, limited role otherwise.",
+          "accept": [
+            "Zofran",
+            "5-HT3 antagonist",
+            "5HT3 antagonist"
+          ]
+        },
+        {
+          "short": "Levomepromazine",
+          "detail": "Broad-spectrum second line when refractory; sedating.",
+          "accept": [
+            "methotrimeprazine",
+            "Nozinan"
+          ]
+        }
+      ],
+      "explanation": "Match the antiemetic to the mechanism of nausea: chemical (haloperidol), gastric stasis (metoclopramide), cerebral/vestibular (antihistamine, dexamethasone). Treat reversible causes such as constipation and hypercalcaemia.",
+      "provenance": "generated",
+      "sources": [
+        "Nausea"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "end-of-life-symptom-management--terminal-agitation-drugs",
+      "group": "Medicine",
+      "cluster": "End-of-life symptom management",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What drugs are used for terminal agitation (restlessness) in a dying patient?",
+      "items": [
+        {
+          "short": "Midazolam",
+          "detail": "First line for terminal restlessness; subcut prn then by syringe driver if needed.",
+          "accept": [
+            "midaz",
+            "subcut midazolam",
+            "midazolam syringe driver"
+          ]
+        },
+        {
+          "short": "Haloperidol",
+          "detail": "If delirium features predominate (hallucinations, paranoia); 0.5–1 mg subcut.",
+          "accept": [
+            "Serenace",
+            "Haldol"
+          ]
+        },
+        {
+          "short": "Levomepromazine",
+          "detail": "Refractory agitation, usually with specialist palliative care input.",
+          "accept": [
+            "methotrimeprazine",
+            "Nozinan"
+          ]
+        }
+      ],
+      "explanation": "Always first exclude reversible causes such as urinary retention, constipation, uncontrolled pain and hypoxia. Benzodiazepines can worsen delirium earlier in illness, but are appropriate in the terminal phase.",
+      "provenance": "generated",
+      "sources": [
+        "Agitation"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "end-of-life-symptom-management--respiratory-secretions-drugs",
+      "group": "Medicine",
+      "cluster": "End-of-life symptom management",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What drugs are used for noisy respiratory secretions ('death rattle') in a dying patient?",
+      "items": [
+        {
+          "short": "Hyoscine butylbromide",
+          "detail": "20 mg subcut prn; first line, non-sedating as it does not cross the blood–brain barrier.",
+          "accept": [
+            "Buscopan",
+            "butylscopolamine",
+            "scopolamine butylbromide"
+          ]
+        },
+        {
+          "short": "Glycopyrronium",
+          "detail": "0.2 mg subcut prn; non-sedating alternative.",
+          "accept": [
+            "glycopyrrolate",
+            "Robinul"
+          ]
+        },
+        {
+          "short": "Atropine 1% eye drops sublingually",
+          "detail": "Practical option without a subcut line; can cause sedation or delirium.",
+          "accept": [
+            "sublingual atropine",
+            "atropine drops under the tongue",
+            "atropine eye drops under the tongue",
+            "SL atropine drops"
+          ]
+        },
+        {
+          "short": "Hyoscine hydrobromide",
+          "detail": "Crosses the blood–brain barrier, so more sedation and delirium.",
+          "accept": [
+            "scopolamine hydrobromide",
+            "scopolamine"
+          ]
+        }
+      ],
+      "explanation": "Antimuscarinics stop new secretions but don't clear existing ones, so start early. Repositioning and reassuring family that the patient is usually not distressed matter as much as drugs.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "opioid-prescribing--opioid-adverse-effects",
+      "group": "Medicine",
+      "cluster": "Opioid prescribing",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the adverse effects of opioids?",
+      "items": [
+        {
+          "short": "Constipation",
+          "detail": "Almost universal and no tolerance develops, so laxatives are needed throughout.",
+          "accept": [
+            "opioid-induced constipation",
+            "OIC",
+            "slowed bowels"
+          ]
+        },
+        {
+          "short": "Nausea and vomiting",
+          "detail": "Common at initiation; tolerance usually develops within about a week.",
+          "accept": [
+            "nausea",
+            "N and V",
+            "emesis",
+            "feeling sick and vomiting"
+          ]
+        },
+        {
+          "short": "Sedation",
+          "detail": "Usually precedes respiratory depression, so it is the key early warning sign.",
+          "accept": [
+            "drowsiness",
+            "sleepiness",
+            "somnolence",
+            "feeling sleepy"
+          ]
+        },
+        {
+          "short": "Respiratory depression",
+          "detail": "Risk increased with benzodiazepines, gabapentinoids, alcohol, OSA, renal impairment.",
+          "accept": [
+            "slowed breathing",
+            "reduced respiratory rate",
+            "hypoventilation",
+            "respiratory suppression",
+            "low respiratory rate"
+          ]
+        },
+        {
+          "short": "Delirium/confusion",
+          "detail": "Especially elderly and renal impairment (metabolite accumulation, e.g. morphine).",
+          "accept": [
+            "delirium",
+            "confusion",
+            "acute confusion",
+            "delirium or confusion"
+          ]
+        },
+        {
+          "short": "Urinary retention and pruritus",
+          "detail": "Pruritus is histamine-related; urinary retention is commoner in older men.",
+          "accept": [
+            "urinary retention and itch",
+            "retention and itching",
+            "itch and urinary retention"
+          ]
+        },
+        {
+          "short": "Tolerance and dependence",
+          "detail": "Risk of opioid use disorder with long-term use; also opioid-induced hyperalgesia.",
+          "accept": [
+            "tolerance and physical dependence",
+            "dependence and tolerance",
+            "needing higher doses and dependence"
+          ]
+        }
+      ],
+      "explanation": "Constipation is the one adverse effect that does not wane, so always co-prescribe a laxative. Sedation is the early warning sign before respiratory depression.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "opioid-prescribing--opioid-laxative-regimen",
+      "group": "Medicine",
+      "cluster": "Opioid prescribing",
+      "kind": "medication",
+      "yield": "high",
+      "question": "For a patient starting regular opioids, which first-line laxative do you prescribe and when do you start it? What do you add if the response is inadequate, which type should you avoid, and what do you use if constipation is refractory?",
+      "items": [
+        {
+          "short": "Regular laxative from day one: stimulant with or without a softener",
+          "detail": "Includes: Regular laxative from day one (Prophylactic, not prn—opioid-induced constipation is predictable.); Stimulant with or without a softener",
+          "accept": [
+            "Regular laxative from day one",
+            "prophylactic laxatives",
+            "start laxatives with the opioid",
+            "regular rather than prn laxatives",
+            "co-prescribe regular laxatives",
+            "Stimulant with or without a softener"
+          ]
+        },
+        {
+          "short": "Osmotic laxative",
+          "detail": "Macrogol (or lactulose) alone or added if inadequate response.",
+          "accept": [
+            "macrogol",
+            "Movicol",
+            "lactulose",
+            "polyethylene glycol",
+            "osmotic"
+          ]
+        },
+        {
+          "short": "Avoid bulk-forming agents",
+          "detail": "Psyllium can worsen constipation or cause impaction when motility is reduced.",
+          "accept": [
+            "avoid psyllium",
+            "avoid Metamucil",
+            "no fibre supplements",
+            "avoid bulking agents"
+          ]
+        },
+        {
+          "short": "PAMORA if refractory",
+          "detail": "Naloxegol orally or methylnaltrexone subcut; contraindicated in bowel obstruction.",
+          "accept": [
+            "peripherally acting opioid antagonist",
+            "naloxegol",
+            "methylnaltrexone",
+            "Relistor",
+            "Movantik"
+          ]
+        }
+      ],
+      "explanation": "Opioids reduce gut motility, so stimulant or osmotic regimens work and bulk-formers don't. Escalate to a peripherally acting opioid antagonist if standard laxatives fail.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "opioid-prescribing--opioid-conversion-rules",
+      "group": "Medicine",
+      "cluster": "Opioid prescribing",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Starting from oral morphine, what conversion do you apply for subcut morphine, oral oxycodone, oral hydromorphone and a fentanyl patch? What adjustment do you make to the new opioid dose when rotating?",
+      "items": [
+        {
+          "short": "Subcut morphine: divide by 2–3",
+          "detail": "Oral morphine is roughly 2–3 times less potent than subcut morphine.",
+          "accept": [
+            "subcut morphine is a half to a third of the oral dose",
+            "subcut morphine is two to three times as potent as oral",
+            "halve or third the oral dose for subcut"
+          ]
+        },
+        {
+          "short": "Oral oxycodone: divide by 1.5",
+          "detail": "Oxycodone is about 1.5 times as potent as oral morphine.",
+          "accept": [
+            "oxycodone is 1.5 times as potent as morphine",
+            "two-thirds of the morphine dose for oxycodone",
+            "oxycodone is one and a half times stronger"
+          ]
+        },
+        {
+          "short": "Oral hydromorphone: divide by 5",
+          "detail": "Hydromorphone is about 5 times as potent as oral morphine.",
+          "accept": [
+            "hydromorphone is 5 times as potent as morphine",
+            "a fifth of the morphine dose for hydromorphone",
+            "Dilaudid divide by 5"
+          ]
+        },
+        {
+          "short": "Fentanyl patch ~25 microg/h",
+          "detail": "Approximately 60–90 mg oral morphine per day; onset takes 12–24 hours.",
+          "accept": [
+            "25 microgram per hour fentanyl patch equals 60 to 90 mg oral morphine a day",
+            "25 mcg/h patch is about 60–90 mg morphine daily",
+            "fentanyl 25 patch is about 60 to 90 of oral morphine"
+          ]
+        },
+        {
+          "short": "Reduce new opioid by 25–50%",
+          "detail": "When rotating, because of incomplete cross-tolerance; then titrate to effect.",
+          "accept": [
+            "reduce the dose by a quarter to a half",
+            "cut the calculated dose by 25 to 50 percent",
+            "dose-reduce 25 to 50 percent for incomplete cross-tolerance"
+          ]
+        }
+      ],
+      "explanation": "Convert via oral morphine equivalents (ANZCA Opioid Calculator), then reduce the dose when switching opioid. Never start a fentanyl patch in opioid-naive or unstable pain.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "opioid-prescribing--breakthrough-opioid-dose",
+      "group": "Medicine",
+      "cluster": "Opioid prescribing",
+      "kind": "medication",
+      "yield": "high",
+      "question": "For a patient on regular opioids, what breakthrough (prn) dose and formulation do you prescribe? How often can it be repeated and with what monitoring? When and how do you adjust the regular dose?",
+      "items": [
+        {
+          "short": "1/6 to 1/10 of total daily dose",
+          "detail": "Calculated from the total 24-hour regular opioid dose.",
+          "accept": [
+            "a sixth to a tenth of the total daily dose",
+            "one-sixth to one-tenth of the 24-hour dose",
+            "1/6–1/10 of the total 24-hour dose"
+          ]
+        },
+        {
+          "short": "Immediate-release, same opioid",
+          "detail": "E.g. immediate-release oxycodone for a patient on slow-release oxycodone.",
+          "accept": [
+            "short-acting form of the same opioid",
+            "IR version of the regular opioid",
+            "same drug, immediate release",
+            "Endone for a patient on OxyContin"
+          ]
+        },
+        {
+          "short": "Reassess and repeat",
+          "detail": "Can repeat about hourly orally if needed, checking sedation and respiratory rate.",
+          "accept": [
+            "review and repeat hourly if needed",
+            "can repeat about hourly",
+            "reassess sedation and respiratory rate, then repeat"
+          ]
+        },
+        {
+          "short": "Adjust regular dose if frequent",
+          "detail": "If three or more breakthrough doses daily, add the 24-hour breakthrough total to the regular dose.",
+          "accept": [
+            "increase the regular dose if needing three or more breakthroughs",
+            "add the breakthrough total to the regular dose",
+            "uptitrate the background dose if using lots of breakthrough"
+          ]
+        }
+      ],
+      "explanation": "Breakthrough doses scale with the regular dose, so recalculate them whenever the background dose changes. Frequent breakthrough use signals the regular dose is too low.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "opioid-prescribing--naloxone-use",
+      "group": "Medicine",
+      "cluster": "Opioid prescribing",
+      "kind": "medication",
+      "yield": "high",
+      "question": "In a hospital patient with opioid-induced respiratory depression, what do you do before giving naloxone? How do you give it IV, and how if there is no IV access? What is the aim of dosing? What monitoring is needed afterwards, and what may be needed for long-acting opioids?",
+      "items": [
+        {
+          "short": "Airway and ventilation first",
+          "detail": "Bag-valve-mask ventilation and oxygen; naloxone is not a substitute for airway support.",
+          "accept": [
+            "ABC first",
+            "bag-mask ventilate and give oxygen",
+            "support airway and breathing first",
+            "airway and breathing first"
+          ]
+        },
+        {
+          "short": "Titrated small IV boluses",
+          "detail": "E.g. 100 microg IV every 2 minutes (smaller in palliative or opioid-dependent) until breathing adequate.",
+          "accept": [
+            "100 micrograms IV every 2 minutes",
+            "small IV doses titrated to breathing",
+            "titrate IV naloxone in small increments"
+          ]
+        },
+        {
+          "short": "IM if no IV access",
+          "detail": "400 microg IM, repeated as needed.",
+          "accept": [
+            "400 micrograms IM",
+            "intramuscular naloxone if no cannula",
+            "IM naloxone"
+          ]
+        },
+        {
+          "short": "Observe for resedation",
+          "detail": "Naloxone's half-life (~1 hour) is shorter than most opioids; monitor for several hours.",
+          "accept": [
+            "monitor for renarcotisation",
+            "watch for re-sedation as naloxone wears off",
+            "naloxone wears off before the opioid so observe",
+            "renarcotization"
+          ]
+        },
+        {
+          "short": "Infusion for long-acting opioids",
+          "detail": "Slow-release opioids or methadone may need a naloxone infusion.",
+          "accept": [
+            "naloxone infusion for slow-release opioids or methadone",
+            "naloxone drip",
+            "continuous naloxone infusion"
+          ]
+        },
+        {
+          "short": "Avoid precipitating withdrawal",
+          "detail": "Aim to restore breathing, not full alertness; excess dosing causes withdrawal and pain crisis.",
+          "accept": [
+            "don't fully reverse",
+            "aim for adequate breathing not full alertness",
+            "avoid over-reversal",
+            "titrate to respiration not consciousness"
+          ]
+        }
+      ],
+      "explanation": "Naloxone is a competitive mu antagonist that wears off before most opioids, so resedation is the trap. Titrate to respiratory rate, not consciousness. Take-home naloxone is free in Australia for anyone at risk of overdose.",
+      "provenance": "generated",
+      "sources": [
+        "Naloxone"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "falls-in-the-elderly--falls-risk-medications",
+      "group": "Medicine",
+      "cluster": "Falls in the elderly",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Which medications increase falls risk in older people?",
+      "items": [
+        {
+          "short": "Benzodiazepines and Z-drugs",
+          "detail": "Sedation, impaired balance and reaction time; among the strongest associations.",
+          "accept": [
+            "benzos",
+            "sedative hypnotics",
+            "benzos and zolpidem or zopiclone",
+            "sleeping tablets"
+          ]
+        },
+        {
+          "short": "Antipsychotics",
+          "detail": "Sedation, postural hypotension, parkinsonism.",
+          "accept": [
+            "neuroleptics",
+            "antipsychotics like quetiapine or risperidone"
+          ]
+        },
+        {
+          "short": "Antidepressants",
+          "detail": "SSRIs and TCAs: sedation, postural hypotension, hyponatraemia.",
+          "accept": [
+            "SSRIs and TCAs",
+            "SSRIs and tricyclics"
+          ]
+        },
+        {
+          "short": "Antihypertensives and diuretics",
+          "detail": "Postural hypotension (alpha-blockers, nitrates); diuretics also cause urgency and nocturia.",
+          "accept": [
+            "blood pressure tablets and fluid tablets",
+            "BP meds and diuretics",
+            "antihypertensives including diuretics"
+          ]
+        },
+        {
+          "short": "Opioids",
+          "detail": "Sedation, dizziness, confusion.",
+          "accept": [
+            "opiates",
+            "narcotics",
+            "strong painkillers like morphine"
+          ]
+        },
+        {
+          "short": "Anticholinergics",
+          "detail": "Oxybutynin, sedating antihistamines: confusion, blurred vision, urinary retention.",
+          "accept": [
+            "antimuscarinics",
+            "anticholinergic burden",
+            "anticholinergic drugs like oxybutynin"
+          ]
+        },
+        {
+          "short": "Insulin and sulfonylureas",
+          "detail": "Hypoglycaemia.",
+          "accept": [
+            "drugs that cause hypoglycaemia",
+            "insulin and gliclazide",
+            "insulin and SUs"
+          ]
+        },
+        {
+          "short": "Antiepileptics",
+          "detail": "Sedation, ataxia, dizziness.",
+          "accept": [
+            "anticonvulsants",
+            "AEDs",
+            "antiseizure medications"
+          ]
+        }
+      ],
+      "explanation": "Psychotropics are the biggest culprits, and polypharmacy (≥4–5 drugs) itself raises risk. Medication review and deprescribing is one of the most effective falls interventions.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "falls-in-the-elderly--lying-standing-bp",
+      "group": "Medicine",
+      "cluster": "Falls in the elderly",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How do you perform a lying and standing blood pressure, including positioning and timing of measurements? What threshold defines orthostatic hypotension, and what else do you assess and interpret?",
+      "items": [
+        {
+          "short": "Supine for 5 minutes",
+          "detail": "Then measure BP and heart rate.",
+          "accept": [
+            "lie flat for 5 minutes",
+            "rest lying down for 5 minutes",
+            "lie the patient down for five minutes"
+          ]
+        },
+        {
+          "short": "Stand and remeasure at 1 and 3 minutes",
+          "detail": "Measure BP and heart rate each time; support the patient in case they fall.",
+          "accept": [
+            "repeat BP after 1 and 3 minutes standing",
+            "measure standing at one and three minutes",
+            "standing BP at 1 and 3 minutes"
+          ]
+        },
+        {
+          "short": "Systolic drop of 20 or diastolic drop of 10",
+          "detail": "Within 3 minutes of standing defines orthostatic (postural) hypotension.",
+          "accept": [
+            "SBP fall ≥20 or DBP ≥10",
+            "drop of 20 systolic or 10 diastolic",
+            "20/10 drop",
+            "fall of at least 20 over 10"
+          ]
+        },
+        {
+          "short": "Ask about symptoms",
+          "detail": "Dizziness or presyncope on standing is significant even if below threshold.",
+          "accept": [
+            "ask about dizziness on standing",
+            "symptomatic postural drop",
+            "check for presyncope",
+            "ask about lightheadedness on standing"
+          ]
+        },
+        {
+          "short": "Check heart rate response",
+          "detail": "Little or no rise suggests autonomic failure or beta-blockade.",
+          "accept": [
+            "look for compensatory tachycardia",
+            "pulse rise on standing",
+            "assess heart rate change on standing"
+          ]
+        }
+      ],
+      "explanation": "Postural hypotension is a common, treatable cause of falls and must be checked in every older faller. A blunted heart rate rise points to a neurogenic cause.",
+      "provenance": "generated",
+      "sources": [
+        "Postural Hypotension"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "falls-in-the-elderly--postural-hypotension-causes",
+      "group": "Medicine",
+      "cluster": "Falls in the elderly",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the causes of postural hypotension in older people?",
+      "items": [
+        {
+          "short": "Medications",
+          "detail": "Antihypertensives, alpha-blockers, diuretics, nitrates, antipsychotics, TCAs, levodopa.",
+          "accept": [
+            "drugs",
+            "medication side effects",
+            "drug-induced",
+            "medicines"
+          ]
+        },
+        {
+          "short": "Hypovolaemia",
+          "detail": "Dehydration, poor oral intake, bleeding, overdiuresis.",
+          "accept": [
+            "volume depletion",
+            "low circulating volume",
+            "dehydration or bleeding",
+            "dehydration"
+          ]
+        },
+        {
+          "short": "Autonomic neuropathy",
+          "detail": "Diabetes, Parkinson's disease, multiple system atrophy, Lewy body dementia, amyloidosis.",
+          "accept": [
+            "autonomic failure",
+            "autonomic dysfunction",
+            "dysautonomia",
+            "neurogenic orthostatic hypotension"
+          ]
+        },
+        {
+          "short": "Deconditioning",
+          "detail": "Prolonged bed rest or immobility.",
+          "accept": [
+            "prolonged bed rest",
+            "immobility",
+            "physical deconditioning"
+          ]
+        },
+        {
+          "short": "Adrenal insufficiency",
+          "detail": "Consider with hyponatraemia or hyperkalaemia, or after stopping long-term steroids.",
+          "accept": [
+            "hypoadrenalism",
+            "adrenal failure",
+            "cortisol deficiency"
+          ]
+        },
+        {
+          "short": "Alcohol",
+          "detail": "Vasodilation and dehydration.",
+          "accept": [
+            "alcohol use",
+            "drinking",
+            "alcohol excess"
+          ]
+        }
+      ],
+      "explanation": "Medications and volume depletion are the commonest and most reversible causes. Age-related baroreflex blunting makes older people more vulnerable.",
+      "provenance": "generated",
+      "sources": [
+        "Postural Hypotension"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "falls-in-the-elderly--postural-hypotension-management",
+      "group": "Medicine",
+      "cluster": "Falls in the elderly",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What non-drug measures do you use to manage postural hypotension in an older person, and what drug options do you consider if these fail?",
+      "items": [
+        {
+          "short": "Review and deprescribe culprit drugs",
+          "detail": "Reduce or stop antihypertensives, alpha-blockers, diuretics, psychotropics where possible.",
+          "accept": [
+            "medication review",
+            "stop or reduce offending drugs",
+            "rationalise medications",
+            "deprescribing"
+          ]
+        },
+        {
+          "short": "Fluids and salt",
+          "detail": "Increase intake if no heart failure or fluid overload.",
+          "accept": [
+            "increase fluid and salt intake",
+            "liberalise salt and fluids",
+            "salt loading and hydration"
+          ]
+        },
+        {
+          "short": "Slow positional changes",
+          "detail": "Sit before standing; counter-manoeuvres such as leg crossing and calf pumping.",
+          "accept": [
+            "get up slowly",
+            "rise slowly",
+            "sit before standing",
+            "physical counter-manoeuvres"
+          ]
+        },
+        {
+          "short": "Compression stockings or abdominal binder",
+          "detail": "Reduce venous pooling in the legs and splanchnic bed.",
+          "accept": [
+            "pressure stockings",
+            "support stockings",
+            "compression garments",
+            "abdominal binder"
+          ]
+        },
+        {
+          "short": "Head-up tilt of bed",
+          "detail": "10–20 degrees overnight reduces nocturnal diuresis and morning symptoms.",
+          "accept": [
+            "raise the head of the bed",
+            "sleep head-up",
+            "elevate the bed head 10 to 20 degrees",
+            "head-up tilt sleeping"
+          ]
+        },
+        {
+          "short": "Small meals, limit alcohol",
+          "detail": "Reduces postprandial hypotension.",
+          "accept": [
+            "smaller more frequent meals and less alcohol",
+            "avoid large meals and alcohol"
+          ]
+        },
+        {
+          "short": "Fludrocortisone or midodrine",
+          "detail": "Only if non-drug measures fail; watch supine hypertension and hypokalaemia.",
+          "accept": [
+            "fludro",
+            "fludrocortisone",
+            "midodrine"
+          ]
+        }
+      ],
+      "explanation": "Medication review and non-pharmacological measures come first. Drug therapy is reserved for persistent symptomatic cases, usually with specialist input.",
+      "provenance": "generated",
+      "sources": [
+        "Postural Hypotension"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "falls-in-the-elderly--falls-multifactorial-assessment",
+      "group": "Medicine",
+      "cluster": "Falls in the elderly",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the components of a multifactorial falls risk assessment in an older person?",
+      "items": [
+        {
+          "short": "Falls history",
+          "detail": "Circumstances, prodrome, loss of consciousness (syncope), long lie, injuries, previous falls.",
+          "accept": [
+            "history of the fall",
+            "fall history",
+            "circumstances of the fall",
+            "ask about previous falls"
+          ]
+        },
+        {
+          "short": "Medication review",
+          "detail": "Falls-risk drugs and polypharmacy.",
+          "accept": [
+            "review their medications",
+            "drug history",
+            "polypharmacy review",
+            "med review"
+          ]
+        },
+        {
+          "short": "Lying-standing BP and cardiovascular exam",
+          "detail": "Postural hypotension, arrhythmia, murmurs; ECG.",
+          "accept": [
+            "postural BP and cardiovascular examination",
+            "orthostatic blood pressure and CVS exam",
+            "lying and standing blood pressure plus heart exam"
+          ]
+        },
+        {
+          "short": "Gait, balance and strength",
+          "detail": "Timed Up and Go ≥12 seconds suggests increased falls risk.",
+          "accept": [
+            "gait and balance assessment",
+            "Timed Up and Go test",
+            "TUG test",
+            "assess walking, balance and muscle strength"
+          ]
+        },
+        {
+          "short": "Vision",
+          "detail": "Cataracts, multifocal glasses, visual fields.",
+          "accept": [
+            "visual assessment",
+            "eyesight check",
+            "check their eyesight",
+            "visual acuity"
+          ]
+        },
+        {
+          "short": "Cognition and continence",
+          "detail": "Delirium or dementia; urgency and nocturia prompt rushed toileting.",
+          "accept": [
+            "cognitive and continence assessment",
+            "memory and bladder function",
+            "cognitive screen and urinary symptoms"
+          ]
+        },
+        {
+          "short": "Feet, footwear and home hazards",
+          "detail": "Podiatry review; OT home safety assessment for rugs, lighting, rails.",
+          "accept": [
+            "foot and footwear check plus home hazard assessment",
+            "podiatry and OT home assessment",
+            "home environment assessment and footwear"
+          ]
+        },
+        {
+          "short": "Bone health",
+          "detail": "Fracture risk, osteoporosis assessment (DXA), vitamin D.",
+          "accept": [
+            "osteoporosis assessment",
+            "fracture risk assessment",
+            "bone density",
+            "DXA scan"
+          ]
+        }
+      ],
+      "explanation": "Falls are multifactorial, so the assessment must be too. Each identified risk maps to an intervention, such as deprescribing, strength and balance exercise, cataract surgery or home modification.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "corticosteroids--topical-steroid-application",
+      "group": "Medicine",
+      "cluster": "Corticosteroids",
+      "kind": "medication",
+      "yield": "high",
+      "question": "When advising a patient on applying a topical corticosteroid, what would you tell them about how often to apply it, how much to use, where to apply it, timing relative to their emollient, and what to do afterwards?",
+      "items": [
+        {
+          "short": "Once daily",
+          "detail": "Usually enough for most preparations; often best after a shower or bath.",
+          "accept": [
+            "once a day",
+            "OD",
+            "apply it daily"
+          ]
+        },
+        {
+          "short": "Fingertip unit dosing",
+          "detail": "Ointment squeezed from fingertip to first crease; 1 FTU covers two adult handprints.",
+          "accept": [
+            "fingertip units",
+            "FTU",
+            "use the fingertip unit",
+            "measure by fingertip units"
+          ]
+        },
+        {
+          "short": "Only to inflamed skin",
+          "detail": "Spread thinly and gently over affected areas, in the direction of hair growth to reduce folliculitis.",
+          "accept": [
+            "apply only to affected areas",
+            "thin layer to the affected skin only",
+            "apply thinly to the rash only"
+          ]
+        },
+        {
+          "short": "Separate from emollient",
+          "detail": "Leave about 15–30 minutes between the emollient and the steroid so the steroid isn't diluted or spread.",
+          "accept": [
+            "leave a gap between emollient and steroid",
+            "wait 15 to 30 minutes after the moisturiser",
+            "don't apply at the same time as the emollient",
+            "space it apart from the moisturiser"
+          ]
+        },
+        {
+          "short": "Wash hands afterwards",
+          "detail": "Avoids spreading steroid to the face or eyes; not needed if the hands are the treatment site.",
+          "accept": [
+            "wash hands after applying",
+            "hand washing after use"
+          ]
+        }
+      ],
+      "explanation": "Fingertip units turn 'apply a thin layer' into a measurable dose. This prevents both overuse and the more common problem of underuse.",
+      "provenance": "vault",
+      "sources": [
+        "Corticosteroid"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "corticosteroids--topical-steroid-adverse-effects",
+      "group": "Medicine",
+      "cluster": "Corticosteroids",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the adverse effects of topical corticosteroids?",
+      "items": [
+        {
+          "short": "Transient stinging/burning",
+          "detail": "Common on first applications to inflamed skin; usually settles within days.",
+          "accept": [
+            "stinging on application",
+            "burning when applied",
+            "local stinging or burning"
+          ]
+        },
+        {
+          "short": "Skin atrophy",
+          "detail": "Thinning, striae, easy bruising and telangiectasia with prolonged potent use, especially on face and flexures.",
+          "accept": [
+            "skin thinning",
+            "thinning of the skin",
+            "dermal atrophy",
+            "atrophy"
+          ]
+        },
+        {
+          "short": "Perioral dermatitis, rosacea, acne",
+          "detail": "Steroid-induced or worsened, particularly with use on the face.",
+          "accept": [
+            "steroid-induced acne, rosacea and perioral dermatitis",
+            "steroid rosacea and acne",
+            "worsens rosacea and acne"
+          ]
+        },
+        {
+          "short": "Masked or worsened infection",
+          "detail": "For example tinea incognito, or spreading impetigo or herpes.",
+          "accept": [
+            "tinea incognito",
+            "masks infection",
+            "worsens skin infection",
+            "spread of infection"
+          ]
+        },
+        {
+          "short": "Contact allergy",
+          "detail": "Allergy to the steroid or vehicle; suspect it if eczema worsens despite treatment.",
+          "accept": [
+            "allergic contact dermatitis",
+            "allergy to the steroid",
+            "allergy to the cream base",
+            "contact dermatitis to the cream"
+          ]
+        },
+        {
+          "short": "Rebound flare on stopping",
+          "detail": "After long-term potent use: erythema, burning and flare worse than baseline; taper instead of stopping abruptly.",
+          "accept": [
+            "rebound",
+            "flare when stopped",
+            "topical steroid withdrawal",
+            "steroid withdrawal reaction"
+          ]
+        },
+        {
+          "short": "Systemic absorption (rare)",
+          "detail": "HPA suppression or Cushingoid features with potent steroids on large areas or under occlusion, or in infants.",
+          "accept": [
+            "systemic absorption",
+            "HPA axis suppression",
+            "adrenal suppression",
+            "Cushing's from topical steroids",
+            "systemic side effects"
+          ]
+        },
+        {
+          "short": "Glaucoma/cataract",
+          "detail": "Risk with prolonged use on the eyelids or around the eyes.",
+          "accept": [
+            "glaucoma and cataracts",
+            "raised eye pressure and cataract",
+            "raised intraocular pressure"
+          ]
+        }
+      ],
+      "explanation": "Most adverse effects are local and come from using too potent a steroid for too long on thin skin. Used correctly, topical steroids are very safe, and fear of steroids causing undertreatment is a bigger problem than side effects.",
+      "provenance": "vault",
+      "sources": [
+        "Corticosteroid"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "corticosteroids--topical-steroid-cautions",
+      "group": "Medicine",
+      "cluster": "Corticosteroids",
+      "kind": "medication",
+      "yield": "high",
+      "question": "When should topical corticosteroids be avoided or used with caution?",
+      "items": [
+        {
+          "short": "Untreated skin infection",
+          "detail": "Tinea, impetigo, scabies, herpes simplex: steroids mask or worsen infection unless combined with treatment on advice.",
+          "accept": [
+            "active skin infection",
+            "infected skin",
+            "fungal or bacterial skin infection",
+            "tinea or impetigo"
+          ]
+        },
+        {
+          "short": "Rosacea, acne, perioral dermatitis",
+          "detail": "Steroids aggravate these conditions and cause rebound when stopped.",
+          "accept": [
+            "rosacea and acne",
+            "acne, rosacea or perioral dermatitis",
+            "perioral dermatitis and rosacea"
+          ]
+        },
+        {
+          "short": "Face, flexures, genitals",
+          "detail": "Thin skin absorbs more; use mild (hydrocortisone 1%) or short courses of moderate potency.",
+          "accept": [
+            "thin-skinned areas",
+            "face, skin folds and genitals",
+            "face and groin",
+            "delicate skin sites"
+          ]
+        },
+        {
+          "short": "Infants and children",
+          "detail": "Higher surface area to weight ratio and thinner skin, so lower potency is preferred; avoid occlusive nappies over potent steroids.",
+          "accept": [
+            "children",
+            "babies",
+            "paediatric patients",
+            "kids"
+          ]
+        },
+        {
+          "short": "Periocular use",
+          "detail": "Risk of raised intraocular pressure and cataract; use only with medical supervision.",
+          "accept": [
+            "around the eyes",
+            "near the eyes",
+            "on the eyelids"
+          ]
+        },
+        {
+          "short": "Large areas or occlusion",
+          "detail": "Increases systemic absorption and the risk of HPA axis suppression.",
+          "accept": [
+            "large surface area",
+            "extensive use",
+            "under occlusion",
+            "under dressings or wraps"
+          ]
+        }
+      ],
+      "explanation": "Match potency to the body site and the patient: mild steroids for the face, flexures and infants, and stronger ones for thick skin on the trunk and limbs. Always exclude infection first.",
+      "provenance": "vault",
+      "sources": [
+        "Corticosteroid"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "corticosteroids--topical-steroid-duration-advice",
+      "group": "Medicine",
+      "cluster": "Corticosteroids",
+      "kind": "medication",
+      "yield": "core",
+      "question": "For an eczema flare treated with a topical corticosteroid, what advice would you give on how long to continue treatment, use on the face and flexures, stopping after prolonged potent use, maintenance for sites that flare often, and when to return for review?",
+      "items": [
+        {
+          "short": "Until the skin is clear",
+          "detail": "Continue daily until inflammation and itch resolve (often 1–2 weeks), then stop; don't undertreat.",
+          "accept": [
+            "until the flare settles",
+            "until inflammation resolves",
+            "continue until clear then stop",
+            "use until the redness and itch have gone"
+          ]
+        },
+        {
+          "short": "Short courses on face/flexures",
+          "detail": "Potent steroids on thin-skinned sites only briefly, under supervision.",
+          "accept": [
+            "short courses on the face and skin folds",
+            "brief use on thin skin",
+            "limit use on the face"
+          ]
+        },
+        {
+          "short": "Step down after prolonged use",
+          "detail": "After long-term potent use, reduce potency or frequency rather than stopping abruptly.",
+          "accept": [
+            "taper",
+            "wean down",
+            "reduce potency or frequency gradually",
+            "don't stop abruptly after long use"
+          ]
+        },
+        {
+          "short": "Weekend (proactive) maintenance",
+          "detail": "Twice weekly to sites that flare often, for chronic eczema.",
+          "accept": [
+            "weekend therapy",
+            "proactive therapy",
+            "twice weekly maintenance",
+            "twice a week to flare-prone areas"
+          ]
+        },
+        {
+          "short": "Review if no improvement",
+          "detail": "Return if no better within about 1–2 weeks: consider infection, contact allergy, adherence or the diagnosis.",
+          "accept": [
+            "come back if not better",
+            "return if no improvement in 1 to 2 weeks",
+            "seek review if it's not working"
+          ]
+        }
+      ],
+      "explanation": "Australian practice emphasises using enough steroid for long enough to clear the flare, then stopping or stepping down. Prolonged unsupervised potent use is what causes harm.",
+      "provenance": "vault",
+      "sources": [
+        "Corticosteroid"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "corticosteroids--systemic-steroid-how-to-take",
+      "group": "Medicine",
+      "cluster": "Corticosteroids",
+      "kind": "medication",
+      "yield": "high",
+      "question": "When advising a patient on taking oral prednisolone, what would you tell them about the time of day, food, how to take the daily dose, dose and duration, and what to do about a missed dose?",
+      "items": [
+        {
+          "short": "Once daily in the morning",
+          "detail": "Mimics the natural cortisol rhythm and reduces insomnia.",
+          "accept": [
+            "in the morning",
+            "morning dose",
+            "once in the morning",
+            "single morning dose"
+          ]
+        },
+        {
+          "short": "With food",
+          "detail": "Take with breakfast to reduce stomach irritation.",
+          "accept": [
+            "with breakfast",
+            "after food",
+            "with meals"
+          ]
+        },
+        {
+          "short": "All tablets together",
+          "detail": "The whole daily dose is taken at once, even if that means several tablets.",
+          "accept": [
+            "take all the tablets at the same time",
+            "whole dose together",
+            "don't split the dose"
+          ]
+        },
+        {
+          "short": "Lowest dose, shortest time",
+          "detail": "Duration depends on the condition; taper to the lowest effective dose to limit adverse effects.",
+          "accept": [
+            "lowest effective dose",
+            "shortest possible course",
+            "lowest dose for the shortest duration",
+            "taper to the lowest dose"
+          ]
+        },
+        {
+          "short": "Missed dose",
+          "detail": "Take when remembered the same day; don't double up the next day.",
+          "accept": [
+            "take a missed dose the same day",
+            "don't double up",
+            "missed dose advice"
+          ]
+        }
+      ],
+      "explanation": "A single morning dose with food gives the most benefit with the fewest problems. Dose and duration are always kept as low as the condition allows.",
+      "provenance": "vault",
+      "sources": [
+        "Corticosteroid"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "corticosteroids--systemic-steroid-adverse-effects",
+      "group": "Medicine",
+      "cluster": "Corticosteroids",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the adverse effects of systemic corticosteroids?",
+      "items": [
+        {
+          "short": "Hyperglycaemia",
+          "detail": "Can unmask or worsen diabetes; with morning prednisolone, glucose peaks in the afternoon.",
+          "accept": [
+            "high blood sugar",
+            "raised glucose",
+            "steroid-induced diabetes",
+            "worsens diabetes"
+          ]
+        },
+        {
+          "short": "Mood and sleep disturbance",
+          "detail": "Insomnia, irritability and euphoria; depression, psychosis and suicidal thoughts at higher doses.",
+          "accept": [
+            "mood changes and insomnia",
+            "psychiatric side effects",
+            "neuropsychiatric effects",
+            "trouble sleeping and mood swings"
+          ]
+        },
+        {
+          "short": "Weight gain, Cushingoid features",
+          "detail": "Increased appetite, central obesity, moon face, skin thinning and bruising.",
+          "accept": [
+            "Cushing's syndrome",
+            "Cushingoid",
+            "moon face",
+            "weight gain and increased appetite",
+            "central obesity"
+          ]
+        },
+        {
+          "short": "Osteoporosis",
+          "detail": "Early, dose-related bone loss; ≥7.5 mg/day prednisolone for ≥3 months is the classic high-risk threshold.",
+          "accept": [
+            "bone loss",
+            "reduced bone density",
+            "brittle bones",
+            "fragility fractures"
+          ]
+        },
+        {
+          "short": "Infection risk",
+          "detail": "Immunosuppression; infections may present atypically with masked fever.",
+          "accept": [
+            "immunosuppression",
+            "increased infections",
+            "susceptibility to infection"
+          ]
+        },
+        {
+          "short": "Adrenal suppression",
+          "detail": "Likely after more than 3–4 weeks; abrupt cessation risks adrenal crisis.",
+          "accept": [
+            "HPA axis suppression",
+            "adrenal insufficiency",
+            "suppression of cortisol production",
+            "adrenal crisis if stopped suddenly"
+          ]
+        },
+        {
+          "short": "Hypertension, fluid retention",
+          "detail": "Mineralocorticoid effects cause sodium retention and hypokalaemia.",
+          "accept": [
+            "high blood pressure and fluid retention",
+            "raised BP",
+            "oedema",
+            "salt and water retention"
+          ]
+        },
+        {
+          "short": "Cataracts, glaucoma",
+          "detail": "Posterior subcapsular cataract with long-term use.",
+          "accept": [
+            "posterior subcapsular cataract",
+            "cataracts",
+            "glaucoma",
+            "raised intraocular pressure"
+          ]
+        }
+      ],
+      "explanation": "Short courses mainly cause mood, sleep, appetite and glucose effects. Long-term use adds bone, infection, eye, cardiovascular and adrenal complications, as well as proximal myopathy, peptic ulceration (especially with NSAIDs) and avascular necrosis.",
+      "provenance": "vault",
+      "sources": [
+        "Corticosteroid"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "corticosteroids--systemic-steroid-monitoring",
+      "group": "Medicine",
+      "cluster": "Corticosteroids",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What monitoring is needed for a patient on long-term systemic corticosteroids?",
+      "items": [
+        {
+          "short": "Blood pressure",
+          "detail": "At baseline, then at regular reviews.",
+          "accept": [
+            "BP",
+            "check for hypertension"
+          ]
+        },
+        {
+          "short": "Blood glucose/HbA1c",
+          "detail": "At baseline, then periodically; check afternoon glucose levels in people with diabetes.",
+          "accept": [
+            "glucose",
+            "blood sugar",
+            "HbA1c",
+            "screen for diabetes"
+          ]
+        },
+        {
+          "short": "Weight",
+          "detail": "At baseline and at follow-up; in children, also monitor growth.",
+          "accept": [
+            "body weight",
+            "BMI",
+            "weight and growth in children"
+          ]
+        },
+        {
+          "short": "Bone mineral density",
+          "detail": "Baseline DXA when use of ≥3 months is expected; repeat periodically while treatment continues.",
+          "accept": [
+            "DXA scan",
+            "DEXA",
+            "bone density scan",
+            "bone density"
+          ]
+        },
+        {
+          "short": "Eye examination",
+          "detail": "Check for cataract and glaucoma, roughly every 6–12 months on long-term therapy.",
+          "accept": [
+            "eye check",
+            "check for cataracts and glaucoma",
+            "intraocular pressure",
+            "ophthalmology review"
+          ]
+        },
+        {
+          "short": "Electrolytes and lipids",
+          "detail": "Potassium and triglycerides at baseline, then periodically.",
+          "accept": [
+            "U&Es and lipids",
+            "potassium and triglycerides",
+            "potassium and cholesterol",
+            "electrolytes and lipid profile"
+          ]
+        }
+      ],
+      "explanation": "Monitoring targets the predictable long-term harms: blood pressure, glucose, bone, eyes and metabolic effects. Bone protection should start early when prolonged use is planned.",
+      "provenance": "vault",
+      "sources": [
+        "Corticosteroid"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "corticosteroids--systemic-steroid-interactions",
+      "group": "Medicine",
+      "cluster": "Corticosteroids",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the important interactions of systemic corticosteroids?",
+      "items": [
+        {
+          "short": "NSAIDs",
+          "detail": "Increased risk of GI ulceration and bleeding; avoid, or co-prescribe a PPI if unavoidable.",
+          "accept": [
+            "anti-inflammatories",
+            "ibuprofen",
+            "naproxen",
+            "non-steroidal anti-inflammatory drugs"
+          ]
+        },
+        {
+          "short": "Live vaccines",
+          "detail": "Contraindicated on prednisolone ≥20 mg/day (or ≥2 mg/kg/day in children) for ≥14 days; defer until ≥1 month after stopping.",
+          "accept": [
+            "live vaccinations",
+            "avoid live vaccines",
+            "live attenuated vaccines",
+            "MMR or yellow fever vaccine"
+          ]
+        },
+        {
+          "short": "CYP3A4 inhibitors",
+          "detail": "Ritonavir, cobicistat and azoles raise steroid levels and can cause Cushing's syndrome.",
+          "accept": [
+            "enzyme inhibitors",
+            "P450 inhibitors",
+            "ritonavir",
+            "azole antifungals"
+          ]
+        },
+        {
+          "short": "CYP3A4 inducers",
+          "detail": "Rifampicin, carbamazepine and phenytoin reduce steroid effect; a higher dose may be needed.",
+          "accept": [
+            "enzyme inducers",
+            "P450 inducers",
+            "rifampicin",
+            "carbamazepine or phenytoin"
+          ]
+        },
+        {
+          "short": "Hypoglycaemic agents",
+          "detail": "Steroids raise glucose, so diabetes medicines or insulin may need increasing.",
+          "accept": [
+            "diabetes medications",
+            "antidiabetic drugs",
+            "insulin",
+            "oral hypoglycaemics"
+          ]
+        },
+        {
+          "short": "Potassium-lowering drugs",
+          "detail": "Loop/thiazide diuretics and beta2 agonists add to the risk of hypokalaemia; digoxin toxicity is more likely.",
+          "accept": [
+            "diuretics",
+            "loop or thiazide diuretics",
+            "salbutamol",
+            "hypokalaemia with diuretics",
+            "digoxin"
+          ]
+        },
+        {
+          "short": "Warfarin",
+          "detail": "INR may change; monitor more closely when starting or changing the steroid dose.",
+          "accept": [
+            "altered INR",
+            "warfarin INR changes",
+            "monitor INR"
+          ]
+        }
+      ],
+      "explanation": "Watch for drugs that add to steroid toxicity (NSAIDs, potassium-lowering drugs), drugs that change steroid levels (CYP3A4), and drugs whose effect steroids oppose (hypoglycaemics). Live vaccines are unsafe on immunosuppressive doses.",
+      "provenance": "vault",
+      "sources": [
+        "Corticosteroid"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "corticosteroids--systemic-steroid-safety-advice",
+      "group": "Medicine",
+      "cluster": "Corticosteroids",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What safety advice should a patient on long-term oral corticosteroids receive?",
+      "items": [
+        {
+          "short": "Never stop abruptly",
+          "detail": "After more than 3–4 weeks, wean gradually as advised; stopping suddenly risks adrenal crisis.",
+          "accept": [
+            "don't stop suddenly",
+            "wean gradually",
+            "taper off",
+            "don't stop without medical advice"
+          ]
+        },
+        {
+          "short": "Sick day rules",
+          "detail": "Double the dose during fever or significant illness, then return to the usual dose after recovery.",
+          "accept": [
+            "double the dose when unwell",
+            "increase the dose during illness",
+            "sick day dosing"
+          ]
+        },
+        {
+          "short": "Vomiting means emergency",
+          "detail": "If unable to keep tablets down, give IM hydrocortisone 100 mg if available and attend ED.",
+          "accept": [
+            "IM hydrocortisone if vomiting",
+            "go to ED if can't keep tablets down",
+            "emergency injection if vomiting",
+            "seek urgent help if vomiting"
+          ]
+        },
+        {
+          "short": "Steroid card or medical alert",
+          "detail": "Carry one if on prednisolone ≥5 mg/day (or equivalent) for ≥4 weeks.",
+          "accept": [
+            "steroid emergency card",
+            "carry a steroid card",
+            "medical alert bracelet",
+            "MedicAlert"
+          ]
+        },
+        {
+          "short": "Tell clinicians before procedures",
+          "detail": "Stress-dose cover is needed for surgery, anaesthesia or major trauma.",
+          "accept": [
+            "tell the surgeon or anaesthetist",
+            "steroid cover for surgery",
+            "stress dose steroids for procedures",
+            "inform doctors before operations"
+          ]
+        },
+        {
+          "short": "Seek help for infection",
+          "detail": "Report fever early, and report chickenpox or measles exposure if non-immune.",
+          "accept": [
+            "report fever early",
+            "see a doctor if signs of infection",
+            "report chickenpox or measles exposure"
+          ]
+        }
+      ],
+      "explanation": "Long-term steroids suppress the adrenal glands, so the body cannot mount a stress response. Gradual weaning, sick day dosing and an emergency card prevent life-threatening adrenal crisis.",
+      "provenance": "vault",
+      "sources": [
+        "Corticosteroid"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    }
+  ]
+}

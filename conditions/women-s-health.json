@@ -1,0 +1,3839 @@
+{
+  "group": "Women's health",
+  "cards": [
+    {
+      "id": "endometrial-malignancy--presentation",
+      "group": "Women's health",
+      "cluster": "Endometrial Malignancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Endometrial cancer: what are the high-yield symptoms and examination signs?",
+      "items": [
+        {
+          "short": "Postmenopausal bleeding",
+          "detail": "Any vaginal bleeding more than 12 months after the last period. It is the cardinal symptom (about 90% of cases) and is cancer until proven otherwise.",
+          "accept": [
+            "PMB",
+            "bleeding after menopause",
+            "unexpected vaginal bleeding"
+          ]
+        },
+        {
+          "short": "Abnormal premenopausal or perimenopausal bleeding",
+          "detail": "Intermenstrual, irregular or heavy bleeding, especially in women over 45 or with PCOS or obesity.",
+          "accept": [
+            "intermenstrual bleeding",
+            "IMB",
+            "abnormal uterine bleeding",
+            "AUB"
+          ]
+        },
+        {
+          "short": "Watery or blood-stained vaginal discharge",
+          "detail": "Offensive discharge can mean pyometra in an elderly woman.",
+          "accept": [
+            "vaginal discharge",
+            "pyometra"
+          ]
+        },
+        {
+          "short": "Bulky uterus on bimanual examination",
+          "detail": "Often normal in early disease. Speculum shows blood from the os with a normal-looking cervix. A fixed uterus or pelvic mass suggests advanced disease.",
+          "accept": [
+            "enlarged uterus",
+            "blood from cervical os"
+          ]
+        },
+        {
+          "short": "Advanced disease: pain, weight loss, urinary symptoms",
+          "detail": "Pelvic or abdominal pain, unexplained weight loss, trouble passing urine, ascites. Anaemia can come from chronic bleeding.",
+          "accept": [
+            "pelvic pain",
+            "weight loss",
+            "constitutional symptoms"
+          ]
+        },
+        {
+          "short": "Unopposed oestrogen risk profile",
+          "detail": "Obesity, nulliparity, PCOS, late menopause, oestrogen-only HRT with a uterus, tamoxifen, type 2 diabetes.",
+          "accept": [
+            "obesity",
+            "tamoxifen",
+            "PCOS",
+            "unopposed oestrogen"
+          ]
+        },
+        {
+          "short": "Lynch syndrome or family history",
+          "detail": "Young woman with a family history of colorectal or endometrial cancer. Lifetime endometrial cancer risk is 40–60%.",
+          "accept": [
+            "HNPCC",
+            "Lynch",
+            "family history of bowel cancer"
+          ]
+        }
+      ],
+      "explanation": "Postmenopausal bleeding needs a transvaginal ultrasound and tissue diagnosis. Atrophy is the commonest cause, but the examiner wants you to exclude endometrial cancer first. The pelvic exam is often normal.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/services/outpatients/cpc/specialities/gynaecology/abnormal+uterine+bleeding+adult+cpc",
+          "title": "Abnormal Uterine Bleeding - Adult CPC (SA Health)",
+          "quote": "post-menopausal women with endometrial thickness greater than 4mm"
+        },
+        {
+          "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/menopausal-bleeding-adult.aspx",
+          "title": "State-wide referral criteria - Post-menopausal bleeding (NSW Health)",
+          "quote": "Endometrial thickness > 4 mm on ultrasound Focal endometrial lesion Suspicion of malignancy on ultrasound"
+        },
+        {
+          "url": "https://www.cancer.org.au/assets/pdf/ocp/endometrial-cancer-2nd-edition",
+          "title": "Optimal care pathway for women with endometrial cancer, 2nd edn",
+          "quote": "Lynch syndrome (40–60 per cent lifetime risk of endometrial cancer)"
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/endometrial-cancer",
+          "title": "Endometrial cancer - symptoms, diagnosis and treatment (healthdirect)",
+          "quote": "total hysterectomy — removal of the uterus and cervix"
+        }
+      ],
+      "reviewed": false,
+      "format": "presentation",
+      "condition": "Endometrial Malignancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "endometrial-malignancy--ddx",
+      "group": "Women's health",
+      "cluster": "Endometrial Malignancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 63-year-old nulliparous woman with obesity and type 2 diabetes has had three episodes of painless vaginal bleeding. Her last period was 10 years ago, and she is not on HRT. On speculum examination there is a little blood at the cervical os, and on bimanual the uterus feels slightly bulky. Give five differential diagnoses for her bleeding.",
+      "items": [
+        {
+          "short": "Endometrial carcinoma",
+          "detail": "Must exclude. Postmenopausal bleeding plus unopposed-oestrogen risk factors (obesity, diabetes, nulliparity). TVUS endometrium >4 mm leads to biopsy.",
+          "accept": [
+            "endometrial cancer",
+            "uterine cancer",
+            "endometrial adenocarcinoma"
+          ]
+        },
+        {
+          "short": "Endometrial hyperplasia",
+          "detail": "Thickened endometrium; histology shows hyperplasia with or without atypia and no invasion. Atypical hyperplasia is a precursor of cancer.",
+          "accept": [
+            "atypical hyperplasia",
+            "EIN",
+            "thickened endometrium"
+          ]
+        },
+        {
+          "short": "Endometrial polyp",
+          "detail": "Focal lesion on TVUS or at hysteroscopy; may be missed by blind Pipelle sampling. Removed hysteroscopically.",
+          "accept": [
+            "polyp",
+            "uterine polyp",
+            "endometrial or cervical polyp"
+          ]
+        },
+        {
+          "short": "Atrophic vaginitis or endometrium",
+          "detail": "Commonest cause of postmenopausal bleeding. Pale, thin, dry vaginal mucosa; endometrium 4 mm or less. A diagnosis of exclusion.",
+          "accept": [
+            "atrophy",
+            "atrophic vaginitis",
+            "vaginal atrophy",
+            "atrophic endometrium",
+            "genitourinary syndrome of menopause"
+          ]
+        },
+        {
+          "short": "Cervical cancer",
+          "detail": "Look for a visible cervical lesion or contact/postcoital bleeding; check cervical screening history.",
+          "accept": [
+            "cervical carcinoma"
+          ]
+        }
+      ],
+      "explanation": "Atrophy is the commonest cause, but endometrial cancer is the one you must not miss, especially with obesity, diabetes and nulliparity. She is not on HRT, so HRT-related bleeding is ruled out by the stem. Fibroids usually shrink after menopause; a new or enlarging fibroid at this age raises concern for sarcoma. Ovarian cancer (e.g. an oestrogen-secreting tumour) is rarer. Work-up: speculum exam, TVUS (biopsy if endometrium >4 mm or focal lesion), and cervical screening if not up to date.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/getattachment/f759bd34-1266-4d94-bf7c-4e80ce0c788f/attachment.aspx",
+          "title": "The woman with postmenopausal bleeding (RACGP, Australian Family Physician)",
+          "quote": "Endometrial or vaginal atrophy is the most common cause"
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/amp/article/bleeding-after-menopause",
+          "title": "Bleeding after menopause — healthdirect",
+          "quote": "thickening of the lining of the uterus (endometrial hyperplasia)"
+        },
+        {
+          "url": "https://www.cancer.org.au/assets/pdf/endometrial-cancer-optimal-cancer-care-pathway",
+          "title": "Optimal care pathway for women with endometrial cancer (Cancer Council Australia)",
+          "quote": "Obesity  • Diabetes  • Endometrial hyperplasia"
+        }
+      ],
+      "reviewed": false,
+      "format": "ddx",
+      "condition": "Endometrial Malignancy",
+      "revised_from_flag": 11,
+      "source_checked": true
+    },
+    {
+      "id": "endometrial-malignancy--ix",
+      "group": "Women's health",
+      "cluster": "Endometrial Malignancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Endometrial cancer: what investigations would you order, and which one is diagnostic?",
+      "items": [
+        {
+          "short": "Endometrial biopsy histology",
+          "detail": "Diagnostic: histology showing carcinoma, usually endometrioid adenocarcinoma. Sample by Pipelle office biopsy, or by hysteroscopy with directed biopsy or D&C if inadequate or focal.",
+          "accept": [
+            "Pipelle biopsy",
+            "hysteroscopy and D&C",
+            "endometrial sampling",
+            "hysteroscopy and curettage"
+          ]
+        },
+        {
+          "short": "Transvaginal ultrasound",
+          "detail": "First-line imaging. Endometrial thickness >4 mm, a focal lesion or cystic spaces need biopsy. Thickness of 4 mm or less has about 99% NPV for malignancy.",
+          "accept": [
+            "TVUS",
+            "pelvic ultrasound",
+            "endometrial thickness"
+          ]
+        },
+        {
+          "short": "Speculum exam and cervical screening test",
+          "detail": "Excludes a cervical or vaginal source and cervical cancer. Use a co-test if there are symptoms.",
+          "accept": [
+            "CST",
+            "Pap smear",
+            "cervical screening"
+          ]
+        },
+        {
+          "short": "FBC and preoperative bloods",
+          "detail": "FBC for anaemia from bleeding. Also UEC, LFT, glucose or HbA1c (diabetes common), and group and hold before surgery.",
+          "accept": [
+            "full blood count",
+            "Hb",
+            "UEC LFT"
+          ]
+        },
+        {
+          "short": "Staging imaging: CT chest, abdomen, pelvis",
+          "detail": "Looks for nodal and distant spread. Pelvic MRI assesses myometrial invasion and cervical stromal involvement when needed.",
+          "accept": [
+            "CT CAP",
+            "staging CT",
+            "MRI pelvis"
+          ]
+        },
+        {
+          "short": "MMR immunohistochemistry on tumour",
+          "detail": "Mismatch repair or MSI testing screens for Lynch syndrome and guides molecular classification and adjuvant treatment.",
+          "accept": [
+            "MMR IHC",
+            "MSI testing",
+            "Lynch screening"
+          ]
+        }
+      ],
+      "explanation": "The TVUS cut-off is 4 mm. Above it you need tissue. But persistent or recurrent bleeding still needs hysteroscopy even with a thin endometrium. Ultrasound triages; only histology diagnoses.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/services/outpatients/cpc/specialities/gynaecology/abnormal+uterine+bleeding+adult+cpc",
+          "title": "Abnormal Uterine Bleeding - Adult CPC (SA Health)",
+          "quote": "post-menopausal women with endometrial thickness greater than 4mm"
+        },
+        {
+          "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/menopausal-bleeding-adult.aspx",
+          "title": "State-wide referral criteria - Post-menopausal bleeding (NSW Health)",
+          "quote": "Endometrial thickness > 4 mm on ultrasound Focal endometrial lesion Suspicion of malignancy on ultrasound"
+        },
+        {
+          "url": "https://www.cancer.org.au/assets/pdf/ocp/endometrial-cancer-2nd-edition",
+          "title": "Optimal care pathway for women with endometrial cancer, 2nd edn",
+          "quote": "Lynch syndrome (40–60 per cent lifetime risk of endometrial cancer)"
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/endometrial-cancer",
+          "title": "Endometrial cancer - symptoms, diagnosis and treatment (healthdirect)",
+          "quote": "total hysterectomy — removal of the uterus and cervix"
+        }
+      ],
+      "reviewed": false,
+      "format": "ix",
+      "condition": "Endometrial Malignancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "endometrial-malignancy--mx",
+      "group": "Women's health",
+      "cluster": "Endometrial Malignancy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Endometrial cancer: what is the first-line management?",
+      "items": [
+        {
+          "short": "Urgent referral to gynaecological oncologist and MDT",
+          "detail": "SA Health Category 1 (seen within 30 days) for postmenopausal endometrial thickness >4 mm or suspected malignancy. Treatment is planned in a gynaecological oncology MDT.",
+          "accept": [
+            "gynae-onc referral",
+            "MDT",
+            "specialist referral"
+          ]
+        },
+        {
+          "short": "Total hysterectomy and bilateral salpingo-oophorectomy",
+          "detail": "Standard surgery for disease confined to the uterus, usually total laparoscopic hysterectomy, with peritoneal washings.",
+          "accept": [
+            "TH BSO",
+            "TLH BSO",
+            "hysterectomy"
+          ]
+        },
+        {
+          "short": "Surgical staging with lymph node assessment",
+          "detail": "Sentinel lymph node biopsy, or pelvic with or without para-aortic lymphadenectomy depending on risk, to assign FIGO stage.",
+          "accept": [
+            "sentinel node biopsy",
+            "lymphadenectomy",
+            "surgical staging"
+          ]
+        },
+        {
+          "short": "Adjuvant therapy by stage and risk",
+          "detail": "Vaginal brachytherapy or pelvic external beam radiotherapy for intermediate or high risk. Chemotherapy with or without immunotherapy for advanced disease. Guided by FIGO stage, grade and molecular class.",
+          "accept": [
+            "adjuvant radiotherapy",
+            "brachytherapy",
+            "chemotherapy"
+          ]
+        },
+        {
+          "short": "Optimise comorbidities and supportive care",
+          "detail": "Weight loss, diabetes control and prehabilitation. Cancer nurse, psychosocial support, and managing surgical menopause and sexual function.",
+          "accept": [
+            "prehabilitation",
+            "supportive care",
+            "weight loss"
+          ]
+        }
+      ],
+      "explanation": "Exam twist: a young woman wanting fertility, with grade 1 stage IA disease, or a woman unfit for surgery, can have a progestogen instead (LNG-IUD or high-dose oral progestogen) or primary radiotherapy. MMR-deficient tumours need genetics referral for Lynch syndrome.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/services/outpatients/cpc/specialities/gynaecology/abnormal+uterine+bleeding+adult+cpc",
+          "title": "Abnormal Uterine Bleeding - Adult CPC (SA Health)",
+          "quote": "post-menopausal women with endometrial thickness greater than 4mm"
+        },
+        {
+          "url": "https://www.health.nsw.gov.au/outpatients/referrals/Pages/menopausal-bleeding-adult.aspx",
+          "title": "State-wide referral criteria - Post-menopausal bleeding (NSW Health)",
+          "quote": "Endometrial thickness > 4 mm on ultrasound Focal endometrial lesion Suspicion of malignancy on ultrasound"
+        },
+        {
+          "url": "https://www.cancer.org.au/assets/pdf/ocp/endometrial-cancer-2nd-edition",
+          "title": "Optimal care pathway for women with endometrial cancer, 2nd edn",
+          "quote": "Lynch syndrome (40–60 per cent lifetime risk of endometrial cancer)"
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/endometrial-cancer",
+          "title": "Endometrial cancer - symptoms, diagnosis and treatment (healthdirect)",
+          "quote": "total hysterectomy — removal of the uterus and cervix"
+        }
+      ],
+      "reviewed": false,
+      "format": "mx",
+      "condition": "Endometrial Malignancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "ovarian-malignancy--presentation",
+      "group": "Women's health",
+      "cluster": "Ovarian Malignancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Ovarian malignancy: what are the high-yield symptoms and examination signs?",
+      "items": [
+        {
+          "short": "Persistent abdominal bloating or distension",
+          "detail": "A new bloating that doesn't go away, most days, often >12 times a month, in a woman >50. This is the key symptom: think ovary, not IBS.",
+          "accept": [
+            "bloating",
+            "increasing abdominal girth",
+            "abdominal swelling"
+          ]
+        },
+        {
+          "short": "Early satiety, loss of appetite",
+          "detail": "Gets full quickly or finds eating hard. Often with indigestion and nausea from omental or peritoneal disease.",
+          "accept": [
+            "feeling full quickly",
+            "difficulty eating",
+            "anorexia"
+          ]
+        },
+        {
+          "short": "Abdominal, pelvic or back pain",
+          "detail": "A vague, persistent pain in the lower abdomen, pelvis or back. Dyspareunia is possible.",
+          "accept": [
+            "pelvic pain",
+            "abdominal pain",
+            "back pain"
+          ]
+        },
+        {
+          "short": "Urinary frequency or urgency",
+          "detail": "From the pelvic mass pressing on the bladder.",
+          "accept": [
+            "frequency",
+            "urgency",
+            "urinary symptoms"
+          ]
+        },
+        {
+          "short": "Change in bowel habit, weight loss, fatigue",
+          "detail": "Constipation or diarrhoea, unexplained weight loss (or gain from ascites) and tiredness. All are signs of advanced disease.",
+          "accept": [
+            "constitutional symptoms",
+            "weight loss",
+            "constipation"
+          ]
+        },
+        {
+          "short": "Fixed, irregular adnexal or pelvic mass",
+          "detail": "On abdominal or bimanual exam: a hard, irregular, fixed, sometimes bilateral mass. Nodules may be felt in the pouch of Douglas.",
+          "accept": [
+            "pelvic mass",
+            "adnexal mass",
+            "abdominopelvic mass"
+          ]
+        },
+        {
+          "short": "Ascites ± omental cake",
+          "detail": "Shifting dullness or fluid thrill. A firm, ill-defined upper-abdominal mass is an omental cake.",
+          "accept": [
+            "shifting dullness",
+            "omental cake",
+            "distended abdomen with fluid"
+          ]
+        },
+        {
+          "short": "Pleural effusion, nodes, risk factors",
+          "detail": "Stony dullness at the lung base (stage IV), a Virchow node or Sister Mary Joseph nodule. Classic clue: BRCA1/2, Lynch syndrome, family history, nulliparity.",
+          "accept": [
+            "pleural effusion",
+            "Sister Mary Joseph nodule",
+            "BRCA family history"
+          ]
+        }
+      ],
+      "explanation": "The trap is labelling new bloating or 'IBS' in a woman over 50 as functional. Persistent new symptoms need a transvaginal ultrasound plus CA125. Most cases present at stage III, with ascites and an omental cake.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/afp/2015/january-february/investigation-and-management-of-an-ovarian-mass",
+          "title": "RACGP - Investigation and management of an ovarian mass",
+          "quote": "Gynaecological oncology referral is required if RMI is >200."
+        },
+        {
+          "url": "https://www.cancer.org.au/assets/pdf/ocp/ovarian-cancer-2nd-edition",
+          "title": "Optimal care pathway for women with ovarian cancer (2nd edition)",
+          "quote": "routine blood and tumour marker tests (CA125, CEA and, in younger patients, HCG, AFP, LDH)"
+        },
+        {
+          "url": "https://www.cancer.org.au/cancer-information/screening-tests-and-treatments/early-detection-and-screening/early-detection-of-ovarian-cancer",
+          "title": "Early detection of ovarian cancer - Cancer Council Australia",
+          "quote": "Transvaginal ultrasound should be used in conjunction with the CA125 test to diagnose ovarian cancer."
+        },
+        {
+          "url": "https://connect.cancer.org.au/cancer-information/types-of-cancer/ovarian-cancer/diagnosis/tests",
+          "title": "Tests for ovarian cancer - Cancer Council",
+          "quote": "If you have early-stage ovarian cancer, CA125 levels are often normal."
+        }
+      ],
+      "reviewed": false,
+      "format": "presentation",
+      "condition": "Ovarian Malignancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "ovarian-malignancy--ddx",
+      "group": "Women's health",
+      "cluster": "Ovarian Malignancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 62-year-old woman has 3 months of persistent bloating, early satiety and 5 kg of weight loss. On examination there is shifting dullness and a firm, irregular, fixed pelvic mass. What are your top differential diagnoses?",
+      "items": [
+        {
+          "short": "Ovarian cancer",
+          "detail": "Most likely. A postmenopausal woman with a complex adnexal mass, ascites and raised CA125 (RMI >200).",
+          "accept": [
+            "epithelial ovarian cancer",
+            "high-grade serous carcinoma",
+            "ovarian malignancy"
+          ]
+        },
+        {
+          "short": "Colorectal or gastric cancer with peritoneal metastases",
+          "detail": "Change in bowel habit, rectal bleeding or iron deficiency, and raised CEA (CA125:CEA ratio <25). Krukenberg tumours are ovarian metastases.",
+          "accept": [
+            "GI malignancy",
+            "Krukenberg tumour",
+            "bowel cancer"
+          ]
+        },
+        {
+          "short": "Cirrhosis with ascites",
+          "detail": "Stigmata of chronic liver disease and SAAG ≥11 g/L. There is no true pelvic mass.",
+          "accept": [
+            "liver failure ascites",
+            "portal hypertension",
+            "chronic liver disease"
+          ]
+        },
+        {
+          "short": "Benign ovarian tumour (fibroma, Meigs' syndrome)",
+          "detail": "A smooth, mobile, solid mass with ascites and pleural effusion that resolve once it is removed. CA125 can be mildly raised.",
+          "accept": [
+            "Meigs syndrome",
+            "ovarian fibroma",
+            "benign ovarian cyst"
+          ]
+        },
+        {
+          "short": "Uterine pathology (fibroids or endometrial cancer)",
+          "detail": "The mass moves with the cervix and is continuous with the uterus. Endometrial cancer gives postmenopausal bleeding and a thickened endometrium.",
+          "accept": [
+            "fibroids",
+            "endometrial cancer",
+            "leiomyoma"
+          ]
+        }
+      ],
+      "explanation": "Always check the bowel. A raised CEA, or a CA125:CEA ratio below 25, points to a GI primary that has spread to the ovary or peritoneum, not a primary ovarian cancer.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/afp/2015/january-february/investigation-and-management-of-an-ovarian-mass",
+          "title": "RACGP - Investigation and management of an ovarian mass",
+          "quote": "Gynaecological oncology referral is required if RMI is >200."
+        },
+        {
+          "url": "https://www.cancer.org.au/assets/pdf/ocp/ovarian-cancer-2nd-edition",
+          "title": "Optimal care pathway for women with ovarian cancer (2nd edition)",
+          "quote": "routine blood and tumour marker tests (CA125, CEA and, in younger patients, HCG, AFP, LDH)"
+        },
+        {
+          "url": "https://www.cancer.org.au/cancer-information/screening-tests-and-treatments/early-detection-and-screening/early-detection-of-ovarian-cancer",
+          "title": "Early detection of ovarian cancer - Cancer Council Australia",
+          "quote": "Transvaginal ultrasound should be used in conjunction with the CA125 test to diagnose ovarian cancer."
+        },
+        {
+          "url": "https://connect.cancer.org.au/cancer-information/types-of-cancer/ovarian-cancer/diagnosis/tests",
+          "title": "Tests for ovarian cancer - Cancer Council",
+          "quote": "If you have early-stage ovarian cancer, CA125 levels are often normal."
+        }
+      ],
+      "reviewed": false,
+      "format": "ddx",
+      "condition": "Ovarian Malignancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "ovarian-malignancy--ix",
+      "group": "Women's health",
+      "cluster": "Ovarian Malignancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Ovarian malignancy: what investigations would you order, and which one is diagnostic?",
+      "items": [
+        {
+          "short": "Histopathology",
+          "detail": "Diagnostic: histology from the surgical specimen or an image-guided (omental) core biopsy shows the carcinoma type, e.g. high-grade serous. Ascitic cytology alone is not enough.",
+          "accept": [
+            "biopsy",
+            "tissue diagnosis",
+            "histology at laparotomy"
+          ]
+        },
+        {
+          "short": "Transvaginal pelvic ultrasound",
+          "detail": "First-line imaging. Features of cancer: multilocular cyst, solid areas, bilateral lesions, ascites and metastases (IOTA M-rules).",
+          "accept": [
+            "TVUS",
+            "pelvic ultrasound",
+            "transvaginal US"
+          ]
+        },
+        {
+          "short": "Serum CA125",
+          "detail": "Use it with ultrasound, not alone. More reliable after menopause. It is normal in about half of early-stage cancers and is also raised by endometriosis, menstruation and cirrhosis.",
+          "accept": [
+            "Ca-125",
+            "cancer antigen 125",
+            "tumour marker"
+          ]
+        },
+        {
+          "short": "Risk of malignancy index",
+          "detail": "RMI = U (0/1/3) × M (1 premenopausal, 3 postmenopausal) × CA125. RMI >200 needs urgent referral to a gynaecological oncologist.",
+          "accept": [
+            "RMI",
+            "risk of malignancy index"
+          ]
+        },
+        {
+          "short": "Other tumour markers",
+          "detail": "CEA to look for a GI primary. In younger women add hCG, AFP and LDH for germ cell tumours. Inhibin if a granulosa cell tumour is suspected.",
+          "accept": [
+            "CEA",
+            "AFP, hCG, LDH",
+            "germ cell markers"
+          ]
+        },
+        {
+          "short": "CT chest, abdomen and pelvis",
+          "detail": "For staging: peritoneal or omental disease, nodes, liver and pleural spread. Also plans resectability.",
+          "accept": [
+            "staging CT",
+            "CT CAP"
+          ]
+        },
+        {
+          "short": "Baseline bloods",
+          "detail": "FBC, UEC, LFTs, albumin and coagulation before surgery and chemotherapy. Check renal function because carboplatin dosing depends on GFR.",
+          "accept": [
+            "FBC UEC LFT",
+            "preop bloods"
+          ]
+        },
+        {
+          "short": "BRCA1/2 germline and tumour testing",
+          "detail": "Offer to all women with high-grade non-mucinous epithelial ovarian cancer. It guides PARP inhibitor use and cascade testing of relatives.",
+          "accept": [
+            "genetic testing",
+            "BRCA testing",
+            "HRD testing"
+          ]
+        }
+      ],
+      "explanation": "CA125 is not diagnostic and not a screening test. Diagnosis needs tissue. Do TVUS plus CA125, work out the RMI, and refer to gynaecological oncology if it is over 200.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/afp/2015/january-february/investigation-and-management-of-an-ovarian-mass",
+          "title": "RACGP - Investigation and management of an ovarian mass",
+          "quote": "Gynaecological oncology referral is required if RMI is >200."
+        },
+        {
+          "url": "https://www.cancer.org.au/assets/pdf/ocp/ovarian-cancer-2nd-edition",
+          "title": "Optimal care pathway for women with ovarian cancer (2nd edition)",
+          "quote": "routine blood and tumour marker tests (CA125, CEA and, in younger patients, HCG, AFP, LDH)"
+        },
+        {
+          "url": "https://www.cancer.org.au/cancer-information/screening-tests-and-treatments/early-detection-and-screening/early-detection-of-ovarian-cancer",
+          "title": "Early detection of ovarian cancer - Cancer Council Australia",
+          "quote": "Transvaginal ultrasound should be used in conjunction with the CA125 test to diagnose ovarian cancer."
+        },
+        {
+          "url": "https://connect.cancer.org.au/cancer-information/types-of-cancer/ovarian-cancer/diagnosis/tests",
+          "title": "Tests for ovarian cancer - Cancer Council",
+          "quote": "If you have early-stage ovarian cancer, CA125 levels are often normal."
+        }
+      ],
+      "reviewed": false,
+      "format": "ix",
+      "condition": "Ovarian Malignancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "ovarian-malignancy--mx",
+      "group": "Women's health",
+      "cluster": "Ovarian Malignancy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Ovarian malignancy: what is the first-line management?",
+      "items": [
+        {
+          "short": "Urgent gynaecological oncology referral and MDT",
+          "detail": "If RMI >200 or cancer is suspected, refer to a gynaecological oncologist and a multidisciplinary team meeting. Surgery by a specialist improves survival.",
+          "accept": [
+            "refer to gynae-oncologist",
+            "MDT",
+            "multidisciplinary team"
+          ]
+        },
+        {
+          "short": "Primary cytoreductive (debulking) surgery",
+          "detail": "Staging laparotomy: TAH, BSO, omentectomy, peritoneal washings and biopsies. The aim is no visible residual disease.",
+          "accept": [
+            "debulking surgery",
+            "staging laparotomy",
+            "TAH BSO omentectomy"
+          ]
+        },
+        {
+          "short": "Carboplatin plus paclitaxel chemotherapy",
+          "detail": "Adjuvant IV carboplatin AUC 5–6 plus paclitaxel 175 mg/m², every 3 weeks for 6 cycles, for most stage IC–IV disease. Bevacizumab may be added.",
+          "accept": [
+            "platinum-based chemotherapy",
+            "carbo-taxol",
+            "adjuvant chemotherapy"
+          ]
+        },
+        {
+          "short": "Neoadjuvant chemotherapy, then interval debulking",
+          "detail": "If disease can't be resected or she is unfit: 3 cycles of carboplatin/paclitaxel, interval cytoreductive surgery, then 3 more cycles.",
+          "accept": [
+            "NACT",
+            "interval debulking surgery",
+            "neoadjuvant carboplatin paclitaxel"
+          ]
+        },
+        {
+          "short": "Olaparib maintenance (PARP inhibitor)",
+          "detail": "For BRCA-mutated or HRD-positive advanced high-grade cancer that responds to first-line platinum: oral olaparib 300 mg twice daily for up to 2 years.",
+          "accept": [
+            "PARP inhibitor",
+            "niraparib",
+            "maintenance therapy"
+          ]
+        },
+        {
+          "short": "Supportive and palliative care",
+          "detail": "Therapeutic paracentesis for symptomatic ascites, pleural drainage, analgesia, nutrition, cancer nurse coordinator. Genetic counselling for relatives.",
+          "accept": [
+            "paracentesis",
+            "palliative care",
+            "genetic counselling"
+          ]
+        }
+      ],
+      "explanation": "The cornerstone is surgery done by a gynaecological oncologist with the aim of no residual disease, followed by carboplatin plus paclitaxel. BRCA status matters because it decides whether she gets PARP inhibitor maintenance.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/afp/2015/january-february/investigation-and-management-of-an-ovarian-mass",
+          "title": "RACGP - Investigation and management of an ovarian mass",
+          "quote": "Gynaecological oncology referral is required if RMI is >200."
+        },
+        {
+          "url": "https://www.cancer.org.au/assets/pdf/ocp/ovarian-cancer-2nd-edition",
+          "title": "Optimal care pathway for women with ovarian cancer (2nd edition)",
+          "quote": "routine blood and tumour marker tests (CA125, CEA and, in younger patients, HCG, AFP, LDH)"
+        },
+        {
+          "url": "https://www.cancer.org.au/cancer-information/screening-tests-and-treatments/early-detection-and-screening/early-detection-of-ovarian-cancer",
+          "title": "Early detection of ovarian cancer - Cancer Council Australia",
+          "quote": "Transvaginal ultrasound should be used in conjunction with the CA125 test to diagnose ovarian cancer."
+        },
+        {
+          "url": "https://connect.cancer.org.au/cancer-information/types-of-cancer/ovarian-cancer/diagnosis/tests",
+          "title": "Tests for ovarian cancer - Cancer Council",
+          "quote": "If you have early-stage ovarian cancer, CA125 levels are often normal."
+        }
+      ],
+      "reviewed": false,
+      "format": "mx",
+      "condition": "Ovarian Malignancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "uterine-malignancy--presentation",
+      "group": "Women's health",
+      "cluster": "Uterine Malignancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Endometrial (uterine) cancer: what are the high-yield symptoms and examination signs?",
+      "items": [
+        {
+          "short": "Postmenopausal bleeding",
+          "detail": "This is the classic presentation, seen in about 90%. Treat any bleeding or spotting 12 or more months after menopause as cancer until proven otherwise.",
+          "accept": [
+            "PMB",
+            "bleeding after menopause",
+            "postmenopausal spotting"
+          ]
+        },
+        {
+          "short": "Abnormal uterine bleeding in perimenopausal woman",
+          "detail": "Intermenstrual, heavy or irregular bleeding in a woman aged over 45, or in a younger woman with risk factors (obesity, PCOS), should be investigated.",
+          "accept": [
+            "intermenstrual bleeding",
+            "IMB",
+            "menorrhagia over 45",
+            "irregular bleeding"
+          ]
+        },
+        {
+          "short": "Watery or blood-stained vaginal discharge",
+          "detail": "The discharge may be offensive. In elderly women, pyometra (pus collecting in the uterus) can be a sign of cervical stenosis caused by tumour.",
+          "accept": [
+            "abnormal PV discharge",
+            "pyometra"
+          ]
+        },
+        {
+          "short": "Speculum: blood from a normal-looking os",
+          "detail": "The cervix and vagina look normal, with blood coming from the os. This points to a uterine source rather than a cervical or vaginal lesion or atrophy.",
+          "accept": [
+            "normal cervix, blood through os"
+          ]
+        },
+        {
+          "short": "Bimanual: bulky enlarged uterus",
+          "detail": "The uterus is often normal in early disease. A bulky uterus, or one that is fixed with an adnexal or pelvic mass, suggests advanced spread.",
+          "accept": [
+            "enlarged uterus",
+            "bulky uterus"
+          ]
+        },
+        {
+          "short": "Unopposed-oestrogen risk factors",
+          "detail": "These are obesity, nulliparity, early menarche or late menopause, PCOS, diabetes, tamoxifen, oestrogen-only MHT and Lynch syndrome (40–60% lifetime risk).",
+          "accept": [
+            "obesity",
+            "Lynch syndrome",
+            "tamoxifen",
+            "PCOS"
+          ]
+        },
+        {
+          "short": "Advanced disease features",
+          "detail": "Pelvic pain, weight loss, ascites, lymph node enlargement, pleural effusion, and bowel or bladder symptoms.",
+          "accept": [
+            "weight loss",
+            "ascites",
+            "pelvic pain"
+          ]
+        }
+      ],
+      "explanation": "Exam trap: never put postmenopausal bleeding down to atrophy without investigating it. Also don't miss a younger obese woman with PCOS and irregular bleeding. Unopposed oestrogen is the theme linking the risk factors, and examination is often normal in early disease.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://hub.menopause.org.au/Play?pId=f34327c6-e7c5-421e-87c4-4ae6f5201db3",
+          "title": "Bleeding – Australasian Menopause Society Hub",
+          "quote": "Any postmenopausal bleeding requires investigation to exclude a sinister cause."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/f759bd34-1266-4d94-bf7c-4e80ce0c788f/attachment.aspx",
+          "title": "The woman with postmenopausal bleeding (RACGP, Australian Family Physician)",
+          "quote": "The most common cause of postmenopausal bleeding is atrophic vaginitis or endometritis."
+        },
+        {
+          "url": "https://www.cancer.org.au/assets/pdf/ocp/endometrial-cancer-2nd-edition",
+          "title": "Optimal care pathway for women with endometrial cancer, 2nd edition",
+          "quote": "Immunohistochemistry (IHC) for Lynch syndrome should be performed on all cases of endometrial"
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/conditions/cancer/endometrial-cancer",
+          "title": "Endometrial cancer - symptoms, diagnosis and treatment (healthdirect)",
+          "quote": "This is usually done in a gynaecology clinic using a thin, flexible tube (called a pipelle)."
+        }
+      ],
+      "reviewed": false,
+      "format": "presentation",
+      "condition": "Uterine Malignancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "uterine-malignancy--ddx",
+      "group": "Women's health",
+      "cluster": "Uterine Malignancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 62-year-old nulliparous woman with obesity and type 2 diabetes, 10 years past menopause, has 3 weeks of painless vaginal spotting. On speculum examination, blood is coming from a normal-looking cervical os. What are your top differential diagnoses?",
+      "items": [
+        {
+          "short": "Endometrial cancer",
+          "detail": "Most likely: unopposed-oestrogen risk factors and blood from the os. Expect endometrial thickness over 4 mm on TVUS, and biopsy shows adenocarcinoma.",
+          "accept": [
+            "endometrial carcinoma",
+            "uterine cancer",
+            "endometrial adenocarcinoma"
+          ]
+        },
+        {
+          "short": "Atrophic vaginitis or endometritis",
+          "detail": "This is the most common cause of postmenopausal bleeding. The vaginal mucosa is pale, thin, dry and bleeds easily, and endometrial thickness is 4 mm or less.",
+          "accept": [
+            "atrophy",
+            "vaginal atrophy",
+            "atrophic endometrium",
+            "genitourinary syndrome of menopause"
+          ]
+        },
+        {
+          "short": "Endometrial polyp",
+          "detail": "Shows as a focal intracavity lesion on TVUS or saline sonohysterography. It is seen directly and removed at hysteroscopy.",
+          "accept": [
+            "polyp",
+            "uterine polyp"
+          ]
+        },
+        {
+          "short": "Endometrial hyperplasia",
+          "detail": "The endometrium is thickened, and biopsy shows hyperplasia without invasion. Atypical hyperplasia is a precursor to cancer.",
+          "accept": [
+            "atypical hyperplasia",
+            "EIN"
+          ]
+        },
+        {
+          "short": "Cervical cancer",
+          "detail": "Suggested by a visible friable or ulcerated cervical lesion, postcoital bleeding, or an abnormal HPV or cytology result.",
+          "accept": [
+            "cervical carcinoma",
+            "cervical malignancy"
+          ]
+        },
+        {
+          "short": "MHT- or tamoxifen-related bleeding",
+          "detail": "The medication history separates this: bleeding on sequential MHT or tamoxifen. Unscheduled bleeding still needs investigation.",
+          "accept": [
+            "HRT bleeding",
+            "breakthrough bleeding on HRT",
+            "hormone therapy bleeding"
+          ]
+        }
+      ],
+      "explanation": "Atrophy is the most common cause of postmenopausal bleeding, but endometrial cancer is the one you must exclude. You tell them apart by endometrial thickness and histology, not by clinical judgement.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://hub.menopause.org.au/Play?pId=f34327c6-e7c5-421e-87c4-4ae6f5201db3",
+          "title": "Bleeding – Australasian Menopause Society Hub",
+          "quote": "Any postmenopausal bleeding requires investigation to exclude a sinister cause."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/f759bd34-1266-4d94-bf7c-4e80ce0c788f/attachment.aspx",
+          "title": "The woman with postmenopausal bleeding (RACGP, Australian Family Physician)",
+          "quote": "The most common cause of postmenopausal bleeding is atrophic vaginitis or endometritis."
+        },
+        {
+          "url": "https://www.cancer.org.au/assets/pdf/ocp/endometrial-cancer-2nd-edition",
+          "title": "Optimal care pathway for women with endometrial cancer, 2nd edition",
+          "quote": "Immunohistochemistry (IHC) for Lynch syndrome should be performed on all cases of endometrial"
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/conditions/cancer/endometrial-cancer",
+          "title": "Endometrial cancer - symptoms, diagnosis and treatment (healthdirect)",
+          "quote": "This is usually done in a gynaecology clinic using a thin, flexible tube (called a pipelle)."
+        }
+      ],
+      "reviewed": false,
+      "format": "ddx",
+      "condition": "Uterine Malignancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "uterine-malignancy--ix",
+      "group": "Women's health",
+      "cluster": "Uterine Malignancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Endometrial cancer: what investigations would you order, and which one is diagnostic?",
+      "items": [
+        {
+          "short": "Endometrial biopsy (Pipelle) ± hysteroscopy",
+          "detail": "Diagnostic: histology shows endometrial carcinoma (usually endometrioid adenocarcinoma) and gives type and grade. Do hysteroscopy with D&C if Pipelle sampling fails or isn't diagnostic.",
+          "accept": [
+            "endometrial sampling",
+            "Pipelle biopsy",
+            "hysteroscopy and D&C",
+            "histology"
+          ]
+        },
+        {
+          "short": "Transvaginal ultrasound",
+          "detail": "First-line imaging. Endometrial thickness over 4 mm, or a focal lesion, means biopsy. Thickness of 4 mm or less has about 99% negative predictive value.",
+          "accept": [
+            "TVUS",
+            "TVS",
+            "pelvic ultrasound",
+            "endometrial thickness"
+          ]
+        },
+        {
+          "short": "Speculum and cervical screening test",
+          "detail": "Exclude a cervical or vaginal cause. Do an HPV co-test with liquid-based cytology if a lesion is seen or screening is due.",
+          "accept": [
+            "CST",
+            "Pap smear",
+            "cervical co-test",
+            "HPV test"
+          ]
+        },
+        {
+          "short": "Bloods: FBC, UEC, LFT, glucose/HbA1c",
+          "detail": "Check for anaemia from bleeding and assess fitness for surgery (diabetes, renal function). Do β-hCG if premenopausal, and group and hold before surgery.",
+          "accept": [
+            "FBC",
+            "full blood count",
+            "preoperative bloods"
+          ]
+        },
+        {
+          "short": "Staging imaging: CT ± MRI pelvis",
+          "detail": "CT chest, abdomen and pelvis looks for nodes and metastases. MRI pelvis assesses myometrial and cervical invasion. CA-125 helps in serous or advanced disease.",
+          "accept": [
+            "CT CAP",
+            "MRI pelvis",
+            "staging CT"
+          ]
+        },
+        {
+          "short": "Mismatch repair immunohistochemistry on tumour",
+          "detail": "Done on all endometrial cancers to screen for Lynch syndrome (MLH1, MSH2, MSH6, PMS2). If abnormal, refer to genetics. It also guides molecular classification and immunotherapy.",
+          "accept": [
+            "MMR IHC",
+            "Lynch screening",
+            "MMR testing"
+          ]
+        }
+      ],
+      "explanation": "Ultrasound triages; histology diagnoses. With persistent bleeding or high risk, a thin endometrium doesn't end the work-up: sample anyway. Endometrial thickness is also unreliable on tamoxifen. Staging is surgical-pathological (FIGO).",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://hub.menopause.org.au/Play?pId=f34327c6-e7c5-421e-87c4-4ae6f5201db3",
+          "title": "Bleeding – Australasian Menopause Society Hub",
+          "quote": "Any postmenopausal bleeding requires investigation to exclude a sinister cause."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/f759bd34-1266-4d94-bf7c-4e80ce0c788f/attachment.aspx",
+          "title": "The woman with postmenopausal bleeding (RACGP, Australian Family Physician)",
+          "quote": "The most common cause of postmenopausal bleeding is atrophic vaginitis or endometritis."
+        },
+        {
+          "url": "https://www.cancer.org.au/assets/pdf/ocp/endometrial-cancer-2nd-edition",
+          "title": "Optimal care pathway for women with endometrial cancer, 2nd edition",
+          "quote": "Immunohistochemistry (IHC) for Lynch syndrome should be performed on all cases of endometrial"
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/conditions/cancer/endometrial-cancer",
+          "title": "Endometrial cancer - symptoms, diagnosis and treatment (healthdirect)",
+          "quote": "This is usually done in a gynaecology clinic using a thin, flexible tube (called a pipelle)."
+        }
+      ],
+      "reviewed": false,
+      "format": "ix",
+      "condition": "Uterine Malignancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "uterine-malignancy--mx",
+      "group": "Women's health",
+      "cluster": "Uterine Malignancy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Early-stage endometrial cancer (confined to the uterus) in a woman fit for surgery: what is the first-line management (referral, definitive surgery, nodal staging, adjuvant treatment and supportive measures)?",
+      "items": [
+        {
+          "short": "Refer to gynaecological oncologist/MDT",
+          "detail": "Urgent referral to a gynaecological oncology centre. The MDT plans treatment using stage, grade, histology and molecular class.",
+          "accept": [
+            "gynae-oncology referral",
+            "multidisciplinary team",
+            "MDT"
+          ]
+        },
+        {
+          "short": "Total hysterectomy + bilateral salpingo-oophorectomy",
+          "detail": "A laparoscopic approach (TLH/BSO) is preferred: fewer complications and equal survival (LACE trial). Take peritoneal washings. Open TAH/BSO if minimally invasive surgery isn't suitable.",
+          "accept": [
+            "TLH BSO",
+            "TAH BSO",
+            "hysterectomy and BSO",
+            "hysterectomy"
+          ]
+        },
+        {
+          "short": "Sentinel lymph node biopsy",
+          "detail": "Surgical nodal staging is done at the time of hysterectomy. Pelvic ± para-aortic lymphadenectomy is used if mapping fails or in high-risk histology.",
+          "accept": [
+            "SLNB",
+            "lymph node staging",
+            "lymphadenectomy"
+          ]
+        },
+        {
+          "short": "Adjuvant therapy by risk group",
+          "detail": "Low risk: no adjuvant treatment. High-intermediate: vaginal brachytherapy. High risk: pelvic external-beam radiotherapy ± carboplatin/paclitaxel.",
+          "accept": [
+            "vaginal brachytherapy",
+            "radiotherapy",
+            "adjuvant chemoradiotherapy"
+          ]
+        },
+        {
+          "short": "Genetics referral if MMR-deficient",
+          "detail": "Refer if tumour IHC suggests Lynch syndrome, or the patient is under 50, or has a strong family history. This allows cascade testing and colorectal surveillance for relatives.",
+          "accept": [
+            "Lynch syndrome referral",
+            "familial cancer clinic",
+            "genetic counselling"
+          ]
+        },
+        {
+          "short": "Optimise weight and comorbidities, supportive care",
+          "detail": "Optimise diabetes, weight and cardiovascular risk before surgery. Address supportive care, psychosocial needs and surgical menopause, then plan survivorship follow-up.",
+          "accept": [
+            "weight loss",
+            "prehabilitation",
+            "supportive care"
+          ]
+        }
+      ],
+      "explanation": "Surgery both treats and stages the disease. TLH/BSO with sentinel node biopsy is first-line, and adjuvant radiotherapy depends on the final pathology, not the other way round. High-dose progestogen (for example an LNG-IUD) is only for fertility preservation or patients unfit for surgery.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://hub.menopause.org.au/Play?pId=f34327c6-e7c5-421e-87c4-4ae6f5201db3",
+          "title": "Bleeding – Australasian Menopause Society Hub",
+          "quote": "Any postmenopausal bleeding requires investigation to exclude a sinister cause."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/f759bd34-1266-4d94-bf7c-4e80ce0c788f/attachment.aspx",
+          "title": "The woman with postmenopausal bleeding (RACGP, Australian Family Physician)",
+          "quote": "The most common cause of postmenopausal bleeding is atrophic vaginitis or endometritis."
+        },
+        {
+          "url": "https://www.cancer.org.au/assets/pdf/ocp/endometrial-cancer-2nd-edition",
+          "title": "Optimal care pathway for women with endometrial cancer, 2nd edition",
+          "quote": "Immunohistochemistry (IHC) for Lynch syndrome should be performed on all cases of endometrial"
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/conditions/cancer/endometrial-cancer",
+          "title": "Endometrial cancer - symptoms, diagnosis and treatment (healthdirect)",
+          "quote": "This is usually done in a gynaecology clinic using a thin, flexible tube (called a pipelle)."
+        }
+      ],
+      "reviewed": false,
+      "format": "mx",
+      "condition": "Uterine Malignancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "pelvic-inflammatory-disease--presentation",
+      "group": "Women's health",
+      "cluster": "Pelvic Inflammatory Disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Pelvic inflammatory disease: what are the high-yield symptoms and examination signs?",
+      "items": [
+        {
+          "short": "Cervical motion tenderness",
+          "detail": "Pain when the cervix is moved on bimanual exam. Together with uterine/adnexal tenderness, it is the minimum criterion for starting empirical treatment",
+          "accept": [
+            "CMT",
+            "cervical excitation",
+            "chandelier sign"
+          ]
+        },
+        {
+          "short": "Adnexal or uterine tenderness ± mass",
+          "detail": "Usually bilateral adnexal tenderness. A palpable adnexal mass suggests a tubo-ovarian abscess",
+          "accept": [
+            "adnexal tenderness",
+            "uterine tenderness",
+            "pelvic mass"
+          ]
+        },
+        {
+          "short": "Bilateral lower abdominal pain",
+          "detail": "New-onset pelvic pain in a sexually active woman under 25–30 strongly suggests PID once surgical emergencies are excluded. There may be guarding or rebound",
+          "accept": [
+            "pelvic pain",
+            "lower abdominal tenderness"
+          ]
+        },
+        {
+          "short": "Deep dyspareunia",
+          "detail": "Pain deep in the pelvis during sex",
+          "accept": [
+            "painful sex",
+            "pain with intercourse"
+          ]
+        },
+        {
+          "short": "Abnormal vaginal/cervical discharge",
+          "detail": "Mucopurulent or blood-stained discharge, or a friable cervix, on speculum exam",
+          "accept": [
+            "mucopurulent cervicitis",
+            "purulent discharge"
+          ]
+        },
+        {
+          "short": "Abnormal vaginal bleeding",
+          "detail": "Intermenstrual or postcoital bleeding, or heavier and more painful periods",
+          "accept": [
+            "IMB",
+            "PCB",
+            "menorrhagia"
+          ]
+        },
+        {
+          "short": "Fever",
+          "detail": "Temperature above 38°C. More likely in moderate–severe disease and often absent in mild PID",
+          "accept": [
+            "pyrexia",
+            "raised temperature"
+          ]
+        },
+        {
+          "short": "Classic risk factors / RUQ pain",
+          "detail": "Under 25, new partner or a partner with an STI, recent IUD insertion or uterine instrumentation. RUQ pain means perihepatitis (Fitz-Hugh–Curtis)",
+          "accept": [
+            "new sexual partner",
+            "recent IUD insertion",
+            "Fitz-Hugh-Curtis"
+          ]
+        }
+      ],
+      "explanation": "No single sign or test proves PID, so keep a low threshold. If a sexually active woman has pelvic pain and cervical motion, uterine or adnexal tenderness, start treatment empirically once ectopic pregnancy is excluded. A normal exam with no pain makes PID unlikely.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/syndromes/pelvic-inflammatory-diseases-pid/",
+          "title": "Pelvic inflammatory diseases (PID) – Australian STI Management Guidelines",
+          "quote": "The presence of an STI supports the diagnosis; however in 70% of cases no organism is detected."
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/Reports-and-publications/Silverbook/quick-reference-to-sti-management.pdf",
+          "title": "Quick guide to STI and BBV management (WA Silver Book)",
+          "quote": "PLUS Doxycycline 100mg orally, twice daily for 14 days PLUS Metronidazole 400mg orally, twice daily for 14 days."
+        },
+        {
+          "url": "https://www.health.wa.gov.au/Silver-book/Non-notifiable-infections/Pelvic-inflammatory-disease-PID",
+          "title": "Pelvic inflammatory disease (PID) – WA Health Silver Book",
+          "quote": "Pregnancy test and, if positive, urgent pelvic ultrasound to exclude ectopic pregnancy."
+        },
+        {
+          "url": "https://contacttracing.ashm.org.au/pelvic-inflammatory-disease-pid/",
+          "title": "Pelvic inflammatory disease (PID) – ASHM Contact Tracing Guidelines",
+          "quote": "PID treatment should be initiated promptly without waiting for STI test results"
+        }
+      ],
+      "reviewed": false,
+      "format": "presentation",
+      "condition": "Pelvic Inflammatory Disease",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "pelvic-inflammatory-disease--ddx",
+      "group": "Women's health",
+      "cluster": "Pelvic Inflammatory Disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 22-year-old woman has had 3 days of bilateral lower abdominal pain, deep dyspareunia and a new vaginal discharge. She started a relationship with a new partner 2 months ago. Her temperature is 38.2°C and she has cervical motion tenderness on bimanual examination. What are your top differential diagnoses?",
+      "items": [
+        {
+          "short": "Pelvic inflammatory disease",
+          "detail": "Most likely: young, new partner, bilateral pain, discharge, fever and cervical motion tenderness",
+          "accept": [
+            "PID",
+            "salpingitis",
+            "upper genital tract infection"
+          ]
+        },
+        {
+          "short": "Ectopic pregnancy",
+          "detail": "Positive β-hCG, missed period, PV bleeding, an empty uterus on TVUS. You must exclude it first",
+          "accept": [
+            "ruptured ectopic",
+            "tubal pregnancy"
+          ]
+        },
+        {
+          "short": "Acute appendicitis",
+          "detail": "Central pain moving to the RIF, with anorexia. Pain is one-sided, not bilateral adnexal, and there is usually no discharge",
+          "accept": [
+            "appendicitis"
+          ]
+        },
+        {
+          "short": "Ovarian torsion",
+          "detail": "Sudden severe one-sided pain with vomiting and an adnexal mass. Ultrasound shows reduced Doppler flow",
+          "accept": [
+            "adnexal torsion"
+          ]
+        },
+        {
+          "short": "Ruptured/haemorrhagic ovarian cyst",
+          "detail": "Sudden one-sided pain, often mid-cycle or after sex. Free fluid on ultrasound, and usually no fever or discharge",
+          "accept": [
+            "ovarian cyst rupture",
+            "ruptured corpus luteum"
+          ]
+        },
+        {
+          "short": "UTI / pyelonephritis",
+          "detail": "Dysuria and frequency are prominent. Urinalysis is positive for nitrites/leucocytes; pyelonephritis gives loin pain",
+          "accept": [
+            "urinary tract infection",
+            "cystitis"
+          ]
+        }
+      ],
+      "explanation": "The classic trap is treating 'PID' without first doing a pregnancy test. Ectopic pregnancy and appendicitis are the two surgical emergencies you must exclude before calling it PID.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/syndromes/pelvic-inflammatory-diseases-pid/",
+          "title": "Pelvic inflammatory diseases (PID) – Australian STI Management Guidelines",
+          "quote": "The presence of an STI supports the diagnosis; however in 70% of cases no organism is detected."
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/Reports-and-publications/Silverbook/quick-reference-to-sti-management.pdf",
+          "title": "Quick guide to STI and BBV management (WA Silver Book)",
+          "quote": "PLUS Doxycycline 100mg orally, twice daily for 14 days PLUS Metronidazole 400mg orally, twice daily for 14 days."
+        },
+        {
+          "url": "https://www.health.wa.gov.au/Silver-book/Non-notifiable-infections/Pelvic-inflammatory-disease-PID",
+          "title": "Pelvic inflammatory disease (PID) – WA Health Silver Book",
+          "quote": "Pregnancy test and, if positive, urgent pelvic ultrasound to exclude ectopic pregnancy."
+        },
+        {
+          "url": "https://contacttracing.ashm.org.au/pelvic-inflammatory-disease-pid/",
+          "title": "Pelvic inflammatory disease (PID) – ASHM Contact Tracing Guidelines",
+          "quote": "PID treatment should be initiated promptly without waiting for STI test results"
+        }
+      ],
+      "reviewed": false,
+      "format": "ddx",
+      "condition": "Pelvic Inflammatory Disease",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "pelvic-inflammatory-disease--ix",
+      "group": "Women's health",
+      "cluster": "Pelvic Inflammatory Disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Pelvic inflammatory disease: what investigations would you order, and which one is diagnostic?",
+      "items": [
+        {
+          "short": "Clinical diagnosis; laparoscopy is gold standard",
+          "detail": "Diagnostic: PID is a clinical diagnosis (pelvic pain plus cervical motion, uterine or adnexal tenderness). Laparoscopy is the gold standard if the diagnosis is uncertain",
+          "accept": [
+            "laparoscopy",
+            "bimanual examination",
+            "clinical diagnosis"
+          ]
+        },
+        {
+          "short": "Pregnancy test (β-hCG)",
+          "detail": "Urine or serum β-hCG in every patient. If positive, arrange an urgent pelvic ultrasound to exclude ectopic pregnancy",
+          "accept": [
+            "urine hCG",
+            "UPT",
+            "beta-hCG"
+          ]
+        },
+        {
+          "short": "NAAT swabs: chlamydia, gonorrhoea, M. genitalium",
+          "detail": "Endocervical or vaginal swab (self-collected if the patient declines exam). A positive result supports the diagnosis, but about 70% have no organism found",
+          "accept": [
+            "PCR swabs",
+            "STI screen",
+            "high vaginal/endocervical swab"
+          ]
+        },
+        {
+          "short": "Gonococcal culture before antibiotics",
+          "detail": "Endocervical swab for MC&S to get gonorrhoea antibiotic sensitivities, collected before treatment starts",
+          "accept": [
+            "endocervical swab MCS",
+            "gonorrhoea culture"
+          ]
+        },
+        {
+          "short": "Urinalysis / MSU",
+          "detail": "Nitrites/leucocytes plus prominent dysuria point to UTI as the alternative diagnosis",
+          "accept": [
+            "urine dipstick",
+            "MSU MCS"
+          ]
+        },
+        {
+          "short": "FBC and CRP",
+          "detail": "Raised WCC and CRP support PID and help judge severity, but are often normal in mild disease",
+          "accept": [
+            "full blood count",
+            "inflammatory markers",
+            "ESR"
+          ]
+        },
+        {
+          "short": "Transvaginal pelvic ultrasound",
+          "detail": "Use if severe, uncertain or not responding to treatment. Looks for tubo-ovarian abscess or hydrosalpinx and excludes ectopic, torsion or cyst",
+          "accept": [
+            "TVUS",
+            "pelvic ultrasound"
+          ]
+        },
+        {
+          "short": "HIV, syphilis and hepatitis serology",
+          "detail": "Full STI/BBV screen because the patient has a confirmed STI risk",
+          "accept": [
+            "BBV screen",
+            "STI serology"
+          ]
+        }
+      ],
+      "explanation": "Do not wait for swab results before treating. Negative chlamydia/gonorrhoea NAATs do not exclude PID. Pregnancy test first, always.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/syndromes/pelvic-inflammatory-diseases-pid/",
+          "title": "Pelvic inflammatory diseases (PID) – Australian STI Management Guidelines",
+          "quote": "The presence of an STI supports the diagnosis; however in 70% of cases no organism is detected."
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/Reports-and-publications/Silverbook/quick-reference-to-sti-management.pdf",
+          "title": "Quick guide to STI and BBV management (WA Silver Book)",
+          "quote": "PLUS Doxycycline 100mg orally, twice daily for 14 days PLUS Metronidazole 400mg orally, twice daily for 14 days."
+        },
+        {
+          "url": "https://www.health.wa.gov.au/Silver-book/Non-notifiable-infections/Pelvic-inflammatory-disease-PID",
+          "title": "Pelvic inflammatory disease (PID) – WA Health Silver Book",
+          "quote": "Pregnancy test and, if positive, urgent pelvic ultrasound to exclude ectopic pregnancy."
+        },
+        {
+          "url": "https://contacttracing.ashm.org.au/pelvic-inflammatory-disease-pid/",
+          "title": "Pelvic inflammatory disease (PID) – ASHM Contact Tracing Guidelines",
+          "quote": "PID treatment should be initiated promptly without waiting for STI test results"
+        }
+      ],
+      "reviewed": false,
+      "format": "ix",
+      "condition": "Pelvic Inflammatory Disease",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "pelvic-inflammatory-disease--mx",
+      "group": "Women's health",
+      "cluster": "Pelvic Inflammatory Disease",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Pelvic inflammatory disease (mild–moderate, outpatient): what is the first-line antibiotic regimen (drugs, doses, duration), what supportive and partner measures go with it, and when do you admit?",
+      "items": [
+        {
+          "short": "Ceftriaxone + doxycycline + metronidazole",
+          "detail": "Ceftriaxone 500 mg IM single dose, plus doxycycline 100 mg PO bd for 14 days, plus metronidazole 400 mg PO bd for 14 days. Start immediately, without waiting for results",
+          "accept": [
+            "triple therapy",
+            "ceftriaxone doxy metro"
+          ]
+        },
+        {
+          "short": "Analgesia and rest",
+          "detail": "NSAIDs for pain relief, plus rest",
+          "accept": [
+            "NSAIDs",
+            "ibuprofen",
+            "pain relief"
+          ]
+        },
+        {
+          "short": "No sex until treatment complete",
+          "detail": "Abstain from sex until the 14-day course is finished and partners have been treated",
+          "accept": [
+            "abstinence",
+            "avoid intercourse"
+          ]
+        },
+        {
+          "short": "Contact tracing and partner treatment",
+          "detail": "Notify recent sexual partners (usually the past 6 months). Test them and treat empirically for chlamydia (and gonorrhoea if detected)",
+          "accept": [
+            "partner notification",
+            "contact tracing"
+          ]
+        },
+        {
+          "short": "Review at 72 hours, retest at 3 months",
+          "detail": "Expect improvement by 72 h; if none, reassess and image for abscess. Retest for chlamydia/gonorrhoea at 3 months",
+          "accept": [
+            "follow-up",
+            "test of reinfection"
+          ]
+        },
+        {
+          "short": "Admit for IV antibiotics if severe",
+          "detail": "Admit if severe, pregnant, tubo-ovarian abscess, uncertain diagnosis or failed oral treatment. Give IV ceftriaxone, azithromycin 500 mg daily and metronidazole 500 mg 12-hourly; involve gynaecology",
+          "accept": [
+            "hospital admission",
+            "IV ceftriaxone azithromycin metronidazole",
+            "gynaecology referral"
+          ]
+        }
+      ],
+      "explanation": "All three drugs make up one regimen: ceftriaxone covers gonorrhoea, doxycycline covers chlamydia/M. genitalium and metronidazole covers anaerobes. Doxycycline and metronidazole run for 14 days, not 7 as for uncomplicated chlamydia. Delayed treatment raises the risk of tubal infertility and ectopic pregnancy.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/syndromes/pelvic-inflammatory-diseases-pid/",
+          "title": "Pelvic inflammatory diseases (PID) – Australian STI Management Guidelines",
+          "quote": "The presence of an STI supports the diagnosis; however in 70% of cases no organism is detected."
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/Reports-and-publications/Silverbook/quick-reference-to-sti-management.pdf",
+          "title": "Quick guide to STI and BBV management (WA Silver Book)",
+          "quote": "PLUS Doxycycline 100mg orally, twice daily for 14 days PLUS Metronidazole 400mg orally, twice daily for 14 days."
+        },
+        {
+          "url": "https://www.health.wa.gov.au/Silver-book/Non-notifiable-infections/Pelvic-inflammatory-disease-PID",
+          "title": "Pelvic inflammatory disease (PID) – WA Health Silver Book",
+          "quote": "Pregnancy test and, if positive, urgent pelvic ultrasound to exclude ectopic pregnancy."
+        },
+        {
+          "url": "https://contacttracing.ashm.org.au/pelvic-inflammatory-disease-pid/",
+          "title": "Pelvic inflammatory disease (PID) – ASHM Contact Tracing Guidelines",
+          "quote": "PID treatment should be initiated promptly without waiting for STI test results"
+        }
+      ],
+      "reviewed": false,
+      "format": "mx",
+      "condition": "Pelvic Inflammatory Disease",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "cervical-malignancy--presentation",
+      "group": "Women's health",
+      "cluster": "Cervical Malignancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Cervical cancer: what are the high-yield symptoms and examination signs?",
+      "items": [
+        {
+          "short": "Postcoital bleeding",
+          "detail": "This is the classic symptom. Any unexplained postcoital bleeding needs a clinician-collected co-test and a look at the cervix.",
+          "accept": [
+            "PCB",
+            "bleeding after sex",
+            "contact bleeding"
+          ]
+        },
+        {
+          "short": "Intermenstrual or postmenopausal bleeding",
+          "detail": "Persistent intermenstrual bleeding, or any bleeding after menopause, can be the presenting symptom.",
+          "accept": [
+            "IMB",
+            "PMB",
+            "abnormal vaginal bleeding"
+          ]
+        },
+        {
+          "short": "Offensive blood-stained vaginal discharge",
+          "detail": "The discharge is watery or blood-stained and often foul-smelling, from a necrotic tumour.",
+          "accept": [
+            "malodorous discharge",
+            "abnormal discharge"
+          ]
+        },
+        {
+          "short": "Pelvic pain and dyspareunia",
+          "detail": "Pain during sex or pelvic pain suggests local invasion. Back pain or sciatica-type pain suggests spread to the side wall or nerves.",
+          "accept": [
+            "pain during sex",
+            "pelvic pain"
+          ]
+        },
+        {
+          "short": "Friable cervical mass that bleeds on contact",
+          "detail": "On speculum examination there is an exophytic, ulcerated or irregular cervical lesion that bleeds when touched.",
+          "accept": [
+            "exophytic cervical lesion",
+            "ulcerated cervix",
+            "abnormal-looking cervix"
+          ]
+        },
+        {
+          "short": "Hard, fixed cervix with parametrial thickening",
+          "detail": "On bimanual and rectovaginal examination the cervix may be hard, barrel-shaped or fixed, with thickened parametria or extension to the side wall.",
+          "accept": [
+            "barrel-shaped cervix",
+            "parametrial involvement",
+            "fixed cervix on PV"
+          ]
+        },
+        {
+          "short": "Signs of advanced disease",
+          "detail": "Look for anaemia, leg oedema, uraemia from hydronephrosis, a vesicovaginal or rectovaginal fistula, and enlarged inguinal or supraclavicular nodes.",
+          "accept": [
+            "hydronephrosis",
+            "fistula",
+            "weight loss"
+          ]
+        },
+        {
+          "short": "Unscreened or under-screened, with HPV risk",
+          "detail": "The classic clue is a woman not screened for years who is HPV 16/18 positive. Other risks are smoking and immunosuppression, e.g. HIV or transplant.",
+          "accept": [
+            "never screened",
+            "HPV 16/18",
+            "smoker"
+          ]
+        }
+      ],
+      "explanation": "Early disease often causes no symptoms. Postcoital bleeding is the classic clue. A normal screening test does not rule out cancer in a woman with symptoms or a visible lesion, so she still needs referral.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.cancer.org.au/types-of-cancer/cervical-cancer",
+          "title": "Cervical cancer – Cancer Council Australia",
+          "quote": "Precancerous changes in cervical cells rarely cause symptoms."
+        },
+        {
+          "url": "https://www.health.gov.au/sites/default/files/2025-02/national-cervical-screening-program-a-summary-guide-for-healthcare-providers_0.pdf",
+          "title": "National Cervical Screening Program – A Summary Guide for Healthcare Providers",
+          "quote": "Patients at any age with these types of vaginal bleeding should have a co-test."
+        },
+        {
+          "url": "http://www.imagingpathways.health.wa.gov.au/index.php/imaging-pathways/obstetric-gynaecological/staging-of-cervical-cancer",
+          "title": "Diagnostic Imaging Pathways – Cervical Cancer (Staging)",
+          "quote": "MRI is the imaging modality of choice for preoperative staging and follow-up in patients with uterine cervical cancer"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/gynaecological-oncology/resources/toolkit/cervical/treatment",
+          "title": "NSW ACI Gynaecological Oncology – Cervical cancer treatment",
+          "quote": "Primary chemoradiation combined with utero-vaginal brachytherapy is the most common therapy."
+        }
+      ],
+      "reviewed": false,
+      "format": "presentation",
+      "condition": "Cervical Malignancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "cervical-malignancy--ddx",
+      "group": "Women's health",
+      "cluster": "Cervical Malignancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 44-year-old woman has 3 months of bleeding after sex and a blood-stained, offensive vaginal discharge. Her last cervical screen was over 10 years ago. On speculum examination there is an irregular, friable lesion on the cervix that bleeds on contact. What are your top differential diagnoses?",
+      "items": [
+        {
+          "short": "Cervical cancer",
+          "detail": "Most likely: an irregular, friable, ulcerated or exophytic lesion that bleeds on contact, in an under-screened woman.",
+          "accept": [
+            "cervical carcinoma",
+            "squamous cell carcinoma of cervix",
+            "cervical malignancy"
+          ]
+        },
+        {
+          "short": "Cervical ectropion",
+          "detail": "A smooth, symmetrical red area around the os with no mass. Common in pregnancy and with the combined pill.",
+          "accept": [
+            "ectropion",
+            "cervical erosion"
+          ]
+        },
+        {
+          "short": "Cervical polyp",
+          "detail": "A smooth, pedunculated lesion coming out of the os. It is benign, and is removed and sent for histology.",
+          "accept": [
+            "endocervical polyp"
+          ]
+        },
+        {
+          "short": "Cervicitis (chlamydia/gonorrhoea)",
+          "detail": "Mucopurulent discharge and an inflamed cervix with no mass, in a younger woman at STI risk. The NAAT is positive.",
+          "accept": [
+            "STI",
+            "PID",
+            "chlamydia"
+          ]
+        },
+        {
+          "short": "Endometrial cancer",
+          "detail": "Usually postmenopausal bleeding with a normal-looking cervix and a thickened endometrium on transvaginal ultrasound.",
+          "accept": [
+            "uterine cancer",
+            "endometrial carcinoma"
+          ]
+        }
+      ],
+      "explanation": "A visible lesion is never just watched or put down to an ectropion. A lesion that looks suspicious needs urgent referral for biopsy, whatever the co-test result.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.cancer.org.au/types-of-cancer/cervical-cancer",
+          "title": "Cervical cancer – Cancer Council Australia",
+          "quote": "Precancerous changes in cervical cells rarely cause symptoms."
+        },
+        {
+          "url": "https://www.health.gov.au/sites/default/files/2025-02/national-cervical-screening-program-a-summary-guide-for-healthcare-providers_0.pdf",
+          "title": "National Cervical Screening Program – A Summary Guide for Healthcare Providers",
+          "quote": "Patients at any age with these types of vaginal bleeding should have a co-test."
+        },
+        {
+          "url": "http://www.imagingpathways.health.wa.gov.au/index.php/imaging-pathways/obstetric-gynaecological/staging-of-cervical-cancer",
+          "title": "Diagnostic Imaging Pathways – Cervical Cancer (Staging)",
+          "quote": "MRI is the imaging modality of choice for preoperative staging and follow-up in patients with uterine cervical cancer"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/gynaecological-oncology/resources/toolkit/cervical/treatment",
+          "title": "NSW ACI Gynaecological Oncology – Cervical cancer treatment",
+          "quote": "Primary chemoradiation combined with utero-vaginal brachytherapy is the most common therapy."
+        }
+      ],
+      "reviewed": false,
+      "format": "ddx",
+      "condition": "Cervical Malignancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "cervical-malignancy--ix",
+      "group": "Women's health",
+      "cluster": "Cervical Malignancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Cervical cancer: what investigations would you order, and which one is diagnostic?",
+      "items": [
+        {
+          "short": "Colposcopy and cervical biopsy",
+          "detail": "Diagnostic: histology shows invasive carcinoma, usually squamous cell, sometimes adenocarcinoma. Every case must be confirmed on histology.",
+          "accept": [
+            "punch biopsy",
+            "colposcopic biopsy",
+            "histology"
+          ]
+        },
+        {
+          "short": "Clinician-collected co-test",
+          "detail": "HPV test plus liquid-based cytology, taken by the clinician from the cervix. A self-collected sample is not suitable for symptomatic women.",
+          "accept": [
+            "co-test",
+            "CST with LBC",
+            "Pap smear"
+          ]
+        },
+        {
+          "short": "STI screen and pregnancy test",
+          "detail": "Chlamydia and gonorrhoea NAAT, plus urine βhCG, to exclude infection or pregnancy as the cause of bleeding.",
+          "accept": [
+            "chlamydia PCR",
+            "NAAT",
+            "beta-hCG"
+          ]
+        },
+        {
+          "short": "FBC, UEC, LFTs",
+          "detail": "FBC for anaemia from bleeding. UEC for renal impairment from ureteric obstruction. LFTs for metastases and baseline before treatment.",
+          "accept": [
+            "bloods",
+            "creatinine",
+            "full blood count"
+          ]
+        },
+        {
+          "short": "MRI pelvis",
+          "detail": "Imaging of choice for local staging: tumour size, parametrial and vaginal spread, and hydronephrosis. It is more accurate than CT.",
+          "accept": [
+            "pelvic MRI"
+          ]
+        },
+        {
+          "short": "FDG PET-CT (or CT chest/abdomen/pelvis)",
+          "detail": "Looks for spread to pelvic and para-aortic nodes and distant metastases. This guides chemoradiation fields.",
+          "accept": [
+            "PET scan",
+            "CT staging",
+            "PET-CT"
+          ]
+        },
+        {
+          "short": "Examination under anaesthesia ± cystoscopy/sigmoidoscopy",
+          "detail": "FIGO staging is clinical. EUA checks parametrial and side-wall spread; cystoscopy and sigmoidoscopy check for bladder or rectal invasion.",
+          "accept": [
+            "EUA",
+            "clinical staging"
+          ]
+        }
+      ],
+      "explanation": "A screening test does not diagnose cancer; only biopsy histology does. FIGO 2018 staging allows imaging and pathology findings to be used, so MRI is the key test for local spread.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.cancer.org.au/types-of-cancer/cervical-cancer",
+          "title": "Cervical cancer – Cancer Council Australia",
+          "quote": "Precancerous changes in cervical cells rarely cause symptoms."
+        },
+        {
+          "url": "https://www.health.gov.au/sites/default/files/2025-02/national-cervical-screening-program-a-summary-guide-for-healthcare-providers_0.pdf",
+          "title": "National Cervical Screening Program – A Summary Guide for Healthcare Providers",
+          "quote": "Patients at any age with these types of vaginal bleeding should have a co-test."
+        },
+        {
+          "url": "http://www.imagingpathways.health.wa.gov.au/index.php/imaging-pathways/obstetric-gynaecological/staging-of-cervical-cancer",
+          "title": "Diagnostic Imaging Pathways – Cervical Cancer (Staging)",
+          "quote": "MRI is the imaging modality of choice for preoperative staging and follow-up in patients with uterine cervical cancer"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/gynaecological-oncology/resources/toolkit/cervical/treatment",
+          "title": "NSW ACI Gynaecological Oncology – Cervical cancer treatment",
+          "quote": "Primary chemoradiation combined with utero-vaginal brachytherapy is the most common therapy."
+        }
+      ],
+      "reviewed": false,
+      "format": "ix",
+      "condition": "Cervical Malignancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "cervical-malignancy--mx",
+      "group": "Women's health",
+      "cluster": "Cervical Malignancy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Cervical cancer: what is the first-line management? State who you refer to, the definitive treatment for early-stage disease, the definitive treatment for locally advanced disease, and the supportive measures.",
+      "items": [
+        {
+          "short": "Urgent gynaecological oncology referral and MDT",
+          "detail": "Refer urgently to a gynaecological oncologist or gynaecological cancer centre. Decide treatment at a multidisciplinary meeting, completing staging within 2 weeks.",
+          "accept": [
+            "gynae-onc referral",
+            "multidisciplinary team"
+          ]
+        },
+        {
+          "short": "Early stage: radical hysterectomy plus pelvic lymphadenectomy",
+          "detail": "For FIGO IA2–IB2 and selected IIA: modified radical hysterectomy with bilateral pelvic node dissection ± sentinel nodes, open abdominal approach. IA1: cone biopsy or simple hysterectomy. If she wants fertility: cone or radical trachelectomy for small tumours.",
+          "accept": [
+            "Wertheim's hysterectomy",
+            "radical hysterectomy",
+            "surgery"
+          ]
+        },
+        {
+          "short": "Locally advanced: concurrent cisplatin chemoradiation",
+          "detail": "For IB3–IVA: external-beam pelvic radiotherapy 45–50.4 Gy with cisplatin 40 mg/m² IV weekly for 5–6 cycles, followed by intracavitary (uterovaginal) brachytherapy.",
+          "accept": [
+            "chemoradiotherapy",
+            "CRT",
+            "cisplatin plus radiotherapy and brachytherapy"
+          ]
+        },
+        {
+          "short": "Supportive care",
+          "detail": "Stop smoking, correct anaemia, give psychosocial support and a cancer nurse, and counsel on fertility and early menopause. Use vaginal dilators after radiotherapy.",
+          "accept": [
+            "smoking cessation",
+            "psychosocial support",
+            "fertility counselling"
+          ]
+        }
+      ],
+      "explanation": "The stage decides the treatment: surgery for early disease, and chemoradiation for tumours over 4 cm or spread beyond the cervix. Avoid giving surgery and then radiotherapy, because combining treatments adds toxicity.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.cancer.org.au/types-of-cancer/cervical-cancer",
+          "title": "Cervical cancer – Cancer Council Australia",
+          "quote": "Precancerous changes in cervical cells rarely cause symptoms."
+        },
+        {
+          "url": "https://www.health.gov.au/sites/default/files/2025-02/national-cervical-screening-program-a-summary-guide-for-healthcare-providers_0.pdf",
+          "title": "National Cervical Screening Program – A Summary Guide for Healthcare Providers",
+          "quote": "Patients at any age with these types of vaginal bleeding should have a co-test."
+        },
+        {
+          "url": "http://www.imagingpathways.health.wa.gov.au/index.php/imaging-pathways/obstetric-gynaecological/staging-of-cervical-cancer",
+          "title": "Diagnostic Imaging Pathways – Cervical Cancer (Staging)",
+          "quote": "MRI is the imaging modality of choice for preoperative staging and follow-up in patients with uterine cervical cancer"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/gynaecological-oncology/resources/toolkit/cervical/treatment",
+          "title": "NSW ACI Gynaecological Oncology – Cervical cancer treatment",
+          "quote": "Primary chemoradiation combined with utero-vaginal brachytherapy is the most common therapy."
+        }
+      ],
+      "reviewed": false,
+      "format": "mx",
+      "condition": "Cervical Malignancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "endometriosis--presentation",
+      "group": "Women's health",
+      "cluster": "Endometriosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Endometriosis: what are the high-yield symptoms and examination signs?",
+      "items": [
+        {
+          "short": "Secondary, progressive dysmenorrhoea",
+          "detail": "Cyclical pelvic pain that gets worse over time, may start before menses and last through bleeding, and does not settle with NSAIDs or the pill. Causes missed school or work.",
+          "accept": [
+            "painful periods getting worse",
+            "cyclical pelvic pain",
+            "secondary dysmenorrhoea"
+          ]
+        },
+        {
+          "short": "Deep dyspareunia",
+          "detail": "Pain deep in the pelvis on penetration, from uterosacral or pouch of Douglas disease.",
+          "accept": [
+            "pain during sex",
+            "deep pain on intercourse"
+          ]
+        },
+        {
+          "short": "Chronic pelvic pain",
+          "detail": "Non-cyclical pelvic or low back pain lasting 6 months or more. It may become constant as central sensitisation develops.",
+          "accept": [
+            "non-cyclical pelvic pain",
+            "persistent pelvic pain"
+          ]
+        },
+        {
+          "short": "Cyclical bowel or bladder symptoms",
+          "detail": "Dyschezia (painful bowel motions), bloating, dysuria or haematuria that flare during menses. Points to deep disease in the bowel or bladder.",
+          "accept": [
+            "dyschezia",
+            "pain opening bowels during periods",
+            "cyclical dysuria"
+          ]
+        },
+        {
+          "short": "Subfertility",
+          "detail": "Difficulty conceiving, from adhesions, tubal distortion or endometriomas. Endometriosis is found in many women investigated for infertility.",
+          "accept": [
+            "infertility",
+            "difficulty conceiving"
+          ]
+        },
+        {
+          "short": "Fixed, retroverted uterus",
+          "detail": "On bimanual examination the uterus is tilted backwards and immobile because of adhesions.",
+          "accept": [
+            "immobile retroverted uterus",
+            "fixed retroflexed uterus"
+          ]
+        },
+        {
+          "short": "Uterosacral or posterior fornix nodularity and tenderness",
+          "detail": "Tender nodules felt in the posterior fornix, uterosacral ligaments or pouch of Douglas. Suggests deep endometriosis.",
+          "accept": [
+            "pouch of Douglas nodules",
+            "tender uterosacral ligaments",
+            "posterior fornix tenderness"
+          ]
+        },
+        {
+          "short": "Adnexal mass (endometrioma)",
+          "detail": "A tender, fixed adnexal mass, sometimes called a 'chocolate cyst'.",
+          "accept": [
+            "chocolate cyst",
+            "ovarian cyst",
+            "adnexal tenderness"
+          ]
+        }
+      ],
+      "explanation": "Remember the four Ds: dysmenorrhoea, dyspareunia, dyschezia and dysuria, plus subfertility. The trap is that a normal pelvic exam (and normal imaging) does NOT rule out endometriosis, especially superficial peritoneal disease. Start treatment on clinical suspicion; you don't need to wait for a diagnosis.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://ranzcog.edu.au/wp-content/uploads/Endometriosis.pdf",
+          "title": "RANZCOG – Endometriosis (patient information)",
+          "quote": "First-line hormonal treatment options include: combined oral contraceptives and progestogens (oral, injection, implant or IUD)."
+        },
+        {
+          "url": "https://ranzcog.edu.au/wp-content/uploads/Endometriosis-Guideline-Quick-Reference-Guide.pdf",
+          "title": "RANZCOG Endometriosis Guideline Quick Reference Guide",
+          "quote": "A normal pelvic exam does not exclude endometriosis"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2024/january-february/endometriosis",
+          "title": "AJGP – Endometriosis: A review of recent evidence and guidelines",
+          "quote": "The RANZCOG and NICE guidelines suggest TVUSS as the primary imaging modality"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0030/1464708/g-endometriosis.pdf",
+          "title": "Queensland Health Guideline: Endometriosis",
+          "quote": "a routine gynaecological ultrasound does not include a detailed endometriosis assessment"
+        }
+      ],
+      "reviewed": false,
+      "format": "presentation",
+      "condition": "Endometriosis",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "endometriosis--ddx",
+      "group": "Women's health",
+      "cluster": "Endometriosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 28-year-old woman has 2 years of increasingly painful periods that no longer respond to ibuprofen, deep pain during sex and pain opening her bowels during menses. On bimanual exam the uterus is fixed and retroverted, with tender nodularity in the posterior fornix. What are your top differential diagnoses?",
+      "items": [
+        {
+          "short": "Endometriosis",
+          "detail": "Most likely: progressive secondary dysmenorrhoea, deep dyspareunia and dyschezia, with a fixed retroverted uterus and uterosacral nodules.",
+          "accept": [
+            "endometriosis",
+            "deep endometriosis",
+            "DIE"
+          ]
+        },
+        {
+          "short": "Adenomyosis",
+          "detail": "Uterus is bulky, boggy, uniformly enlarged and tender, with heavy menstrual bleeding. Typically older, parous women. Can coexist with endometriosis.",
+          "accept": [
+            "adenomyosis"
+          ]
+        },
+        {
+          "short": "Pelvic inflammatory disease",
+          "detail": "STI risk, fever, abnormal discharge, cervical motion tenderness and raised CRP. Pain is not tied to the cycle.",
+          "accept": [
+            "PID",
+            "chronic PID",
+            "salpingitis"
+          ]
+        },
+        {
+          "short": "Uterine fibroids",
+          "detail": "Enlarged, irregular, firm uterus with heavy menstrual bleeding or pressure symptoms.",
+          "accept": [
+            "fibroids",
+            "leiomyomas",
+            "myomas"
+          ]
+        },
+        {
+          "short": "Irritable bowel syndrome",
+          "detail": "Bowel symptoms are not linked to menses and are relieved by defecation. Pelvic exam is normal.",
+          "accept": [
+            "IBS"
+          ]
+        },
+        {
+          "short": "Primary dysmenorrhoea",
+          "detail": "Starts within 6–12 months of menarche, pain lasts 8–72 hours around bleeding, exam is normal and pain responds to NSAIDs or the pill.",
+          "accept": [
+            "primary dysmenorrhea",
+            "period pain"
+          ]
+        }
+      ],
+      "explanation": "What separates them is the exam: a fixed retroverted uterus with uterosacral nodules means endometriosis, while a uniformly bulky, boggy uterus means adenomyosis. Always exclude pregnancy and PID (beta-hCG, STI NAAT) before labelling chronic pelvic pain.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://ranzcog.edu.au/wp-content/uploads/Endometriosis.pdf",
+          "title": "RANZCOG – Endometriosis (patient information)",
+          "quote": "First-line hormonal treatment options include: combined oral contraceptives and progestogens (oral, injection, implant or IUD)."
+        },
+        {
+          "url": "https://ranzcog.edu.au/wp-content/uploads/Endometriosis-Guideline-Quick-Reference-Guide.pdf",
+          "title": "RANZCOG Endometriosis Guideline Quick Reference Guide",
+          "quote": "A normal pelvic exam does not exclude endometriosis"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2024/january-february/endometriosis",
+          "title": "AJGP – Endometriosis: A review of recent evidence and guidelines",
+          "quote": "The RANZCOG and NICE guidelines suggest TVUSS as the primary imaging modality"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0030/1464708/g-endometriosis.pdf",
+          "title": "Queensland Health Guideline: Endometriosis",
+          "quote": "a routine gynaecological ultrasound does not include a detailed endometriosis assessment"
+        }
+      ],
+      "reviewed": false,
+      "format": "ddx",
+      "condition": "Endometriosis",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "endometriosis--ix",
+      "group": "Women's health",
+      "cluster": "Endometriosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Endometriosis: what investigations would you order, and which one is diagnostic?",
+      "items": [
+        {
+          "short": "Laparoscopy with biopsy",
+          "detail": "Diagnostic: lesions seen directly (powder-burn or red lesions, endometriomas, adhesions). Histology shows endometrial glands and stroma outside the uterus. Lesions can be excised at the same operation.",
+          "accept": [
+            "diagnostic laparoscopy",
+            "laparoscopy and histology",
+            "laparoscopic excision with histology"
+          ]
+        },
+        {
+          "short": "Specialist transvaginal ultrasound",
+          "detail": "First-line imaging. Request an 'endometriosis assessment' (IDEA protocol). Looks for endometrioma (ground-glass cyst), deep nodules and a negative sliding sign (pouch of Douglas obliterated).",
+          "accept": [
+            "TVUS",
+            "eTVS",
+            "endometriosis transvaginal ultrasound",
+            "pelvic ultrasound"
+          ]
+        },
+        {
+          "short": "Pelvic MRI",
+          "detail": "Use if TVUS isn't suitable or available, or if deep disease is suspected (bowel, bladder, ureter), for mapping and surgical planning.",
+          "accept": [
+            "MRI pelvis"
+          ]
+        },
+        {
+          "short": "Urine or serum beta-hCG",
+          "detail": "Rule out pregnancy and ectopic pregnancy in any woman of reproductive age with pelvic pain, before starting hormones.",
+          "accept": [
+            "pregnancy test",
+            "bHCG"
+          ]
+        },
+        {
+          "short": "STI screen",
+          "detail": "Chlamydia and gonorrhoea NAAT (vaginal swab or first-pass urine) to rule out PID.",
+          "accept": [
+            "chlamydia/gonorrhoea PCR",
+            "NAAT",
+            "high vaginal swab"
+          ]
+        },
+        {
+          "short": "Urinalysis and MSU",
+          "detail": "Rule out UTI. Haematuria during menses suggests bladder endometriosis.",
+          "accept": [
+            "urine dipstick",
+            "MSU MC&S"
+          ]
+        },
+        {
+          "short": "FBC",
+          "detail": "Anaemia from coexisting heavy menstrual bleeding (adenomyosis or fibroids).",
+          "accept": [
+            "full blood count",
+            "haemoglobin"
+          ]
+        }
+      ],
+      "explanation": "Laparoscopy with histology is the traditional gold standard. Under current RANZCOG guidance, an endometrioma or deep disease on specialist TVUS or MRI can be enough to make the diagnosis without surgery. A routine pelvic ultrasound, or any normal scan, does not exclude disease. CA-125 is not recommended for diagnosis.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://ranzcog.edu.au/wp-content/uploads/Endometriosis.pdf",
+          "title": "RANZCOG – Endometriosis (patient information)",
+          "quote": "First-line hormonal treatment options include: combined oral contraceptives and progestogens (oral, injection, implant or IUD)."
+        },
+        {
+          "url": "https://ranzcog.edu.au/wp-content/uploads/Endometriosis-Guideline-Quick-Reference-Guide.pdf",
+          "title": "RANZCOG Endometriosis Guideline Quick Reference Guide",
+          "quote": "A normal pelvic exam does not exclude endometriosis"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2024/january-february/endometriosis",
+          "title": "AJGP – Endometriosis: A review of recent evidence and guidelines",
+          "quote": "The RANZCOG and NICE guidelines suggest TVUSS as the primary imaging modality"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0030/1464708/g-endometriosis.pdf",
+          "title": "Queensland Health Guideline: Endometriosis",
+          "quote": "a routine gynaecological ultrasound does not include a detailed endometriosis assessment"
+        }
+      ],
+      "reviewed": false,
+      "format": "ix",
+      "condition": "Endometriosis",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "endometriosis--mx",
+      "group": "Women's health",
+      "cluster": "Endometriosis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Endometriosis: what is the first-line management (analgesia, hormonal therapy, non-drug measures), and when do you refer to a gynaecologist?",
+      "items": [
+        {
+          "short": "NSAIDs, e.g. naproxen",
+          "detail": "Naproxen 500 mg orally BD, or mefenamic acid 500 mg TDS, with food. Start 1–2 days before menses and continue through the first 2–3 days of bleeding. Can be combined with hormones.",
+          "accept": [
+            "NSAIDs",
+            "mefenamic acid",
+            "ibuprofen",
+            "anti-inflammatories"
+          ]
+        },
+        {
+          "short": "Combined oral contraceptive pill",
+          "detail": "First-line hormonal therapy, e.g. ethinylestradiol 30 mcg / levonorgestrel 150 mcg daily. Taking it continuously (skipping the inactive pills) is preferred to cut down bleeds. Review at 3–6 months.",
+          "accept": [
+            "COCP",
+            "the pill",
+            "continuous pill"
+          ]
+        },
+        {
+          "short": "Progestogen (e.g. dienogest, LNG-IUD)",
+          "detail": "Also first-line: dienogest 2 mg orally daily, LNG-IUD 52 mg (Mirena) for 5 years, etonogestrel implant, or DMPA 150 mg IM every 12 weeks.",
+          "accept": [
+            "Mirena",
+            "Visanne",
+            "progestogen-only therapy",
+            "norethisterone"
+          ]
+        },
+        {
+          "short": "Start empirical treatment without waiting for diagnosis",
+          "detail": "Start hormones and analgesia while investigating. You don't need laparoscopic confirmation first.",
+          "accept": [
+            "empirical hormonal treatment",
+            "treat on clinical suspicion"
+          ]
+        },
+        {
+          "short": "Education and multidisciplinary pain care",
+          "detail": "Validate the pain and give education. Heat, exercise, pelvic floor physiotherapy, psychology and pain-medicine input for chronic or sensitised pain.",
+          "accept": [
+            "pelvic physiotherapy",
+            "heat packs",
+            "psychology",
+            "biopsychosocial care"
+          ]
+        },
+        {
+          "short": "Refer to gynaecologist",
+          "detail": "Refer if symptoms persist after 3–6 months of first-line therapy, imaging shows endometrioma or deep disease, there is subfertility, or diagnosis is uncertain. Options: laparoscopic excision, or second-line GnRH agonist/antagonist.",
+          "accept": [
+            "gynaecology referral",
+            "laparoscopic excision",
+            "specialist referral"
+          ]
+        }
+      ],
+      "explanation": "Under the RANZCOG/RACGP guidance, hormones (COCP or a progestogen) are first-line and can be started on clinical suspicion, with analgesia alongside. GnRH agonists or antagonists are second-line on specialist advice. If the patient is trying to conceive, hormonal suppression is not appropriate; refer early to a gynaecologist or fertility specialist.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://ranzcog.edu.au/wp-content/uploads/Endometriosis.pdf",
+          "title": "RANZCOG – Endometriosis (patient information)",
+          "quote": "First-line hormonal treatment options include: combined oral contraceptives and progestogens (oral, injection, implant or IUD)."
+        },
+        {
+          "url": "https://ranzcog.edu.au/wp-content/uploads/Endometriosis-Guideline-Quick-Reference-Guide.pdf",
+          "title": "RANZCOG Endometriosis Guideline Quick Reference Guide",
+          "quote": "A normal pelvic exam does not exclude endometriosis"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2024/january-february/endometriosis",
+          "title": "AJGP – Endometriosis: A review of recent evidence and guidelines",
+          "quote": "The RANZCOG and NICE guidelines suggest TVUSS as the primary imaging modality"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0030/1464708/g-endometriosis.pdf",
+          "title": "Queensland Health Guideline: Endometriosis",
+          "quote": "a routine gynaecological ultrasound does not include a detailed endometriosis assessment"
+        }
+      ],
+      "reviewed": false,
+      "format": "mx",
+      "condition": "Endometriosis",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "ovarian-torsion--presentation",
+      "group": "Women's health",
+      "cluster": "Ovarian Torsion",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Ovarian torsion: what are the high-yield symptoms and examination signs?",
+      "items": [
+        {
+          "short": "Sudden-onset severe unilateral pelvic pain",
+          "detail": "Acute, sharp lower abdominal or pelvic pain, usually on one side and more often the right. It may be intermittent or colicky if the ovary twists and untwists.",
+          "accept": [
+            "acute unilateral lower abdominal pain",
+            "sudden RIF/LIF pain",
+            "colicky iliac fossa pain"
+          ]
+        },
+        {
+          "short": "Nausea and vomiting",
+          "detail": "Present in most cases and occurs together with the pain onset. Vomiting with sudden pelvic pain strongly suggests torsion.",
+          "accept": [
+            "vomiting",
+            "N&V"
+          ]
+        },
+        {
+          "short": "Tender adnexal mass",
+          "detail": "A unilateral tender adnexal mass or marked adnexal tenderness on bimanual exam, or a palpable pelvic mass in a child.",
+          "accept": [
+            "adnexal mass on bimanual",
+            "unilateral adnexal tenderness",
+            "pelvic mass"
+          ]
+        },
+        {
+          "short": "Known ovarian cyst or mass",
+          "detail": "Classic risk clue: an ovarian cyst or mass larger than 5 cm (often a benign dermoid). Also previous torsion, ovarian stimulation/OHSS (ovarian hyperstimulation syndrome) or pregnancy.",
+          "accept": [
+            "ovarian cyst >5 cm",
+            "dermoid",
+            "IVF/ovarian stimulation",
+            "pregnancy"
+          ]
+        },
+        {
+          "short": "Previous similar self-resolving episodes",
+          "detail": "Earlier short episodes of the same pain suggest intermittent torsion that untwisted on its own.",
+          "accept": [
+            "intermittent pain episodes",
+            "recurrent similar pain"
+          ]
+        },
+        {
+          "short": "Localised tenderness, guarding, peritonism later",
+          "detail": "Early on, the abdominal signs may seem mild compared with the pain. Guarding and rebound develop as the ovary becomes ischaemic and necrotic.",
+          "accept": [
+            "guarding",
+            "rebound tenderness",
+            "peritonism"
+          ]
+        },
+        {
+          "short": "Low-grade fever, tachycardia",
+          "detail": "These are late signs that point to necrosis. Shock is rare unless there is haemorrhage.",
+          "accept": [
+            "fever",
+            "tachycardia"
+          ]
+        }
+      ],
+      "explanation": "Torsion is a clinical diagnosis. Sudden unilateral pelvic pain with vomiting in a woman or girl with an adnexal mass means torsion until proven otherwise. Normal Doppler flow does not exclude it, and pre-pubertal girls can also get it.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Adolescent_Gynaecology_Lower_Abdominal_Pain/",
+          "title": "RCH Clinical Practice Guidelines: Adolescent gynaecology - lower abdominal pain",
+          "quote": "Ovarian or adnexal torsion are clinical diagnoses, and gynaecological referral should not be delayed by investigations (eg ultrasound)"
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Ovarian-Cyst-Accident.pdf",
+          "title": "KEMH (WA) Clinical Guideline: Ovarian Cyst Accidents",
+          "quote": "Perform laparoscopy/ laparotomy if suspicion of ovarian torsion as soon as possible to aid in preservation of ovarian tissue, including in pregnant patients."
+        },
+        {
+          "url": "http://www.imagingpathways.health.wa.gov.au/index.php/imaging-pathways/obstetric-gynaecological/tubo-ovarian-torsion-suspected",
+          "title": "Diagnostic Imaging Pathways - Tubo-ovarian Torsion (Suspected)",
+          "quote": "surgical treatment remains the management of choice in ovarian torsion irrespective of the size, nature of the mass and the trimester"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/services/outpatients/cpc/specialities/gynaecology/ovarian+cyst+pelvic+mass+adult+paediatric+cpc",
+          "title": "SA Health: Ovarian Cyst/Pelvic Mass - Adult and Paediatric CPC",
+          "quote": "suspected ovarian torsion"
+        }
+      ],
+      "reviewed": false,
+      "format": "presentation",
+      "condition": "Ovarian Torsion",
+      "source_checked": true,
+      "searches": 4
+    },
+    {
+      "id": "ovarian-torsion--ddx",
+      "group": "Women's health",
+      "cluster": "Ovarian Torsion",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 24-year-old woman has 3 hours of sudden, severe right iliac fossa pain and repeated vomiting. Bimanual exam finds a tender right adnexal mass. What are your top differential diagnoses?",
+      "items": [
+        {
+          "short": "Ovarian (adnexal) torsion",
+          "detail": "Most likely: sudden unilateral pain with vomiting and a tender adnexal mass, in a patient who is not pregnant (negative β-hCG).",
+          "accept": [
+            "adnexal torsion",
+            "torsion of ovarian cyst"
+          ]
+        },
+        {
+          "short": "Ectopic pregnancy",
+          "detail": "Positive β-hCG, often with a missed period, PV bleeding, shoulder-tip pain and haemodynamic instability.",
+          "accept": [
+            "ruptured ectopic",
+            "tubal pregnancy"
+          ]
+        },
+        {
+          "short": "Acute appendicitis",
+          "detail": "Gradual periumbilical pain that moves to the RIF, with anorexia and fever. Tender at McBurney's point and no adnexal mass.",
+          "accept": [
+            "appendicitis"
+          ]
+        },
+        {
+          "short": "Ruptured or haemorrhagic ovarian cyst",
+          "detail": "Often starts mid-cycle or after intercourse or exercise. Ultrasound shows free fluid or a haemorrhagic cyst with preserved ovarian flow.",
+          "accept": [
+            "ovarian cyst rupture",
+            "haemorrhagic cyst",
+            "cyst accident"
+          ]
+        },
+        {
+          "short": "PID / tubo-ovarian abscess",
+          "detail": "Fever, vaginal discharge, cervical motion tenderness that is often bilateral, and STI risk. TOA appears as a complex collection.",
+          "accept": [
+            "pelvic inflammatory disease",
+            "TOA",
+            "salpingitis"
+          ]
+        },
+        {
+          "short": "Renal/ureteric colic",
+          "detail": "Colicky pain from loin to groin with haematuria on urinalysis. The patient is restless and there is no adnexal mass.",
+          "accept": [
+            "renal colic",
+            "ureteric stone",
+            "kidney stone"
+          ]
+        }
+      ],
+      "explanation": "Do β-hCG first in every woman of reproductive age with pelvic pain, because ectopic is the killer to exclude. Torsion and appendicitis both cause RIF pain. A tender adnexal mass with sudden onset and early vomiting points to torsion.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Adolescent_Gynaecology_Lower_Abdominal_Pain/",
+          "title": "RCH Clinical Practice Guidelines: Adolescent gynaecology - lower abdominal pain",
+          "quote": "Ovarian or adnexal torsion are clinical diagnoses, and gynaecological referral should not be delayed by investigations (eg ultrasound)"
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Ovarian-Cyst-Accident.pdf",
+          "title": "KEMH (WA) Clinical Guideline: Ovarian Cyst Accidents",
+          "quote": "Perform laparoscopy/ laparotomy if suspicion of ovarian torsion as soon as possible to aid in preservation of ovarian tissue, including in pregnant patients."
+        },
+        {
+          "url": "http://www.imagingpathways.health.wa.gov.au/index.php/imaging-pathways/obstetric-gynaecological/tubo-ovarian-torsion-suspected",
+          "title": "Diagnostic Imaging Pathways - Tubo-ovarian Torsion (Suspected)",
+          "quote": "surgical treatment remains the management of choice in ovarian torsion irrespective of the size, nature of the mass and the trimester"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/services/outpatients/cpc/specialities/gynaecology/ovarian+cyst+pelvic+mass+adult+paediatric+cpc",
+          "title": "SA Health: Ovarian Cyst/Pelvic Mass - Adult and Paediatric CPC",
+          "quote": "suspected ovarian torsion"
+        }
+      ],
+      "reviewed": false,
+      "format": "ddx",
+      "condition": "Ovarian Torsion",
+      "source_checked": true,
+      "searches": 4
+    },
+    {
+      "id": "ovarian-torsion--ix",
+      "group": "Women's health",
+      "cluster": "Ovarian Torsion",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Ovarian torsion: what investigations would you order, and which one is diagnostic?",
+      "items": [
+        {
+          "short": "Diagnostic laparoscopy",
+          "detail": "Diagnostic: direct view of a twisted adnexal pedicle with an enlarged, oedematous, dusky or black ovary. It also allows treatment, so don't delay it for imaging.",
+          "accept": [
+            "laparoscopy",
+            "surgical exploration",
+            "diagnostic lap"
+          ]
+        },
+        {
+          "short": "Urine/serum β-hCG",
+          "detail": "Excludes ectopic pregnancy and guides surgery and imaging in pregnancy. Torsion can still happen in pregnancy.",
+          "accept": [
+            "pregnancy test",
+            "bHCG",
+            "beta-hCG"
+          ]
+        },
+        {
+          "short": "Pelvic ultrasound with Doppler",
+          "detail": "Use TVUS plus TAUS. Look for an enlarged oedematous ovary with peripheral follicles ('string of pearls'), a whirlpool sign or an underlying cyst. Normal Doppler flow does NOT exclude torsion.",
+          "accept": [
+            "transvaginal ultrasound",
+            "TVUS",
+            "Doppler ultrasound",
+            "pelvic USS"
+          ]
+        },
+        {
+          "short": "FBC and CRP",
+          "detail": "These are non-specific; WCC may be mildly raised, especially with necrosis. No blood test confirms or excludes torsion.",
+          "accept": [
+            "full blood count",
+            "WCC",
+            "inflammatory markers"
+          ]
+        },
+        {
+          "short": "Urinalysis",
+          "detail": "Look for haematuria in renal colic or signs of UTI to exclude other causes.",
+          "accept": [
+            "urine dipstick",
+            "UA",
+            "MSU"
+          ]
+        },
+        {
+          "short": "Pre-op bloods: group and hold, UEC, coags",
+          "detail": "Prepare for urgent theatre.",
+          "accept": [
+            "group and screen",
+            "G&H",
+            "EUC",
+            "coagulation studies"
+          ]
+        },
+        {
+          "short": "CT abdomen/pelvis if diagnosis unclear",
+          "detail": "Not first-line. May show an enlarged ovary, twisted pedicle (whirlpool), uterine deviation to the affected side or free fluid. Avoid in pregnancy and in children where possible.",
+          "accept": [
+            "CT scan",
+            "CT A/P"
+          ]
+        }
+      ],
+      "explanation": "Ultrasound supports the diagnosis but cannot exclude it, and normal arterial Doppler flow is a classic trap. High clinical suspicion means urgent gynaecology review and laparoscopy, not waiting for imaging.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Adolescent_Gynaecology_Lower_Abdominal_Pain/",
+          "title": "RCH Clinical Practice Guidelines: Adolescent gynaecology - lower abdominal pain",
+          "quote": "Ovarian or adnexal torsion are clinical diagnoses, and gynaecological referral should not be delayed by investigations (eg ultrasound)"
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Ovarian-Cyst-Accident.pdf",
+          "title": "KEMH (WA) Clinical Guideline: Ovarian Cyst Accidents",
+          "quote": "Perform laparoscopy/ laparotomy if suspicion of ovarian torsion as soon as possible to aid in preservation of ovarian tissue, including in pregnant patients."
+        },
+        {
+          "url": "http://www.imagingpathways.health.wa.gov.au/index.php/imaging-pathways/obstetric-gynaecological/tubo-ovarian-torsion-suspected",
+          "title": "Diagnostic Imaging Pathways - Tubo-ovarian Torsion (Suspected)",
+          "quote": "surgical treatment remains the management of choice in ovarian torsion irrespective of the size, nature of the mass and the trimester"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/services/outpatients/cpc/specialities/gynaecology/ovarian+cyst+pelvic+mass+adult+paediatric+cpc",
+          "title": "SA Health: Ovarian Cyst/Pelvic Mass - Adult and Paediatric CPC",
+          "quote": "suspected ovarian torsion"
+        }
+      ],
+      "reviewed": false,
+      "format": "ix",
+      "condition": "Ovarian Torsion",
+      "source_checked": true,
+      "searches": 4
+    },
+    {
+      "id": "ovarian-torsion--mx",
+      "group": "Women's health",
+      "cluster": "Ovarian Torsion",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Ovarian torsion: what is the first-line management?",
+      "items": [
+        {
+          "short": "Urgent gynaecology (or paediatric surgical) referral",
+          "detail": "Call immediately on clinical suspicion and don't wait for ultrasound. Ovarian viability depends on time.",
+          "accept": [
+            "urgent gynae review",
+            "call on-call gynae registrar",
+            "surgical referral"
+          ]
+        },
+        {
+          "short": "Nil by mouth, IV access, IV fluids",
+          "detail": "Keep fasting for theatre. Insert a large-bore IV cannula and give crystalloid such as Hartmann's or normal saline for vomiting or dehydration.",
+          "accept": [
+            "NBM",
+            "fasting",
+            "IV resuscitation"
+          ]
+        },
+        {
+          "short": "IV morphine (titrated analgesia)",
+          "detail": "For example, morphine 2.5–5 mg IV, repeated and titrated to effect (child: 0.05–0.1 mg/kg). Analgesia does not mask the diagnosis.",
+          "accept": [
+            "opioid analgesia",
+            "IV opioids",
+            "fentanyl"
+          ]
+        },
+        {
+          "short": "Ondansetron (antiemetic)",
+          "detail": "Ondansetron 4–8 mg IV/ODT (orally disintegrating tablet); child 0.15 mg/kg, maximum 8 mg.",
+          "accept": [
+            "antiemetic",
+            "Zofran",
+            "metoclopramide"
+          ]
+        },
+        {
+          "short": "Urgent laparoscopy with detorsion",
+          "detail": "Do this as soon as possible, including in pregnancy. Untwist the adnexa and conserve the ovary even if it looks black or ischaemic, because most recover function.",
+          "accept": [
+            "laparoscopic detorsion",
+            "emergency laparoscopy",
+            "surgical detorsion"
+          ]
+        },
+        {
+          "short": "Treat underlying cyst (ovarian cystectomy)",
+          "detail": "Do ovarian cystectomy or drainage at the time of surgery, or later if the ovary is very oedematous. Oophorectomy is only for a clearly necrotic ovary or a suspicious mass in a postmenopausal woman.",
+          "accept": [
+            "cystectomy",
+            "oophorectomy only if necrotic",
+            "salpingo-oophorectomy if non-viable"
+          ]
+        }
+      ],
+      "explanation": "The trap is removing a dark, ischaemic-looking ovary. Australian guidance favours detorsion and conservation, even for severely ischaemic ovaries, because many regain function. Oophorectomy is the exception, not the rule.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Adolescent_Gynaecology_Lower_Abdominal_Pain/",
+          "title": "RCH Clinical Practice Guidelines: Adolescent gynaecology - lower abdominal pain",
+          "quote": "Ovarian or adnexal torsion are clinical diagnoses, and gynaecological referral should not be delayed by investigations (eg ultrasound)"
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Ovarian-Cyst-Accident.pdf",
+          "title": "KEMH (WA) Clinical Guideline: Ovarian Cyst Accidents",
+          "quote": "Perform laparoscopy/ laparotomy if suspicion of ovarian torsion as soon as possible to aid in preservation of ovarian tissue, including in pregnant patients."
+        },
+        {
+          "url": "http://www.imagingpathways.health.wa.gov.au/index.php/imaging-pathways/obstetric-gynaecological/tubo-ovarian-torsion-suspected",
+          "title": "Diagnostic Imaging Pathways - Tubo-ovarian Torsion (Suspected)",
+          "quote": "surgical treatment remains the management of choice in ovarian torsion irrespective of the size, nature of the mass and the trimester"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/services/outpatients/cpc/specialities/gynaecology/ovarian+cyst+pelvic+mass+adult+paediatric+cpc",
+          "title": "SA Health: Ovarian Cyst/Pelvic Mass - Adult and Paediatric CPC",
+          "quote": "suspected ovarian torsion"
+        }
+      ],
+      "reviewed": false,
+      "format": "mx",
+      "condition": "Ovarian Torsion",
+      "source_checked": true,
+      "searches": 4
+    },
+    {
+      "id": "ectopic-pregnancy--presentation",
+      "group": "Women's health",
+      "cluster": "Ectopic Pregnancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Ectopic pregnancy: what are the high-yield symptoms and examination signs?",
+      "items": [
+        {
+          "short": "Amenorrhoea / missed period, positive pregnancy test",
+          "detail": "Usually about 6–8 weeks after the last period. Any woman of reproductive age with abdominal pain or PV bleeding needs a pregnancy test.",
+          "accept": [
+            "missed period",
+            "late period",
+            "positive beta-hCG"
+          ]
+        },
+        {
+          "short": "Unilateral lower abdominal or pelvic pain",
+          "detail": "Iliac fossa or pelvic pain on one side. It is often the first symptom and may be sudden and severe if the tube ruptures.",
+          "accept": [
+            "iliac fossa pain",
+            "adnexal pain",
+            "lower abdominal pain"
+          ]
+        },
+        {
+          "short": "Light vaginal bleeding",
+          "detail": "Usually scanty, dark spotting, less than a period. Pain is often worse than the bleeding would explain, which is the opposite of miscarriage.",
+          "accept": [
+            "PV spotting",
+            "prune-juice bleeding",
+            "per vaginal bleeding"
+          ]
+        },
+        {
+          "short": "Adnexal and cervical motion tenderness",
+          "detail": "On bimanual exam: tenderness on one side of the adnexa ± a mass, and cervical excitation. The os is closed and the uterus may feel smaller than dates.",
+          "accept": [
+            "cervical excitation",
+            "adnexal mass",
+            "CMT"
+          ]
+        },
+        {
+          "short": "Shoulder tip pain",
+          "detail": "Blood in the abdomen irritating the diaphragm, felt in the shoulder. Suggests rupture. Rectal pressure or pain on defecation means blood in the pouch of Douglas.",
+          "accept": [
+            "referred shoulder pain",
+            "diaphragmatic irritation"
+          ]
+        },
+        {
+          "short": "Peritonism with a distended, guarded abdomen",
+          "detail": "Guarding, rebound tenderness and distension point to a ruptured ectopic with haemoperitoneum, sometimes with only small vaginal losses.",
+          "accept": [
+            "peritonitis",
+            "acute abdomen",
+            "haemoperitoneum signs"
+          ]
+        },
+        {
+          "short": "Haemodynamic instability / syncope",
+          "detail": "Dizziness, collapse, fast heart rate, low blood pressure and pallor point to rupture. Young women can stay compensated until late.",
+          "accept": [
+            "shock",
+            "hypotension",
+            "tachycardia",
+            "collapse"
+          ]
+        },
+        {
+          "short": "Risk factors: previous ectopic, PID, tubal surgery, IUD, IVF",
+          "detail": "Previous ectopic (about 10% recurrence), previous PID or chlamydia, tubal surgery or sterilisation, pregnancy with an IUD in place, assisted reproduction, smoking.",
+          "accept": [
+            "prior ectopic",
+            "pelvic inflammatory disease",
+            "IVF",
+            "IUD failure"
+          ]
+        }
+      ],
+      "explanation": "Classic triad: amenorrhoea, unilateral pelvic pain and light PV bleeding. Only about half of patients have all three. The trap is a pregnant woman with 'gastro' or 'appendicitis', shoulder tip pain or collapse. Treat any woman of reproductive age with abdominal pain as an ectopic until a β-hCG says otherwise.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/fead0f004ee4554cb7ecbfd150ce4f37/Bleeding+in+Early+Pregnancy_PPG_v1_3.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-fead0f004ee4554cb7ecbfd150ce4f37-otj-Oyl",
+          "title": "South Australian Perinatal Practice Guideline: Bleeding in Early Pregnancy",
+          "quote": "A laparoscopic salpingectomy is the mainstay of treatment of ectopic pregnancies."
+        },
+        {
+          "url": "https://ranzcog.edu.au/wp-content/uploads/Miscarriage-Ectopic-Pregnancy.pdf",
+          "title": "RANZCOG: Miscarriage, Recurrent Miscarriage and Ectopic Pregnancy",
+          "quote": "For women with tubal ectopic pregnancy salpingectomy should be recommended instead of salpingotomy"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2016/may/early-pregnancy-bleeding",
+          "title": "RACGP AFP: Early pregnancy bleeding",
+          "quote": "An adnexal mass is the most common ultrasound finding in ectopic pregnancies, present in >88% of cases."
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0033/139947/g-epl.pdf",
+          "title": "Queensland Clinical Guideline: Early pregnancy loss",
+          "quote": "Methotrexate 50 mg/m^2 BSA IM injection (rounded to the nearest 5 mg)"
+        }
+      ],
+      "reviewed": false,
+      "format": "presentation",
+      "condition": "Ectopic Pregnancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "ectopic-pregnancy--ddx",
+      "group": "Women's health",
+      "cluster": "Ectopic Pregnancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 27-year-old woman presents with right iliac fossa pain and light dark vaginal spotting. Her last period was 7 weeks ago. On examination she has right adnexal tenderness and cervical motion tenderness. What are your top differential diagnoses?",
+      "items": [
+        {
+          "short": "Ectopic pregnancy",
+          "detail": "Positive β-hCG with an empty uterus and an adnexal mass ± free fluid on transvaginal ultrasound. It is the must-not-miss diagnosis.",
+          "accept": [
+            "tubal pregnancy",
+            "ruptured ectopic"
+          ]
+        },
+        {
+          "short": "Miscarriage (threatened or incomplete)",
+          "detail": "Central, crampy, period-like pain with heavier bleeding. Ultrasound shows an intrauterine pregnancy or retained tissue; the os may be open.",
+          "accept": [
+            "threatened miscarriage",
+            "incomplete miscarriage",
+            "spontaneous abortion"
+          ]
+        },
+        {
+          "short": "Ruptured or haemorrhagic corpus luteum cyst",
+          "detail": "Ultrasound shows an intrauterine pregnancy with a complex ovarian cyst and free fluid. The mass is in the ovary, not the tube.",
+          "accept": [
+            "ruptured ovarian cyst",
+            "haemorrhagic cyst",
+            "corpus luteum rupture"
+          ]
+        },
+        {
+          "short": "Ovarian torsion",
+          "detail": "Sudden, severe pain that comes and goes, with nausea and vomiting. Ultrasound shows an enlarged ovary, often with a cyst, and reduced or absent Doppler flow.",
+          "accept": [
+            "adnexal torsion",
+            "torsion of ovary"
+          ]
+        },
+        {
+          "short": "Acute appendicitis",
+          "detail": "Pain starts around the umbilicus and moves to the RIF, with anorexia, fever and McBurney's point tenderness. β-hCG may be negative and the adnexa are normal on ultrasound.",
+          "accept": [
+            "appendicitis"
+          ]
+        },
+        {
+          "short": "PID / tubo-ovarian abscess",
+          "detail": "Pain on both sides, fever, purulent discharge and raised inflammatory markers. Usually β-hCG negative.",
+          "accept": [
+            "pelvic inflammatory disease",
+            "salpingitis",
+            "TOA"
+          ]
+        }
+      ],
+      "explanation": "An empty uterus with a positive β-hCG is an ectopic or a pregnancy of unknown location until proven otherwise. 'No intrauterine pregnancy seen' does not exclude ectopic. Also remember heterotopic pregnancy (intrauterine plus ectopic) in IVF patients: seeing an intrauterine pregnancy does not exclude it.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/fead0f004ee4554cb7ecbfd150ce4f37/Bleeding+in+Early+Pregnancy_PPG_v1_3.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-fead0f004ee4554cb7ecbfd150ce4f37-otj-Oyl",
+          "title": "South Australian Perinatal Practice Guideline: Bleeding in Early Pregnancy",
+          "quote": "A laparoscopic salpingectomy is the mainstay of treatment of ectopic pregnancies."
+        },
+        {
+          "url": "https://ranzcog.edu.au/wp-content/uploads/Miscarriage-Ectopic-Pregnancy.pdf",
+          "title": "RANZCOG: Miscarriage, Recurrent Miscarriage and Ectopic Pregnancy",
+          "quote": "For women with tubal ectopic pregnancy salpingectomy should be recommended instead of salpingotomy"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2016/may/early-pregnancy-bleeding",
+          "title": "RACGP AFP: Early pregnancy bleeding",
+          "quote": "An adnexal mass is the most common ultrasound finding in ectopic pregnancies, present in >88% of cases."
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0033/139947/g-epl.pdf",
+          "title": "Queensland Clinical Guideline: Early pregnancy loss",
+          "quote": "Methotrexate 50 mg/m^2 BSA IM injection (rounded to the nearest 5 mg)"
+        }
+      ],
+      "reviewed": false,
+      "format": "ddx",
+      "condition": "Ectopic Pregnancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "ectopic-pregnancy--ix",
+      "group": "Women's health",
+      "cluster": "Ectopic Pregnancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Ectopic pregnancy: what investigations would you order, and which one is diagnostic?",
+      "items": [
+        {
+          "short": "Transvaginal ultrasound",
+          "detail": "Diagnostic: empty uterus (or pseudosac) plus an adnexal mass or extrauterine sac with yolk sac/fetal pole, ± free fluid, in a woman with positive β-hCG.",
+          "accept": [
+            "TVUS",
+            "TVS",
+            "pelvic ultrasound"
+          ]
+        },
+        {
+          "short": "Urine pregnancy test",
+          "detail": "Bedside first-line test in every woman of reproductive age with abdominal pain or bleeding. A negative serum β-hCG essentially excludes ectopic.",
+          "accept": [
+            "urine hCG",
+            "UPT",
+            "bedside beta-hCG"
+          ]
+        },
+        {
+          "short": "Serial quantitative serum β-hCG",
+          "detail": "Repeat at 48 h. A rise under about 63%, a plateau or a slow fall suggests ectopic or non-viable pregnancy. Above 1500 IU/L (discriminatory zone) an intrauterine sac should be visible.",
+          "accept": [
+            "serum beta-hCG",
+            "quantitative hCG",
+            "48-hour hCG"
+          ]
+        },
+        {
+          "short": "Blood group, antibody screen, crossmatch",
+          "detail": "Rh status tells you if anti-D is needed. Crossmatch (about 4 units) if unstable or going to theatre.",
+          "accept": [
+            "group and hold",
+            "G&H",
+            "crossmatch",
+            "Rh status"
+          ]
+        },
+        {
+          "short": "FBC",
+          "detail": "Baseline Hb for blood loss. Also needed as baseline before methotrexate.",
+          "accept": [
+            "full blood count",
+            "haemoglobin"
+          ]
+        },
+        {
+          "short": "UEC and LFTs",
+          "detail": "Renal and liver function must be normal before methotrexate. Add a coagulation screen if bleeding heavily or going to theatre.",
+          "accept": [
+            "EUC",
+            "electrolytes",
+            "liver function tests",
+            "renal function"
+          ]
+        },
+        {
+          "short": "Bedside FAST scan (if unstable)",
+          "detail": "Free fluid in Morison's pouch or the pelvis in a shocked pregnant woman means ruptured ectopic: go straight to theatre, don't wait for a formal scan.",
+          "accept": [
+            "eFAST",
+            "focused abdominal ultrasound"
+          ]
+        }
+      ],
+      "explanation": "Transvaginal ultrasound plus serum β-hCG is the diagnostic pair. Base the diagnosis on positively seeing an adnexal mass, not just an empty uterus; laparoscopy with histology confirms it. Trap: about 21% of ectopics have an hCG that seems to rise normally, so one 'normal' hCG rise doesn't exclude ectopic.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/fead0f004ee4554cb7ecbfd150ce4f37/Bleeding+in+Early+Pregnancy_PPG_v1_3.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-fead0f004ee4554cb7ecbfd150ce4f37-otj-Oyl",
+          "title": "South Australian Perinatal Practice Guideline: Bleeding in Early Pregnancy",
+          "quote": "A laparoscopic salpingectomy is the mainstay of treatment of ectopic pregnancies."
+        },
+        {
+          "url": "https://ranzcog.edu.au/wp-content/uploads/Miscarriage-Ectopic-Pregnancy.pdf",
+          "title": "RANZCOG: Miscarriage, Recurrent Miscarriage and Ectopic Pregnancy",
+          "quote": "For women with tubal ectopic pregnancy salpingectomy should be recommended instead of salpingotomy"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2016/may/early-pregnancy-bleeding",
+          "title": "RACGP AFP: Early pregnancy bleeding",
+          "quote": "An adnexal mass is the most common ultrasound finding in ectopic pregnancies, present in >88% of cases."
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0033/139947/g-epl.pdf",
+          "title": "Queensland Clinical Guideline: Early pregnancy loss",
+          "quote": "Methotrexate 50 mg/m^2 BSA IM injection (rounded to the nearest 5 mg)"
+        }
+      ],
+      "reviewed": false,
+      "format": "ix",
+      "condition": "Ectopic Pregnancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "ectopic-pregnancy--mx",
+      "group": "Women's health",
+      "cluster": "Ectopic Pregnancy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Ectopic pregnancy: what is the first-line management (a) for a haemodynamically unstable or ruptured patient and (b) for a stable patient with an unruptured tubal ectopic? Include who is suitable for methotrexate.",
+      "items": [
+        {
+          "short": "Resuscitate: ABC, two large-bore IV cannulas",
+          "detail": "High-flow oxygen, two 14–16G cannulas, crossmatch, IV fluids then blood or massive transfusion protocol, nil by mouth, IV analgesia (e.g. morphine).",
+          "accept": [
+            "resuscitation",
+            "IV access and fluids",
+            "massive transfusion protocol"
+          ]
+        },
+        {
+          "short": "Urgent gynaecology referral and theatre if unstable",
+          "detail": "Unstable or signs of rupture: transfer straight to theatre for surgery. Don't delay for a formal scan.",
+          "accept": [
+            "O&G referral",
+            "emergency surgery",
+            "senior gynae review"
+          ]
+        },
+        {
+          "short": "Laparoscopic salpingectomy",
+          "detail": "Mainstay of treatment. Required if unstable or ruptured, hCG >5000 IU/L, mass >35 mm or live fetus. Laparotomy if shocked or no laparoscopy available.",
+          "accept": [
+            "salpingectomy",
+            "laparoscopy",
+            "laparotomy if unstable"
+          ]
+        },
+        {
+          "short": "Salpingotomy if the other tube is damaged",
+          "detail": "Consider when the other tube is absent or damaged. Needs weekly β-hCG until negative because tissue can remain (persistent trophoblast).",
+          "accept": [
+            "salpingostomy",
+            "tube-conserving surgery"
+          ]
+        },
+        {
+          "short": "Methotrexate IM (stable, unruptured)",
+          "detail": "50 mg/m² IM single dose (SA caps at 100 mg). Criteria: stable, hCG ideally <5000, mass <35 mm, no heartbeat, can follow up. hCG days 4 and 7; second dose if fall <15%.",
+          "accept": [
+            "MTX",
+            "medical management",
+            "single-dose methotrexate"
+          ]
+        },
+        {
+          "short": "Expectant management in selected cases",
+          "detail": "Option if stable, no pain, hCG <1500 IU/L and falling, mass <35 mm and no fetal heartbeat. Serial hCG until negative.",
+          "accept": [
+            "watchful waiting",
+            "conservative management"
+          ]
+        },
+        {
+          "short": "Anti-D immunoglobulin if Rh-negative",
+          "detail": "250 IU (50 microg) IM for Rh-D-negative, non-sensitised women with ectopic up to 12 weeks.",
+          "accept": [
+            "anti-D",
+            "Rh immunoglobulin",
+            "RhD prophylaxis"
+          ]
+        },
+        {
+          "short": "Counselling, safety-netting and contraception",
+          "detail": "Return immediately if pain, dizziness or collapse. Avoid pregnancy for 3 months after methotrexate. Early ultrasound in the next pregnancy (about 10% recurrence). Offer grief support.",
+          "accept": [
+            "psychological support",
+            "contraception advice",
+            "return precautions"
+          ]
+        }
+      ],
+      "explanation": "Unstable means theatre, not the scan room. Methotrexate is only for stable, unruptured ectopics with no fetal heartbeat, an hCG ideally under 5000 and a mass under 35 mm. Salpingectomy is preferred over salpingotomy if the other tube is healthy. Don't forget anti-D, and contraception for 3 months after methotrexate.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/fead0f004ee4554cb7ecbfd150ce4f37/Bleeding+in+Early+Pregnancy_PPG_v1_3.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-fead0f004ee4554cb7ecbfd150ce4f37-otj-Oyl",
+          "title": "South Australian Perinatal Practice Guideline: Bleeding in Early Pregnancy",
+          "quote": "A laparoscopic salpingectomy is the mainstay of treatment of ectopic pregnancies."
+        },
+        {
+          "url": "https://ranzcog.edu.au/wp-content/uploads/Miscarriage-Ectopic-Pregnancy.pdf",
+          "title": "RANZCOG: Miscarriage, Recurrent Miscarriage and Ectopic Pregnancy",
+          "quote": "For women with tubal ectopic pregnancy salpingectomy should be recommended instead of salpingotomy"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2016/may/early-pregnancy-bleeding",
+          "title": "RACGP AFP: Early pregnancy bleeding",
+          "quote": "An adnexal mass is the most common ultrasound finding in ectopic pregnancies, present in >88% of cases."
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0033/139947/g-epl.pdf",
+          "title": "Queensland Clinical Guideline: Early pregnancy loss",
+          "quote": "Methotrexate 50 mg/m^2 BSA IM injection (rounded to the nearest 5 mg)"
+        }
+      ],
+      "reviewed": false,
+      "format": "mx",
+      "condition": "Ectopic Pregnancy",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "ruptured-ovarian-cyst--presentation",
+      "group": "Women's health",
+      "cluster": "Ruptured Ovarian Cyst",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Ruptured ovarian cyst: what are the high-yield symptoms and examination signs?",
+      "items": [
+        {
+          "short": "Sudden-onset unilateral lower abdominal pain",
+          "detail": "Sudden, sharp, one-sided iliac fossa or pelvic pain in a woman of reproductive age. Pain is often worse on the right.",
+          "accept": [
+            "sudden severe one-sided pelvic pain",
+            "acute unilateral iliac fossa pain"
+          ]
+        },
+        {
+          "short": "Onset during exercise or intercourse",
+          "detail": "Pain typically starts during physical activity, exercise or sexual intercourse.",
+          "accept": [
+            "post-coital pain onset",
+            "pain after sex or exertion"
+          ]
+        },
+        {
+          "short": "Mid-cycle or luteal phase timing",
+          "detail": "Usually a corpus luteum or follicular cyst, so it often happens around ovulation or in the second half of the cycle (about days 20–26).",
+          "accept": [
+            "second half of cycle",
+            "corpus luteum phase",
+            "after ovulation"
+          ]
+        },
+        {
+          "short": "Lower abdominal tenderness with peritonism",
+          "detail": "Pelvic or iliac fossa tenderness, with guarding and rebound tenderness. This comes from blood or cyst fluid irritating the peritoneum.",
+          "accept": [
+            "guarding and rebound",
+            "peritonism",
+            "localised peritonitis"
+          ]
+        },
+        {
+          "short": "Cervical excitation and adnexal tenderness",
+          "detail": "On bimanual examination: cervical motion tenderness, one-sided adnexal tenderness, and sometimes a palpable adnexal mass.",
+          "accept": [
+            "cervical motion tenderness",
+            "CMT",
+            "adnexal tenderness"
+          ]
+        },
+        {
+          "short": "Shoulder tip pain",
+          "detail": "Referred pain from blood under the diaphragm. It points to a significant haemoperitoneum.",
+          "accept": [
+            "referred shoulder pain",
+            "diaphragmatic irritation"
+          ]
+        },
+        {
+          "short": "Signs of hypovolaemic shock (late)",
+          "detail": "Pallor, tachycardia, tachypnoea, hypotension and altered consciousness mean major haemoperitoneum. Tachycardia comes before hypotension.",
+          "accept": [
+            "haemodynamic instability",
+            "tachycardia and hypotension",
+            "shock"
+          ]
+        },
+        {
+          "short": "Anticoagulation or bleeding disorder",
+          "detail": "Classic risk factor for bleeding heavily after rupture. Examples: warfarin or DOAC use, von Willebrand disease.",
+          "accept": [
+            "on anticoagulants",
+            "coagulopathy",
+            "von Willebrand disease"
+          ]
+        }
+      ],
+      "explanation": "Most ruptures are physiological corpus luteum events that settle on their own. The red flags are shoulder tip pain, tachycardia and a falling Hb. Together they mean haemoperitoneum, and the patient may need theatre.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Ovarian-Cyst-Accident.pdf",
+          "title": "Ovarian Cyst Accidents (KEMH / WNHS clinical guideline)",
+          "quote": "Onset may occur during physical activity including exercise and sexual intercourse."
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/symptoms/cysts",
+          "title": "Cysts – healthdirect",
+          "quote": "causes sudden severe pain in one side of your lower abdomen (tummy)"
+        },
+        {
+          "url": "https://metronorth.health.qld.gov.au/wp-content/uploads/2017/10/Gynaecology-Referral-Guidelines.pdf",
+          "title": "Metro North Hospital and Health Service Gynaecology Referral Guidelines",
+          "quote": "If any of the following are present or suspected arrange immediate transfer to the emergency department."
+        }
+      ],
+      "reviewed": false,
+      "format": "presentation",
+      "condition": "Ruptured Ovarian Cyst",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "ruptured-ovarian-cyst--ddx",
+      "group": "Women's health",
+      "cluster": "Ruptured Ovarian Cyst",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 24-year-old woman presents with sudden severe right iliac fossa pain that began during intercourse. She is on day 22 of her cycle. She is mildly tachycardic and has right adnexal tenderness with cervical excitation. What are your top differential diagnoses?",
+      "items": [
+        {
+          "short": "Ruptured ovarian (corpus luteum) cyst",
+          "detail": "Most likely. Sudden pain during intercourse in the luteal phase, negative β-hCG, adnexal cyst with free fluid in the pouch of Douglas on TVUS.",
+          "accept": [
+            "ruptured haemorrhagic ovarian cyst",
+            "ruptured corpus luteum cyst",
+            "ruptured ovarian cyst"
+          ]
+        },
+        {
+          "short": "Ruptured ectopic pregnancy",
+          "detail": "Positive β-hCG, possibly with amenorrhoea or PV bleeding. No intrauterine pregnancy on TVUS. Must be excluded first.",
+          "accept": [
+            "ectopic pregnancy",
+            "tubal ectopic"
+          ]
+        },
+        {
+          "short": "Ovarian (adnexal) torsion",
+          "detail": "Colicky or intermittent pain with prominent nausea and vomiting. Enlarged oedematous ovary with reduced or absent Doppler flow. Needs urgent laparoscopy.",
+          "accept": [
+            "adnexal torsion",
+            "torsion of ovary"
+          ]
+        },
+        {
+          "short": "Acute appendicitis",
+          "detail": "Gradual central pain that moves to the RIF, with anorexia and low-grade fever. Raised WCC and CRP. Normal adnexa on imaging.",
+          "accept": [
+            "appendicitis"
+          ]
+        },
+        {
+          "short": "Pelvic inflammatory disease or tubo-ovarian abscess",
+          "detail": "Fever, vaginal discharge, bilateral adnexal tenderness, raised CRP and positive STI swabs. Onset is gradual, not sudden.",
+          "accept": [
+            "PID",
+            "tubo-ovarian abscess",
+            "salpingitis"
+          ]
+        },
+        {
+          "short": "Renal or ureteric colic",
+          "detail": "Colicky loin-to-groin pain, restless patient, haematuria on urinalysis, no peritonism or cervical excitation. CT KUB confirms.",
+          "accept": [
+            "ureteric calculus",
+            "kidney stone",
+            "renal colic"
+          ]
+        }
+      ],
+      "explanation": "The trap: ruptured corpus luteum and ruptured ectopic look the same clinically and on ultrasound, since both cause adnexal mass plus haemoperitoneum. β-hCG is the deciding test. A corpus luteum can also rupture in early pregnancy, so a positive test does not exclude a cyst.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Ovarian-Cyst-Accident.pdf",
+          "title": "Ovarian Cyst Accidents (KEMH / WNHS clinical guideline)",
+          "quote": "Onset may occur during physical activity including exercise and sexual intercourse."
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/symptoms/cysts",
+          "title": "Cysts – healthdirect",
+          "quote": "causes sudden severe pain in one side of your lower abdomen (tummy)"
+        },
+        {
+          "url": "https://metronorth.health.qld.gov.au/wp-content/uploads/2017/10/Gynaecology-Referral-Guidelines.pdf",
+          "title": "Metro North Hospital and Health Service Gynaecology Referral Guidelines",
+          "quote": "If any of the following are present or suspected arrange immediate transfer to the emergency department."
+        }
+      ],
+      "reviewed": false,
+      "format": "ddx",
+      "condition": "Ruptured Ovarian Cyst",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "ruptured-ovarian-cyst--ix",
+      "group": "Women's health",
+      "cluster": "Ruptured Ovarian Cyst",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Ruptured ovarian cyst: what investigations would you order, and which one is diagnostic?",
+      "items": [
+        {
+          "short": "Transvaginal pelvic ultrasound with Doppler",
+          "detail": "Diagnostic: adnexal cyst (a thick-walled, crenulated corpus luteum with echogenic clot) plus free fluid or haemoperitoneum in the pouch of Douglas. Doppler flow to the ovary helps exclude torsion.",
+          "accept": [
+            "TVUS",
+            "pelvic ultrasound",
+            "transvaginal ultrasound"
+          ]
+        },
+        {
+          "short": "Urine or serum β-hCG",
+          "detail": "Do this first in every case to exclude ectopic pregnancy. Quantitative serum β-hCG if the urine test is positive.",
+          "accept": [
+            "pregnancy test",
+            "beta hCG",
+            "bHCG"
+          ]
+        },
+        {
+          "short": "FBC with serial haemoglobin",
+          "detail": "Baseline Hb, then repeat to detect ongoing bleeding. A falling Hb points to surgery. WCC helps separate this from infective causes.",
+          "accept": [
+            "full blood count",
+            "serial Hb"
+          ]
+        },
+        {
+          "short": "Group and hold or crossmatch",
+          "detail": "Send early in case transfusion is needed. Crossmatch if unstable or there is a large haemoperitoneum.",
+          "accept": [
+            "group and screen",
+            "G&H",
+            "crossmatch"
+          ]
+        },
+        {
+          "short": "Coagulation profile",
+          "detail": "INR/APTT (and DOAC levels if relevant) to look for anticoagulation or a bleeding disorder that is driving the haemorrhage.",
+          "accept": [
+            "coags",
+            "INR and APTT"
+          ]
+        },
+        {
+          "short": "Bedside FAST",
+          "detail": "In an unstable patient: free fluid in Morison's pouch or the pelvis shows haemoperitoneum and speeds the decision to go to theatre.",
+          "accept": [
+            "FAST scan",
+            "eFAST",
+            "bedside ultrasound"
+          ]
+        },
+        {
+          "short": "Urinalysis, CRP and STI swabs",
+          "detail": "Look for alternative diagnoses: haematuria (renal colic), UTI, and PID (chlamydia/gonorrhoea NAAT, raised CRP).",
+          "accept": [
+            "urine dipstick",
+            "high vaginal swabs",
+            "chlamydia and gonorrhoea PCR"
+          ]
+        },
+        {
+          "short": "CT abdomen and pelvis if uncertain",
+          "detail": "Used when ultrasound is inconclusive or appendicitis is still possible. Acute haemoperitoneum appears as high-attenuation free fluid.",
+          "accept": [
+            "CT scan",
+            "CT abdo pelvis"
+          ]
+        }
+      ],
+      "explanation": "Order β-hCG before anything else. A ruptured ovarian cyst is a diagnosis you make only after excluding ectopic pregnancy. Ultrasound confirms cyst plus free fluid, but only laparoscopy gives a definitive answer if doubt remains.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Ovarian-Cyst-Accident.pdf",
+          "title": "Ovarian Cyst Accidents (KEMH / WNHS clinical guideline)",
+          "quote": "Onset may occur during physical activity including exercise and sexual intercourse."
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/symptoms/cysts",
+          "title": "Cysts – healthdirect",
+          "quote": "causes sudden severe pain in one side of your lower abdomen (tummy)"
+        },
+        {
+          "url": "https://metronorth.health.qld.gov.au/wp-content/uploads/2017/10/Gynaecology-Referral-Guidelines.pdf",
+          "title": "Metro North Hospital and Health Service Gynaecology Referral Guidelines",
+          "quote": "If any of the following are present or suspected arrange immediate transfer to the emergency department."
+        }
+      ],
+      "reviewed": false,
+      "format": "ix",
+      "condition": "Ruptured Ovarian Cyst",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "ruptured-ovarian-cyst--mx",
+      "group": "Women's health",
+      "cluster": "Ruptured Ovarian Cyst",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Ruptured ovarian cyst: what is your first-line management if she is haemodynamically stable, and what do you do if she is unstable or her bleeding persists?",
+      "items": [
+        {
+          "short": "ABCDE assessment, IV access and bloods",
+          "detail": "Two large-bore IV cannulas. Send FBC, group and hold or crossmatch, coags and β-hCG. Keep nil by mouth until surgery is ruled out.",
+          "accept": [
+            "resuscitation assessment",
+            "2 large-bore cannulae",
+            "NBM"
+          ]
+        },
+        {
+          "short": "Analgesia: paracetamol plus titrated IV opioid",
+          "detail": "Paracetamol 1 g PO/IV 6-hourly (max 4 g/day). Morphine IV 2.5–5 mg increments titrated to pain. Antiemetic as needed. Caution with NSAIDs if bleeding.",
+          "accept": [
+            "paracetamol",
+            "morphine",
+            "IV opioid analgesia"
+          ]
+        },
+        {
+          "short": "Stable: conservative management with observation",
+          "detail": "Most settle on their own. Admit or observe with serial vital signs, repeat Hb and abdominal review. Discharge once pain is controlled and Hb is stable.",
+          "accept": [
+            "expectant management",
+            "observe with serial Hb",
+            "watch and wait"
+          ]
+        },
+        {
+          "short": "Unstable: fluid and blood resuscitation",
+          "detail": "Crystalloid bolus, then blood products. Activate the massive transfusion protocol if shocked. Correct coagulopathy or reverse anticoagulants.",
+          "accept": [
+            "blood transfusion",
+            "MTP",
+            "reverse anticoagulation"
+          ]
+        },
+        {
+          "short": "Urgent gynaecology referral for laparoscopy",
+          "detail": "Emergency laparoscopy (haemostasis or cystectomy, washout, preserve the ovary) if unstable, Hb falling, large haemoperitoneum, or torsion/ectopic can't be excluded.",
+          "accept": [
+            "emergency laparoscopy",
+            "diagnostic laparoscopy",
+            "theatre",
+            "gynae referral"
+          ]
+        }
+      ],
+      "explanation": "The key decision is based on haemodynamics, not cyst size. Stable patients get analgesia and observation with serial Hb. Instability or a falling Hb means resuscitation and laparoscopy. Anticoagulated patients need their anticoagulation reversed.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Ovarian-Cyst-Accident.pdf",
+          "title": "Ovarian Cyst Accidents (KEMH / WNHS clinical guideline)",
+          "quote": "Onset may occur during physical activity including exercise and sexual intercourse."
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/symptoms/cysts",
+          "title": "Cysts – healthdirect",
+          "quote": "causes sudden severe pain in one side of your lower abdomen (tummy)"
+        },
+        {
+          "url": "https://metronorth.health.qld.gov.au/wp-content/uploads/2017/10/Gynaecology-Referral-Guidelines.pdf",
+          "title": "Metro North Hospital and Health Service Gynaecology Referral Guidelines",
+          "quote": "If any of the following are present or suspected arrange immediate transfer to the emergency department."
+        }
+      ],
+      "reviewed": false,
+      "format": "mx",
+      "condition": "Ruptured Ovarian Cyst",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "sexually-transmitted-infection--presentation",
+      "group": "Women's health",
+      "cluster": "Sexually Transmitted Infection",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Sexually transmitted infections: what symptoms and signs point to each of these: chlamydia, gonorrhoea, syphilis, genital herpes, trichomoniasis, genital warts, and pelvic inflammatory disease (PID) as a complication?",
+      "items": [
+        {
+          "short": "Gonorrhoea: copious purulent urethral discharge",
+          "detail": "Sudden dysuria and heavy purulent penile discharge 1–10 days after exposure. Penile infection is symptomatic in 85–90%, but vaginal infection is asymptomatic in about 80%.",
+          "accept": [
+            "gonococcal urethritis",
+            "purulent discharge and dysuria",
+            "the clap"
+          ]
+        },
+        {
+          "short": "Chlamydia: often asymptomatic, mild dysuria/discharge",
+          "detail": "Men: scant clear urethral discharge and dysuria. Women: postcoital or intermenstrual bleeding, discharge, and a friable cervix with mucopurulent cervicitis.",
+          "accept": [
+            "non-gonococcal urethritis",
+            "NGU",
+            "postcoital bleeding",
+            "cervicitis"
+          ]
+        },
+        {
+          "short": "Genital herpes: painful vesicles and ulcers",
+          "detail": "Clusters of painful vesicles that break into shallow ulcers, with tender inguinal nodes. A first episode can bring fever, malaise and severe dysuria or urinary retention.",
+          "accept": [
+            "HSV",
+            "painful genital ulcers",
+            "herpes simplex"
+          ]
+        },
+        {
+          "short": "Syphilis: painless chancre, then palm/sole rash",
+          "detail": "Primary: a single painless, indurated (hard-edged) ulcer with rubbery, non-tender nodes. Secondary: rash on the palms and soles, condylomata lata, mucous patches, and systemic upset.",
+          "accept": [
+            "primary syphilis",
+            "chancre",
+            "secondary syphilis",
+            "Treponema pallidum"
+          ]
+        },
+        {
+          "short": "PID: pelvic pain, cervical motion tenderness",
+          "detail": "Lower abdominal pain, deep dyspareunia, abnormal bleeding or discharge, cervical motion and adnexal tenderness, ± fever. Usually caused by chlamydia or gonorrhoea.",
+          "accept": [
+            "pelvic inflammatory disease",
+            "cervical excitation",
+            "adnexal tenderness"
+          ]
+        },
+        {
+          "short": "Trichomoniasis: frothy yellow-green offensive discharge",
+          "detail": "Itchy vulvovaginitis with frothy, offensive discharge and a 'strawberry cervix' (red punctate spots on the cervix). Men are usually asymptomatic.",
+          "accept": [
+            "Trichomonas vaginalis",
+            "trich",
+            "strawberry cervix"
+          ]
+        },
+        {
+          "short": "Genital warts: painless papillomatous lumps",
+          "detail": "Painless, flesh-coloured, cauliflower-like papules on the genitals or around the anus, caused by HPV types 6 and 11.",
+          "accept": [
+            "anogenital warts",
+            "condylomata acuminata",
+            "HPV"
+          ]
+        }
+      ],
+      "explanation": "Most STIs cause no symptoms, especially in women and at the throat or rectum, so a normal examination does not rule one out: test according to the sexual history. A classic exam contrast: a painless ulcer suggests syphilis, a painful ulcer suggests herpes.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/syndromes/urethritis-penile/",
+          "title": "Urethritis – penile (Australian STI Management Guidelines)",
+          "quote": "indicates a sexually transmitted infection (STI) rather than a urinary tract infection (UTI) until proven otherwise"
+        },
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/gonorrhoea/",
+          "title": "Gonorrhoea (Australian STI Management Guidelines)",
+          "quote": "Ceftriaxone 500 mg IMI, stat. in 2 mL 1% lignocaine PLUS Azithromycin 1 g PO, stat."
+        },
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/chlamydia/",
+          "title": "Chlamydia (Australian STI Management Guidelines)",
+          "quote": "Advise no sexual contact for 7 days after treatment is commenced"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/services/primary+and+specialised+services/sexual+health+services/adelaide+sexual+health+centre/sexually+transmitted+infections+for+health+professionals/notifiable+stis+and+partner+notification",
+          "title": "Notifiable STIs and partner notification (SA Health)",
+          "quote": "so that sexual partners from the last six months can get any necessary testing and treatment"
+        }
+      ],
+      "reviewed": false,
+      "format": "presentation",
+      "condition": "Sexually Transmitted Infection",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "sexually-transmitted-infection--ddx",
+      "group": "Women's health",
+      "cluster": "Sexually Transmitted Infection",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 24-year-old man has had 4 days of burning dysuria and a copious yellow urethral discharge. A week ago he had unprotected sex with a new partner. You can see pus at the meatus. There are no genital ulcers and his scrotum is normal. What are your top differential diagnoses?",
+      "items": [
+        {
+          "short": "Gonococcal urethritis (gonorrhoea)",
+          "detail": "Most likely: short incubation (1–10 days) and copious purulent discharge. A Gram stain shows Gram-negative intracellular diplococci.",
+          "accept": [
+            "gonorrhoea",
+            "Neisseria gonorrhoeae urethritis",
+            "STI urethritis"
+          ]
+        },
+        {
+          "short": "Chlamydial urethritis (NGU)",
+          "detail": "Usually milder, with scant, clear or mucoid discharge and a longer incubation. Often co-exists with gonorrhoea, so always test for both.",
+          "accept": [
+            "chlamydia",
+            "non-gonococcal urethritis",
+            "Chlamydia trachomatis"
+          ]
+        },
+        {
+          "short": "Mycoplasma genitalium urethritis",
+          "detail": "Non-gonococcal urethritis that persists or recurs after doxycycline. Confirmed by M. genitalium NAAT with resistance testing.",
+          "accept": [
+            "M. genitalium",
+            "Mgen",
+            "persistent NGU"
+          ]
+        },
+        {
+          "short": "Trichomonas or HSV urethritis",
+          "detail": "Consider when NAAT for chlamydia and gonorrhoea is negative. HSV causes very severe dysuria, often with genital ulcers. Both are tested by NAAT on first-pass urine.",
+          "accept": [
+            "trichomoniasis",
+            "herpes urethritis",
+            "adenovirus urethritis"
+          ]
+        },
+        {
+          "short": "Urinary tract infection",
+          "detail": "Rare in young men. Frequency and urgency without urethral discharge; MSU shows pyuria and growth of a uropathogen. In a man, treat dysuria as an STI until proven otherwise.",
+          "accept": [
+            "UTI",
+            "cystitis",
+            "prostatitis"
+          ]
+        }
+      ],
+      "explanation": "The trap is diagnosing a UTI in a young man with dysuria. Australian guidance treats dysuria in a penis as an STI until proven otherwise, and gonorrhoea and chlamydia often occur together.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/syndromes/urethritis-penile/",
+          "title": "Urethritis – penile (Australian STI Management Guidelines)",
+          "quote": "indicates a sexually transmitted infection (STI) rather than a urinary tract infection (UTI) until proven otherwise"
+        },
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/gonorrhoea/",
+          "title": "Gonorrhoea (Australian STI Management Guidelines)",
+          "quote": "Ceftriaxone 500 mg IMI, stat. in 2 mL 1% lignocaine PLUS Azithromycin 1 g PO, stat."
+        },
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/chlamydia/",
+          "title": "Chlamydia (Australian STI Management Guidelines)",
+          "quote": "Advise no sexual contact for 7 days after treatment is commenced"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/services/primary+and+specialised+services/sexual+health+services/adelaide+sexual+health+centre/sexually+transmitted+infections+for+health+professionals/notifiable+stis+and+partner+notification",
+          "title": "Notifiable STIs and partner notification (SA Health)",
+          "quote": "so that sexual partners from the last six months can get any necessary testing and treatment"
+        }
+      ],
+      "reviewed": false,
+      "format": "ddx",
+      "condition": "Sexually Transmitted Infection",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "sexually-transmitted-infection--ix",
+      "group": "Women's health",
+      "cluster": "Sexually Transmitted Infection",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Sexually transmitted infection (suspected urethritis or cervicitis): what investigations would you order, and which one is diagnostic?",
+      "items": [
+        {
+          "short": "NAAT (PCR) for chlamydia and gonorrhoea",
+          "detail": "Diagnostic: a positive NAAT. Men: first-pass urine (first 20 mL). Women: vaginal or endocervical swab. Add M. genitalium for urethritis.",
+          "accept": [
+            "PCR",
+            "first void urine PCR",
+            "first pass urine",
+            "self-collected vaginal swab"
+          ]
+        },
+        {
+          "short": "Gonococcal culture swab before antibiotics",
+          "detail": "Urethral or endocervical swab for culture and antibiotic sensitivities (resistance is rising), taken when there is discharge. Gram stain may show Gram-negative intracellular diplococci.",
+          "accept": [
+            "urethral swab MC&S",
+            "gonorrhoea culture",
+            "Gram stain"
+          ]
+        },
+        {
+          "short": "Throat and anorectal swabs (NAAT)",
+          "detail": "Sampled according to the sexual history. Men who have sex with men should have all three sites tested (throat, anorectum, first-pass urine), even without symptoms.",
+          "accept": [
+            "pharyngeal swab",
+            "rectal swab",
+            "three-site testing"
+          ]
+        },
+        {
+          "short": "HIV and syphilis serology",
+          "detail": "Part of a full STI screen for everyone diagnosed with an STI. Repeat after the window period if exposure was recent.",
+          "accept": [
+            "HIV Ag/Ab",
+            "syphilis serology",
+            "TPHA/RPR",
+            "BBV screen"
+          ]
+        },
+        {
+          "short": "Hepatitis B (± hepatitis A/C) serology",
+          "detail": "Check HBV immunity or infection (HBsAg, anti-HBs, anti-HBc). Add hepatitis C if there is injecting drug use or HIV. Hepatitis A for men who have sex with men.",
+          "accept": [
+            "hepatitis serology",
+            "HBsAg",
+            "BBV screen"
+          ]
+        },
+        {
+          "short": "Pregnancy test (urine β-hCG)",
+          "detail": "For anyone who could be pregnant, because it changes treatment (avoid doxycycline) and follow-up (test of cure).",
+          "accept": [
+            "urine hCG",
+            "beta-hCG",
+            "UPT"
+          ]
+        },
+        {
+          "short": "Swab any ulcer for HSV/syphilis PCR",
+          "detail": "If an ulcer is present, swab its base for HSV and Treponema pallidum PCR.",
+          "accept": [
+            "ulcer swab",
+            "herpes PCR",
+            "syphilis PCR"
+          ]
+        }
+      ],
+      "explanation": "Take the gonococcal culture before giving antibiotics, because NAAT gives no antibiotic sensitivities. NAAT can stay positive for 3–4 weeks after treatment, so do not retest earlier than about 4 weeks.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/syndromes/urethritis-penile/",
+          "title": "Urethritis – penile (Australian STI Management Guidelines)",
+          "quote": "indicates a sexually transmitted infection (STI) rather than a urinary tract infection (UTI) until proven otherwise"
+        },
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/gonorrhoea/",
+          "title": "Gonorrhoea (Australian STI Management Guidelines)",
+          "quote": "Ceftriaxone 500 mg IMI, stat. in 2 mL 1% lignocaine PLUS Azithromycin 1 g PO, stat."
+        },
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/chlamydia/",
+          "title": "Chlamydia (Australian STI Management Guidelines)",
+          "quote": "Advise no sexual contact for 7 days after treatment is commenced"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/services/primary+and+specialised+services/sexual+health+services/adelaide+sexual+health+centre/sexually+transmitted+infections+for+health+professionals/notifiable+stis+and+partner+notification",
+          "title": "Notifiable STIs and partner notification (SA Health)",
+          "quote": "so that sexual partners from the last six months can get any necessary testing and treatment"
+        }
+      ],
+      "reviewed": false,
+      "format": "ix",
+      "condition": "Sexually Transmitted Infection",
+      "source_checked": true,
+      "searches": 8
+    },
+    {
+      "id": "sexually-transmitted-infection--mx",
+      "group": "Women's health",
+      "cluster": "Sexually Transmitted Infection",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Uncomplicated chlamydia and gonorrhoea: what are the first-line drugs for each (dose, route, duration), and what advice, contact tracing and follow-up are part of first-line care?",
+      "items": [
+        {
+          "short": "Doxycycline for chlamydia",
+          "detail": "100 mg orally twice daily for 7 days (21 days if symptomatic anorectal infection). Azithromycin 1 g stat if adherence is poor or the patient is pregnant.",
+          "accept": [
+            "doxy",
+            "azithromycin 1 g alternative"
+          ]
+        },
+        {
+          "short": "Ceftriaxone plus azithromycin for gonorrhoea",
+          "detail": "Ceftriaxone 500 mg IM stat in 2 mL 1% lignocaine, plus azithromycin 1 g orally stat. Give empirically when there is purulent urethritis.",
+          "accept": [
+            "IM ceftriaxone + azithro",
+            "dual therapy",
+            "Rocephin plus azithromycin"
+          ]
+        },
+        {
+          "short": "No sex for 7 days",
+          "detail": "Until 7 days after treatment starts, or until the course is finished and symptoms have resolved (whichever is later), and until partners are treated. Use condoms afterwards.",
+          "accept": [
+            "abstain",
+            "sexual abstinence",
+            "condoms"
+          ]
+        },
+        {
+          "short": "Partner notification / contact tracing",
+          "detail": "Contact partners from the last 6 months for testing and treatment. Sexual health services or a GP can help.",
+          "accept": [
+            "contact tracing",
+            "partner notification",
+            "treat partners"
+          ]
+        },
+        {
+          "short": "Full STI screen and vaccination",
+          "detail": "Check HIV, syphilis and hepatitis B serology. Offer hepatitis B (and HPV or hepatitis A where eligible) vaccination, plus safe-sex counselling.",
+          "accept": [
+            "STI screen",
+            "BBV screen",
+            "hep B vaccine"
+          ]
+        },
+        {
+          "short": "Notify public health",
+          "detail": "Gonorrhoea, syphilis and HIV are notifiable. In SA, doctors notify chlamydia only if the patient is 16 or younger.",
+          "accept": [
+            "notifiable disease",
+            "notification"
+          ]
+        },
+        {
+          "short": "Retest at 3 months",
+          "detail": "Retest for reinfection 3 months after treatment. Do a test of cure (NAAT at least 4 weeks after treatment) if pregnant, if symptoms persist, or after azithromycin for rectal chlamydia.",
+          "accept": [
+            "test of reinfection",
+            "test of cure",
+            "follow-up NAAT"
+          ]
+        }
+      ],
+      "explanation": "Give gonorrhoea treatment as IM ceftriaxone with azithromycin: Australian guidance says ceftriaxone alone should not be used outside specialist centres. Doxycycline, not azithromycin, is now first-line for chlamydia.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/syndromes/urethritis-penile/",
+          "title": "Urethritis – penile (Australian STI Management Guidelines)",
+          "quote": "indicates a sexually transmitted infection (STI) rather than a urinary tract infection (UTI) until proven otherwise"
+        },
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/gonorrhoea/",
+          "title": "Gonorrhoea (Australian STI Management Guidelines)",
+          "quote": "Ceftriaxone 500 mg IMI, stat. in 2 mL 1% lignocaine PLUS Azithromycin 1 g PO, stat."
+        },
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/chlamydia/",
+          "title": "Chlamydia (Australian STI Management Guidelines)",
+          "quote": "Advise no sexual contact for 7 days after treatment is commenced"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/services/primary+and+specialised+services/sexual+health+services/adelaide+sexual+health+centre/sexually+transmitted+infections+for+health+professionals/notifiable+stis+and+partner+notification",
+          "title": "Notifiable STIs and partner notification (SA Health)",
+          "quote": "so that sexual partners from the last six months can get any necessary testing and treatment"
+        }
+      ],
+      "reviewed": false,
+      "format": "mx",
+      "condition": "Sexually Transmitted Infection",
+      "source_checked": true,
+      "searches": 8
+    }
+  ]
+}

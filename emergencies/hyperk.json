@@ -1,0 +1,123 @@
+{
+  "id": "emergency_hyperk",
+  "key": "hyperk",
+  "name": "Severe hyperkalaemia",
+  "type": "structured",
+  "group": "Medicine",
+  "stems": [
+    "A 68-year-old man with stage 4 CKD is in the ED with 2 days of generalised weakness. He takes ramipril and spironolactone and recently started ibuprofen for knee pain. HR 42, BP 98/60, RR 20, SpO2 96% RA, GCS 15, BGL 6.1. VBG potassium 7.6 mmol/L. ECG shows peaked T waves and a broad QRS. Assess and manage him using an A–E approach.",
+    "You are the ward intern called to a 58-year-old woman on day 2 after a laparotomy. She is oliguric and newly lethargic. She takes perindopril, and trimethoprim was started for a UTI. HR 48 with a slow junctional rhythm, BP 92/55, RR 24, SpO2 93% RA, GCS 14. Lab potassium 7.2 mmol/L, creatinine 410 µmol/L. Assess and manage her using an A–E approach.",
+    "A 45-year-old man on haemodialysis arrives by ambulance after missing two dialysis sessions. He feels weak and has palpitations. HR 50, BP 150/90, RR 22, SpO2 91% RA with basal crackles, GCS 15. VBG potassium 7.9 mmol/L. ECG shows absent P waves and a wide QRS. Assess and manage him using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is severe hyperkalaemia with ECG changes: an emergency",
+        "Put out a MET call",
+        "Call the senior and the renal team early",
+        "Continuous cardiac monitoring",
+        "Defibrillator pads on, ready for an arrest"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Airway patent, patient talking"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "Check RR, SpO2 and chest for crackles",
+        "Oxygen if SpO2 below 92%, target 92–96%"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "Check HR and BP, looking for bradycardia",
+        "Urgent 12-lead ECG",
+        "Look for peaked T waves, absent P waves, wide QRS",
+        "IV cannula into a large vein",
+        "VBG for an immediate potassium",
+        "Bloods: UEC, CK, FBC, non-haemolysed lab potassium"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "Check GCS",
+        "Check BGL before giving insulin",
+        "Assess for muscle weakness"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Assess fluid status",
+        "Check urine output and keep a fluid balance chart",
+        "Review the medication chart for causative drugs",
+        "IV fluids if volume depleted"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Calcium gluconate 10% 30 mL IV over 5–10 minutes",
+        "Or calcium chloride 10% 10 mL if peri-arrest",
+        "Repeat ECG; repeat calcium if changes persist",
+        "Actrapid 10 units IV with 50 mL 50% glucose",
+        "Salbutamol 10 mg nebulised",
+        "Stop ACE inhibitor, spironolactone, NSAIDs and trimethoprim"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "BGL every 30 min for 2 h, then hourly to 6 h",
+        "Repeat potassium at 1–2 h and 2–4 h",
+        "Urgent dialysis if refractory, via the renal team",
+        "Resonium only to remove potassium after the acute phase",
+        "Admit to a monitored bed, HDU or ICU",
+        "Restart RAAS inhibitors once potassium is below 5.5"
+      ]
+    }
+  ],
+  "pearls": [
+    "Calcium does not lower potassium. It protects the heart for only 30–60 minutes, so the insulin and glucose must follow straight away.",
+    "Insulin always goes with glucose. Check BGL before giving it, and use 5 units if CKD stage 4–5 or weight under 50 kg. Hypoglycaemia can occur hours later.",
+    "Resins (Resonium) and bicarbonate are not acute treatments. Give bicarbonate only for metabolic acidosis, and use dialysis for refractory hyperkalaemia.",
+    "Always repeat the potassium after treatment, because it rebounds once the shift therapies wear off."
+  ],
+  "sources": [
+    {
+      "url": "https://australianprescriber.tg.org.au/articles/management-of-acute-hyperkalaemia-evidence-practice-and-pitfalls.html",
+      "title": "Management of acute hyperkalaemia: evidence, practice and pitfalls - Australian Prescriber",
+      "quote": "Recent guidelines recommend 30 mL (6.6 mmol elemental calcium) to eliminate under-dosing risks."
+    },
+    {
+      "url": "https://www.anzcor.org/home/adult-advanced-life-support/guideline-11-5-medications-in-adult-cardiac-arrest",
+      "title": "ANZCOR Guideline 11.5 – Medications in Adult Cardiac Arrest",
+      "quote": "An alternative is 30mL calcium gluconate (30mL of 10% calcium gluconate = 6.6 mmol Ca ions)."
+    },
+    {
+      "url": "https://www.health.qld.gov.au/clinical-practice/guidelines-procedures/medicines/safety/electrolyte-disturbances/hyper",
+      "title": "Prescribing guidelines for HYPER-electrolyte disturbances in adults (Queensland Health)",
+      "quote": "glucose 50% 50 mL with 5–10 units of insulin (e.g. Actrapid® or NovoRapid®) IV over 5 minutes."
+    },
+    {
+      "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/ManagementofHyperkalaemiainAdults.pdf",
+      "title": "Management of Hyperkalaemia in Adults (RHW CLIN168, SESLHD)",
+      "quote": "Consider dialysis when hyperkalaemia is not responsive to the above measures"
+    },
+    {
+      "url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Hyperkalaemia-Guideline.pdf?thn=0",
+      "title": "WACHS Hyperkalaemia Guideline (Version 1.01, 2024)",
+      "quote": "Seek senior medical staff / renal team advice early"
+    }
+  ],
+  "version_note": "I could not find a public SA Health adult hyperkalaemia guideline, so this checklist uses the following sources instead. (1) Australian Prescriber, 'Management of acute hyperkalaemia: evidence, practice and pitfalls', for the 30 mL calcium gluconate dose, salbutamol 10–20 mg, the dextrose and BGL monitoring schedule, the potassium recheck timing and the limited role of binders and bicarbonate. (2) ANZCOR Guideline 11.5 (CoSTR 2023) for the calcium chloride 10 mL or gluconate 30 mL equivalence. (3) Queensland Health HYPER-electrolyte prescribing guidelines for insulin 5–10 units with 50 mL 50% glucose, salbutamol 10 mg and withholding causative drugs. Queensland's calcium dose is lower, at one 10 mL ampoule repeated. (4) WACHS Hyperkalaemia Guideline v1.01 (April 2024). (5) SESLHD/RHW CLIN168 for Resonium 15 g orally 3–4 times a day and dialysis for refractory cases. Check your local SA Health or LHN protocol before the exam.",
+  "searches": 13,
+  "dropped_citations": []
+}

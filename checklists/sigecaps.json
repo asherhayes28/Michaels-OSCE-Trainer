@@ -1,0 +1,47 @@
+{
+  "id": "sigecaps",
+  "name": "SIGECAPS — depression screen",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "depression",
+    "low mood",
+    "mdd",
+    "mental_health",
+    "psychiatry",
+    "sad"
+  ],
+  "items": [
+    {
+      "letter": "S",
+      "label": "Sleep changes (insomnia or hypersomnia)"
+    },
+    {
+      "letter": "I",
+      "label": "Interest lost in usual activities (anhedonia)"
+    },
+    {
+      "letter": "G",
+      "label": "Guilt or feelings of worthlessness"
+    },
+    {
+      "letter": "E",
+      "label": "Energy low / fatigue"
+    },
+    {
+      "letter": "C",
+      "label": "Concentration difficulty / indecisiveness"
+    },
+    {
+      "letter": "A",
+      "label": "Appetite or weight change"
+    },
+    {
+      "letter": "P",
+      "label": "Psychomotor agitation or retardation"
+    },
+    {
+      "letter": "S",
+      "label": "Suicidal thoughts or thoughts of death"
+    }
+  ]
+}

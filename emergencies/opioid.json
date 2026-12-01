@@ -1,0 +1,130 @@
+{
+  "id": "emergency_opioid",
+  "key": "opioid",
+  "name": "Opioid overdose",
+  "type": "structured",
+  "group": "Psychiatry",
+  "stems": [
+    "A 28-year-old man is brought to a South Australian ED by friends. They found him unresponsive after he injected heroin. GCS 6, RR 6, SpO2 82% on room air, HR 58, BP 105/65, pupils pinpoint. Assess and manage him using an A–E approach.",
+    "A 72-year-old woman is on the orthopaedic ward on day 1 after a hip replacement, receiving oxycodone and PCA morphine. The nurse can barely rouse her. RR 7, SpO2 86% on 2 L nasal prongs, HR 60, BP 110/70, GCS 9, BGL 6.5. Assess and manage her using an A–E approach.",
+    "A 45-year-old woman on methadone is found drowsy at home by family, next to empty sustained-release oxycodone packets. GCS 8, RR 8, SpO2 85% on room air, HR 70, BP 100/60, pupils pinpoint. Assess and manage her using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is opioid toxicity with respiratory depression",
+        "Call a MET call",
+        "Continuous SpO2 and cardiac monitoring",
+        "Bring naloxone and a bag-valve-mask"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Assess airway: snoring, gurgling, gag reflex",
+        "Head tilt, chin lift or jaw thrust",
+        "Suction vomit and secretions",
+        "Oropharyngeal airway if tolerated"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "Respiratory rate 12 or less is respiratory depression",
+        "Look at SpO2 and for cyanosis",
+        "Bag-valve-mask ventilation with 15 L oxygen",
+        "Ventilate first, before giving naloxone"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "Heart rate, BP, capillary refill",
+        "IV cannula",
+        "Bloods: UEC, LFT, CK",
+        "12-lead ECG"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "GCS",
+        "Pupils: pinpoint miosis",
+        "BGL",
+        "Collateral history: co-ingested benzodiazepines or alcohol"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Look for injection track marks",
+        "Find and remove any fentanyl patches",
+        "Temperature: check for hypothermia"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Naloxone IV, 40 to 160 microgram increments, every 60 seconds",
+        "No IV access: naloxone 400–800 microgram IM",
+        "Target: RR above 10, SpO2 above 92% on room air",
+        "Aim for breathing, not full wakening",
+        "If re-sedates: infusion at two-thirds of reversal dose per hour",
+        "Paracetamol level for any deliberate ingestion"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "Observe at least 2 h after IV naloxone, 4 h after IM",
+        "Observe 4–6 hours after infusion stops",
+        "On naloxone infusion: admit to HDU or ICU",
+        "Mental health risk assessment if overdose was deliberate",
+        "Drug and alcohol team review",
+        "Take-home naloxone with training before discharge"
+      ]
+    }
+  ],
+  "pearls": [
+    "Oxygenate first: bag-valve-mask ventilation comes before and alongside naloxone.",
+    "Give small IV doses of naloxone and titrate to breathing (RR, SpO2), not wakefulness. Large boluses cause withdrawal, vomiting and aspiration.",
+    "Naloxone lasts only 45–70 minutes. Long-acting opioids (methadone, sustained-release oxycodone, nitazenes) can cause re-sedation, so repeat doses or an infusion may be needed.",
+    "Every deliberate overdose needs a paracetamol level. Every opioid overdose goes home with take-home naloxone."
+  ],
+  "sources": [
+    {
+      "url": "https://www.austin.org.au/Assets/Files/Opioids%20(not%20including%20Tramadol%20&%20Tapendatol)%20Guideline.Aug%202023%5B1%5D.pdf",
+      "title": "Austin Clinical Toxicology Service Guideline: Opioids (Aug 2023)",
+      "quote": "Observe ≥2 hours post IV naloxone bolus (4 hours for IM) & at least 4-6 hours post naloxone infusion"
+    },
+    {
+      "url": "https://www.austin.org.au/Assets/Files/Naloxone%20Guideline.August%202023_SG[1].pdf",
+      "title": "Austin Clinical Toxicology Service Guideline: Naloxone (Aug 2023)",
+      "quote": "Use the lowest dose possible to reverse respiratory depression – start low and titrate"
+    },
+    {
+      "url": "https://www.anzcor.org/home/adult-advanced-life-support/guideline-11-10-resuscitation-in-special-circumstances",
+      "title": "ANZCOR Guideline 11.10 Resuscitation in Special Circumstances",
+      "quote": "The initial doses of naloxone are 400 mcg IV, 800 mcg IM, 800 mcg SC or 2 mg IN."
+    },
+    {
+      "url": "https://www.mja.com.au/system/files/issues/212_04/mja250428.pdf",
+      "title": "Updated guidelines for the management of paracetamol poisoning in Australia and New Zealand (MJA 2020)",
+      "quote": "should be used to assess the need for acetylcysteine administration in all patients presenting with deliberate self-poisoning"
+    },
+    {
+      "url": "https://www.health.nsw.gov.au/sabs/Documents/2025-sn-021.pdf",
+      "title": "NSW Health Safety Notice 021/2025: Nitazenes",
+      "quote": "Supply take-home naloxone to people who use illicit drugs (including in vape liquid) on discharge following opioid poisoning."
+    },
+    {
+      "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/clinical+resources/clinical+programs+and+practice+guidelines/medicines+and+drugs/opioids/naloxone+-+preventing+and+responding+to+adverse+effects+of+opioids",
+      "title": "SA Health: Naloxone – preventing and responding to adverse effects of opioids",
+      "quote": "Naloxone is available without prescription."
+    }
+  ],
+  "version_note": "Naloxone titration, infusion and observation times follow the Austin Clinical Toxicology Service Opioids and Naloxone guidelines (August 2023). The 40 microgram increments are the Austin approach; NSW (SESLHD) uses 100–200 microgram IV doses, repeated every 2–3 minutes, and either approach is acceptable. The initial IM dose and the advice to ventilate before naloxone come from ANZCOR Guideline 11.10. NSW Health Safety Notice 021/2025 (nitazenes) asks for at least 4 hours of observation after the last naloxone dose, possibly longer. Paracetamol screening follows the ANZ paracetamol poisoning guideline (MJA 2020). Take-home naloxone follows the SA Health and Australian Government programs. The SA Health opioid-specific ED guideline and eTG were not accessible, so they were not used. Oxygen and other generic A–E steps are standard practice.",
+  "searches": 14,
+  "dropped_citations": []
+}

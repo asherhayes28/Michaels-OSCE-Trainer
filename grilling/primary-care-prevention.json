@@ -1,0 +1,4820 @@
+{
+  "group": "Primary care & prevention",
+  "cards": [
+    {
+      "id": "adult-vaccinations--influenza-vaccine-funded-groups",
+      "group": "Primary care & prevention",
+      "cluster": "Adult vaccinations",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which adults are eligible for free influenza vaccine under the National Immunisation Program?",
+      "items": [
+        {
+          "short": "Adults aged 65 and over",
+          "detail": "Annual dose; an enhanced (adjuvanted or high-dose) vaccine is preferred in this age group.",
+          "accept": [
+            "over 65s",
+            "people 65 or older",
+            "65-plus",
+            "anyone aged 65 and above"
+          ]
+        },
+        {
+          "short": "Pregnant women",
+          "detail": "At any trimester, in every pregnancy. Protects the mother and the infant for the first months of life.",
+          "accept": [
+            "pregnancy",
+            "anyone who is pregnant",
+            "pregnant people",
+            "women during pregnancy"
+          ]
+        },
+        {
+          "short": "Aboriginal and Torres Strait Islander people",
+          "detail": "Funded for all ages from 6 months, reflecting higher rates of severe disease.",
+          "accept": [
+            "Indigenous people",
+            "Indigenous Australians",
+            "First Nations people",
+            "ATSI people"
+          ]
+        },
+        {
+          "short": "Medical risk conditions",
+          "detail": "For example chronic heart, lung, kidney or neurological disease, diabetes and immunocompromise.",
+          "accept": [
+            "people with chronic medical conditions",
+            "high-risk medical conditions",
+            "comorbidities that increase the risk of severe flu",
+            "chronic illness like heart or lung disease, diabetes or immunosuppression"
+          ]
+        }
+      ],
+      "explanation": "Influenza vaccine is recommended every year for everyone aged 6 months and over. It is free for those at highest risk of severe disease. Ideally give it in autumn (April–May) before the season peaks.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "adult-vaccinations--pneumococcal-vaccine-adults",
+      "group": "Primary care & prevention",
+      "cluster": "Adult vaccinations",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which adults should receive funded pneumococcal vaccination in Australia?",
+      "items": [
+        {
+          "short": "Non-Indigenous adults aged 70+",
+          "detail": "Single dose of 20-valent conjugate vaccine (20vPCV, Prevenar 20) under the current NIP schedule.",
+          "accept": [
+            "all adults over 70",
+            "everyone aged 70 and over",
+            "over 70s",
+            "non-Indigenous people 70 and older"
+          ]
+        },
+        {
+          "short": "Aboriginal and Torres Strait Islander adults 50+",
+          "detail": "Vaccinated from a younger age because of their higher burden of invasive pneumococcal disease.",
+          "accept": [
+            "Indigenous adults over 50",
+            "First Nations adults aged 50 and over",
+            "ATSI people 50 and older",
+            "Aboriginal and Torres Strait Islander people from age 50"
+          ]
+        },
+        {
+          "short": "Adults with risk conditions",
+          "detail": "At diagnosis: asplenia, immunocompromise, chronic heart, lung, liver or kidney disease, diabetes, CSF leak or cochlear implant.",
+          "accept": [
+            "adults with medical risk conditions",
+            "high-risk medical conditions like asplenia or immunocompromise",
+            "people with chronic medical conditions at diagnosis",
+            "at-risk adults with underlying conditions"
+          ]
+        }
+      ],
+      "explanation": "Since September 2025 the NIP uses 20vPCV. This replaces the older 13vPCV-then-23vPPV sequence, so most adults now need a single conjugate dose. The key ages are 70 (non-Indigenous) and 50 (Aboriginal and Torres Strait Islander).",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "adult-vaccinations--shingrix-who",
+      "group": "Primary care & prevention",
+      "cluster": "Adult vaccinations",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which adults is the shingles vaccine (Shingrix) recommended for in Australia, and which groups receive it free under the NIP?",
+      "items": [
+        {
+          "short": "All adults aged 50+",
+          "detail": "Recommended for this group, but only free for the funded groups below.",
+          "accept": [
+            "everyone over 50",
+            "anyone 50 and older",
+            "all people aged 50 and above",
+            "recommended from age 50"
+          ]
+        },
+        {
+          "short": "Free for adults 65 and over",
+          "detail": "NIP-funded since November 2023.",
+          "accept": [
+            "Adults 65+ (funded)",
+            "funded for over 65s",
+            "free on the NIP from 65",
+            "NIP-funded for people 65 and older"
+          ]
+        },
+        {
+          "short": "Free for Aboriginal and Torres Strait Islander people 50 and over",
+          "detail": "Free from age 50 because of higher risk.",
+          "accept": [
+            "Aboriginal and Torres Strait Islander 50+ (funded)",
+            "funded for Indigenous adults over 50",
+            "free for First Nations people from 50",
+            "ATSI people 50 and over funded"
+          ]
+        },
+        {
+          "short": "Free for immunocompromised adults 18 and over",
+          "detail": "For example after transplant, with haematological malignancy or advanced HIV. Safe because it is non-live.",
+          "accept": [
+            "Immunocompromised adults 18+ (funded)",
+            "funded for immunocompromised adults",
+            "free for immunosuppressed adults from 18",
+            "NIP-funded for high-risk immunocompromised adults"
+          ]
+        }
+      ],
+      "explanation": "Shingrix is a non-live recombinant vaccine given as 2 doses 2–6 months apart. It can therefore be used in immunocompromised people. The live vaccine Zostavax is no longer used. Vaccinate even after a previous shingles episode, ideally waiting about 12 months.",
+      "provenance": "generated",
+      "sources": [
+        "Shingles"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "adult-vaccinations--vaccines-in-pregnancy",
+      "group": "Primary care & prevention",
+      "cluster": "Adult vaccinations",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which vaccines are recommended during pregnancy, and when?",
+      "items": [
+        {
+          "short": "Pertussis (dTpa)",
+          "detail": "Single dose every pregnancy, ideally 20–32 weeks. Maternal antibodies protect the newborn before the infant's own vaccination.",
+          "accept": [
+            "whooping cough vaccine",
+            "dTpa",
+            "pertussis booster",
+            "Boostrix"
+          ]
+        },
+        {
+          "short": "Influenza",
+          "detail": "At any trimester. Pregnant women are at higher risk of severe influenza.",
+          "accept": [
+            "flu vaccine",
+            "flu shot",
+            "influenza vaccine"
+          ]
+        },
+        {
+          "short": "RSV vaccine (Abrysvo)",
+          "detail": "Single dose at 28–36 weeks, funded under the NIP, to protect the infant from RSV.",
+          "accept": [
+            "RSV",
+            "Abrysvo",
+            "respiratory syncytial virus vaccine",
+            "maternal RSV vaccine"
+          ]
+        },
+        {
+          "short": "COVID-19",
+          "detail": "Consider in pregnancy, especially if not recently vaccinated or if risk factors are present.",
+          "accept": [
+            "COVID vaccine",
+            "COVID booster",
+            "coronavirus vaccine"
+          ]
+        }
+      ],
+      "explanation": "Pregnancy vaccines work largely by passing antibodies across the placenta to protect the newborn. That is why dTpa is repeated in every pregnancy, even if pregnancies are closely spaced. If dTpa is missed at 20–32 weeks, it can still be given up to delivery.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "adult-vaccinations--vaccines-contraindicated-pregnancy",
+      "group": "Primary care & prevention",
+      "cluster": "Adult vaccinations",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Which vaccines are contraindicated in pregnancy?",
+      "items": [
+        {
+          "short": "MMR",
+          "detail": "Live attenuated vaccine. Check rubella immunity before conception and give MMR postpartum if non-immune.",
+          "accept": [
+            "measles mumps rubella vaccine",
+            "measles, mumps and rubella",
+            "rubella vaccine"
+          ]
+        },
+        {
+          "short": "Varicella",
+          "detail": "Live vaccine. Avoid pregnancy for 28 days after vaccination.",
+          "accept": [
+            "chickenpox vaccine",
+            "varicella vaccine",
+            "VZV vaccine",
+            "Varivax"
+          ]
+        },
+        {
+          "short": "BCG",
+          "detail": "Live bacterial vaccine; contraindicated in pregnancy.",
+          "accept": [
+            "TB vaccine",
+            "tuberculosis vaccine",
+            "Bacille Calmette-Guérin"
+          ]
+        },
+        {
+          "short": "Yellow fever",
+          "detail": "Live; avoid unless travel to a high-risk area is unavoidable.",
+          "accept": [
+            "yellow fever vaccine",
+            "Stamaril"
+          ]
+        }
+      ],
+      "explanation": "Live vaccines carry a theoretical risk to the fetus, so they are avoided in pregnancy. The rule is to give MMR and varicella pre-conception or postpartum. Breastfeeding is not a contraindication.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "smoking-cessation--smoking-5as",
+      "group": "Primary care & prevention",
+      "cluster": "Smoking cessation",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the 5As of smoking cessation?",
+      "items": [
+        {
+          "short": "Ask",
+          "detail": "Ask about and document smoking status in every patient.",
+          "accept": [
+            "ask about smoking",
+            "ask about smoking status",
+            "identify smokers"
+          ]
+        },
+        {
+          "short": "Assess",
+          "detail": "Assess nicotine dependence (e.g. time to first cigarette) and readiness to quit.",
+          "accept": [
+            "assess dependence",
+            "assess readiness to quit",
+            "assess nicotine dependence and motivation"
+          ]
+        },
+        {
+          "short": "Advise",
+          "detail": "Give clear, personalised advice to quit, linked to the person's health.",
+          "accept": [
+            "advise to quit",
+            "advise them to stop smoking",
+            "give quit advice"
+          ]
+        },
+        {
+          "short": "Assist",
+          "detail": "Offer pharmacotherapy plus behavioural support, e.g. Quitline 13 7848 referral.",
+          "accept": [
+            "assist with quitting",
+            "help them quit",
+            "assist with pharmacotherapy and support"
+          ]
+        },
+        {
+          "short": "Arrange follow-up",
+          "detail": "Review within about a week of the quit date, as relapse risk is highest early.",
+          "accept": [
+            "arrange",
+            "follow up",
+            "arrange review",
+            "organise follow-up"
+          ]
+        }
+      ],
+      "explanation": "The 5As (from the RACGP smoking cessation guide) structure brief intervention. Even very brief advice increases quit rates. Combining pharmacotherapy with behavioural support is the most effective approach.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "smoking-cessation--smoking-first-line-pharmacotherapy",
+      "group": "Primary care & prevention",
+      "cluster": "Smoking cessation",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the first-line pharmacotherapies for smoking cessation in Australia?",
+      "items": [
+        {
+          "short": "Varenicline",
+          "detail": "Most effective single agent. Start 1–2 weeks before the quit date and continue for 12 weeks.",
+          "accept": [
+            "Champix",
+            "Chantix"
+          ]
+        },
+        {
+          "short": "Combination NRT",
+          "detail": "Patch plus short-acting form (gum, lozenge, inhaler, spray). More effective than a single NRT form.",
+          "accept": [
+            "combination nicotine replacement therapy",
+            "patch plus a short-acting NRT",
+            "patches plus gum or lozenges",
+            "dual NRT",
+            "two forms of nicotine replacement"
+          ]
+        }
+      ],
+      "explanation": "Varenicline and combination NRT are the first-line options. Bupropion is second-line because it is less effective and carries a seizure risk. In pregnancy, NRT is the only pharmacotherapy used if behavioural support alone fails.",
+      "provenance": "generated",
+      "sources": [
+        "Varenicline"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "smoking-cessation--nrt-adverse-effects",
+      "group": "Primary care & prevention",
+      "cluster": "Smoking cessation",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are the adverse effects of nicotine replacement therapy?",
+      "items": [
+        {
+          "short": "Skin irritation",
+          "detail": "Common with patches. Rotate the application site.",
+          "accept": [
+            "skin reaction at the patch site",
+            "local skin irritation",
+            "rash from the patch",
+            "itch where the patch is"
+          ]
+        },
+        {
+          "short": "Sleep disturbance and vivid dreams",
+          "detail": "From 24-hour patches. Remove the patch at bedtime if troublesome.",
+          "accept": [
+            "vivid dreams",
+            "insomnia",
+            "nightmares",
+            "trouble sleeping",
+            "sleep problems"
+          ]
+        },
+        {
+          "short": "Mouth and throat irritation",
+          "detail": "With gum, lozenge, inhalator or mouth spray.",
+          "accept": [
+            "sore mouth or throat",
+            "throat irritation",
+            "oral irritation",
+            "burning in the mouth or throat"
+          ]
+        },
+        {
+          "short": "Hiccups, nausea, indigestion",
+          "detail": "Usually from oral forms, especially if the nicotine is swallowed rather than absorbed buccally.",
+          "accept": [
+            "gastrointestinal upset",
+            "GI side effects",
+            "dyspepsia",
+            "upset stomach",
+            "hiccups and nausea"
+          ]
+        },
+        {
+          "short": "Jaw ache",
+          "detail": "With gum. Use the 'chew and park' technique.",
+          "accept": [
+            "jaw pain",
+            "sore jaw",
+            "jaw discomfort"
+          ]
+        }
+      ],
+      "explanation": "NRT side effects are mostly local and mild. NRT is far safer than smoking, including in stable cardiovascular disease and in pregnancy. Under-dosing is a commoner problem than toxicity.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "smoking-cessation--varenicline-adverse-effects",
+      "group": "Primary care & prevention",
+      "cluster": "Smoking cessation",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the adverse effects of varenicline?",
+      "items": [
+        {
+          "short": "Nausea",
+          "detail": "Most common, in about 30% of patients. Reduced by taking it with food and water and by dose titration.",
+          "accept": [
+            "feeling sick",
+            "nauseated",
+            "queasiness"
+          ]
+        },
+        {
+          "short": "Abnormal dreams and insomnia",
+          "detail": "Common. Taking the evening dose earlier may help.",
+          "accept": [
+            "vivid dreams",
+            "strange dreams",
+            "nightmares",
+            "trouble sleeping",
+            "sleep disturbance"
+          ]
+        },
+        {
+          "short": "Headache",
+          "detail": "Common, usually mild.",
+          "accept": [
+            "headaches"
+          ]
+        },
+        {
+          "short": "Neuropsychiatric effects",
+          "detail": "Mood change, agitation or suicidal thoughts. EAGLES showed no significant excess, but monitor and stop if these occur.",
+          "accept": [
+            "mood changes",
+            "psychiatric side effects",
+            "suicidal thoughts",
+            "suicidal ideation",
+            "agitation"
+          ]
+        },
+        {
+          "short": "Constipation and flatulence",
+          "detail": "Common gastrointestinal effects.",
+          "accept": [
+            "constipation",
+            "flatulence",
+            "wind",
+            "gas and bloating"
+          ]
+        }
+      ],
+      "explanation": "Nausea is the classic side effect and the main reason patients stop varenicline. Severe renal impairment (CrCl <30 mL/min) requires dose reduction to 0.5 mg twice daily, not avoidance. Warn patients about mood changes and ask them to report them.",
+      "provenance": "generated",
+      "sources": [
+        "Varenicline"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "smoking-cessation--bupropion-adverse-effects",
+      "group": "Primary care & prevention",
+      "cluster": "Smoking cessation",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the adverse effects of bupropion?",
+      "items": [
+        {
+          "short": "Seizures",
+          "detail": "About 1 in 1000. Contraindicated with seizure history, eating disorders, or alcohol/benzodiazepine withdrawal.",
+          "accept": [
+            "fits",
+            "convulsions",
+            "lowers the seizure threshold"
+          ]
+        },
+        {
+          "short": "Insomnia",
+          "detail": "Most common effect. Avoid a dose close to bedtime.",
+          "accept": [
+            "trouble sleeping",
+            "difficulty sleeping",
+            "sleep disturbance"
+          ]
+        },
+        {
+          "short": "Dry mouth",
+          "detail": "Common anticholinergic-type effect.",
+          "accept": [
+            "xerostomia"
+          ]
+        },
+        {
+          "short": "Hypertension",
+          "detail": "Monitor BP, especially if combined with NRT.",
+          "accept": [
+            "high blood pressure",
+            "raised BP",
+            "increased blood pressure"
+          ]
+        },
+        {
+          "short": "Neuropsychiatric effects",
+          "detail": "Agitation, anxiety, mood change or suicidal ideation. Monitor.",
+          "accept": [
+            "psychiatric side effects",
+            "agitation",
+            "anxiety",
+            "mood changes",
+            "suicidal ideation"
+          ]
+        },
+        {
+          "short": "Hypersensitivity reactions",
+          "detail": "Rash, urticaria, rarely serum sickness-like reaction or anaphylaxis.",
+          "accept": [
+            "allergic reactions",
+            "rash",
+            "urticaria",
+            "hives",
+            "anaphylaxis"
+          ]
+        }
+      ],
+      "explanation": "Seizure risk is the key exam point for bupropion. It drives the contraindications and makes bupropion second-line. Also note the interactions with MAOIs and CYP2D6-metabolised drugs.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cardiovascular-risk-assessment--cvd-risk-who-to-assess",
+      "group": "Primary care & prevention",
+      "cluster": "Cardiovascular risk assessment",
+      "kind": "condition",
+      "yield": "high",
+      "question": "At what ages should each of these groups have a CVD risk assessment using AusCVDRisk: adults without known CVD in general, Aboriginal and Torres Strait Islander people, and people with diabetes?",
+      "items": [
+        {
+          "short": "Adults 45–79 years",
+          "detail": "For all people in this age group without known CVD.",
+          "accept": [
+            "everyone aged 45 to 79",
+            "all adults 45 to 79 without known CVD",
+            "people aged 45–79"
+          ]
+        },
+        {
+          "short": "Aboriginal and Torres Strait Islander 30–79",
+          "detail": "Start 15 years earlier because of a higher, earlier CVD burden.",
+          "accept": [
+            "Indigenous people from age 30",
+            "First Nations adults aged 30 to 79",
+            "ATSI people from 30",
+            "Aboriginal and Torres Strait Islander people from 30"
+          ]
+        },
+        {
+          "short": "Diabetes from age 35",
+          "detail": "Adults with diabetes aged 35–79 years.",
+          "accept": [
+            "people with diabetes aged 35 to 79",
+            "diabetics from 35",
+            "adults with diabetes over 35"
+          ]
+        }
+      ],
+      "explanation": "The 2023 Australian guideline replaced the old Framingham-based tool with AusCVDRisk (based on NZ PREDICT). It estimates 5-year risk of a CVD event. Do not use it in people with established CVD, who are already at very high risk.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cardiovascular-risk-assessment--cvd-high-risk-without-calculator",
+      "group": "Primary care & prevention",
+      "cluster": "Cardiovascular risk assessment",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Which people are classified as high CVD risk without needing to use the risk calculator?",
+      "items": [
+        {
+          "short": "Moderate-to-severe CKD",
+          "detail": "eGFR <45 mL/min/1.73 m², or persistent uACR >25 mg/mmol (male) or >35 mg/mmol (female).",
+          "accept": [
+            "moderate to severe chronic kidney disease",
+            "CKD with eGFR under 45",
+            "eGFR less than 45",
+            "moderate or severe kidney disease"
+          ]
+        },
+        {
+          "short": "Familial hypercholesterolaemia",
+          "detail": "Lifelong high LDL; the calculator underestimates risk.",
+          "accept": [
+            "FH",
+            "familial high cholesterol",
+            "inherited high cholesterol",
+            "genetic hypercholesterolaemia"
+          ]
+        },
+        {
+          "short": "Diabetes and aged 60 or over",
+          "detail": "Automatically high risk from age 60.",
+          "accept": [
+            "Diabetes and age ≥60",
+            "diabetics over 60",
+            "people with diabetes aged 60 and above",
+            "diabetes and age 60-plus"
+          ]
+        },
+        {
+          "short": "Diabetes with microalbuminuria",
+          "detail": "uACR >2.5 mg/mmol (male) or >3.5 mg/mmol (female).",
+          "accept": [
+            "diabetes with albuminuria",
+            "diabetes with raised urine albumin-creatinine ratio",
+            "diabetes with albumin in the urine",
+            "diabetics with microalbuminuria"
+          ]
+        },
+        {
+          "short": "Aboriginal and Torres Strait Islander people aged 75 or over",
+          "detail": "Older Aboriginal and Torres Strait Islander adults are treated as high risk.",
+          "accept": [
+            "Aboriginal and Torres Strait Islander ≥75",
+            "Indigenous people over 75",
+            "First Nations adults 75 and older",
+            "ATSI people aged 75-plus"
+          ]
+        }
+      ],
+      "explanation": "These groups go straight into the high-risk category and need treatment with both a BP-lowering drug and a statin. People with established CVD are separate: they need secondary prevention, not risk calculation.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cardiovascular-risk-assessment--cvd-risk-categories",
+      "group": "Primary care & prevention",
+      "cluster": "Cardiovascular risk assessment",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In the Australian guideline, what 5-year CVD risk thresholds define the high, intermediate and low risk categories?",
+      "items": [
+        {
+          "short": "High: ≥10%",
+          "detail": "Lifestyle change plus BP-lowering and lipid-lowering therapy are recommended.",
+          "accept": [
+            "high risk is 10% or more",
+            "10 percent and above is high risk",
+            "high risk greater than or equal to 10%"
+          ]
+        },
+        {
+          "short": "Intermediate: 5 to <10%",
+          "detail": "Lifestyle change; consider BP- and lipid-lowering drugs; use reclassification factors to guide decisions.",
+          "accept": [
+            "intermediate risk 5 to 10 percent",
+            "5 to under 10% is intermediate",
+            "moderate risk 5 to less than 10%"
+          ]
+        },
+        {
+          "short": "Low: <5%",
+          "detail": "Lifestyle advice; drugs generally not indicated unless a single risk factor is markedly elevated.",
+          "accept": [
+            "low risk under 5 percent",
+            "less than 5% is low risk",
+            "below 5% is low"
+          ]
+        }
+      ],
+      "explanation": "Treatment decisions are driven by absolute risk, not by single risk factors. In intermediate risk, reclassification factors can shift the category. Examples are family history of premature CVD, coronary artery calcium score, ethnicity, and severe mental illness.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cardiovascular-risk-assessment--cvd-high-risk-targets",
+      "group": "Primary care & prevention",
+      "cluster": "Cardiovascular risk assessment",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What risk factor targets apply to a person at high CVD risk in primary prevention?",
+      "items": [
+        {
+          "short": "BP <130/80 mmHg",
+          "detail": "Target for most people if tolerated; individualise in frail older people.",
+          "accept": [
+            "blood pressure below 130 over 80",
+            "BP target under 130/80",
+            "systolic under 130 and diastolic under 80"
+          ]
+        },
+        {
+          "short": "LDL lowering with statin",
+          "detail": "Moderate-to-high intensity statin; the guideline uses statin intensity rather than a fixed LDL target.",
+          "accept": [
+            "statin therapy",
+            "start a statin",
+            "moderate to high intensity statin",
+            "cholesterol lowering with a statin",
+            "lipid-lowering with a statin"
+          ]
+        },
+        {
+          "short": "Complete smoking cessation",
+          "detail": "Includes avoiding vaping and second-hand smoke.",
+          "accept": [
+            "quit smoking",
+            "stop smoking completely",
+            "smoking cessation",
+            "no smoking or vaping"
+          ]
+        },
+        {
+          "short": "Physical activity 150–300 min/week",
+          "detail": "Moderate intensity, plus muscle strengthening on 2 days per week.",
+          "accept": [
+            "150 to 300 minutes of exercise a week",
+            "2.5 to 5 hours of moderate activity per week",
+            "at least 150 minutes of moderate exercise weekly"
+          ]
+        },
+        {
+          "short": "Healthy weight and diet",
+          "detail": "Heart-healthy eating pattern, limit salt and alcohol, reduce waist circumference.",
+          "accept": [
+            "healthy diet and weight loss",
+            "heart-healthy eating and weight management",
+            "eat healthily and maintain a healthy weight",
+            "healthy eating and reduce waist circumference"
+          ]
+        }
+      ],
+      "explanation": "High-risk patients need lifestyle change plus combined BP and lipid pharmacotherapy. The BP target of <130/80 is the most commonly examined number. Reassess absolute risk periodically rather than chasing single numbers.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cancer-screening-programs--nbcsp-outline",
+      "group": "Primary care & prevention",
+      "cluster": "Cancer screening programs",
+      "kind": "condition",
+      "yield": "high",
+      "question": "For the National Bowel Cancer Screening Program in an average-risk person, what test is used, how often, at what ages, and what happens after a positive result?",
+      "items": [
+        {
+          "short": "Immunochemical FOBT (iFOBT)",
+          "detail": "Free home kit mailed out; two stool samples posted back to the lab.",
+          "accept": [
+            "faecal occult blood test",
+            "FOBT",
+            "FIT",
+            "faecal immunochemical test",
+            "home bowel screening stool kit"
+          ]
+        },
+        {
+          "short": "Every 2 years",
+          "detail": "Biennial screening for average-risk, asymptomatic people.",
+          "accept": [
+            "biennially",
+            "two-yearly",
+            "every second year"
+          ]
+        },
+        {
+          "short": "Ages 45–74",
+          "detail": "Kits mailed automatically from 50. People aged 45–49 can request their first kit (since July 2024).",
+          "accept": [
+            "45 to 74 years",
+            "from 45 up to 74",
+            "mailed from 50, can request from 45, up to 74"
+          ]
+        },
+        {
+          "short": "Positive result → colonoscopy",
+          "detail": "GP refers for colonoscopy, ideally within 30 days. Do not repeat the FOBT.",
+          "accept": [
+            "refer for colonoscopy if positive",
+            "positive FOBT needs a colonoscopy",
+            "colonoscopy within 30 days of a positive test"
+          ]
+        }
+      ],
+      "explanation": "The NBCSP sends a free iFOBT every 2 years from 45 to 74. Any positive result needs colonoscopy. Symptomatic patients need diagnostic workup, not screening.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cancer-screening-programs--breastscreen-outline",
+      "group": "Primary care & prevention",
+      "cluster": "Cancer screening programs",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Outline BreastScreen Australia: who is screened, with what test, and how often?",
+      "items": [
+        {
+          "short": "Screening mammogram",
+          "detail": "Two-view bilateral mammography, free through BreastScreen Australia.",
+          "accept": [
+            "mammography",
+            "mammogram",
+            "two-view mammogram",
+            "bilateral mammogram"
+          ]
+        },
+        {
+          "short": "Every 2 years",
+          "detail": "Biennial screening for average-risk women.",
+          "accept": [
+            "biennially",
+            "two-yearly",
+            "every second year"
+          ]
+        },
+        {
+          "short": "Actively invited 50–74",
+          "detail": "This is the target age group, where mortality benefit is greatest.",
+          "accept": [
+            "women aged 50 to 74 are invited",
+            "target age group 50 to 74",
+            "invitations sent to women 50 to 74"
+          ]
+        },
+        {
+          "short": "Eligible from 40 and over 75",
+          "detail": "These women can attend free but are not actively invited. Make it a shared decision with the GP.",
+          "accept": [
+            "40 to 49 and over 75 can attend but aren't invited",
+            "women in their 40s and over 75 can self-refer",
+            "can attend from 40 and after 75 without an invitation"
+          ]
+        },
+        {
+          "short": "Asymptomatic women only",
+          "detail": "A breast lump or other symptoms needs GP referral for diagnostic imaging (triple test), not BreastScreen.",
+          "accept": [
+            "only for women without symptoms",
+            "not for women with a breast lump or symptoms",
+            "symptomatic women need diagnostic imaging instead"
+          ]
+        }
+      ],
+      "explanation": "BreastScreen invites women aged 50–74 for a mammogram every 2 years. Women from 40 and over 75 can still attend. Symptomatic women bypass screening and go to diagnostic triple assessment.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cancer-screening-programs--ncsp-outline",
+      "group": "Primary care & prevention",
+      "cluster": "Cancer screening programs",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Outline the National Cervical Screening Program: the test, how the sample can be collected, eligible ages, and the screening interval (routine and for immunocompromised people).",
+      "items": [
+        {
+          "short": "HPV test (Cervical Screening Test)",
+          "detail": "Primary oncogenic HPV testing. Liquid-based cytology is only done reflexively if HPV is detected.",
+          "accept": [
+            "HPV testing",
+            "Cervical Screening Test",
+            "CST",
+            "primary HPV screening",
+            "oncogenic HPV test"
+          ]
+        },
+        {
+          "short": "Every 5 years",
+          "detail": "Applies if no oncogenic HPV is detected.",
+          "accept": [
+            "five-yearly",
+            "5-yearly if HPV not detected",
+            "every five years"
+          ]
+        },
+        {
+          "short": "Ages 25–74",
+          "detail": "For anyone with a cervix who has ever been sexually active, regardless of HPV vaccination. Exit test at 70–74.",
+          "accept": [
+            "25 to 74 years",
+            "from 25 until 74",
+            "start at 25, exit test at 70 to 74"
+          ]
+        },
+        {
+          "short": "Self-collection option",
+          "detail": "Self-collected vaginal swab, offered to all eligible people since July 2022. As accurate as clinician-collected for HPV.",
+          "accept": [
+            "self-collected vaginal swab",
+            "self-collect",
+            "patient can do their own swab",
+            "self-sampling"
+          ]
+        },
+        {
+          "short": "3-yearly if immunocompromised",
+          "detail": "For example HIV or transplant recipients, because of higher persistence and progression risk.",
+          "accept": [
+            "every 3 years for immunocompromised people",
+            "three-yearly screening for HIV or transplant patients",
+            "immunosuppressed people screened every 3 years"
+          ]
+        }
+      ],
+      "explanation": "Since 2017 the Pap smear (2-yearly from 18) has been replaced by 5-yearly HPV testing from 25 to 74. Universal self-collection has been available since 2022 and improves participation in under-screened groups.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cancer-screening-programs--positive-hpv-management",
+      "group": "Primary care & prevention",
+      "cluster": "Cancer screening programs",
+      "kind": "condition",
+      "yield": "core",
+      "question": "How do you manage a positive HPV result on a routine cervical screening test? Cover each HPV type (16/18 vs other oncogenic types), each sample type (clinician- vs self-collected) and each LBC result.",
+      "items": [
+        {
+          "short": "HPV 16/18 → colposcopy",
+          "detail": "Refer directly to colposcopy, whatever the cytology result.",
+          "accept": [
+            "HPV 16 or 18 goes straight to colposcopy",
+            "refer to colposcopy for HPV 16/18",
+            "direct colposcopy for 16/18 regardless of cytology"
+          ]
+        },
+        {
+          "short": "Other oncogenic HPV → reflex LBC",
+          "detail": "Liquid-based cytology is performed on the same sample if clinician-collected.",
+          "accept": [
+            "non-16/18 HPV gets reflex cytology",
+            "liquid-based cytology on the same sample for other HPV types",
+            "reflex cytology for other oncogenic types",
+            "HPV not 16/18 then LBC"
+          ]
+        },
+        {
+          "short": "Self-collected → return for LBC",
+          "detail": "Self-collection cannot provide cytology. Non-16/18 HPV needs a clinician-collected sample for LBC.",
+          "accept": [
+            "self-collected sample needs a clinician-collected sample for cytology",
+            "come back for a clinician-collected LBC",
+            "self-collect can't do cytology so recall for LBC"
+          ]
+        },
+        {
+          "short": "HSIL on LBC → colposcopy",
+          "detail": "Applies to possible or definite high-grade squamous lesions and any glandular abnormality.",
+          "accept": [
+            "high-grade lesion on cytology goes to colposcopy",
+            "high-grade squamous intraepithelial lesion means colposcopy",
+            "possible HSIL or glandular abnormality → colposcopy"
+          ]
+        },
+        {
+          "short": "Negative or LSIL → repeat in 12 months",
+          "detail": "Repeat HPV test at 12 months. Most low-risk infections clear spontaneously.",
+          "accept": [
+            "repeat HPV test in 12 months if cytology negative or low-grade",
+            "normal or low-grade cytology, retest in a year",
+            "negative or LSIL, repeat HPV at 12 months"
+          ]
+        }
+      ],
+      "explanation": "Genotype drives triage: HPV 16/18 goes straight to colposcopy, and other types are triaged by cytology. Some people with non-16/18 HPV and low-grade or negative cytology may also be referred directly, e.g. Aboriginal and Torres Strait Islander people, those aged 50 or over, or those overdue by 2 or more years.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "chlamydia-and-gonorrhoea--chlamydia-gonorrhoea-testing",
+      "group": "Primary care & prevention",
+      "cluster": "Chlamydia and gonorrhoea",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How would you test for chlamydia and gonorrhoea, and what samples would you collect?",
+      "items": [
+        {
+          "short": "NAAT (PCR) first-line",
+          "detail": "Most sensitive test for both organisms. Usually requested as a combined chlamydia/gonorrhoea PCR.",
+          "accept": [
+            "PCR",
+            "NAAT",
+            "nucleic acid amplification test",
+            "chlamydia gonorrhoea PCR"
+          ]
+        },
+        {
+          "short": "Vaginal swab",
+          "detail": "Self-collected or clinician-collected; preferred over urine in women.",
+          "accept": [
+            "self-collected vaginal swab",
+            "low vaginal swab",
+            "clinician-collected vaginal swab"
+          ]
+        },
+        {
+          "short": "First-pass urine",
+          "detail": "Preferred sample in men: first 20 mL of stream, not midstream.",
+          "accept": [
+            "first-void urine",
+            "first catch urine",
+            "FPU",
+            "first 20 mL of urine"
+          ]
+        },
+        {
+          "short": "Throat and anal swabs",
+          "detail": "Collect based on sexual practices; routine for MSM. These sites are often asymptomatic.",
+          "accept": [
+            "pharyngeal and anorectal swabs",
+            "throat and rectal swabs",
+            "extragenital swabs"
+          ]
+        },
+        {
+          "short": "Gonorrhoea culture before treatment",
+          "detail": "Culture swab if gonorrhoea is suspected or NAAT-positive, to get antimicrobial susceptibility.",
+          "accept": [
+            "culture for antibiotic sensitivities before treating",
+            "gonococcal culture swab",
+            "culture for susceptibility testing",
+            "MC&S swab for gonorrhoea"
+          ]
+        }
+      ],
+      "explanation": "Test by NAAT on site-specific samples guided by the sexual history. Add a culture for gonorrhoea before antibiotics, because resistance surveillance depends on it. Always offer HIV and syphilis serology too.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "chlamydia-and-gonorrhoea--chlamydia-treatment",
+      "group": "Primary care & prevention",
+      "cluster": "Chlamydia and gonorrhoea",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What is the first-line treatment for uncomplicated chlamydia in a non-pregnant adult?",
+      "items": [
+        {
+          "short": "Doxycycline",
+          "detail": "100 mg orally twice daily for 7 days. Covers urogenital, anorectal and pharyngeal infection.",
+          "accept": [
+            "doxy",
+            "doxycycline 100 mg twice daily for 7 days",
+            "doxy 100 BD for a week"
+          ]
+        }
+      ],
+      "explanation": "Doxycycline for 7 days has replaced single-dose azithromycin as first line because it cures anorectal infection better. Azithromycin 1 g single dose is reserved for pregnancy or when adherence is a concern.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "chlamydia-and-gonorrhoea--gonorrhoea-treatment",
+      "group": "Primary care & prevention",
+      "cluster": "Chlamydia and gonorrhoea",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What is the recommended treatment for uncomplicated gonorrhoea in Australia?",
+      "items": [
+        {
+          "short": "Ceftriaxone IM plus azithromycin orally",
+          "detail": "Includes: Ceftriaxone IM (500 mg IM single dose, made up in 1% lidocaine to reduce injection pain.); Plus azithromycin orally (1 g single dose; 2 g if pharyngeal infection. Dual therapy helps delay resistance.)",
+          "accept": [
+            "Ceftriaxone IM",
+            "intramuscular ceftriaxone",
+            "ceftriaxone 500 mg IM",
+            "IM ceftriaxone injection",
+            "Plus azithromycin orally",
+            "oral azithromycin"
+          ]
+        }
+      ],
+      "explanation": "Australia still uses dual therapy (ceftriaxone plus azithromycin) because of rising resistance. Take a culture beforehand and seek specialist advice if treatment fails.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "chlamydia-and-gonorrhoea--sti-contact-tracing",
+      "group": "Primary care & prevention",
+      "cluster": "Chlamydia and gonorrhoea",
+      "kind": "condition",
+      "yield": "core",
+      "question": "After diagnosing chlamydia or gonorrhoea, what look-back period applies for each infection, how are partners notified, how are contacts treated, what advice do you give about sexual activity, and who else must be notified?",
+      "items": [
+        {
+          "short": "Look-back period",
+          "detail": "Chlamydia: partners from last 6 months. Gonorrhoea: last 2 months, or last partner if longer ago.",
+          "accept": [
+            "trace-back period",
+            "trace partners back 6 months for chlamydia and 2 months for gonorrhoea",
+            "notify partners from the past 6 months for chlamydia or 2 months for gonorrhoea"
+          ]
+        },
+        {
+          "short": "Patient-initiated notification",
+          "detail": "Patient tells partners directly or anonymously (e.g. Let Them Know website); provider-assisted if needed.",
+          "accept": [
+            "patient tells their partners",
+            "Let Them Know website",
+            "patient-led partner notification",
+            "anonymous notification via Let Them Know"
+          ]
+        },
+        {
+          "short": "Treat contacts empirically",
+          "detail": "Test and treat contacts without waiting for their results.",
+          "accept": [
+            "treat partners without waiting for results",
+            "epidemiological treatment of contacts",
+            "test and treat contacts presumptively",
+            "empirical treatment of partners"
+          ]
+        },
+        {
+          "short": "Abstain for 7 days",
+          "detail": "No sex until 7 days after treatment and until partners have been treated.",
+          "accept": [
+            "no sex for a week after treatment",
+            "avoid sex for 7 days",
+            "abstinence until 7 days after treatment and partners treated"
+          ]
+        },
+        {
+          "short": "Notify public health",
+          "detail": "Both are notifiable conditions; the laboratory and/or doctor notifies.",
+          "accept": [
+            "notifiable disease",
+            "notify the health department",
+            "public health notification",
+            "it's notifiable"
+          ]
+        }
+      ],
+      "explanation": "Partner notification breaks the reinfection cycle. Contacts are treated presumptively, and the patient must avoid sex until both they and their partners are treated.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "chlamydia-and-gonorrhoea--sti-follow-up-testing",
+      "group": "Primary care & prevention",
+      "cluster": "Chlamydia and gonorrhoea",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What follow-up testing, and at what timing, is recommended after treating chlamydia or gonorrhoea: to detect reinfection, as a test of cure for gonorrhoea, and as a test of cure for chlamydia in pregnancy?",
+      "items": [
+        {
+          "short": "Retest at 3 months",
+          "detail": "Tests for reinfection, which is common (about 1 in 5). Applies to both infections.",
+          "accept": [
+            "repeat test at 3 months for reinfection",
+            "retest in 3 months",
+            "test for reinfection at 3 months"
+          ]
+        },
+        {
+          "short": "Gonorrhoea test of cure at 2 weeks",
+          "detail": "NAAT about 2 weeks after treatment, especially for pharyngeal infection. Culture if symptoms persist.",
+          "accept": [
+            "test of cure for gonorrhoea after 2 weeks",
+            "repeat gonorrhoea NAAT at 2 weeks",
+            "TOC at 2 weeks for gonorrhoea"
+          ]
+        },
+        {
+          "short": "Chlamydia test of cure in pregnancy",
+          "detail": "NAAT about 4 weeks after treatment. Not routinely needed otherwise unless symptoms persist or adherence is in doubt.",
+          "accept": [
+            "test of cure at 4 weeks for chlamydia in pregnancy",
+            "pregnant women need a chlamydia test of cure",
+            "TOC for chlamydia in pregnancy"
+          ]
+        }
+      ],
+      "explanation": "Retesting at 3 months detects reinfection and applies to everyone. A test of cure checks treatment failure: always do one for gonorrhoea (2 weeks), but for chlamydia only in pregnancy or persistent symptoms (4 weeks).",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "obstructive-sleep-apnoea--stop-bang-components",
+      "group": "Primary care & prevention",
+      "cluster": "Obstructive sleep apnoea",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the components of the STOP-BANG questionnaire?",
+      "items": [
+        {
+          "short": "Snoring",
+          "detail": "Loud snoring, heard through closed doors.",
+          "accept": [
+            "loud snoring",
+            "snores loudly"
+          ]
+        },
+        {
+          "short": "Tiredness",
+          "detail": "Daytime tiredness or sleepiness.",
+          "accept": [
+            "daytime sleepiness",
+            "daytime fatigue",
+            "excessive daytime sleepiness",
+            "tired during the day"
+          ]
+        },
+        {
+          "short": "Observed apnoeas",
+          "detail": "Witnessed stopping of breathing, choking or gasping during sleep.",
+          "accept": [
+            "witnessed apnoeas",
+            "partner notices pauses in breathing",
+            "observed to stop breathing during sleep",
+            "observed choking or gasping at night"
+          ]
+        },
+        {
+          "short": "Pressure",
+          "detail": "Treated or untreated hypertension.",
+          "accept": [
+            "hypertension",
+            "high blood pressure",
+            "treated for high blood pressure"
+          ]
+        },
+        {
+          "short": "BMI >35",
+          "detail": "Obesity is the strongest modifiable risk factor.",
+          "accept": [
+            "BMI over 35",
+            "body mass index above 35"
+          ]
+        },
+        {
+          "short": "Age >50",
+          "detail": "OSA prevalence rises with age.",
+          "accept": [
+            "over 50",
+            "older than 50 years",
+            "age above 50"
+          ]
+        },
+        {
+          "short": "Neck circumference >40 cm",
+          "detail": "Reflects upper airway fat deposition.",
+          "accept": [
+            "neck size over 40 cm",
+            "neck greater than 40 centimetres",
+            "collar size over 40 cm"
+          ]
+        },
+        {
+          "short": "Gender male",
+          "detail": "Men are about 2–3 times more likely to have OSA.",
+          "accept": [
+            "male sex",
+            "male",
+            "being a man"
+          ]
+        }
+      ],
+      "explanation": "Each item scores 1. A score of 0–2 is low risk, 3–4 intermediate and 5–8 high risk of moderate–severe OSA. A STOP-BANG of 4 or more plus an Epworth of 8 or more allows a GP to refer directly for a Medicare-funded sleep study.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "obstructive-sleep-apnoea--epworth-sleepiness-scale",
+      "group": "Primary care & prevention",
+      "cluster": "Obstructive sleep apnoea",
+      "kind": "condition",
+      "yield": "core",
+      "question": "How is the Epworth Sleepiness Scale scored and interpreted?",
+      "items": [
+        {
+          "short": "8 everyday situations",
+          "detail": "For example reading, watching TV, as a car passenger, or stopped in traffic.",
+          "accept": [
+            "eight situations",
+            "eight scenarios",
+            "eight questions",
+            "eight items"
+          ]
+        },
+        {
+          "short": "Each scored 0–3",
+          "detail": "Likelihood of dozing off, from 'never' to 'high chance'.",
+          "accept": [
+            "zero to three for each",
+            "each item scored nought to three",
+            "0 to 3 points each",
+            "four-point scale for each"
+          ]
+        },
+        {
+          "short": "Total out of 24",
+          "detail": "Measures subjective daytime sleepiness, not OSA itself.",
+          "accept": [
+            "maximum score of 24",
+            "scored 0 to 24",
+            "out of twenty-four",
+            "total score up to 24"
+          ]
+        },
+        {
+          "short": "Over 10 means excessive sleepiness",
+          "detail": "Scores of 16 or more indicate severe sleepiness, which matters for driving and commercial licensing.",
+          "accept": [
+            "Over 10 = excessive sleepiness",
+            "more than 10 is excessive daytime sleepiness",
+            "above 10 is abnormal",
+            "11 or more indicates excessive sleepiness",
+            "greater than 10 means excessive sleepiness"
+          ]
+        }
+      ],
+      "explanation": "The Epworth quantifies sleepiness, while STOP-BANG estimates OSA risk; they are used together. A high Epworth score drives urgency and driving advice but does not diagnose OSA.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "obstructive-sleep-apnoea--osa-diagnosis-sleep-study",
+      "group": "Primary care & prevention",
+      "cluster": "Obstructive sleep apnoea",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What investigation diagnoses obstructive sleep apnoea, what index is used to measure it, and what are the thresholds for mild, moderate and severe disease?",
+      "items": [
+        {
+          "short": "Polysomnography (sleep study)",
+          "detail": "In-lab (level 1) is the gold standard. Home study (level 2/3) suits patients with high pre-test probability.",
+          "accept": [
+            "sleep study",
+            "PSG",
+            "overnight sleep study",
+            "polysomnogram"
+          ]
+        },
+        {
+          "short": "Apnoea–hypopnoea index (AHI)",
+          "detail": "Number of apnoeas plus hypopnoeas per hour of sleep.",
+          "accept": [
+            "AHI",
+            "apnoea-hypopnoea index",
+            "number of apnoeas and hypopnoeas per hour",
+            "events per hour of sleep"
+          ]
+        },
+        {
+          "short": "Mild: AHI 5–15",
+          "detail": "Diagnostic when accompanied by symptoms such as sleepiness or witnessed apnoeas.",
+          "accept": [
+            "AHI 5 to 15 is mild",
+            "mild is 5 to 15 events per hour",
+            "mild between 5 and 15"
+          ]
+        },
+        {
+          "short": "Moderate: AHI 15–30",
+          "detail": "Diagnostic even without symptoms (AHI 15 or more).",
+          "accept": [
+            "AHI 15 to 30 is moderate",
+            "moderate is 15 to 30 events per hour",
+            "moderate between 15 and 30"
+          ]
+        },
+        {
+          "short": "Severe: AHI over 30",
+          "detail": "Highest cardiovascular and crash risk; strong indication for CPAP.",
+          "accept": [
+            "AHI above 30 is severe",
+            "more than 30 events per hour is severe",
+            "severe is over 30"
+          ]
+        }
+      ],
+      "explanation": "Diagnosis requires a sleep study, with severity graded by AHI. Oxygen desaturation nadir and symptoms also guide treatment.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "obstructive-sleep-apnoea--osa-management",
+      "group": "Primary care & prevention",
+      "cluster": "Obstructive sleep apnoea",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the management of moderate–severe obstructive sleep apnoea?",
+      "items": [
+        {
+          "short": "CPAP",
+          "detail": "First-line treatment. Adherence of at least 4 hours a night is the main challenge; check the mask fit.",
+          "accept": [
+            "continuous positive airway pressure",
+            "CPAP machine",
+            "nasal CPAP"
+          ]
+        },
+        {
+          "short": "Weight loss",
+          "detail": "Diet, exercise, pharmacotherapy or bariatric surgery. Can significantly reduce AHI.",
+          "accept": [
+            "lose weight",
+            "weight reduction",
+            "weight management"
+          ]
+        },
+        {
+          "short": "Avoid alcohol and sedatives",
+          "detail": "Especially at night, as they worsen upper airway collapse.",
+          "accept": [
+            "cut out alcohol and sedatives",
+            "no alcohol or sleeping tablets",
+            "stop alcohol and sedating medications",
+            "avoid alcohol and sedating drugs at night"
+          ]
+        },
+        {
+          "short": "Mandibular advancement splint",
+          "detail": "For mild–moderate OSA or CPAP intolerance; fitted by a dentist.",
+          "accept": [
+            "mandibular advancement device",
+            "MAS",
+            "MAD",
+            "oral appliance",
+            "dental splint"
+          ]
+        },
+        {
+          "short": "Positional therapy",
+          "detail": "Avoid sleeping supine if the OSA is positional.",
+          "accept": [
+            "avoid sleeping on the back",
+            "side sleeping",
+            "avoid supine sleeping",
+            "sleep on your side"
+          ]
+        },
+        {
+          "short": "Treat cardiovascular risk factors",
+          "detail": "Hypertension, AF and diabetes are commonly associated.",
+          "accept": [
+            "manage cardiovascular risk",
+            "address CV risk factors",
+            "treat hypertension, AF and diabetes",
+            "cardiovascular risk reduction"
+          ]
+        },
+        {
+          "short": "ENT or surgical review",
+          "detail": "For anatomical obstruction, e.g. tonsillar hypertrophy or nasal obstruction.",
+          "accept": [
+            "ENT referral",
+            "refer to ENT",
+            "ear nose and throat referral",
+            "surgical opinion",
+            "upper airway surgery assessment"
+          ]
+        }
+      ],
+      "explanation": "CPAP plus weight loss is the backbone of treatment, supported by avoiding alcohol and sedatives. Splints and surgery are for milder disease, CPAP intolerance or anatomical causes.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "obstructive-sleep-apnoea--osa-driving",
+      "group": "Primary care & prevention",
+      "cluster": "Obstructive sleep apnoea",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What driving advice would you give a patient diagnosed with obstructive sleep apnoea, covering driving while symptomatic, notifying the licensing authority, licence conditions with treatment, additional requirements for commercial drivers, and when the doctor may notify the authority?",
+      "items": [
+        {
+          "short": "Don't drive if sleepy",
+          "detail": "Applies until symptoms are controlled with treatment.",
+          "accept": [
+            "avoid driving when drowsy",
+            "no driving while sleepy",
+            "don't drive until sleepiness is controlled",
+            "don't drive when tired"
+          ]
+        },
+        {
+          "short": "Patient must notify licensing authority",
+          "detail": "The patient's legal responsibility under Assessing Fitness to Drive (Austroads).",
+          "accept": [
+            "tell the licensing authority",
+            "patient must inform the driving authority",
+            "report to the licensing body",
+            "notify the transport authority"
+          ]
+        },
+        {
+          "short": "Conditional licence if treated",
+          "detail": "Possible with a good response and adherence to treatment, plus periodic review.",
+          "accept": [
+            "conditional licence with treatment",
+            "can keep licence if adherent to CPAP",
+            "conditional licence with periodic review",
+            "conditional licence if compliant with treatment"
+          ]
+        },
+        {
+          "short": "Commercial drivers: sleep physician review",
+          "detail": "Mandatory if AHI over 30, Epworth over 15, or a sleepiness-related crash. Annual review.",
+          "accept": [
+            "commercial drivers need sleep physician review",
+            "commercial licence requires sleep specialist assessment",
+            "heavy vehicle drivers need sleep specialist review",
+            "refer commercial drivers to a sleep physician"
+          ]
+        },
+        {
+          "short": "Doctor may notify if unsafe",
+          "detail": "If the patient keeps driving against advice, legally protected. Mandatory reporting only in SA and NT.",
+          "accept": [
+            "doctor can report to the licensing authority",
+            "GP may inform authorities if he keeps driving",
+            "doctor can breach confidentiality to notify",
+            "clinician may notify the transport authority"
+          ]
+        }
+      ],
+      "explanation": "Untreated OSA with excessive sleepiness markedly raises crash risk, so patients should not drive until treated. With demonstrated CPAP adherence, a conditional licence is usually possible; commercial drivers need stricter specialist oversight.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "psa-testing--psa-who-and-how-often",
+      "group": "Primary care & prevention",
+      "cluster": "PSA testing",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Which men should be offered PSA testing in Australia, and how often? Cover average-risk men, men with a family history, BRCA2 carriers, and men with limited life expectancy.",
+      "items": [
+        {
+          "short": "Men aged 50–69",
+          "detail": "Offer after informed shared decision-making. Do not screen routinely without discussion.",
+          "accept": [
+            "50 to 69",
+            "fifty to sixty-nine",
+            "men in their fifties and sixties"
+          ]
+        },
+        {
+          "short": "Every 2 years",
+          "detail": "Repeat PSA second-yearly if the man chooses testing and results are below the referral threshold.",
+          "accept": [
+            "biennially",
+            "two-yearly",
+            "second-yearly",
+            "every second year"
+          ]
+        },
+        {
+          "short": "Earlier if family history",
+          "detail": "Start from 40–45 if a father or brother had prostate cancer, especially if diagnosed young or multiple relatives.",
+          "accept": [
+            "start at 40 to 45 with a family history",
+            "younger if father or brother had prostate cancer",
+            "earlier with a first-degree relative with prostate cancer"
+          ]
+        },
+        {
+          "short": "BRCA2 carriers from 40",
+          "detail": "Higher risk of aggressive prostate cancer, so testing starts earlier.",
+          "accept": [
+            "BRCA2 start at 40",
+            "BRCA2 mutation carriers from age 40",
+            "BRCA2 gene carriers test from 40"
+          ]
+        },
+        {
+          "short": "Not if life expectancy under 7–10 years",
+          "detail": "Unlikely to benefit. Avoid testing asymptomatic older or frail men.",
+          "accept": [
+            "Not if life expectancy <7–10 years",
+            "not if limited life expectancy",
+            "don't test if life expectancy less than 7 to 10 years",
+            "not if unlikely to live 10 years",
+            "avoid if short life expectancy"
+          ]
+        }
+      ],
+      "explanation": "PSA testing is an informed choice, not a population screening program. The default offer is 2-yearly from 50–69, starting earlier with family history or BRCA2.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "psa-testing--psa-counselling-benefits-harms",
+      "group": "Primary care & prevention",
+      "cluster": "PSA testing",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What would you cover when counselling an asymptomatic man who asks about a PSA test?",
+      "items": [
+        {
+          "short": "Modest mortality benefit",
+          "detail": "Regular testing modestly reduces prostate cancer deaths. Many men need testing to prevent one death.",
+          "accept": [
+            "small reduction in prostate cancer deaths",
+            "modestly reduces prostate cancer mortality",
+            "small reduction in risk of dying from prostate cancer"
+          ]
+        },
+        {
+          "short": "False positives",
+          "detail": "Most raised PSAs are not cancer. This causes anxiety and further tests.",
+          "accept": [
+            "false positive results",
+            "a raised PSA is often not cancer",
+            "most high PSAs aren't cancer"
+          ]
+        },
+        {
+          "short": "False negatives",
+          "detail": "A normal PSA does not exclude cancer.",
+          "accept": [
+            "normal PSA doesn't rule out cancer",
+            "false negative results",
+            "can miss cancer",
+            "false reassurance"
+          ]
+        },
+        {
+          "short": "Overdiagnosis",
+          "detail": "Detects slow-growing cancers that would never cause harm in his lifetime.",
+          "accept": [
+            "finding cancers that would never cause harm",
+            "detecting indolent cancers",
+            "picking up slow-growing cancer that wouldn't affect him",
+            "overdetection"
+          ]
+        },
+        {
+          "short": "Biopsy risks",
+          "detail": "Pain, bleeding, haematuria/haematospermia, infection and sepsis (lower with transperineal approach).",
+          "accept": [
+            "biopsy complications",
+            "risks of prostate biopsy",
+            "biopsy can cause bleeding and infection",
+            "infection or sepsis from biopsy"
+          ]
+        },
+        {
+          "short": "Treatment harms",
+          "detail": "Surgery or radiotherapy can cause incontinence, erectile dysfunction and bowel problems.",
+          "accept": [
+            "side effects of treatment",
+            "incontinence and impotence from treatment",
+            "complications of surgery or radiotherapy",
+            "treatment side effects like erectile dysfunction"
+          ]
+        },
+        {
+          "short": "Active surveillance option",
+          "detail": "Low-risk cancers are often monitored rather than treated, which reduces overtreatment.",
+          "accept": [
+            "active surveillance",
+            "monitoring low-risk cancer instead of treating",
+            "monitor rather than treat low-risk cancer"
+          ]
+        },
+        {
+          "short": "Choice is his",
+          "detail": "Use a decision aid and respect his decision to test or not.",
+          "accept": [
+            "shared decision-making",
+            "his informed choice",
+            "respect his decision",
+            "patient's choice",
+            "use a decision aid"
+          ]
+        }
+      ],
+      "explanation": "The key message is a balanced trade-off: a small reduction in prostate cancer deaths against real risks of overdiagnosis and overtreatment. Present it neutrally and let the patient decide.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "psa-testing--psa-causes-raised",
+      "group": "Primary care & prevention",
+      "cluster": "PSA testing",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the causes of a raised PSA?",
+      "items": [
+        {
+          "short": "Prostate cancer",
+          "detail": "Most important cause to exclude. Risk rises with PSA level.",
+          "accept": [
+            "prostate carcinoma",
+            "prostatic adenocarcinoma",
+            "cancer of the prostate"
+          ]
+        },
+        {
+          "short": "Benign prostatic hyperplasia",
+          "detail": "Most common benign cause. PSA rises with prostate volume and age.",
+          "accept": [
+            "BPH",
+            "benign prostatic enlargement",
+            "enlarged prostate",
+            "benign prostate enlargement"
+          ]
+        },
+        {
+          "short": "Prostatitis or UTI",
+          "detail": "Can markedly raise PSA. Treat infection and repeat in 6–8 weeks.",
+          "accept": [
+            "prostatitis",
+            "UTI",
+            "urinary tract infection",
+            "prostate infection",
+            "urinary infection"
+          ]
+        },
+        {
+          "short": "Urinary retention",
+          "detail": "Acute retention raises PSA.",
+          "accept": [
+            "acute urinary retention",
+            "retention",
+            "unable to pass urine"
+          ]
+        },
+        {
+          "short": "Instrumentation",
+          "detail": "Catheterisation, cystoscopy, prostate biopsy or TURP. Delay testing for several weeks.",
+          "accept": [
+            "recent catheterisation",
+            "cystoscopy",
+            "recent prostate biopsy",
+            "TURP",
+            "urological procedures"
+          ]
+        },
+        {
+          "short": "Recent ejaculation",
+          "detail": "Avoid ejaculation for 48 hours before testing.",
+          "accept": [
+            "ejaculation within 48 hours",
+            "recent sexual activity",
+            "recent sex"
+          ]
+        },
+        {
+          "short": "Vigorous cycling or exercise",
+          "detail": "Perineal pressure can transiently raise PSA.",
+          "accept": [
+            "cycling",
+            "bike riding",
+            "strenuous exercise",
+            "perineal pressure"
+          ]
+        }
+      ],
+      "explanation": "PSA is prostate-specific, not cancer-specific. Exclude transient causes before acting on a single raised result. Remember that 5-alpha reductase inhibitors roughly halve PSA, so double the value in men taking them.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "psa-testing--psa-next-steps-raised",
+      "group": "Primary care & prevention",
+      "cluster": "PSA testing",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are your next steps for an asymptomatic 60-year-old man with a PSA of 4.5 ng/mL?",
+      "items": [
+        {
+          "short": "Repeat PSA",
+          "detail": "Repeat within 1–3 months, avoiding ejaculation, exercise and instrumentation beforehand.",
+          "accept": [
+            "repeat the test",
+            "recheck PSA in 1 to 3 months",
+            "confirm with a second PSA"
+          ]
+        },
+        {
+          "short": "Exclude UTI",
+          "detail": "Urine MCS. Treat infection and recheck PSA after recovery.",
+          "accept": [
+            "urine MCS",
+            "urine culture",
+            "rule out infection",
+            "midstream urine",
+            "MSU"
+          ]
+        },
+        {
+          "short": "Free-to-total PSA ratio",
+          "detail": "A low ratio (<25%) increases cancer likelihood when PSA is in the grey zone.",
+          "accept": [
+            "free PSA",
+            "free to total ratio",
+            "percent free PSA",
+            "free/total PSA"
+          ]
+        },
+        {
+          "short": "Digital rectal examination",
+          "detail": "Assess for a nodular, hard or asymmetric prostate. An abnormal DRE warrants referral regardless of PSA.",
+          "accept": [
+            "DRE",
+            "rectal exam",
+            "PR exam",
+            "examine the prostate"
+          ]
+        },
+        {
+          "short": "Urology referral",
+          "detail": "Refer if PSA remains >3.0 ng/mL (age 50–69) on repeat, or rises rapidly.",
+          "accept": [
+            "refer to a urologist",
+            "urologist referral",
+            "specialist urology referral"
+          ]
+        },
+        {
+          "short": "Multiparametric MRI",
+          "detail": "Done before biopsy. PI-RADS score guides whether biopsy is needed.",
+          "accept": [
+            "mpMRI",
+            "prostate MRI",
+            "MRI of the prostate",
+            "MRI before biopsy"
+          ]
+        },
+        {
+          "short": "Targeted biopsy",
+          "detail": "Transperineal approach is preferred because of lower sepsis risk. Gleason/ISUP grade determines management.",
+          "accept": [
+            "MRI-targeted biopsy",
+            "transperineal biopsy",
+            "fusion biopsy",
+            "biopsy of the MRI lesion"
+          ]
+        }
+      ],
+      "explanation": "Confirm the result and exclude benign or transient causes first. Then refer to urology, where an MRI-first pathway avoids unnecessary biopsies.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "red-eye--red-eye-red-flags",
+      "group": "Primary care & prevention",
+      "cluster": "Red eye",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What red flags in a red eye warrant urgent same-day ophthalmology referral?",
+      "items": [
+        {
+          "short": "Reduced visual acuity",
+          "detail": "Always check acuity first. Conjunctivitis should not reduce vision beyond blur that clears with blinking.",
+          "accept": [
+            "reduced vision",
+            "loss of vision",
+            "decreased acuity",
+            "blurred vision that doesn't clear with blinking"
+          ]
+        },
+        {
+          "short": "Moderate–severe eye pain",
+          "detail": "Deep pain suggests angle closure, uveitis, keratitis or scleritis rather than conjunctivitis.",
+          "accept": [
+            "severe eye pain",
+            "significant eye pain",
+            "deep eye pain",
+            "marked ocular pain"
+          ]
+        },
+        {
+          "short": "Photophobia",
+          "detail": "Suggests corneal or intraocular inflammation (keratitis, anterior uveitis).",
+          "accept": [
+            "light sensitivity",
+            "sensitivity to light",
+            "light hurts the eye"
+          ]
+        },
+        {
+          "short": "Abnormal pupil",
+          "detail": "Fixed mid-dilated pupil in angle closure. Small or irregular pupil in uveitis.",
+          "accept": [
+            "fixed or irregular pupil",
+            "pupil abnormality",
+            "unreactive pupil",
+            "fixed mid-dilated pupil",
+            "irregular pupil"
+          ]
+        },
+        {
+          "short": "Ciliary flush",
+          "detail": "Injection concentrated around the limbus indicates intraocular or corneal pathology.",
+          "accept": [
+            "circumcorneal injection",
+            "limbal injection",
+            "perilimbal redness",
+            "redness around the cornea"
+          ]
+        },
+        {
+          "short": "Corneal opacity or staining",
+          "detail": "Hazy cornea, ulcer, dendrite or fluorescein uptake suggests keratitis.",
+          "accept": [
+            "cloudy cornea",
+            "hazy cornea",
+            "corneal ulcer",
+            "fluorescein uptake",
+            "dendritic ulcer"
+          ]
+        },
+        {
+          "short": "Contact lens wearer",
+          "detail": "High risk of microbial keratitis (Pseudomonas, Acanthamoeba).",
+          "accept": [
+            "contact lens use",
+            "wears contacts",
+            "contact lenses"
+          ]
+        },
+        {
+          "short": "Trauma or chemical injury",
+          "detail": "Penetrating injury or chemical burn. Irrigate chemicals immediately and copiously.",
+          "accept": [
+            "eye trauma",
+            "penetrating eye injury",
+            "chemical burn",
+            "acid or alkali splash"
+          ]
+        }
+      ],
+      "explanation": "Conjunctivitis is diffuse redness with discharge, normal vision, normal pupils and grittiness rather than pain. Any red eye with reduced vision, real pain, photophobia or an abnormal pupil or cornea is sight-threatening until proven otherwise.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "red-eye--red-eye-aacg-features",
+      "group": "Primary care & prevention",
+      "cluster": "Red eye",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the clinical features of acute angle-closure glaucoma?",
+      "items": [
+        {
+          "short": "Severe eye pain and headache",
+          "detail": "Sudden onset, often frontal headache. Can be mistaken for migraine.",
+          "accept": [
+            "painful eye with headache",
+            "sudden severe eye pain and frontal headache",
+            "intense ocular pain with headache"
+          ]
+        },
+        {
+          "short": "Nausea and vomiting",
+          "detail": "May dominate the presentation and mimic an abdominal problem.",
+          "accept": [
+            "N and V",
+            "feeling sick and vomiting",
+            "vomiting"
+          ]
+        },
+        {
+          "short": "Haloes around lights",
+          "detail": "Caused by corneal oedema.",
+          "accept": [
+            "halos",
+            "rainbow haloes",
+            "coloured haloes",
+            "seeing rings around lights"
+          ]
+        },
+        {
+          "short": "Blurred or reduced vision",
+          "detail": "Acute drop in acuity in the affected eye.",
+          "accept": [
+            "blurred vision",
+            "decreased visual acuity",
+            "vision loss",
+            "drop in vision"
+          ]
+        },
+        {
+          "short": "Red eye with ciliary injection",
+          "detail": "Circumcorneal redness, usually unilateral.",
+          "accept": [
+            "ciliary flush",
+            "circumcorneal injection",
+            "circumcorneal redness",
+            "limbal flush"
+          ]
+        },
+        {
+          "short": "Fixed mid-dilated pupil",
+          "detail": "Poorly reactive or unreactive to light.",
+          "accept": [
+            "mid-dilated unreactive pupil",
+            "semi-dilated fixed pupil",
+            "non-reactive mid-dilated pupil"
+          ]
+        },
+        {
+          "short": "Hazy, cloudy cornea",
+          "detail": "Corneal oedema from markedly raised intraocular pressure.",
+          "accept": [
+            "corneal oedema",
+            "steamy cornea",
+            "hazy cornea",
+            "corneal clouding"
+          ]
+        },
+        {
+          "short": "Rock-hard eye",
+          "detail": "Very high IOP (often >40 mmHg) on palpation or tonometry.",
+          "accept": [
+            "very high intraocular pressure",
+            "high IOP",
+            "hard eye on palpation",
+            "IOP over 40"
+          ]
+        }
+      ],
+      "explanation": "Typical patients are older, long-sighted, female or of Asian background. Attacks are precipitated by dim light, pupil dilation or anticholinergic or sympathomimetic drugs. Never dilate the pupil.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "red-eye--red-eye-aacg-management",
+      "group": "Primary care & prevention",
+      "cluster": "Red eye",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the initial and definitive management of acute angle-closure glaucoma?",
+      "items": [
+        {
+          "short": "Emergency ophthalmology referral",
+          "detail": "Sight-threatening. Optic nerve damage can occur within hours.",
+          "accept": [
+            "urgent ophthalmology referral",
+            "refer to ophthalmologist immediately",
+            "same-day eye referral",
+            "call ophthalmology now"
+          ]
+        },
+        {
+          "short": "Acetazolamide",
+          "detail": "500 mg IV (or oral) to reduce aqueous production. Check for sulfonamide allergy.",
+          "accept": [
+            "Diamox",
+            "IV acetazolamide",
+            "acetazolamide 500 mg",
+            "carbonic anhydrase inhibitor"
+          ]
+        },
+        {
+          "short": "Topical timolol",
+          "detail": "0.5% beta-blocker drop lowers aqueous production. Avoid in asthma.",
+          "accept": [
+            "timolol drops",
+            "timolol 0.5%",
+            "beta-blocker eye drops",
+            "topical beta blocker"
+          ]
+        },
+        {
+          "short": "Topical pilocarpine",
+          "detail": "2% miotic opens the angle. Most effective once IOP starts falling.",
+          "accept": [
+            "pilocarpine drops",
+            "pilocarpine 2%",
+            "miotic drops"
+          ]
+        },
+        {
+          "short": "Analgesia and antiemetic",
+          "detail": "Treat pain and vomiting. Lie the patient supine.",
+          "accept": [
+            "pain relief and antiemetics",
+            "analgesics and anti-sickness medication",
+            "treat pain and vomiting"
+          ]
+        },
+        {
+          "short": "Laser peripheral iridotomy",
+          "detail": "Definitive treatment, done in both eyes because the fellow eye is at high risk.",
+          "accept": [
+            "LPI",
+            "laser iridotomy",
+            "YAG iridotomy",
+            "peripheral iridotomy"
+          ]
+        }
+      ],
+      "explanation": "Lower the pressure medically (acetazolamide plus topical drops) while arranging urgent ophthalmology. Laser iridotomy to both eyes prevents recurrence.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "red-eye--red-eye-anterior-uveitis-features",
+      "group": "Primary care & prevention",
+      "cluster": "Red eye",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the clinical features of acute anterior uveitis?",
+      "items": [
+        {
+          "short": "Painful red eye",
+          "detail": "Aching pain that worsens with accommodation. Usually unilateral.",
+          "accept": [
+            "red painful eye",
+            "aching red eye",
+            "eye pain and redness"
+          ]
+        },
+        {
+          "short": "Photophobia",
+          "detail": "Prominent, including consensual photophobia when light is shone in the other eye.",
+          "accept": [
+            "light sensitivity",
+            "sensitivity to light",
+            "consensual photophobia"
+          ]
+        },
+        {
+          "short": "Ciliary flush",
+          "detail": "Circumcorneal injection rather than diffuse conjunctival redness.",
+          "accept": [
+            "circumcorneal injection",
+            "limbal flush",
+            "perilimbal injection",
+            "redness around the cornea"
+          ]
+        },
+        {
+          "short": "Small, irregular pupil",
+          "detail": "Miosis from iris spasm. Irregular shape from posterior synechiae.",
+          "accept": [
+            "constricted irregular pupil",
+            "miosis with irregular pupil",
+            "small pupil with posterior synechiae"
+          ]
+        },
+        {
+          "short": "Mildly reduced vision",
+          "detail": "Blurring from inflammatory cells in the anterior chamber.",
+          "accept": [
+            "blurred vision",
+            "slightly decreased acuity",
+            "mild visual loss"
+          ]
+        },
+        {
+          "short": "Anterior chamber cells and flare",
+          "detail": "Seen on slit lamp; the diagnostic sign.",
+          "accept": [
+            "cells and flare",
+            "AC cells and flare",
+            "inflammatory cells in the anterior chamber",
+            "cells and flare on slit lamp"
+          ]
+        },
+        {
+          "short": "Hypopyon",
+          "detail": "Layered pus in the anterior chamber in severe cases.",
+          "accept": [
+            "pus in the anterior chamber",
+            "layered pus",
+            "fluid level of pus in the anterior chamber"
+          ]
+        }
+      ],
+      "explanation": "Think of HLA-B27 associations: ankylosing spondylitis, IBD, reactive arthritis and psoriatic arthritis; also consider sarcoidosis. Refer urgently for slit-lamp diagnosis and topical steroid plus cycloplegic treatment.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "red-eye--red-eye-contact-lens-keratitis",
+      "group": "Primary care & prevention",
+      "cluster": "Red eye",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is your management of a contact lens wearer presenting with a painful red eye?",
+      "items": [
+        {
+          "short": "Stop contact lens wear",
+          "detail": "Remove lenses and keep lenses and case for culture.",
+          "accept": [
+            "remove the contact lenses",
+            "take the lenses out",
+            "stop wearing the lenses",
+            "no contact lenses"
+          ]
+        },
+        {
+          "short": "Fluorescein examination",
+          "detail": "Look for an epithelial defect or corneal infiltrate or ulcer.",
+          "accept": [
+            "fluorescein staining",
+            "stain the cornea with fluorescein",
+            "fluorescein drops",
+            "slit lamp with fluorescein"
+          ]
+        },
+        {
+          "short": "Same-day ophthalmology referral",
+          "detail": "Corneal scrapings for culture, including for Acanthamoeba, before intensive therapy.",
+          "accept": [
+            "urgent ophthalmology referral",
+            "refer to an ophthalmologist today",
+            "urgent referral to eye casualty",
+            "same-day eye referral"
+          ]
+        },
+        {
+          "short": "Intensive topical fluoroquinolone",
+          "detail": "Ciprofloxacin or ofloxacin drops (frequent, e.g. hourly) to cover Pseudomonas if referral is delayed.",
+          "accept": [
+            "hourly ciprofloxacin drops",
+            "hourly ofloxacin drops",
+            "frequent fluoroquinolone eye drops",
+            "intensive antipseudomonal eye drops"
+          ]
+        },
+        {
+          "short": "No eye patching",
+          "detail": "Patching increases risk of Pseudomonas infection in contact lens wearers.",
+          "accept": [
+            "don't patch the eye",
+            "no eye pad",
+            "avoid patching"
+          ]
+        },
+        {
+          "short": "No topical steroids",
+          "detail": "Can worsen infective (especially herpetic or fungal) keratitis. Only an ophthalmologist should start them.",
+          "accept": [
+            "no steroid eye drops",
+            "avoid topical steroids",
+            "don't give steroid drops"
+          ]
+        }
+      ],
+      "explanation": "A painful red eye in a contact lens wearer is microbial keratitis until proven otherwise. Pseudomonas can perforate the cornea within 24–48 hours.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "otitis-externa--oe-acute-management",
+      "group": "Primary care & prevention",
+      "cluster": "Otitis externa",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the management of acute otitis externa?",
+      "items": [
+        {
+          "short": "Aural toilet",
+          "detail": "Dry mopping or microsuction to remove debris so drops reach the canal skin.",
+          "accept": [
+            "ear cleaning",
+            "microsuction",
+            "dry mopping",
+            "clean out the ear canal",
+            "remove debris from the canal"
+          ]
+        },
+        {
+          "short": "Topical antibiotic–steroid drops",
+          "detail": "Includes: Topical antibiotic–steroid drops; Non-ototoxic drops if TM perforated",
+          "accept": [
+            "antibiotic and steroid ear drops",
+            "Sofradex",
+            "combined steroid-antibiotic drops",
+            "topical antibiotic drops with steroid",
+            "Non-ototoxic drops if TM perforated",
+            "ciprofloxacin drops if the eardrum is perforated"
+          ]
+        },
+        {
+          "short": "Ear wick",
+          "detail": "Insert if the canal is too swollen for drops to penetrate.",
+          "accept": [
+            "insert a wick",
+            "Pope wick",
+            "otowick",
+            "ribbon gauze wick"
+          ]
+        },
+        {
+          "short": "Analgesia",
+          "detail": "Paracetamol or NSAID. Pain can be severe.",
+          "accept": [
+            "pain relief",
+            "paracetamol",
+            "NSAIDs",
+            "ibuprofen"
+          ]
+        },
+        {
+          "short": "Keep ear dry",
+          "detail": "Avoid swimming and water entry, and stop cotton buds, until resolved.",
+          "accept": [
+            "water precautions",
+            "avoid swimming",
+            "keep water out of the ear",
+            "no water in the ear"
+          ]
+        },
+        {
+          "short": "No routine oral antibiotics",
+          "detail": "Reserve for spreading cellulitis or when malignant otitis externa is suspected.",
+          "accept": [
+            "oral antibiotics not needed",
+            "avoid systemic antibiotics",
+            "no oral antibiotics unless cellulitis"
+          ]
+        }
+      ],
+      "explanation": "Cleaning the canal plus topical drops is the mainstay. Systemic antibiotics are rarely needed. Choose non-ototoxic drops if the tympanic membrane may not be intact.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "otitis-externa--oe-risk-factors",
+      "group": "Primary care & prevention",
+      "cluster": "Otitis externa",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the risk factors for acute otitis externa?",
+      "items": [
+        {
+          "short": "Swimming or water exposure",
+          "detail": "'Swimmer's ear'. Moisture macerates canal skin.",
+          "accept": [
+            "swimmer's ear",
+            "swimming",
+            "water in the ear canal",
+            "moisture in the ear"
+          ]
+        },
+        {
+          "short": "Hot, humid climate",
+          "detail": "Common in tropical northern Australia.",
+          "accept": [
+            "tropical climate",
+            "humidity",
+            "living in the tropics",
+            "hot weather"
+          ]
+        },
+        {
+          "short": "Canal trauma",
+          "detail": "Cotton buds, fingernails or scratching damage the protective epithelium.",
+          "accept": [
+            "cotton buds",
+            "cotton tips",
+            "scratching the ear",
+            "fingernail trauma",
+            "trauma to the ear canal"
+          ]
+        },
+        {
+          "short": "Occlusive devices",
+          "detail": "Hearing aids, earplugs and earbuds trap moisture.",
+          "accept": [
+            "hearing aids",
+            "earplugs",
+            "earbuds",
+            "in-ear headphones"
+          ]
+        },
+        {
+          "short": "Skin conditions",
+          "detail": "Eczema, psoriasis or seborrhoeic dermatitis of the canal.",
+          "accept": [
+            "eczema",
+            "psoriasis",
+            "seborrhoeic dermatitis",
+            "dermatitis of the ear canal"
+          ]
+        },
+        {
+          "short": "Loss of cerumen",
+          "detail": "Wax is protective and acidic. Overcleaning removes it.",
+          "accept": [
+            "lack of ear wax",
+            "loss of earwax",
+            "over-cleaning the ears",
+            "removal of wax"
+          ]
+        }
+      ],
+      "explanation": "Otitis externa results from breakdown of the canal's skin–cerumen barrier, usually by moisture or trauma. Common organisms are Pseudomonas aeruginosa and Staphylococcus aureus.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "otitis-externa--oe-malignant-features",
+      "group": "Primary care & prevention",
+      "cluster": "Otitis externa",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What features suggest malignant (necrotising) otitis externa?",
+      "items": [
+        {
+          "short": "Elderly diabetic or immunocompromised",
+          "detail": "Classic patient. Poorly controlled diabetes is the main risk factor.",
+          "accept": [
+            "elderly diabetic",
+            "poorly controlled diabetes",
+            "immunosuppressed patient",
+            "older patient with diabetes"
+          ]
+        },
+        {
+          "short": "Pain out of proportion",
+          "detail": "Severe, deep otalgia, often worse at night, with headache.",
+          "accept": [
+            "severe deep otalgia",
+            "severe ear pain worse at night",
+            "otalgia out of proportion to findings",
+            "disproportionate pain"
+          ]
+        },
+        {
+          "short": "Granulation tissue in canal",
+          "detail": "At the floor of the canal near the bony–cartilaginous junction.",
+          "accept": [
+            "granulations in the ear canal",
+            "granulation tissue on the floor of the canal",
+            "granulation at the bony-cartilaginous junction"
+          ]
+        },
+        {
+          "short": "Persistent otorrhoea",
+          "detail": "Purulent discharge that fails to respond to topical treatment.",
+          "accept": [
+            "persistent ear discharge",
+            "ongoing discharge",
+            "discharge not responding to drops",
+            "purulent discharge despite treatment"
+          ]
+        },
+        {
+          "short": "Cranial nerve palsy",
+          "detail": "Facial nerve (CN VII) most commonly. Later IX–XII indicates skull base spread.",
+          "accept": [
+            "facial nerve palsy",
+            "facial weakness",
+            "CN VII palsy",
+            "lower cranial nerve palsies"
+          ]
+        },
+        {
+          "short": "Raised ESR/CRP",
+          "detail": "Markedly elevated inflammatory markers. ESR is useful for monitoring.",
+          "accept": [
+            "raised inflammatory markers",
+            "high ESR",
+            "high CRP",
+            "elevated ESR"
+          ]
+        }
+      ],
+      "explanation": "Malignant otitis externa is a Pseudomonas osteomyelitis of the skull base. Suspect it in any diabetic or immunocompromised patient whose otitis externa does not settle or who has severe pain.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "otitis-externa--oe-malignant-management",
+      "group": "Primary care & prevention",
+      "cluster": "Otitis externa",
+      "kind": "condition",
+      "yield": "core",
+      "question": "A patient with diabetes has malignant (necrotising) otitis externa. Outline your management: referral, investigations, imaging, antibiotic treatment (including duration) and other measures.",
+      "items": [
+        {
+          "short": "Urgent ENT referral and admission",
+          "detail": "Potentially fatal skull base osteomyelitis.",
+          "accept": [
+            "admit under ENT",
+            "urgent admission under ENT",
+            "urgent ENT referral and hospital admission"
+          ]
+        },
+        {
+          "short": "Ear swab and biopsy",
+          "detail": "Culture guides therapy. Biopsy of granulation tissue excludes SCC of the canal.",
+          "accept": [
+            "swab and biopsy",
+            "culture and biopsy",
+            "ear swab for culture and biopsy of granulation tissue"
+          ]
+        },
+        {
+          "short": "CT and/or MRI",
+          "detail": "Assess bone erosion and skull base or soft tissue extent.",
+          "accept": [
+            "CT temporal bones",
+            "MRI skull base",
+            "imaging of the skull base",
+            "CT scan",
+            "MRI"
+          ]
+        },
+        {
+          "short": "Antipseudomonal antibiotics, prolonged course",
+          "detail": "Includes: Antipseudomonal antibiotics; Prolonged course (Usually at least 6 weeks, guided by clinical response and ESR/CRP.)",
+          "accept": [
+            "Antipseudomonal antibiotics",
+            "IV antibiotics to cover Pseudomonas",
+            "piperacillin–tazobactam",
+            "Tazocin",
+            "ceftazidime or cefepime",
+            "high-dose ciprofloxacin"
+          ]
+        },
+        {
+          "short": "Optimise glycaemic control",
+          "detail": "Essential for healing in diabetic patients.",
+          "accept": [
+            "control blood sugars",
+            "good glucose control",
+            "tight diabetes control",
+            "manage the diabetes"
+          ]
+        },
+        {
+          "short": "Surgical debridement",
+          "detail": "Of necrotic tissue or sequestra when needed.",
+          "accept": [
+            "debride necrotic tissue",
+            "remove sequestra",
+            "surgery to debride"
+          ]
+        }
+      ],
+      "explanation": "Treat as osteomyelitis: prolonged antipseudomonal therapy, imaging, tissue diagnosis and tight diabetes control under ENT and infectious diseases care.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "fitness-to-drive--who-reports",
+      "group": "Primary care & prevention",
+      "cluster": "Fitness to drive",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Who is legally responsible for notifying the driver licensing authority about a medical condition that affects safe driving? What is the doctor's role, including when they may, or must, report directly?",
+      "items": [
+        {
+          "short": "The driver",
+          "detail": "In every state and territory, the licence holder is legally obliged to notify the licensing authority.",
+          "accept": [
+            "the patient",
+            "the licence holder",
+            "the patient must notify",
+            "it's the patient's responsibility"
+          ]
+        },
+        {
+          "short": "Doctor advises the patient",
+          "detail": "Explain the risk, any non-driving period and the duty to notify. Document the advice clearly in the notes.",
+          "accept": [
+            "advise the patient about driving",
+            "tell the patient of their duty to notify",
+            "counsel the patient not to drive",
+            "inform the patient of the risk and non-driving period"
+          ]
+        },
+        {
+          "short": "Doctor may report directly",
+          "detail": "Do this if the patient keeps driving unsafely despite advice. Reports made in good faith are generally legally protected.",
+          "accept": [
+            "doctor can notify the authority",
+            "doctor can report if they keep driving",
+            "notify the licensing authority directly",
+            "doctor can breach confidentiality to report"
+          ]
+        },
+        {
+          "short": "Mandatory in SA and NT",
+          "detail": "Only these jurisdictions require doctors to report patients they believe are unfit to drive.",
+          "accept": [
+            "mandatory reporting in South Australia and Northern Territory",
+            "doctors must report in SA and the NT",
+            "mandatory doctor reporting in SA and NT"
+          ]
+        }
+      ],
+      "explanation": "Under Austroads 'Assessing Fitness to Drive', the patient carries the legal duty to notify. The doctor's job is to advise and document. Public safety can justify breaching confidentiality, and reporting is mandatory only in SA and NT.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "fitness-to-drive--conditions-affecting-driving",
+      "group": "Primary care & prevention",
+      "cluster": "Fitness to drive",
+      "kind": "condition",
+      "yield": "core",
+      "question": "Which medical conditions commonly affect fitness to drive?",
+      "items": [
+        {
+          "short": "Seizures and epilepsy",
+          "detail": "Risk of sudden loss of consciousness or control at the wheel.",
+          "accept": [
+            "epilepsy",
+            "seizures",
+            "fits"
+          ]
+        },
+        {
+          "short": "Blackouts/syncope",
+          "detail": "Unexplained or recurrent syncope needs investigation before driving resumes.",
+          "accept": [
+            "syncope",
+            "blackouts",
+            "fainting",
+            "faints"
+          ]
+        },
+        {
+          "short": "Cardiovascular disease",
+          "detail": "Includes ACS, arrhythmias, ICDs, heart failure and recent cardiac surgery.",
+          "accept": [
+            "heart disease",
+            "cardiac conditions",
+            "arrhythmias",
+            "heart failure"
+          ]
+        },
+        {
+          "short": "Diabetes on insulin/sulfonylureas",
+          "detail": "Hypoglycaemia risk, especially with hypoglycaemia unawareness or prior severe hypos.",
+          "accept": [
+            "diabetes on insulin",
+            "insulin-treated diabetes",
+            "diabetes with hypos",
+            "hypoglycaemia risk"
+          ]
+        },
+        {
+          "short": "Sleep disorders (OSA)",
+          "detail": "Excessive daytime sleepiness and drowsy driving. Untreated moderate-severe OSA is a key concern.",
+          "accept": [
+            "obstructive sleep apnoea",
+            "sleep apnoea",
+            "OSA",
+            "excessive daytime sleepiness"
+          ]
+        },
+        {
+          "short": "Vision impairment",
+          "detail": "Private licence needs binocular acuity of 6/12 or better and an adequate visual field.",
+          "accept": [
+            "poor eyesight",
+            "visual impairment",
+            "reduced visual acuity",
+            "visual field loss"
+          ]
+        },
+        {
+          "short": "Neurological/cognitive disorders",
+          "detail": "Includes dementia, stroke and Parkinson's disease, which affect judgement, reaction time and motor control.",
+          "accept": [
+            "dementia",
+            "stroke",
+            "Parkinson's",
+            "cognitive impairment",
+            "neurological conditions"
+          ]
+        },
+        {
+          "short": "Substance use and psychiatric illness",
+          "detail": "Includes alcohol or drug dependence, psychosis, severe mood disorders and sedating medications.",
+          "accept": [
+            "drug and alcohol problems and mental illness",
+            "substance misuse and mental health conditions",
+            "alcohol, drugs and psychiatric illness"
+          ]
+        }
+      ],
+      "explanation": "Remember the main categories: things that cause sudden incapacity (seizures, syncope, arrhythmia, hypoglycaemia) and things that cause chronic impairment (vision, cognition, sleepiness, substances). Commercial licence standards are stricter than private ones.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "fitness-to-drive--seizure-non-driving",
+      "group": "Primary care & prevention",
+      "cluster": "Fitness to drive",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Private (car) licence, Austroads: what is the minimum seizure-free / non-driving period before a conditional licence can be considered for (a) a first seizure, (b) epilepsy under the default standard, and (c) planned withdrawal of antiseizure medication?",
+      "items": [
+        {
+          "short": "First seizure: 6 months",
+          "detail": "6 months seizure-free (with or without medication), then a conditional licence on the treating doctor's advice. If the seizure caused a crash, the 12-month default applies.",
+          "accept": [
+            "6 months after a first seizure",
+            "six months after a first fit",
+            "single seizure: 6 months off driving"
+          ]
+        },
+        {
+          "short": "Epilepsy: 12 months seizure-free",
+          "detail": "The default standard for any seizure: conditional licence, at least annual review, and the patient must follow medical advice and take medication as prescribed.",
+          "accept": [
+            "a year seizure-free",
+            "12 months without seizures",
+            "default standard 12 months"
+          ]
+        },
+        {
+          "short": "Medication withdrawal: during plus 3 months",
+          "detail": "Don't drive for the whole period of withdrawal or dose reduction, and for 3 months after it ends.",
+          "accept": [
+            "no driving while stopping antiepileptics and for 3 months after",
+            "during withdrawal and 3 months afterwards",
+            "3 months after finishing withdrawal"
+          ]
+        }
+      ],
+      "explanation": "Austroads AFTD private standards: first seizure 6 months; default (epilepsy) 12 months; antiseizure medication withdrawal means no driving during it and for 3 months after. All lead to a conditional licence, not an unconditional one, and a seizure that caused a crash brings in the 12-month default. Commercial standards are much longer (5 and 10 years).",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "revised_from_flag": 6
+    },
+    {
+      "id": "fitness-to-drive--seizure-non-driving-1",
+      "group": "Primary care & prevention",
+      "cluster": "Fitness to drive",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Commercial licence (heavy vehicle, public passenger or dangerous goods), Austroads: what is the minimum seizure-free period before a conditional licence can be considered for (a) a first seizure and (b) epilepsy under the default standard?",
+      "items": [
+        {
+          "short": "First seizure: 5 years",
+          "detail": "5 years seizure-free (with or without medication), a specialist in epilepsy's opinion, and no epileptiform activity on recent EEGs.",
+          "accept": [
+            "5 years after a first seizure",
+            "five years seizure-free",
+            "first fit: 5 years"
+          ]
+        },
+        {
+          "short": "Epilepsy: 10 years seizure-free",
+          "detail": "The default commercial standard: 10 years seizure-free, review by a specialist in epilepsy, clear EEGs, at least annual review.",
+          "accept": [
+            "ten years seizure-free",
+            "10 years without seizures",
+            "default standard 10 years"
+          ]
+        }
+      ],
+      "explanation": "Austroads AFTD commercial standards need far longer seizure-free periods than private ones: 5 years after a first seizure and 10 years under the default standard, both with specialist advice and clear EEGs. Reductions are rarely granted to commercial drivers.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "revised_from_flag": 6
+    },
+    {
+      "id": "fitness-to-drive--cardio-cerebro-non-driving",
+      "group": "Primary care & prevention",
+      "cluster": "Fitness to drive",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the minimum private licence non-driving periods after each of the following: ACS/MI, elective PCI without MI, CABG, TIA, stroke, and ICD insertion for secondary prevention?",
+      "items": [
+        {
+          "short": "ACS/MI: 2 weeks",
+          "detail": "Commercial drivers need at least 4 weeks.",
+          "accept": [
+            "2 weeks after a heart attack",
+            "two weeks after an MI",
+            "heart attack: 2 weeks"
+          ]
+        },
+        {
+          "short": "Elective PCI: 2 days",
+          "detail": "Applies to PCI without an MI. Commercial drivers need 4 weeks.",
+          "accept": [
+            "2 days after a stent",
+            "48 hours after angioplasty",
+            "two days after elective stenting"
+          ]
+        },
+        {
+          "short": "CABG: 4 weeks",
+          "detail": "Commercial drivers need 3 months.",
+          "accept": [
+            "4 weeks after bypass surgery",
+            "a month after a bypass",
+            "one month after CABG"
+          ]
+        },
+        {
+          "short": "TIA: 2 weeks",
+          "detail": "Commercial drivers need 4 weeks.",
+          "accept": [
+            "2 weeks after a mini-stroke",
+            "two weeks after a transient ischaemic attack"
+          ]
+        },
+        {
+          "short": "Stroke: at least 4 weeks",
+          "detail": "Afterwards, assess residual deficits such as visual field, cognition and motor function. Commercial drivers need 3 months.",
+          "accept": [
+            "a month after a stroke",
+            "at least one month after stroke",
+            "4 weeks after a CVA"
+          ]
+        },
+        {
+          "short": "ICD: 6 months (secondary prevention)",
+          "detail": "For a primary prevention ICD, the period is 2 weeks.",
+          "accept": [
+            "6 months after a secondary prevention ICD",
+            "secondary prevention defibrillator: 6 months",
+            "six months after an implanted defibrillator for secondary prevention"
+          ]
+        }
+      ],
+      "explanation": "Austroads private standards follow a simple pattern: 2 weeks for MI or TIA, 4 weeks for CABG or stroke. Commercial periods are roughly double or longer.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "fitness-to-drive--insulin-driving-advice",
+      "group": "Primary care & prevention",
+      "cluster": "Fitness to drive",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What driving advice do you give a patient with diabetes treated with insulin?",
+      "items": [
+        {
+          "short": "Above 5 to drive",
+          "detail": "Check BGL before driving and every 2 hours on long trips. It must be above 5 mmol/L.",
+          "accept": [
+            "five to drive",
+            "BGL above 5 before driving",
+            "check blood sugar is over 5 before driving",
+            "glucose over 5 mmol/L to drive"
+          ]
+        },
+        {
+          "short": "Carry fast-acting carbohydrate",
+          "detail": "Keep glucose and testing equipment within reach in the vehicle.",
+          "accept": [
+            "keep jelly beans in the car",
+            "carry glucose in the car",
+            "have hypo treatment in the car",
+            "carry sugary food"
+          ]
+        },
+        {
+          "short": "Pull over if hypo",
+          "detail": "Treat it and don't drive until BGL is above 5 mmol/L and at least 30 minutes have passed.",
+          "accept": [
+            "stop the car if hypo",
+            "stop driving if you feel low",
+            "pull over and treat the hypo"
+          ]
+        },
+        {
+          "short": "Severe hypo: stop driving",
+          "detail": "Do not drive for at least 3 months after severe hypoglycaemia. Specialist review is needed.",
+          "accept": [
+            "no driving for 3 months after a severe hypo",
+            "3 months off driving after severe hypoglycaemia",
+            "stop driving after a severe hypo"
+          ]
+        },
+        {
+          "short": "Hypoglycaemia unawareness is disqualifying",
+          "detail": "The patient is unfit to drive until awareness is restored and specialist review is done.",
+          "accept": [
+            "hypo unawareness means no driving",
+            "can't drive with hypoglycaemia unawareness",
+            "unfit to drive if unaware of hypos"
+          ]
+        },
+        {
+          "short": "Notify licensing authority",
+          "detail": "Insulin treatment needs a conditional licence, especially commercial, with periodic medical review.",
+          "accept": [
+            "tell the licensing authority",
+            "report to the licensing authority",
+            "inform the driver licensing authority",
+            "notify the roads authority"
+          ]
+        }
+      ],
+      "explanation": "'Above 5 to drive' is the key slogan. Severe hypoglycaemia or loss of hypo awareness are the triggers that make a patient unfit to drive.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "lifestyle-advice--nhmrc-alcohol",
+      "group": "Primary care & prevention",
+      "cluster": "Lifestyle advice",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What do the current NHMRC alcohol guidelines recommend for healthy adults, both per week and on any one day, for people under 18, and for women who are pregnant or breastfeeding?",
+      "items": [
+        {
+          "short": "No more than 10 per week",
+          "detail": "Applies to healthy adults, men and women alike, and refers to standard drinks.",
+          "accept": [
+            "10 standard drinks a week",
+            "maximum ten drinks a week",
+            "no more than 10 standard drinks per week"
+          ]
+        },
+        {
+          "short": "No more than 4 per day",
+          "detail": "Limits the risk of injury and acute harm on any single occasion.",
+          "accept": [
+            "4 standard drinks on any day",
+            "maximum four drinks a day",
+            "no more than 4 drinks on one occasion"
+          ]
+        },
+        {
+          "short": "Under 18: none",
+          "detail": "Children and adolescents should not drink alcohol at all.",
+          "accept": [
+            "no alcohol under 18",
+            "under-18s shouldn't drink",
+            "no alcohol for children and adolescents",
+            "teenagers should not drink"
+          ]
+        },
+        {
+          "short": "Pregnancy/breastfeeding: none",
+          "detail": "This includes when planning pregnancy, to prevent harm to the fetus or baby.",
+          "accept": [
+            "no alcohol in pregnancy or breastfeeding",
+            "don't drink when pregnant or breastfeeding",
+            "avoid alcohol if pregnant, planning pregnancy or breastfeeding"
+          ]
+        }
+      ],
+      "explanation": "The 2020 NHMRC guidelines are 10/4: no more than 10 standard drinks a week and no more than 4 on any day. One Australian standard drink contains 10 g of alcohol. The less you drink, the lower the risk.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "lifestyle-advice--alcohol-screening-tool",
+      "group": "Primary care & prevention",
+      "cluster": "Lifestyle advice",
+      "kind": "condition",
+      "yield": "core",
+      "question": "Which validated tool do you use to screen for risky drinking in general practice?",
+      "items": [
+        {
+          "short": "AUDIT-C",
+          "detail": "Three questions covering frequency, typical quantity and heavy episodes. Positive results lead to the full AUDIT and a brief intervention.",
+          "accept": [
+            "AUDIT C",
+            "Alcohol Use Disorders Identification Test – Consumption",
+            "AUDIT-C questionnaire",
+            "abbreviated AUDIT"
+          ]
+        }
+      ],
+      "explanation": "The RACGP Red Book recommends asking adults about alcohol and using AUDIT-C to screen. A brief intervention in primary care reduces hazardous drinking.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "lifestyle-advice--adult-physical-activity",
+      "group": "Primary care & prevention",
+      "cluster": "Lifestyle advice",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are Australia's physical activity guidelines for adults aged 18–64?",
+      "items": [
+        {
+          "short": "150–300 min moderate weekly",
+          "detail": "That is 2.5–5 hours of moderate activity, such as brisk walking, spread across the week.",
+          "accept": [
+            "2.5 to 5 hours of moderate activity a week",
+            "150 to 300 minutes of moderate exercise per week",
+            "two and a half to five hours of moderate-intensity activity weekly"
+          ]
+        },
+        {
+          "short": "Or 75–150 min vigorous",
+          "detail": "That is 1.25–2.5 hours of vigorous activity, or an equivalent mix of moderate and vigorous.",
+          "accept": [
+            "75 to 150 minutes of vigorous activity a week",
+            "1.25 to 2.5 hours of vigorous exercise weekly",
+            "an hour and a quarter to two and a half hours of vigorous activity"
+          ]
+        },
+        {
+          "short": "Strength training ≥2 days",
+          "detail": "Muscle-strengthening activities on at least 2 days each week.",
+          "accept": [
+            "muscle-strengthening on at least 2 days a week",
+            "resistance training at least twice a week",
+            "strength exercises two or more days per week"
+          ]
+        },
+        {
+          "short": "Active most days",
+          "detail": "Be active on most, preferably all, days. Any activity is better than none.",
+          "accept": [
+            "be active on most, preferably all, days",
+            "exercise on most days of the week",
+            "physically active most days"
+          ]
+        },
+        {
+          "short": "Minimise sitting",
+          "detail": "Break up long periods of sitting as often as possible.",
+          "accept": [
+            "break up long periods of sitting",
+            "reduce sedentary time",
+            "limit sitting time",
+            "avoid prolonged sitting"
+          ]
+        }
+      ],
+      "explanation": "Remember 150–300 minutes of moderate or 75–150 minutes of vigorous activity per week, plus strength training twice a week, and less sitting. Adults over 65 should aim for 30 minutes of moderate activity most days, including balance and strength work.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "lifestyle-advice--bmi-categories",
+      "group": "Primary care & prevention",
+      "cluster": "Lifestyle advice",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the adult BMI categories, and how do the cut-offs differ for people of Asian background?",
+      "items": [
+        {
+          "short": "Underweight <18.5",
+          "detail": "Consider malnutrition, eating disorders or chronic disease.",
+          "accept": [
+            "BMI under 18.5",
+            "less than 18.5 is underweight",
+            "underweight below 18.5"
+          ]
+        },
+        {
+          "short": "Healthy weight 18.5–24.9",
+          "detail": "Target range for most adults of European background.",
+          "accept": [
+            "normal BMI 18.5 to 24.9",
+            "normal weight 18.5 to 25",
+            "healthy range 18.5 to 24.9"
+          ]
+        },
+        {
+          "short": "Overweight 25–29.9",
+          "detail": "Increased cardiometabolic risk. Modest weight loss is beneficial.",
+          "accept": [
+            "BMI 25 to 30 is overweight",
+            "overweight 25 to 29.9",
+            "overweight between 25 and 30"
+          ]
+        },
+        {
+          "short": "Obese ≥30",
+          "detail": "Class I is 30–34.9, class II is 35–39.9 and class III is 40 or above.",
+          "accept": [
+            "obesity 30 or above",
+            "BMI over 30 is obese",
+            "obese 30 and above"
+          ]
+        },
+        {
+          "short": "Lower cut-offs for Asian people",
+          "detail": "Overweight from 23 and obese from 27.5, reflecting higher risk at lower BMI.",
+          "accept": [
+            "lower thresholds for Asian populations",
+            "Asian cut-offs of 23 for overweight and 27.5 for obese",
+            "different, lower cut-offs for people of Asian background"
+          ]
+        }
+      ],
+      "explanation": "BMI is weight (kg) divided by height (m) squared. It is a crude screen, so combine it with waist circumference. Losing 5–10% of body weight meaningfully improves cardiometabolic risk.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "lifestyle-advice--waist-circumference",
+      "group": "Primary care & prevention",
+      "cluster": "Lifestyle advice",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What waist circumference thresholds indicate increased risk and substantially increased cardiometabolic risk, for adult men and for adult women?",
+      "items": [
+        {
+          "short": "Men ≥94 cm",
+          "detail": "Increased risk.",
+          "accept": [
+            "men 94 cm or more",
+            "male waist over 94 centimetres",
+            "94 cm for men is increased risk"
+          ]
+        },
+        {
+          "short": "Men ≥102 cm",
+          "detail": "Substantially increased risk.",
+          "accept": [
+            "men 102 cm or more",
+            "male waist over 102 centimetres",
+            "102 cm for men is high risk"
+          ]
+        },
+        {
+          "short": "Women ≥80 cm",
+          "detail": "Increased risk.",
+          "accept": [
+            "women 80 cm or more",
+            "female waist over 80 centimetres",
+            "80 cm for women is increased risk"
+          ]
+        },
+        {
+          "short": "Women ≥88 cm",
+          "detail": "Substantially increased risk.",
+          "accept": [
+            "women 88 cm or more",
+            "female waist over 88 centimetres",
+            "88 cm for women is high risk"
+          ]
+        }
+      ],
+      "explanation": "Measure waist circumference midway between the lowest rib and the iliac crest. Waist size reflects central (visceral) fat and predicts cardiometabolic risk independently of BMI. Lower thresholds, such as men ≥90 cm, are used for some Asian populations.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "eczema-in-children--emollient-advice",
+      "group": "Primary care & prevention",
+      "cluster": "Eczema in children",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What emollient advice do you give parents of a child with eczema?",
+      "items": [
+        {
+          "short": "Apply liberally, twice daily or more",
+          "detail": "Cover the whole body, not just the affected patches. Use large amounts.",
+          "accept": [
+            "use lots of moisturiser at least twice a day",
+            "apply generously two or more times a day",
+            "moisturise the whole body frequently, at least twice daily"
+          ]
+        },
+        {
+          "short": "Continue when skin is clear",
+          "detail": "Ongoing emollient use is the foundation of maintenance and reduces flares.",
+          "accept": [
+            "keep moisturising even when the eczema has gone",
+            "use emollients every day even without a flare",
+            "ongoing maintenance emollient use"
+          ]
+        },
+        {
+          "short": "Apply straight after bathing",
+          "detail": "Pat skin dry and apply within minutes to lock in moisture.",
+          "accept": [
+            "moisturise immediately after a bath",
+            "apply within minutes of bathing",
+            "pat dry then apply moisturiser straight away"
+          ]
+        },
+        {
+          "short": "Ointments or thick creams",
+          "detail": "Fragrance-free products. Greasier is more effective. Pump packs or a clean spoon avoid contamination.",
+          "accept": [
+            "greasy emollients",
+            "thick moisturisers",
+            "use ointments rather than lotions",
+            "fragrance-free thick creams"
+          ]
+        },
+        {
+          "short": "Soap-free wash, lukewarm baths",
+          "detail": "Keep baths short. Avoid soap, bubble bath and overheating.",
+          "accept": [
+            "use a soap substitute and warm not hot baths",
+            "avoid soap and keep baths lukewarm",
+            "soap-free cleanser and short lukewarm baths"
+          ]
+        }
+      ],
+      "explanation": "Emollients are first-line and lifelong: use them generously and frequently, even when the skin looks well. Topical steroids treat flares on top of good emollient use.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "eczema-in-children--steroid-potency-examples",
+      "group": "Primary care & prevention",
+      "cluster": "Eczema in children",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Give an example of a mild, a moderate, a potent and a very potent topical corticosteroid available in Australia.",
+      "items": [
+        {
+          "short": "Mild: hydrocortisone 0.5–1%",
+          "detail": "Suitable for the face, eyelids and nappy area in infants.",
+          "accept": [
+            "hydrocortisone 1% for mild",
+            "low potency: hydrocortisone",
+            "mild steroid such as hydrocortisone"
+          ]
+        },
+        {
+          "short": "Moderate: methylprednisolone aceponate 0.1%",
+          "detail": "Alternatives include betamethasone valerate 0.02–0.05% and triamcinolone acetonide 0.02%.",
+          "accept": [
+            "moderate: Advantan",
+            "moderate: betamethasone valerate 0.02 to 0.05%",
+            "moderate: triamcinolone acetonide 0.02%",
+            "methylprednisolone aceponate for moderate"
+          ]
+        },
+        {
+          "short": "Potent: mometasone furoate 0.1%",
+          "detail": "Alternatives include betamethasone valerate 0.1% and betamethasone dipropionate 0.05%.",
+          "accept": [
+            "potent: mometasone",
+            "potent: Elocon",
+            "potent: betamethasone valerate 0.1%",
+            "potent: betamethasone dipropionate 0.05%"
+          ]
+        },
+        {
+          "short": "Very potent: clobetasol propionate 0.05%",
+          "detail": "Betamethasone dipropionate in an optimised vehicle is also very potent. Generally avoided in children unless a specialist advises.",
+          "accept": [
+            "very potent: clobetasol",
+            "very potent: Dermovate",
+            "superpotent: clobetasol",
+            "very potent: betamethasone dipropionate in an optimised vehicle"
+          ]
+        }
+      ],
+      "explanation": "Know one drug per class. Methylprednisolone aceponate (applied once daily) and mometasone are the commonly used workhorses in Australia. Note that the concentration of betamethasone valerate changes its potency class.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "eczema-in-children--steroid-potency-by-site",
+      "group": "Primary care & prevention",
+      "cluster": "Eczema in children",
+      "kind": "medication",
+      "yield": "high",
+      "question": "For a child's eczema, what topical corticosteroid potency do you use on the face, flexures and nappy area; on the trunk and limbs; for severe or lichenified eczema; and on the palms and soles? Which potency do you avoid in children?",
+      "items": [
+        {
+          "short": "Face, flexures, nappy area: mild",
+          "detail": "Hydrocortisone 1%. Short courses of moderate potency (methylprednisolone aceponate) can be used for more severe flares.",
+          "accept": [
+            "hydrocortisone 1% on the face, flexures and nappy area",
+            "mild steroid for the face, skin folds and nappy area",
+            "low potency on face and flexures"
+          ]
+        },
+        {
+          "short": "Trunk and limbs: moderate",
+          "detail": "Methylprednisolone aceponate 0.1% or betamethasone valerate 0.02–0.05% once daily.",
+          "accept": [
+            "moderate potency on the trunk and limbs",
+            "methylprednisolone aceponate for the body and limbs",
+            "moderate steroid for arms, legs and torso"
+          ]
+        },
+        {
+          "short": "Severe or lichenified: potent",
+          "detail": "Mometasone 0.1% on the body for thick or resistant eczema, stepping down as it improves.",
+          "accept": [
+            "potent steroid such as mometasone for thick or severe eczema",
+            "potent for lichenified or resistant eczema",
+            "severe thickened eczema needs a potent steroid"
+          ]
+        },
+        {
+          "short": "Palms and soles: potent",
+          "detail": "Thick skin absorbs less, so higher potency is needed.",
+          "accept": [
+            "potent steroid on the palms of the hands and soles of the feet",
+            "palms and soles need higher potency because the skin is thick",
+            "potent for palmar and plantar skin"
+          ]
+        },
+        {
+          "short": "Avoid very potent",
+          "detail": "Use only under specialist guidance in children.",
+          "accept": [
+            "avoid clobetasol in children",
+            "very potent steroids only with specialist advice",
+            "no superpotent steroids in children"
+          ]
+        }
+      ],
+      "explanation": "Match potency to skin thickness and severity: thin skin gets lower potency, thick or lichenified skin gets higher. Ointments suit dry eczema. Use the lowest potency that clears the flare.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "eczema-in-children--fingertip-unit",
+      "group": "Primary care & prevention",
+      "cluster": "Eczema in children",
+      "kind": "medication",
+      "yield": "high",
+      "question": "When explaining a fingertip unit to a parent, how do you measure one, how much does it dispense, what area does it cover, and how do you adjust it for a child?",
+      "items": [
+        {
+          "short": "Adult fingertip to first crease",
+          "detail": "Squeeze from the tip of an adult index finger to the first skin crease.",
+          "accept": [
+            "squeeze from the tip of an adult index finger to the first crease",
+            "a line of cream along the last segment of an adult finger",
+            "from the fingertip to the first joint of an adult finger"
+          ]
+        },
+        {
+          "short": "About 0.5 g",
+          "detail": "This is the amount of cream or ointment one fingertip unit dispenses.",
+          "accept": [
+            "half a gram",
+            "0.5 grams",
+            "500 mg"
+          ]
+        },
+        {
+          "short": "Covers two adult palms",
+          "detail": "Palms with fingers, roughly 2% body surface area. This guides how much to apply.",
+          "accept": [
+            "enough for an area of two adult hands",
+            "about 2% body surface area",
+            "two adult palm-sized areas including fingers"
+          ]
+        },
+        {
+          "short": "Scale to the child's size",
+          "detail": "For example, about 1 FTU for an infant's face and neck. Larger areas need proportionally more.",
+          "accept": [
+            "adjust the amount to the child's size",
+            "fewer fingertip units for a smaller child",
+            "about 1 FTU for an infant's face and neck"
+          ]
+        }
+      ],
+      "explanation": "Fingertip units make dosing concrete and help counter underuse, which is the commonest reason topical steroids 'fail'. Apply a thin, even layer once daily to all inflamed areas.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "eczema-in-children--steroid-phobia-counselling",
+      "group": "Primary care & prevention",
+      "cluster": "Eczema in children",
+      "kind": "medication",
+      "yield": "high",
+      "question": "How do you address a parent's fear of using topical corticosteroids on their child's eczema?",
+      "items": [
+        {
+          "short": "Safe when used correctly",
+          "detail": "Skin thinning is rare with appropriate potency, site and duration.",
+          "accept": [
+            "safe if used as directed",
+            "skin thinning is rare with correct use",
+            "low risk of side effects at the right potency and duration"
+          ]
+        },
+        {
+          "short": "Undertreatment is the bigger risk",
+          "detail": "Ongoing itch, poor sleep, infection and a worse long-term course.",
+          "accept": [
+            "the risks of not treating outweigh the risks of steroids",
+            "untreated eczema does more harm than the steroid",
+            "undertreating is worse than steroid side effects"
+          ]
+        },
+        {
+          "short": "Pale patches are from eczema",
+          "detail": "Post-inflammatory hypopigmentation is not caused by the steroid and fades with control.",
+          "accept": [
+            "post-inflammatory hypopigmentation",
+            "light patches are caused by the eczema, not the cream",
+            "hypopigmentation is from the inflammation, not the steroid"
+          ]
+        },
+        {
+          "short": "Systemic effects very unlikely",
+          "detail": "Growth or adrenal suppression is not expected with topical use as directed.",
+          "accept": [
+            "no effect on growth or adrenal glands when used as directed",
+            "no adrenal suppression with topical use",
+            "minimal systemic absorption"
+          ]
+        },
+        {
+          "short": "Use until clear, then stop",
+          "detail": "Apply once daily until the skin is smooth and not itchy. Restart at the first sign of a flare.",
+          "accept": [
+            "apply daily until the skin is clear, then stop",
+            "use until smooth and not itchy, restart at the next flare",
+            "treat flares until resolved then stop"
+          ]
+        },
+        {
+          "short": "Written eczema action plan",
+          "detail": "Clear steps and follow-up improve adherence and confidence.",
+          "accept": [
+            "eczema action plan",
+            "written management plan",
+            "written treatment plan with follow-up"
+          ]
+        }
+      ],
+      "explanation": "Steroid phobia is a major cause of treatment failure. Acknowledge the concern, correct the myths and give a clear written plan. Adequate short bursts with ongoing emollients control eczema safely.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "oral-iron--oral-iron-indications",
+      "group": "Primary care & prevention",
+      "cluster": "Oral iron",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are the indications for oral iron supplementation?",
+      "items": [
+        {
+          "short": "Iron deficiency anaemia",
+          "detail": "First-line treatment when Hb low with low ferritin; also replenishes stores for haemoglobin and myoglobin.",
+          "accept": [
+            "IDA",
+            "anaemia with low ferritin",
+            "low haemoglobin due to iron deficiency"
+          ]
+        },
+        {
+          "short": "Iron deficiency without anaemia",
+          "detail": "Low ferritin with symptoms such as fatigue, reduced exercise tolerance or restless legs.",
+          "accept": [
+            "non-anaemic iron deficiency",
+            "low ferritin with normal haemoglobin",
+            "low iron stores but normal Hb",
+            "symptomatic iron deficiency without anaemia"
+          ]
+        },
+        {
+          "short": "Pregnancy",
+          "detail": "Treat deficiency or prevent it in at-risk women; requirements rise markedly, especially in the second and third trimesters.",
+          "accept": [
+            "pregnant women",
+            "antenatal iron supplementation",
+            "iron deficiency in pregnancy"
+          ]
+        },
+        {
+          "short": "Prophylaxis in high-risk groups",
+          "detail": "Heavy menstrual bleeding, vegetarian/vegan diet, frequent blood donors, preterm or low-birthweight infants.",
+          "accept": [
+            "prevention in at-risk groups",
+            "preventive iron for heavy periods, vegans, blood donors or preterm infants",
+            "prophylactic iron for people at high risk of deficiency"
+          ]
+        }
+      ],
+      "explanation": "Oral iron is first line for iron deficiency with or without anaemia. IV iron (e.g. ferric carboxymaltose, ferric derisomaltose) is reserved for intolerance, malabsorption, non-response, or when rapid repletion is needed, such as late pregnancy.",
+      "provenance": "vault",
+      "sources": [
+        "Iron Supplementation"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "oral-iron--oral-iron-how-to-take",
+      "group": "Primary care & prevention",
+      "cluster": "Oral iron",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What do you tell a patient about taking oral iron: timing relative to food, how often to take it, what to take it with, what to avoid, how long to continue, and what to do about a missed dose?",
+      "items": [
+        {
+          "short": "Empty stomach",
+          "detail": "Take 1 hour before food for best absorption; taking with or after food reduces nausea but lowers absorption.",
+          "accept": [
+            "take before food",
+            "an hour before meals",
+            "take on an empty stomach for absorption"
+          ]
+        },
+        {
+          "short": "Daily or alternate days",
+          "detail": "Adult treatment is 100–200 mg elemental iron daily. Alternate-day dosing may improve absorption and tolerability.",
+          "accept": [
+            "once daily or every other day",
+            "daily or every second day",
+            "100 to 200 mg elemental iron daily or alternate-day dosing"
+          ]
+        },
+        {
+          "short": "With vitamin C",
+          "detail": "Take with orange juice or as a combined iron/vitamin C product to enhance absorption.",
+          "accept": [
+            "with orange juice",
+            "with ascorbic acid",
+            "combined iron and vitamin C tablet"
+          ]
+        },
+        {
+          "short": "Avoid tea, coffee, dairy",
+          "detail": "Separate by at least 1–2 hours, as they bind iron and reduce absorption.",
+          "accept": [
+            "don't take with tea, coffee or milk",
+            "separate from tea, coffee and dairy by 1 to 2 hours",
+            "avoid taking with milk products or tea and coffee"
+          ]
+        },
+        {
+          "short": "Continue 3 months after Hb normalises",
+          "detail": "Replenishes stores. Usual total course is about 3–6 months, then iron studies are rechecked.",
+          "accept": [
+            "keep taking for 3 months after haemoglobin is normal",
+            "continue for 3 months after Hb corrects to replenish stores",
+            "3 more months once haemoglobin normalises"
+          ]
+        },
+        {
+          "short": "Missed dose",
+          "detail": "Take when remembered unless close to the next dose; never double up.",
+          "accept": [
+            "if you miss a dose take it when you remember",
+            "don't double up doses",
+            "never take a double dose"
+          ]
+        }
+      ],
+      "explanation": "Absorption is the key counselling theme: empty stomach, with vitamin C, away from tea, coffee and dairy. Patients should continue for months after Hb normalises, not just until they feel better.",
+      "provenance": "vault",
+      "sources": [
+        "Iron Supplementation"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "oral-iron--oral-iron-adverse-effects",
+      "group": "Primary care & prevention",
+      "cluster": "Oral iron",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the common adverse effects of oral iron?",
+      "items": [
+        {
+          "short": "Nausea and epigastric pain",
+          "detail": "Dose-related and most common. Helped by taking with food, a lower dose or alternate-day dosing.",
+          "accept": [
+            "nausea and stomach pain",
+            "nausea and upper abdominal pain",
+            "nausea and indigestion",
+            "GI upset with nausea and stomach ache"
+          ]
+        },
+        {
+          "short": "Constipation",
+          "detail": "Common. Manage with fluids, fibre, or a laxative if needed.",
+          "accept": [
+            "hard stools",
+            "being constipated"
+          ]
+        },
+        {
+          "short": "Diarrhoea",
+          "detail": "Less common than constipation; usually settles with time.",
+          "accept": [
+            "loose stools",
+            "loose bowel motions"
+          ]
+        },
+        {
+          "short": "Dark green/black stools",
+          "detail": "Expected and harmless, but can be confused with melaena.",
+          "accept": [
+            "black poo",
+            "dark stools",
+            "black faeces",
+            "dark green bowel motions"
+          ]
+        },
+        {
+          "short": "Metallic taste",
+          "detail": "Usually improves as treatment continues.",
+          "accept": [
+            "metal taste in the mouth",
+            "metallic taste in mouth"
+          ]
+        },
+        {
+          "short": "Teeth staining",
+          "detail": "Liquid formulations. Dilute, drink through a straw and rinse or brush afterwards.",
+          "accept": [
+            "stained teeth",
+            "tooth discolouration with liquid iron",
+            "dental staining"
+          ]
+        }
+      ],
+      "explanation": "GI upset is the main reason for non-adherence. Switching to alternate days, a lower dose or a different formulation usually helps before considering IV iron.",
+      "provenance": "vault",
+      "sources": [
+        "Iron Supplementation"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "oral-iron--oral-iron-monitoring",
+      "group": "Primary care & prevention",
+      "cluster": "Oral iron",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What monitoring is required for a patient on oral iron for iron deficiency anaemia?",
+      "items": [
+        {
+          "short": "Baseline FBC and iron studies",
+          "detail": "Ferritin, serum iron, transferrin and transferrin saturation confirm deficiency before starting.",
+          "accept": [
+            "full blood count and ferritin before starting",
+            "baseline CBC and iron studies",
+            "pre-treatment haemoglobin, ferritin and transferrin saturation"
+          ]
+        },
+        {
+          "short": "CRP",
+          "detail": "Ferritin is an acute-phase reactant and may be falsely normal with inflammation.",
+          "accept": [
+            "C-reactive protein",
+            "check CRP because ferritin is an acute-phase reactant"
+          ]
+        },
+        {
+          "short": "Repeat FBC at 2–4 weeks",
+          "detail": "Expect Hb to rise about 20 g/L over 3–4 weeks; reticulocytes rise within 7–10 days.",
+          "accept": [
+            "recheck haemoglobin in 2 to 4 weeks",
+            "repeat full blood count at 2 to 4 weeks to check response",
+            "check Hb and reticulocytes at 2 to 4 weeks"
+          ]
+        },
+        {
+          "short": "Iron studies after course",
+          "detail": "Recheck ferritin about 3 months after Hb normalises to confirm stores are replete before stopping.",
+          "accept": [
+            "recheck ferritin at the end of treatment",
+            "repeat iron studies 3 months after Hb normalises",
+            "check ferritin to confirm stores are replete before stopping"
+          ]
+        },
+        {
+          "short": "Periodic surveillance",
+          "detail": "Repeat FBC/ferritin if risk factors persist, to detect recurrence.",
+          "accept": [
+            "ongoing FBC and ferritin monitoring if risk factors persist",
+            "periodic FBC and ferritin to detect recurrence",
+            "long-term monitoring for recurrence of iron deficiency"
+          ]
+        }
+      ],
+      "explanation": "An early Hb check confirms response and adherence. Ferritin at the end of treatment guides when to stop. Always interpret ferritin alongside CRP.",
+      "provenance": "vault",
+      "sources": [
+        "Iron Supplementation"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "oral-iron--oral-iron-drug-interactions",
+      "group": "Primary care & prevention",
+      "cluster": "Oral iron",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which medicines have their absorption reduced by oral iron?",
+      "items": [
+        {
+          "short": "Levothyroxine",
+          "detail": "Separate by at least 4 hours.",
+          "accept": [
+            "thyroxine",
+            "T4",
+            "thyroid hormone replacement",
+            "Eltroxin"
+          ]
+        },
+        {
+          "short": "Tetracyclines",
+          "detail": "e.g. doxycycline. Chelation reduces both drugs' absorption; separate by 2–3 hours.",
+          "accept": [
+            "tetracycline",
+            "doxycycline",
+            "tetracycline antibiotics",
+            "minocycline"
+          ]
+        },
+        {
+          "short": "Fluoroquinolones",
+          "detail": "e.g. ciprofloxacin. Give the antibiotic at least 2 hours before or 6 hours after iron.",
+          "accept": [
+            "quinolones",
+            "quinolone antibiotics",
+            "ciprofloxacin",
+            "cipro"
+          ]
+        },
+        {
+          "short": "Oral bisphosphonates",
+          "detail": "e.g. alendronate. Take the bisphosphonate first on an empty stomach and delay iron.",
+          "accept": [
+            "bisphosphonates",
+            "alendronate",
+            "risedronate",
+            "Fosamax"
+          ]
+        },
+        {
+          "short": "Levodopa",
+          "detail": "Absorption reduced; separate doses.",
+          "accept": [
+            "L-dopa",
+            "Sinemet",
+            "Madopar",
+            "carbidopa-levodopa"
+          ]
+        },
+        {
+          "short": "Mycophenolate",
+          "detail": "Absorption reduced; separate doses.",
+          "accept": [
+            "mycophenolate mofetil",
+            "MMF",
+            "CellCept",
+            "mycophenolic acid"
+          ]
+        }
+      ],
+      "explanation": "Iron chelates many oral drugs in the gut, so timing separation (usually at least 2 hours, 4 for levothyroxine) is the key counselling point.",
+      "provenance": "vault",
+      "sources": [
+        "Iron Supplementation"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "oral-iron--oral-iron-absorption-reducers",
+      "group": "Primary care & prevention",
+      "cluster": "Oral iron",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What reduces the absorption of oral iron?",
+      "items": [
+        {
+          "short": "Tea and coffee",
+          "detail": "Tannins and polyphenols bind iron; avoid within 1–2 hours of a dose.",
+          "accept": [
+            "tea or coffee",
+            "tannins",
+            "tannins and polyphenols",
+            "caffeinated drinks like tea and coffee"
+          ]
+        },
+        {
+          "short": "Dairy and calcium",
+          "detail": "Milk, calcium supplements and calcium-containing antacids reduce absorption; separate doses.",
+          "accept": [
+            "milk",
+            "dairy products",
+            "calcium supplements",
+            "calcium-containing foods"
+          ]
+        },
+        {
+          "short": "Antacids and PPIs",
+          "detail": "Reduced gastric acid impairs conversion to absorbable ferrous iron; long-term PPI use is a deficiency risk.",
+          "accept": [
+            "proton pump inhibitors",
+            "acid-suppressing drugs",
+            "reduced stomach acid",
+            "omeprazole",
+            "antacids"
+          ]
+        },
+        {
+          "short": "Phytates and high-fibre cereals",
+          "detail": "Found in bran, wholegrains and legumes; bind non-haem iron.",
+          "accept": [
+            "phytates",
+            "phytic acid",
+            "bran",
+            "wholegrain cereals",
+            "high-fibre foods"
+          ]
+        },
+        {
+          "short": "Food in general",
+          "detail": "Taking with meals lowers absorption, though it may be needed for tolerability.",
+          "accept": [
+            "taking it with meals",
+            "taking it with food",
+            "not taking it on an empty stomach",
+            "a full stomach"
+          ]
+        },
+        {
+          "short": "Coeliac disease or gut resection",
+          "detail": "Malabsorption from duodenal damage, gastrectomy or bariatric surgery can cause oral iron failure.",
+          "accept": [
+            "coeliac disease",
+            "gastrectomy",
+            "bariatric surgery",
+            "malabsorption",
+            "bowel surgery"
+          ]
+        }
+      ],
+      "explanation": "Vitamin C enhances absorption, while tea, coffee, dairy, calcium, acid suppression and phytates reduce it. Ask about all of these when oral iron isn't working.",
+      "provenance": "vault",
+      "sources": [
+        "Iron Supplementation"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "oral-iron--oral-iron-contraindications",
+      "group": "Primary care & prevention",
+      "cluster": "Oral iron",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are the contraindications and cautions for oral iron?",
+      "items": [
+        {
+          "short": "Haemochromatosis",
+          "detail": "Iron overload causes liver, cardiac, pancreatic and joint damage.",
+          "accept": [
+            "hereditary haemochromatosis",
+            "HFE haemochromatosis",
+            "genetic iron overload"
+          ]
+        },
+        {
+          "short": "Other iron overload",
+          "detail": "Haemosiderosis, or patients receiving repeated blood transfusions.",
+          "accept": [
+            "haemosiderosis",
+            "transfusion-related iron overload",
+            "multiple blood transfusions",
+            "iron overload"
+          ]
+        },
+        {
+          "short": "Non-iron-deficient anaemia",
+          "detail": "e.g. thalassaemia trait or anaemia of chronic disease without iron deficiency. Iron is ineffective and risks overload.",
+          "accept": [
+            "anaemia not due to iron deficiency",
+            "anaemia without iron deficiency",
+            "thalassaemia trait",
+            "anaemia of chronic disease"
+          ]
+        },
+        {
+          "short": "Caution in GI disease",
+          "detail": "IBD, peptic ulcer or diverticular disease may be aggravated by GI irritation.",
+          "accept": [
+            "IBD",
+            "inflammatory bowel disease",
+            "peptic ulcer disease",
+            "diverticular disease",
+            "GI disease"
+          ]
+        }
+      ],
+      "explanation": "Confirm true iron deficiency with iron studies before starting. Microcytosis alone may be thalassaemia, where iron does harm.",
+      "provenance": "vault",
+      "sources": [
+        "Iron Supplementation"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "oral-iron--oral-iron-counselling-advice",
+      "group": "Primary care & prevention",
+      "cluster": "Oral iron",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What safety and supplementary advice should be given to a patient starting oral iron?",
+      "items": [
+        {
+          "short": "Keep away from children",
+          "detail": "Iron overdose is a leading cause of fatal poisoning in young children. Store locked away; call Poisons Information 13 11 26.",
+          "accept": [
+            "store out of reach of children",
+            "lock it away from kids",
+            "child-proof storage",
+            "dangerous in overdose for children"
+          ]
+        },
+        {
+          "short": "Dark stools are expected",
+          "detail": "Seek review for black tarry, sticky, foul-smelling stools, blood in stool, or persistent vomiting.",
+          "accept": [
+            "black stools",
+            "dark poo",
+            "it can turn your stools black",
+            "stools may darken"
+          ]
+        },
+        {
+          "short": "Iron-rich diet",
+          "detail": "Red meat, fish and poultry (haem iron is best absorbed), legumes, leafy greens, fortified cereals.",
+          "accept": [
+            "eat iron-rich foods",
+            "dietary iron",
+            "red meat and leafy greens",
+            "increase iron in diet"
+          ]
+        },
+        {
+          "short": "Investigate the underlying cause",
+          "detail": "Diet, blood loss (menstrual, GI), malabsorption (coeliac), increased demand (pregnancy). GI work-up in men and postmenopausal women.",
+          "accept": [
+            "underlying cause investigated",
+            "find the cause of the iron deficiency",
+            "work out why they're iron deficient",
+            "look for a source of blood loss"
+          ]
+        },
+        {
+          "short": "Follow-up blood tests",
+          "detail": "Repeat FBC in 2–4 weeks and iron studies later to confirm response and guide duration.",
+          "accept": [
+            "repeat FBC",
+            "recheck haemoglobin",
+            "repeat iron studies",
+            "repeat bloods in 2 to 4 weeks"
+          ]
+        },
+        {
+          "short": "Return if no improvement",
+          "detail": "Persistent fatigue, breathlessness or palpitations warrant review.",
+          "accept": [
+            "come back if symptoms persist",
+            "seek review if not improving",
+            "return if still tired or breathless"
+          ]
+        }
+      ],
+      "explanation": "Iron treats the deficiency, not its cause. Always look for blood loss or malabsorption, and remember that iron tablets are a serious poisoning risk to children in the home.",
+      "provenance": "vault",
+      "sources": [
+        "Iron Supplementation"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "oral-iron--oral-iron-non-response",
+      "group": "Primary care & prevention",
+      "cluster": "Oral iron",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are the causes of failure to respond to oral iron?",
+      "items": [
+        {
+          "short": "Non-adherence",
+          "detail": "Usually due to GI side effects. Try alternate-day dosing or a different formulation.",
+          "accept": [
+            "poor adherence",
+            "poor compliance",
+            "not taking it",
+            "non-compliance",
+            "stopped due to side effects"
+          ]
+        },
+        {
+          "short": "Ongoing blood loss",
+          "detail": "Heavy menstrual bleeding or occult GI bleeding, e.g. colorectal cancer, exceeding the replacement rate.",
+          "accept": [
+            "ongoing bleeding",
+            "continued blood loss",
+            "occult GI bleeding",
+            "heavy periods",
+            "menorrhagia"
+          ]
+        },
+        {
+          "short": "Malabsorption",
+          "detail": "Coeliac disease, atrophic gastritis, H. pylori, gastrectomy or bariatric surgery.",
+          "accept": [
+            "poor absorption",
+            "not absorbing it",
+            "coeliac disease",
+            "gastrectomy or bariatric surgery"
+          ]
+        },
+        {
+          "short": "Incorrect diagnosis",
+          "detail": "Thalassaemia, anaemia of chronic disease, or mixed deficiency such as B12 or folate.",
+          "accept": [
+            "wrong diagnosis",
+            "not actually iron deficiency",
+            "thalassaemia",
+            "anaemia of chronic disease",
+            "mixed deficiency"
+          ]
+        },
+        {
+          "short": "Interacting substances",
+          "detail": "Taken with tea, coffee, dairy, calcium, antacids or PPIs.",
+          "accept": [
+            "interactions",
+            "food or drug interactions",
+            "taking it with tea or coffee",
+            "taking it with dairy or calcium",
+            "taking it with antacids or PPIs"
+          ]
+        }
+      ],
+      "explanation": "If Hb hasn't risen after 2–4 weeks of adequate oral iron, check adherence, look for ongoing loss or malabsorption, and consider IV iron.",
+      "provenance": "vault",
+      "sources": [
+        "Iron Supplementation"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hiv-prep--prep-action",
+      "group": "Primary care & prevention",
+      "cluster": "HIV PrEP",
+      "kind": "medication",
+      "yield": "core",
+      "question": "For oral HIV pre-exposure prophylaxis (PrEP), name the drugs it contains, their drug class and mechanism, how it prevents infection, and how effective it is.",
+      "items": [
+        {
+          "short": "Tenofovir disoproxil + emtricitabine",
+          "detail": "Fixed-dose combination tablet of two antiretrovirals, taken by HIV-negative people at risk.",
+          "accept": [
+            "tenofovir and emtricitabine",
+            "TDF/FTC",
+            "TDF plus FTC",
+            "Truvada"
+          ]
+        },
+        {
+          "short": "NRTIs",
+          "detail": "Nucleotide (tenofovir) and nucleoside (emtricitabine) reverse transcriptase inhibitors; block conversion of viral RNA to DNA.",
+          "accept": [
+            "nucleoside reverse transcriptase inhibitors",
+            "nucleotide reverse transcriptase inhibitors",
+            "reverse transcriptase inhibitors",
+            "block reverse transcriptase"
+          ]
+        },
+        {
+          "short": "Prevents HIV establishing infection",
+          "detail": "Taken before exposure so HIV cannot replicate in CD4 T-cells and infection cannot take hold.",
+          "accept": [
+            "stops HIV taking hold",
+            "taken before exposure to prevent infection",
+            "stops HIV replicating in CD4 cells",
+            "prevents HIV acquisition"
+          ]
+        },
+        {
+          "short": "Up to ~99% effective",
+          "detail": "Reduction in sexual HIV acquisition when taken as prescribed; effectiveness falls with poor adherence.",
+          "accept": [
+            "about 99% effective",
+            "reduces sexual HIV risk by about 99%",
+            "nearly 100% effective when taken properly"
+          ]
+        }
+      ],
+      "explanation": "PrEP uses two NRTIs taken before exposure to block reverse transcription, so HIV cannot establish infection. Protection depends almost entirely on adherence.",
+      "provenance": "vault",
+      "sources": [
+        "Emtricitabine-Tenofovir Disoproxil Fumarate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hiv-prep--prep-daily-dosing",
+      "group": "Primary care & prevention",
+      "cluster": "HIV PrEP",
+      "kind": "medication",
+      "yield": "high",
+      "question": "For daily PrEP, what is the standard dose, how is it started for anal sex versus vaginal/frontal sex (including when protection begins), and for how long is it continued?",
+      "items": [
+        {
+          "short": "One tablet orally daily",
+          "detail": "Same time each day, with or without food; suitable for anyone at risk.",
+          "accept": [
+            "one pill a day",
+            "once daily",
+            "one tablet every day",
+            "daily tablet"
+          ]
+        },
+        {
+          "short": "Anal sex: loading dose",
+          "detail": "Start with 2 tablets 2–24 h before sex, then one daily; protective from 2 h after loading dose.",
+          "accept": [
+            "double dose to start for anal sex",
+            "two tablets 2 to 24 hours before anal sex",
+            "loading dose of two tablets for anal sex"
+          ]
+        },
+        {
+          "short": "Vaginal/frontal sex: 7 days",
+          "detail": "Needs 7 consecutive daily doses before protection, as drug levels build more slowly in vaginal tissue.",
+          "accept": [
+            "seven days of daily doses before vaginal sex",
+            "takes a week to be protected for vaginal sex",
+            "7 days before protection for frontal sex"
+          ]
+        },
+        {
+          "short": "Continue while at risk",
+          "detail": "Ongoing for as long as HIV risk persists; can be stopped and restarted as risk changes.",
+          "accept": [
+            "keep taking it while at risk",
+            "continue as long as risk persists",
+            "stop and restart as risk changes"
+          ]
+        }
+      ],
+      "explanation": "Daily PrEP suits everyone. Protection for anal sex is rapid with a double loading dose, but receptive vaginal or frontal sex needs 7 days of daily dosing first.",
+      "provenance": "vault",
+      "sources": [
+        "Emtricitabine-Tenofovir Disoproxil Fumarate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hiv-prep--prep-event-based",
+      "group": "Primary care & prevention",
+      "cluster": "HIV PrEP",
+      "kind": "medication",
+      "yield": "high",
+      "question": "For event-based (on-demand) PrEP, what is the dosing regimen around a single sexual episode, what do you do if sex continues on subsequent days, and who is it suitable for?",
+      "items": [
+        {
+          "short": "2 tablets 2–24 h before sex, 1 tablet 24 h later, 1 tablet 48 h later",
+          "detail": "Includes: 2 tablets 2–24 h before sex (Double loading dose before the first sexual episode.); 1 tablet 24 h later (Taken 24 hours after the loading dose.); 1 tablet 48 h later (Taken 48 hours after the loading dose, giving the '2-1-1' regimen.)",
+          "accept": [
+            "2 tablets 2–24 h before sex",
+            "double dose before sex",
+            "two pills 2 to 24 hours beforehand",
+            "loading dose of two tablets before sex",
+            "1 tablet 24 h later",
+            "one pill the next day"
+          ]
+        },
+        {
+          "short": "Continue daily if sex repeats",
+          "detail": "Keep taking one tablet every 24 h until two doses after the last sexual episode.",
+          "accept": [
+            "keep taking daily until two doses after the last sex",
+            "one a day until 48 hours after last sex",
+            "continue daily if ongoing sex"
+          ]
+        },
+        {
+          "short": "Cisgender men, anal sex only",
+          "detail": "Not for receptive vaginal or frontal sex, and not for people with hepatitis B.",
+          "accept": [
+            "only for men who have sex with men",
+            "MSM only",
+            "cis men having anal sex",
+            "only for anal sex, not vaginal sex"
+          ]
+        }
+      ],
+      "explanation": "Event-based '2-1-1' PrEP is only for cisgender men having anal sex. Anyone with receptive vaginal or frontal sex, or with hepatitis B, should use daily dosing.",
+      "provenance": "vault",
+      "sources": [
+        "Emtricitabine-Tenofovir Disoproxil Fumarate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hiv-prep--prep-adverse-effects",
+      "group": "Primary care & prevention",
+      "cluster": "HIV PrEP",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the adverse effects of PrEP?",
+      "items": [
+        {
+          "short": "Start-up GI symptoms",
+          "detail": "Nausea, diarrhoea, bloating and flatulence in up to ~10%; usually mild and settle within weeks.",
+          "accept": [
+            "start-up syndrome",
+            "GI upset",
+            "nausea",
+            "diarrhoea",
+            "bloating"
+          ]
+        },
+        {
+          "short": "Headache",
+          "detail": "Common early on and self-limiting.",
+          "accept": [
+            "headaches"
+          ]
+        },
+        {
+          "short": "Reduced renal function",
+          "detail": "Small rise in creatinine, usually mild, non-progressive and reversible on stopping.",
+          "accept": [
+            "rise in creatinine",
+            "drop in eGFR",
+            "kidney impairment",
+            "reduced kidney function"
+          ]
+        },
+        {
+          "short": "Proximal tubulopathy",
+          "detail": "Rare Fanconi-type picture with proteinuria and glycosuria; higher risk if age >40 or on nephrotoxics.",
+          "accept": [
+            "Fanconi syndrome",
+            "proximal tubular damage",
+            "renal tubular toxicity",
+            "tubular dysfunction"
+          ]
+        },
+        {
+          "short": "Reduced bone mineral density",
+          "detail": "Small 1–2% decrease, reversible; no increase in fractures shown.",
+          "accept": [
+            "reduced BMD",
+            "bone loss",
+            "lower bone density",
+            "reduced bone density"
+          ]
+        }
+      ],
+      "explanation": "Most people get only transient GI upset and headache. The important adverse effects are on the kidney and bone, which is why renal function is monitored.",
+      "provenance": "vault",
+      "sources": [
+        "Emtricitabine-Tenofovir Disoproxil Fumarate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hiv-prep--prep-baseline-tests",
+      "group": "Primary care & prevention",
+      "cluster": "HIV PrEP",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What baseline tests are needed before starting PrEP?",
+      "items": [
+        {
+          "short": "HIV test",
+          "detail": "4th-generation Ag/Ab test; exclude HIV and symptoms of acute seroconversion before starting.",
+          "accept": [
+            "HIV serology",
+            "4th-generation HIV test",
+            "HIV antigen/antibody test",
+            "exclude HIV"
+          ]
+        },
+        {
+          "short": "Hepatitis B serology",
+          "detail": "HBsAg, anti-HBs, anti-HBc; vaccinate if non-immune, specialist input if HBsAg positive.",
+          "accept": [
+            "hep B serology",
+            "HBV serology",
+            "hep B status",
+            "HBsAg"
+          ]
+        },
+        {
+          "short": "Renal function",
+          "detail": "Creatinine/eGFR; PrEP not recommended if eGFR <60 mL/min.",
+          "accept": [
+            "creatinine",
+            "eGFR",
+            "U&Es",
+            "kidney function"
+          ]
+        },
+        {
+          "short": "Urine protein",
+          "detail": "Urinalysis or urine protein:creatinine ratio as a baseline for tubular toxicity.",
+          "accept": [
+            "urinalysis",
+            "urine PCR",
+            "urine protein:creatinine ratio",
+            "proteinuria check",
+            "urine dipstick"
+          ]
+        },
+        {
+          "short": "STI screen",
+          "detail": "Syphilis, chlamydia and gonorrhoea at all exposed sites.",
+          "accept": [
+            "sexual health screen",
+            "STI testing",
+            "syphilis, chlamydia and gonorrhoea testing",
+            "chlamydia and gonorrhoea swabs"
+          ]
+        },
+        {
+          "short": "Hepatitis C serology",
+          "detail": "Offer to those at risk, e.g. MSM, people who inject drugs.",
+          "accept": [
+            "hep C serology",
+            "hep C test",
+            "HCV antibody"
+          ]
+        },
+        {
+          "short": "Pregnancy test",
+          "detail": "Where relevant; PrEP is safe in pregnancy but the result guides care.",
+          "accept": [
+            "beta-hCG",
+            "urine hCG",
+            "pregnancy status"
+          ]
+        }
+      ],
+      "explanation": "The essential baseline tests are a negative HIV test (to prevent resistance), hepatitis B status and renal function. A full STI screen completes the sexual health check.",
+      "provenance": "vault",
+      "sources": [
+        "Emtricitabine-Tenofovir Disoproxil Fumarate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hiv-prep--prep-ongoing-monitoring",
+      "group": "Primary care & prevention",
+      "cluster": "HIV PrEP",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What ongoing monitoring is required on PrEP?",
+      "items": [
+        {
+          "short": "3-monthly HIV test",
+          "detail": "Before each repeat prescription; scripts limited to 3 months' supply.",
+          "accept": [
+            "HIV test every 3 months",
+            "quarterly HIV testing",
+            "HIV test before each repeat script"
+          ]
+        },
+        {
+          "short": "3-monthly STI screen",
+          "detail": "Syphilis, chlamydia and gonorrhoea, as PrEP does not prevent other STIs.",
+          "accept": [
+            "STI screen every 3 months",
+            "quarterly sexual health screen",
+            "STI testing every 3 months"
+          ]
+        },
+        {
+          "short": "Renal function",
+          "detail": "eGFR at 3 months, then 6–12-monthly; more often if age >40, eGFR <90 or renal risk factors.",
+          "accept": [
+            "creatinine",
+            "eGFR",
+            "kidney function",
+            "U&Es"
+          ]
+        },
+        {
+          "short": "Urine protein",
+          "detail": "Urine protein:creatinine ratio with renal checks to detect tubular toxicity.",
+          "accept": [
+            "urine PCR",
+            "urine protein:creatinine ratio",
+            "proteinuria check",
+            "urinalysis"
+          ]
+        },
+        {
+          "short": "Hepatitis C",
+          "detail": "Annual testing in those at ongoing risk.",
+          "accept": [
+            "annual hep C test",
+            "hep C serology",
+            "HCV serology"
+          ]
+        },
+        {
+          "short": "Adherence and side effects",
+          "detail": "Review dosing, missed doses and ongoing risk at each visit.",
+          "accept": [
+            "review adherence and side effects",
+            "check compliance and side effects",
+            "ask about missed doses and side effects"
+          ]
+        }
+      ],
+      "explanation": "Three-monthly HIV and STI testing is the backbone of PrEP follow-up, alongside periodic renal monitoring. A breakthrough HIV infection on PrEP risks resistance.",
+      "provenance": "vault",
+      "sources": [
+        "Emtricitabine-Tenofovir Disoproxil Fumarate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hiv-prep--prep-contraindications",
+      "group": "Primary care & prevention",
+      "cluster": "HIV PrEP",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the contraindications and cautions for PrEP?",
+      "items": [
+        {
+          "short": "HIV infection",
+          "detail": "Two-drug regimen is inadequate treatment and selects for resistance; exclude acute HIV first.",
+          "accept": [
+            "HIV positive",
+            "existing HIV",
+            "known HIV infection",
+            "acute HIV"
+          ]
+        },
+        {
+          "short": "eGFR <60 mL/min",
+          "detail": "TDF-based PrEP not recommended; seek specialist advice.",
+          "accept": [
+            "eGFR under 60",
+            "creatinine clearance under 60",
+            "significant renal impairment",
+            "moderate to severe CKD"
+          ]
+        },
+        {
+          "short": "Hepatitis B infection",
+          "detail": "Daily dosing only under specialist care; stopping risks hepatitis flare.",
+          "accept": [
+            "hep B",
+            "HBV infection",
+            "HBsAg positive",
+            "chronic hepatitis B"
+          ]
+        },
+        {
+          "short": "Recent HIV exposure <72 h",
+          "detail": "Give PEP first, then transition to PrEP after a negative HIV test.",
+          "accept": [
+            "exposure in the last 72 hours",
+            "needs PEP first",
+            "recent high-risk exposure within 72 hours"
+          ]
+        },
+        {
+          "short": "Osteoporosis or renal risk",
+          "detail": "Caution with existing bone disease, diabetes, hypertension or nephrotoxic drugs.",
+          "accept": [
+            "existing bone disease or renal risk factors",
+            "osteoporosis or nephrotoxic drugs",
+            "bone disease, diabetes or hypertension"
+          ]
+        }
+      ],
+      "explanation": "The absolute rule is never to start PrEP in someone with HIV, because of resistance. Renal impairment and hepatitis B change whether and how it can be used; pregnancy and breastfeeding are not contraindications.",
+      "provenance": "vault",
+      "sources": [
+        "Emtricitabine-Tenofovir Disoproxil Fumarate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hiv-prep--prep-interactions",
+      "group": "Primary care & prevention",
+      "cluster": "HIV PrEP",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are the important interactions of PrEP?",
+      "items": [
+        {
+          "short": "Nephrotoxic drugs",
+          "detail": "Regular NSAIDs, aminoglycosides and IV contrast increase the risk of renal toxicity; avoid or monitor.",
+          "accept": [
+            "drugs that are toxic to the kidneys",
+            "kidney-damaging drugs",
+            "renally toxic drugs",
+            "NSAIDs, aminoglycosides or IV contrast",
+            "avoid regular NSAIDs because of kidney risk"
+          ]
+        },
+        {
+          "short": "Drugs secreted by renal tubules",
+          "detail": "E.g. high-dose aciclovir/valaciclovir, ganciclovir, cidofovir may raise tenofovir levels; monitor renal function.",
+          "accept": [
+            "drugs that compete for tubular secretion",
+            "drugs that raise tenofovir levels",
+            "high-dose aciclovir or valaciclovir",
+            "antivirals like ganciclovir or cidofovir that increase tenofovir levels"
+          ]
+        },
+        {
+          "short": "No effect on contraception",
+          "detail": "No clinically significant interaction with hormonal contraception or gender-affirming hormones.",
+          "accept": [
+            "no interaction with hormonal contraception",
+            "safe with the pill",
+            "doesn't affect contraception",
+            "no interaction with gender-affirming hormones"
+          ]
+        },
+        {
+          "short": "No recreational drug interaction",
+          "detail": "No significant interaction with alcohol or recreational drugs.",
+          "accept": [
+            "safe with alcohol and recreational drugs",
+            "no interaction with alcohol",
+            "no interaction with recreational or party drugs",
+            "no interaction with chemsex drugs"
+          ]
+        }
+      ],
+      "explanation": "The key interaction is additive nephrotoxicity, from nephrotoxic drugs or drugs competing for tubular secretion. Reassure patients that contraception, hormone therapy and recreational drugs do not interact with PrEP.",
+      "provenance": "vault",
+      "sources": [
+        "Emtricitabine-Tenofovir Disoproxil Fumarate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hiv-prep--prep-counselling-advice",
+      "group": "Primary care & prevention",
+      "cluster": "HIV PrEP",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What supplementary advice should be given to a patient starting PrEP?",
+      "items": [
+        {
+          "short": "Adherence is key",
+          "detail": "In cis men, ≥4 doses per week remain highly protective; frequent missed doses markedly reduce protection.",
+          "accept": [
+            "take it regularly",
+            "compliance is important",
+            "at least four doses a week",
+            "missing doses reduces protection",
+            "don't miss doses"
+          ]
+        },
+        {
+          "short": "Missed dose",
+          "detail": "Take as soon as remembered and continue daily; don't double the next dose.",
+          "accept": [
+            "take it as soon as you remember",
+            "take the missed dose when remembered",
+            "don't double up the next dose",
+            "don't take a double dose"
+          ]
+        },
+        {
+          "short": "Restarting after >7 days off",
+          "detail": "Have an HIV test, then restart with the loading dose if having anal sex.",
+          "accept": [
+            "restarting after more than a week off",
+            "HIV test before restarting",
+            "test before restarting after a week off",
+            "restart with a loading dose after more than seven days off"
+          ]
+        },
+        {
+          "short": "Stopping safely",
+          "detail": "Continue 2 days after last anal sex, or 7 days after last vaginal or frontal sex.",
+          "accept": [
+            "continue for two days after last anal sex",
+            "continue for seven days after last vaginal sex",
+            "keep taking it 2 days after anal or 7 days after vaginal sex",
+            "how to stop PrEP safely"
+          ]
+        },
+        {
+          "short": "PEP if unprotected",
+          "detail": "Seek PEP within 72 h if exposed with inadequate PrEP cover.",
+          "accept": [
+            "post-exposure prophylaxis",
+            "PEP within 72 hours",
+            "PEPSE",
+            "get PEP if exposed without adequate PrEP cover"
+          ]
+        },
+        {
+          "short": "Condoms for STIs",
+          "detail": "PrEP prevents HIV only, not other STIs or pregnancy.",
+          "accept": [
+            "still use condoms",
+            "PrEP doesn't protect against other STIs",
+            "PrEP only prevents HIV",
+            "doesn't protect against STIs or pregnancy"
+          ]
+        },
+        {
+          "short": "Hepatitis A/B vaccination",
+          "detail": "Offer if non-immune.",
+          "accept": [
+            "hep A and B vaccines",
+            "vaccinate against hepatitis A and B",
+            "HAV and HBV vaccination",
+            "hepatitis vaccines if not immune"
+          ]
+        }
+      ],
+      "explanation": "Counselling centres on adherence, what to do with missed doses, and how to stop safely. Always add a safety net (PEP within 72 h) and remind patients that PrEP does not prevent other STIs.",
+      "provenance": "vault",
+      "sources": [
+        "Emtricitabine-Tenofovir Disoproxil Fumarate"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    }
+  ]
+}

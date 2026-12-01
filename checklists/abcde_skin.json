@@ -1,0 +1,35 @@
+{
+  "id": "abcde_skin",
+  "name": "ABCDE — skin lesion (melanoma)",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "skin lesion",
+    "mole",
+    "melanoma",
+    "pigmented lesion",
+    "skin check",
+    "naevus"
+  ],
+  "items": [
+    {
+      "letter": "A",
+      "label": "Asymmetry"
+    },
+    {
+      "letter": "B",
+      "label": "Border irregularity"
+    },
+    {
+      "letter": "C",
+      "label": "Colour variation"
+    },
+    {
+      "letter": "D",
+      "label": "Diameter over 6 mm"
+    },
+    {
+      "letter": "E",
+      "label": "Evolution (changing)"
+    }
+  ]
+}

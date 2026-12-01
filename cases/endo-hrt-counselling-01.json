@@ -1,0 +1,113 @@
+{
+  "id": "endo-hrt-counselling-01",
+  "domain": "endocrine",
+  "station_type": "history_and_counselling",
+  "door_stem": "A 52-year-old woman presents to discuss starting hormone replacement therapy for menopausal symptoms. Take a focused history and counsel her appropriately.",
+  "reading_time_sec": 150,
+  "station_time_sec": 600,
+  "discipline": "womens_health",
+  "exam_domains": ["history_taking", "management", "communication"],
+  "tasks": [
+    {"label": "Take a focused history exploring her menopausal symptoms and risk factors", "recommended_minutes": 5},
+    {"label": "Counsel her on management options for HRT, including addressing her safety concerns", "recommended_minutes": 5}
+  ],
+  "persona": "Mrs. Patel, 52, articulate but a little anxious about 'putting hormones into her body'. Gives clear answers when asked directly, doesn't over-explain unprompted.",
+  "hidden_brief": {
+    "patient_facts": [
+      "Reveals 20 pack-year smoking history only if asked directly about smoking or risk factors",
+      "No personal or family history of VTE, breast cancer, or CVD unless asked",
+      "Wants to know if HRT is 'safe' — will ask this unprompted partway through"
+    ],
+    "examiner_notes": "If candidate fails to ask about smoking by minute 6, examiner may prompt once: 'Anything else in her background that changes your plan?'"
+  },
+  "checklist": [
+    {
+      "id": "t1-history",
+      "task": "Task 1 — History",
+      "section": "Symptom exploration",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-history-1",
+          "item": "Explores vasomotor symptoms (hot flushes, night sweats)",
+          "detection": "Candidate asks about hot flushes, night sweats, or vasomotor symptoms",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-history-2",
+          "item": "Explores mood/sleep/sexual symptoms",
+          "detection": "Candidate asks about at least one of mood, sleep disturbance, or sexual symptoms",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-risk",
+      "task": "Task 1 — History",
+      "section": "Risk factor screen",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-risk-1",
+          "item": "Asks about smoking status",
+          "detection": "Candidate directly asks whether the patient smokes or has smoked",
+          "weight": 2,
+          "critical": true
+        },
+        {
+          "id": "t1-risk-2",
+          "item": "Asks about personal/family VTE, CVD, or breast cancer history",
+          "detection": "Candidate directly asks about personal or family history of VTE, cardiovascular disease, or breast cancer",
+          "weight": 2,
+          "critical": true
+        }
+      ]
+    },
+    {
+      "id": "t2-counselling",
+      "task": "Task 2 — Counselling",
+      "section": "Recommendation",
+      "domain": "management",
+      "items": [
+        {
+          "id": "t2-counselling-1",
+          "item": "Adjusts recommendation given smoking history",
+          "detection": "Candidate's final recommendation reflects the smoking history once revealed (e.g. avoids/cautions on oral oestrogen, favours transdermal)",
+          "weight": 2,
+          "critical": true
+        },
+        {
+          "id": "t2-counselling-2",
+          "item": "Outlines both benefits and risks of HRT, not just one side",
+          "detection": "Candidate mentions at least one benefit and at least one risk/contraindication of HRT",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t2-communication",
+      "task": "Task 2 — Counselling",
+      "section": "Communication",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t2-communication-1",
+          "item": "Directly answers the patient's 'is it safe' question",
+          "detection": "Candidate gives a direct answer addressing safety once the patient asks, rather than deflecting",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-communication-2",
+          "item": "Checks understanding and invites questions",
+          "detection": "Candidate explicitly checks the patient has understood or asks if she has any questions",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    }
+  ]
+}

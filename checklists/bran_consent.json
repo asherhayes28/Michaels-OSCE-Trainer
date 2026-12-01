@@ -1,0 +1,30 @@
+{
+  "id": "bran_consent",
+  "name": "BRAN — consent for a procedure",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "consent",
+    "procedure",
+    "informed consent",
+    "surgery",
+    "operation"
+  ],
+  "items": [
+    {
+      "letter": "B",
+      "label": "Benefits"
+    },
+    {
+      "letter": "R",
+      "label": "Risks"
+    },
+    {
+      "letter": "A",
+      "label": "Alternatives"
+    },
+    {
+      "letter": "N",
+      "label": "Nothing (what happens if nothing is done)"
+    }
+  ]
+}

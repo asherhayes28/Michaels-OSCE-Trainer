@@ -1,0 +1,1001 @@
+{
+  "group": "Cardiorespiratory",
+  "cards": [
+    {
+      "id": "pneumonia--cap-low-no-allergy",
+      "group": "Cardiorespiratory",
+      "cluster": "Community-acquired pneumonia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 45-year-old woman with CAP, CURB-65 0, well enough to go home, no drug allergies: empirical antibiotic?",
+      "items": [
+        {
+          "short": "Amoxicillin",
+          "detail": "1 g orally 8-hourly for 5 days.",
+          "accept": [
+            "Amoxycillin",
+            "Oral amoxicillin"
+          ],
+          "dose": {
+            "text": "1 g orally 8-hourly for 5 days",
+            "quote": "1 g orally 8-hourly for 5 days",
+            "accept": [
+              "1 g PO three times daily for 5 days",
+              "1 g oral TDS for 5 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Use doxycycline 100 mg 12-hourly instead if atypical pathogens such as Mycoplasma are suspected; review at 48 hours and escalate if not improving.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/9da8d680432af0a6a631f68cd21c605e/CAP+Clinical+Guideline+(Adults)_v2_FINAL_Jan2021+(2).pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-9da8d680432af0a6a631f68cd21c605e-nKLcqiH",
+          "title": "Clinical Guideline No.: CG267 Community Acquired Pneumonia (Adults)",
+          "quote": "For low severity CAP, amoxicillin is the drug of choice for monotherapy"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0014/1152203/43.Pneumonia.pdf",
+          "title": "Pneumonia",
+          "quote": "Amoxicillin 1g orally every 8 hours"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "pneumonia",
+      "format": "scenario"
+    },
+    {
+      "id": "pneumonia--cap-low-nonsevere-pen-allergy",
+      "group": "Cardiorespiratory",
+      "cluster": "Community-acquired pneumonia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 52-year-old man with CAP, CURB-65 1, treated at home, had a mild delayed rash to amoxicillin years ago: empirical antibiotic?",
+      "items": [
+        {
+          "short": "Doxycycline",
+          "detail": "100 mg orally 12-hourly for 5 days.",
+          "accept": [
+            "Oral doxycycline"
+          ],
+          "dose": {
+            "text": "100 mg orally 12-hourly for 5 days",
+            "quote": "100 mg orally 12-hourly for 5 days",
+            "accept": [
+              "100 mg PO twice daily for 5 days",
+              "100 mg oral BD for 5 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Doxycycline is avoided in pregnancy; a pregnant patient with non-severe penicillin allergy gets cefuroxime instead.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0014/1152203/43.Pneumonia.pdf",
+          "title": "Pneumonia",
+          "quote": "Doxycycline 100mg orally every 12 hours"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/9da8d680432af0a6a631f68cd21c605e/CAP+Clinical+Guideline+(Adults)_v2_FINAL_Jan2021+(2).pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-9da8d680432af0a6a631f68cd21c605e-nKLcqiH",
+          "title": "Clinical Guideline No.: CG267 Community Acquired Pneumonia (Adults)",
+          "quote": "Note that the use of doxycycline should be avoided in pregnant"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "pneumonia",
+      "format": "scenario"
+    },
+    {
+      "id": "pneumonia--cap-low-severe-pen-allergy",
+      "group": "Cardiorespiratory",
+      "cluster": "Community-acquired pneumonia",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 38-year-old non-pregnant woman with low-severity CAP for outpatient care, previous anaphylaxis to penicillin: empirical antibiotic?",
+      "items": [
+        {
+          "short": "Doxycycline",
+          "detail": "100 mg orally 12-hourly for 5 days.",
+          "accept": [
+            "Oral doxycycline"
+          ],
+          "dose": {
+            "text": "100 mg orally 12-hourly for 5 days",
+            "quote": "100 mg orally 12-hourly for 5 days",
+            "accept": [
+              "100 mg PO twice daily for 5 days",
+              "100 mg oral BD for 5 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Trap: cefuroxime is only for non-severe penicillin allergy, so avoid it after anaphylaxis; doxycycline is contraindicated in pregnancy, so seek advice then.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0014/1152203/43.Pneumonia.pdf",
+          "title": "Pneumonia",
+          "quote": "Doxycycline 100mg orally every 12 hours"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Community_acquired_pneumonia/",
+          "title": "Clinical Practice Guidelines : Community acquired pneumonia",
+          "quote": "For immediate and/or severe penicillin hypersensitivity, non-beta-lactam antibiotic alternatives for CAP include"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "pneumonia",
+      "format": "scenario"
+    },
+    {
+      "id": "pneumonia--cap-moderate-no-allergy",
+      "group": "Cardiorespiratory",
+      "cluster": "Community-acquired pneumonia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 70-year-old man with CAP, SMART-COP 3, admitted to the medical ward, no allergies: empirical antibiotics?",
+      "items": [
+        {
+          "short": "Benzylpenicillin",
+          "detail": "1.2 g IV 6-hourly; switch to oral amoxicillin 1 g 8-hourly when improving; 5 days total.",
+          "accept": [
+            "Penicillin G",
+            "IV benzylpenicillin",
+            "IV penicillin"
+          ],
+          "dose": {
+            "text": "1.2 g IV 6-hourly, switching to oral amoxicillin 1 g 8-hourly when improving; 5 days total",
+            "quote": "1.2 g IV 6-hourly; switch to oral amoxicillin 1 g 8-hourly when improving; 5 days total",
+            "accept": [
+              "1.2 g IV four times daily, then oral amoxicillin 1 g TDS, 5 days in total",
+              "1.2 g IV QID then step down to amoxicillin 1 g 8-hourly orally, 5 days total"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Doxycycline",
+          "detail": "100 mg orally 12-hourly for 5 days, for atypical cover.",
+          "accept": [
+            "Oral doxycycline"
+          ],
+          "dose": {
+            "text": "100 mg orally 12-hourly for 5 days",
+            "quote": "100 mg orally 12-hourly for 5 days",
+            "accept": [
+              "100 mg PO twice daily for 5 days",
+              "100 mg oral BD for 5 days"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Clarithromycin",
+              "accept": [],
+              "dose": {
+                "text": "500 mg orally 12-hourly",
+                "quote": "Clarithromycin 500mg orally, 12-hourly",
+                "accept": []
+              }
+            },
+            {
+              "name": "Azithromycin",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Trap: ceftriaxone is not first-line for moderate CAP; reserve it for non-severe penicillin allergy or high severity.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/antiguideobstetrics.pdf",
+          "title": "Antimicrobial Guideline - Obstetrics",
+          "quote": "Benzylpenicillin 1.2g IV, 6-hourly PLUS  Clarithromycin 500mg orally, 12-hourly"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0030/1446627/adult-sepsis-antimicrobial-prescribing-guideline.pdf",
+          "title": "Page 1 of 10",
+          "quote": "If IRVS§ required or SMART-COP ≥5, replace Benzylpenicillin with Ceftriaxone 2 g."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "pneumonia",
+      "format": "scenario"
+    },
+    {
+      "id": "pneumonia--cap-moderate-severe-pen-allergy",
+      "group": "Cardiorespiratory",
+      "cluster": "Community-acquired pneumonia",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 64-year-old woman admitted to the ward with moderate-severity CAP, history of anaphylaxis to penicillin: empirical antibiotic?",
+      "items": [
+        {
+          "short": "Moxifloxacin",
+          "detail": "400 mg orally (or IV if needed) once daily for 5 days, as monotherapy.",
+          "accept": [
+            "Oral moxifloxacin"
+          ],
+          "dose": {
+            "text": "400 mg orally (or IV) once daily for 5 days",
+            "quote": "400 mg orally (or IV if needed) once daily for 5 days",
+            "accept": [
+              "400 mg PO daily for 5 days",
+              "400 mg orally once a day for 5 days",
+              "400 mg IV or oral once daily for 5 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "With non-severe (non-immediate) penicillin allergy, use ceftriaxone 1 g IV daily plus doxycycline instead.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/9da8d680432af0a6a631f68cd21c605e/CAP+Clinical+Guideline+(Adults)_v2_FINAL_Jan2021+(2).pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-9da8d680432af0a6a631f68cd21c605e-nKLcqiH",
+          "title": "Clinical Guideline No.: CG267 Community Acquired Pneumonia (Adults)",
+          "quote": "PENICILLIN HYPERSENSITIVITY MODERATE SEVERITY CAP (Treatment duration 5–7 days) Moxifloxacin 400mg"
+        },
+        {
+          "url": "https://australianprescriber.tg.org.au/articles/controversies-in-the-management-of-community-acquired-pneumonia-in-adults.html",
+          "title": "Controversies in the management of community-acquired pneumonia in adults",
+          "quote": "A duration of 5 days of antibiotic therapy is recommended in clinical practice guidelines for patients with uncomplicated CAP"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "pneumonia",
+      "format": "scenario"
+    },
+    {
+      "id": "pneumonia--cap-high-severity",
+      "group": "Cardiorespiratory",
+      "cluster": "Community-acquired pneumonia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 66-year-old man in Melbourne with CAP, hypotensive and needing ICU support, no allergies: empirical antibiotics?",
+      "items": [
+        {
+          "short": "Ceftriaxone",
+          "detail": "1 g IV daily; 7 days total.",
+          "accept": [
+            "IV ceftriaxone"
+          ],
+          "dose": {
+            "text": "1 g IV daily, 7 days total",
+            "quote": "1 g IV daily; 7 days total",
+            "accept": [
+              "1 g IV once daily for 7 days"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Cefotaxime",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        },
+        {
+          "short": "Azithromycin",
+          "detail": "500 mg IV daily, for atypical and Legionella cover.",
+          "accept": [
+            "IV azithromycin"
+          ],
+          "dose": {
+            "text": "500 mg IV daily",
+            "quote": "500 mg IV daily",
+            "accept": [
+              "500 mg IV once daily",
+              "500 mg intravenously once a day"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Add flucloxacillin if S. aureus is suspected, or vancomycin if MRSA is suspected; in the tropical wet season use meropenem instead.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/9da8d680432af0a6a631f68cd21c605e/CAP+Clinical+Guideline+(Adults)_v2_FINAL_Jan2021+(2).pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-9da8d680432af0a6a631f68cd21c605e-nKLcqiH",
+          "title": "Clinical Guideline No.: CG267 Community Acquired Pneumonia (Adults)",
+          "quote": "HIGH SEVERITY CAP (Treatment duration 7 days)"
+        },
+        {
+          "url": "https://www.tg.org.au/products/therapeutic-guidelines/updates/antibiotic/march-2025/",
+          "title": "What's New: Antibiotic March 2025",
+          "quote": "Rather than using pneumonia severity scoring tools to assess the severity of CAP in adults"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "pneumonia",
+      "format": "scenario"
+    },
+    {
+      "id": "pneumonia--cap-tropical-melioidosis",
+      "group": "Cardiorespiratory",
+      "cluster": "Community-acquired pneumonia",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 58-year-old man with diabetes in Darwin during the wet season has severe CAP needing ICU, no allergies: empirical antibiotics?",
+      "items": [
+        {
+          "short": "Meropenem",
+          "detail": "1 g IV 8-hourly (2 g if septic shock), covering Burkholderia pseudomallei.",
+          "accept": [
+            "IV meropenem"
+          ],
+          "dose": {
+            "text": "1 g IV 8-hourly",
+            "quote": "1 g IV 8-hourly",
+            "accept": [
+              "1 g IV three times daily",
+              "1 g IV TDS"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Azithromycin",
+          "detail": "500 mg IV daily.",
+          "accept": [
+            "IV azithromycin"
+          ],
+          "dose": {
+            "text": "500 mg IV daily",
+            "quote": "500 mg IV daily",
+            "accept": [
+              "500 mg IV once daily",
+              "500 mg intravenously once a day"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Trap: ceftriaxone does not reliably cover melioidosis; diabetes, alcohol excess and CKD in the wet season should prompt meropenem.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0031/1383970/SW1285-v2.pdf",
+          "title": "v2.00 - 03/2025 Senior medical review attended",
+          "quote": "replace beta-lactam and aminoglycoside drug with meropenem IV 1g (non-shock) or 2g (shock), 8 hourly"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0030/1446627/adult-sepsis-antimicrobial-prescribing-guideline.pdf",
+          "title": "Adult sepsis antimicrobial guidelines digital downtime form",
+          "quote": "If at risk of tropical infection Meropenem 2 g IV, 8 hourly PLUS Azithromycin 500 mg IV, daily"
+        },
+        {
+          "url": "https://www1.racgp.org.au/getattachment/2ea641c5-6ad9-444f-9f6e-0e991cc19497/Melioidosis-An-updated-review.aspx",
+          "title": "Melioidosis",
+          "quote": "Meropenem: IV 25 mg/kg to 1 g tds"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "pneumonia",
+      "format": "scenario"
+    },
+    {
+      "id": "pneumonia--cap-post-influenza-staph",
+      "group": "Cardiorespiratory",
+      "cluster": "Community-acquired pneumonia",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 40-year-old woman with severe CAP after recent influenza, cavitation on CXR, MRSA not suspected, no allergies: empirical antibiotics?",
+      "items": [
+        {
+          "short": "Ceftriaxone",
+          "detail": "1 g IV daily.",
+          "accept": [
+            "IV ceftriaxone"
+          ],
+          "dose": {
+            "text": "1 g IV daily",
+            "quote": "1 g IV daily",
+            "accept": [
+              "1 g IV once daily"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Azithromycin",
+          "detail": "500 mg IV daily.",
+          "accept": [
+            "IV azithromycin"
+          ],
+          "dose": {
+            "text": "500 mg IV daily",
+            "quote": "500 mg IV daily",
+            "accept": [
+              "500 mg IV once daily",
+              "500 mg intravenously once a day"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Flucloxacillin",
+          "detail": "2 g IV 6-hourly, added for S. aureus cover.",
+          "accept": [
+            "Flucloxacilin",
+            "IV flucloxacillin"
+          ],
+          "dose": {
+            "text": "2 g IV 6-hourly",
+            "quote": "2 g IV 6-hourly",
+            "accept": [
+              "2 g IV four times daily",
+              "2 g IV QID"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If MRSA is suspected (colonisation, local prevalence, necrotising pneumonia), add vancomycin instead of flucloxacillin.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.tg.org.au/products/therapeutic-guidelines/updates/antibiotic/march-2025/",
+          "title": "What's New: Antibiotic March 2025",
+          "quote": "If ceftriaxone is used in this situation, it is combined with flucloxacillin."
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0030/1446627/adult-sepsis-antimicrobial-prescribing-guideline.pdf",
+          "title": "Adult sepsis antimicrobial guidelines digital downtime form",
+          "quote": "PLUS Flucloxacillin 2 g IV, 6 hourly. If at risk of MRSA [Note 8]. ADD Vancomycin"
+        },
+        {
+          "url": "https://www.nps.org.au/australian-prescriber/articles/treatment-of-common-lower-respiratory-tract-infections",
+          "title": "Treatment of common lower respiratory tract infections - Australian Prescriber",
+          "quote": "Staphylococcal pneumonia · S. aureus · flucloxacillin or (for MRSA) vancomycin"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "pneumonia",
+      "format": "scenario"
+    },
+    {
+      "id": "pneumonia--severe-cap-mrsa-carrier",
+      "group": "Cardiorespiratory",
+      "cluster": "Community-acquired pneumonia",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 45-year-old known MRSA carrier is admitted to ICU with severe CAP and cavitating changes on CXR. No penicillin allergy: empirical antibiotics?",
+      "items": [
+        {
+          "short": "Ceftriaxone",
+          "detail": "1 g IV daily (high-severity CAP backbone).",
+          "accept": [
+            "IV ceftriaxone"
+          ],
+          "dose": {
+            "text": "1 g IV daily",
+            "quote": "1 g IV daily",
+            "accept": [
+              "1 gram IV once daily",
+              "1 g IV once a day"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Cefotaxime",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        },
+        {
+          "short": "Azithromycin",
+          "detail": "500 mg IV daily for atypical and Legionella cover.",
+          "accept": [
+            "IV azithromycin"
+          ],
+          "dose": {
+            "text": "500 mg IV daily",
+            "quote": "500 mg IV daily",
+            "accept": [
+              "500 mg IV once daily"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Vancomycin",
+          "detail": "Loading dose 25–30 mg/kg IV, then maintenance dosing adjusted to levels or AUC.",
+          "accept": [
+            "IV vancomycin"
+          ],
+          "dose": {
+            "text": "Loading dose 25–30 mg/kg IV, then maintenance adjusted to levels or AUC",
+            "quote": "Loading dose 25–30 mg/kg IV, then maintenance dosing adjusted to levels or AUC",
+            "accept": [
+              "25 to 30 mg/kg IV load, then level-guided dosing",
+              "25–30 mg/kg IV loading dose then dose by levels"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "The usual high-severity regimen misses MRSA. If necrotising PVL pneumonia is suspected, add clindamycin or use linezolid for toxin suppression on ID advice.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0033/1383963/SW1283-v2.pdf",
+          "title": "v2.00 - 03/2025 Senior medical review attended: DD / MM / YY HH : MM (24hr)",
+          "quote": "If at risk of MRSA [Note 8]. ADD Vancomycin [Note 5]. … ADD Vancomycin [Note 5] 25–30mg/kg ABW IV."
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/9da8d680432af0a6a631f68cd21c605e/CAP+Clinical+Guideline+(Adults)_v2_FINAL_Jan2021+(2).pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-9da8d680432af0a6a631f68cd21c605e-nKLcqiH",
+          "title": "Clinical Guideline No.: CG267 Community Acquired Pneumonia (Adults)",
+          "quote": "Ceftriaxone 1g IV DAILY AND Azithromycin"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "pneumonia",
+      "format": "scenario"
+    },
+    {
+      "id": "pneumonia--severe-cap-suspected-legionella",
+      "group": "Cardiorespiratory",
+      "cluster": "Community-acquired pneumonia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 60-year-old smoker who maintains a cooling tower is admitted to ICU with severe CAP, confusion and sodium of 124. No allergies: empirical antibiotics?",
+      "items": [
+        {
+          "short": "Ceftriaxone",
+          "detail": "1 g IV daily.",
+          "accept": [
+            "IV ceftriaxone"
+          ],
+          "dose": {
+            "text": "1 g IV daily",
+            "quote": "1 g IV daily",
+            "accept": [
+              "1 gram IV once daily",
+              "1 g IV once a day"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Cefotaxime",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        },
+        {
+          "short": "Azithromycin",
+          "detail": "500 mg IV daily; this is the drug that covers Legionella.",
+          "accept": [
+            "IV azithromycin"
+          ],
+          "dose": {
+            "text": "500 mg IV daily",
+            "quote": "500 mg IV daily",
+            "accept": [
+              "500 mg IV once daily"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Beta-lactams alone don't cover Legionella, so never drop the macrolide. Once Legionella is confirmed (urinary antigen or PCR), continue azithromycin alone for 7 days; doxycycline for 14 days is the alternative.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/9da8d680432af0a6a631f68cd21c605e/CAP+Clinical+Guideline+(Adults)_v2_FINAL_Jan2021+(2).pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-9da8d680432af0a6a631f68cd21c605e-nKLcqiH",
+          "title": "Clinical Guideline No.: CG267 Community Acquired Pneumonia (Adults)",
+          "quote": "For proven Legionella, continue Azithromycin for 7 days or Doxycycline for 14 days."
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0033/1383963/SW1283-v2.pdf",
+          "title": "v2.00 - 03/2025 Senior medical review attended: DD / MM / YY HH : MM (24hr)",
+          "quote": "PLUS Azithromycin 500mg IV, daily"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "pneumonia",
+      "format": "scenario"
+    },
+    {
+      "id": "pneumonia--hap-non-severe-no-mdr",
+      "group": "Cardiorespiratory",
+      "cluster": "Hospital-acquired pneumonia",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 72-year-old man develops pneumonia on day 4 of a ward admission for a hip fracture. Not severe, no recent antibiotics or MDR risk, taking oral, no allergies: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Amoxicillin-clavulanate",
+          "detail": "875+125 mg orally 12-hourly for 5 days.",
+          "accept": [
+            "Amoxicillin with clavulanic acid",
+            "Co-amoxiclav",
+            "Amoxicillin/clavulanate"
+          ],
+          "dose": {
+            "text": "875+125 mg orally 12-hourly for 5 days",
+            "quote": "875+125 mg orally 12-hourly for 5 days",
+            "accept": [
+              "875/125 mg PO twice daily for 5 days",
+              "875/125 mg oral BD for 5 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Escalate to piperacillin-tazobactam if the pneumonia is severe, the patient is in ICU, or there are MDR risk factors such as recent broad-spectrum antibiotics or prolonged admission.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/sites/default/files/migrated/3.1-Guidelines-for-Managing-Hospital-Acquired-Pneumonia_RAH.pdf",
+          "title": "Hospital Acquired Pneumonia 0409",
+          "quote": "amoxycillin + clavulanic acid 875/125 mg (1 tablet) orally 12 hourly"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "pneumonia",
+      "format": "scenario"
+    },
+    {
+      "id": "pneumonia--hap-severe-mdr-risk",
+      "group": "Cardiorespiratory",
+      "cluster": "Hospital-acquired pneumonia",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 68-year-old woman, 10 days into admission and recently on IV antibiotics, develops pneumonia with hypotension and rising oxygen needs. Not MRSA- or ESBL-colonised, no allergies: empirical antibiotic?",
+      "items": [
+        {
+          "short": "Piperacillin-tazobactam",
+          "detail": "4+0.5 g IV 6-hourly; review at 48–72 h with cultures.",
+          "accept": [
+            "Piperacillin with tazobactam",
+            "Pip-taz",
+            "Tazocin"
+          ],
+          "dose": {
+            "text": "4+0.5 g IV 6-hourly",
+            "quote": "4+0.5 g IV 6-hourly",
+            "accept": [
+              "4/0.5 g IV QDS"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Add vancomycin if she is MRSA-colonised, and use meropenem instead if she is ESBL-colonised. Amoxicillin-clavulanate is too narrow here.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.swslhd.health.nsw.gov.au/btf/pdfs/Education/Sepsis/inpatient_adult_intravenous_antibiotic_guideline.pdf",
+          "title": "Sepsis intravenous antibiotic guideline Adult - Inpatient Page 1 of 9",
+          "quote": "hospital acquired 4+0.5 g IV, 6-hourly pneumonia, high risk of MRO"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0030/1446627/adult-sepsis-antimicrobial-prescribing-guideline.pdf",
+          "title": "Adult sepsis antimicrobial guidelines digital downtime form",
+          "quote": "No penicillin allergy: Piperacillin-Tazobactam [Note 1] 4/0.5 g IV, 6 hourly. If at risk of MRSA [Note 8]. ADD Vancomycin"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "pneumonia",
+      "format": "scenario"
+    },
+    {
+      "id": "pneumonia--cap-pregnancy-low-severity",
+      "group": "Cardiorespiratory",
+      "cluster": "Community-acquired pneumonia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A woman at 24 weeks' gestation has low-severity CAP (CURB-65 0) and is being managed at home. No penicillin allergy: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Amoxicillin",
+          "detail": "1 g orally 8-hourly for 5 days.",
+          "accept": [
+            "Oral amoxicillin",
+            "Amoxycillin"
+          ],
+          "dose": {
+            "text": "1 g orally 8-hourly for 5 days",
+            "quote": "1 g orally 8-hourly for 5 days",
+            "accept": [
+              "1 g PO three times daily for 5 days",
+              "1 gram oral TDS for 5 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "The trap is doxycycline, which is contraindicated in pregnancy. If atypical cover is needed, add a macrolide (e.g. roxithromycin) instead.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0014/1152203/43.Pneumonia.pdf",
+          "title": "Pneumonia",
+          "quote": "If uncomplicated pneumonia and NO penicillin allergy, use: Amoxicillin 1g orally every 8 hours"
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Amoxicillin.pdf?thn=0",
+          "title": "ADULT MEDICATION GUIDELINE AMOXICILLIN Scope (Staff): All WNHS Staff",
+          "quote": "2nd Trimester: Safe to use."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "pneumonia",
+      "format": "scenario"
+    },
+    {
+      "id": "pneumonia--child-cap-home",
+      "group": "Cardiorespiratory",
+      "cluster": "Community-acquired pneumonia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A febrile 3-year-old has focal crackles, mild tachypnoea, sats of 96% in air, and is drinking well. Safe to go home, no allergies: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Amoxicillin",
+          "detail": "25 mg/kg (max 1 g) orally 8-hourly; review if not improving at 48 h.",
+          "accept": [
+            "Oral amoxicillin",
+            "Amoxycillin"
+          ],
+          "dose": {
+            "text": "25 mg/kg (max 1 g) orally 8-hourly",
+            "quote": "25 mg/kg (max 1 g) orally 8-hourly",
+            "accept": [
+              "25 mg/kg PO three times daily, max 1 g",
+              "25 mg/kg oral TDS up to 1 g"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "A macrolide isn't routinely added in young children; add azithromycin only if Mycoplasma is likely (school-aged child) or there is no response at 48 h.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Community_acquired_pneumonia/",
+          "title": "Clinical Practice Guidelines : Community acquired pneumonia",
+          "quote": "For non-severe pneumonia, high dose oral amoxicillin is recommended, even for inpatient use"
+        },
+        {
+          "url": "https://pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/ChAMP-Guidelines/Acute-Respiratory-Tract-Infection.pdf?sc_lang=en",
+          "title": "Child and Adolescent Health Service",
+          "quote": "Oral amoxicillin 25 mg/kg/dose. (to a maximum of 1 gram)."
+        },
+        {
+          "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0015/180204/gdl-00759.pdf",
+          "title": "Community Acquired Pneumonia - Emergency management in children Purpose",
+          "quote": "Five days of total antibiotics is an appropriate duration for most children"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "pneumonia",
+      "format": "scenario"
+    },
+    {
+      "id": "pneumonia--child-cap-iv-admission",
+      "group": "Cardiorespiratory",
+      "cluster": "Community-acquired pneumonia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 4-year-old is admitted with CAP, needing supplemental oxygen and unable to tolerate oral intake. Not critically ill, no empyema, no allergies: first-line IV antibiotic?",
+      "items": [
+        {
+          "short": "Benzylpenicillin",
+          "detail": "60 mg/kg (max 2.4 g) IV 6-hourly; switch to oral amoxicillin once tolerating orally.",
+          "accept": [
+            "IV benzylpenicillin",
+            "Penicillin G",
+            "IV penicillin"
+          ],
+          "dose": {
+            "text": "60 mg/kg (max 2.4 g) IV 6-hourly",
+            "quote": "60 mg/kg (max 2.4 g) IV 6-hourly",
+            "accept": [
+              "60 mg/kg IV every 6 hours, max 2.4 g",
+              "60 mg/kg IV QDS up to 2.4 g"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "The trap is keeping IV when oral is tolerated: high-dose oral amoxicillin is as effective. Escalate (e.g. add vancomycin) if S. aureus is suspected or the child is critically ill.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0037/176878/Antibiocard.pdf",
+          "title": "Guideline Paediatric Antibiocard: Empirical Antibiotic Guidelines Document ID",
+          "quote": "Benzylpenicillin IV 60 mg/kg/dose every 6 hours (maximum 2.4 g/dose)."
+        },
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2012-7004.pdf",
+          "title": "Policy No: 2012-7004 v4 Policy: Empiric Antibiotic Guidelines - SCH",
+          "quote": "benzylpenicillin IV 60 mg/kg (2.4g) 6-hourly"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Community_acquired_pneumonia/",
+          "title": "Clinical Practice Guidelines : Community acquired pneumonia",
+          "quote": "High dose oral amoxicillin is as effective as IV benzylpenicillin"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "pneumonia",
+      "format": "scenario"
+    },
+    {
+      "id": "pneumonia--copd-exacerbation-outpatient-amoxicillin",
+      "group": "Cardiorespiratory",
+      "cluster": "Infective exacerbation of COPD",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 72-year-old man with COPD has 3 days of worse breathlessness and green sputum. He is managed at home and has no penicillin allergy: empirical antibiotic?",
+      "items": [
+        {
+          "short": "Amoxicillin",
+          "detail": "500 mg orally 8-hourly for 5 days.",
+          "accept": [
+            "Oral amoxicillin",
+            "Amoxycillin"
+          ],
+          "dose": {
+            "text": "500 mg orally 8-hourly for 5 days",
+            "quote": "500 mg orally 8-hourly for 5 days",
+            "accept": [
+              "500 mg oral three times daily for 5 days",
+              "500 mg PO TDS for 5 days",
+              "500 mg orally every 8 hours for 5 days"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Doxycycline",
+              "accept": [],
+              "dose": {
+                "text": "100 mg daily for 5 days",
+                "quote": "Doxycycline 100mg daily 5 days",
+                "accept": []
+              }
+            }
+          ]
+        }
+      ],
+      "explanation": "Doxycycline (200 mg on day 1, then 100 mg daily, 5 days total) is the equal alternative and is used for penicillin allergy. The trap is reflexively prescribing amoxicillin-clavulanate, or giving antibiotics without a change in sputum purulence.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.ccm.health.qld.gov.au/management-of-diagnosed-conditions/chronic-obstructive-pulmonary-disease",
+          "title": "Chronic obstructive pulmonary disease",
+          "quote": "Amoxicillin 500mg tds 5 days OR Doxycycline 100mg daily 5 days"
+        },
+        {
+          "url": "https://lungfoundation.com.au/wp-content/uploads/2025/06/COPD-X_Handbook_Version1-1.pdf",
+          "title": "COPD-X Handbook Summary clinical practice guidelines for the management",
+          "quote": "benefit from oral antibiotic therapy (amoxycillin or doxycycline for 5 days)"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "pneumonia",
+      "format": "scenario"
+    },
+    {
+      "id": "pneumonia--bronchiectasis-exacerbation-pseudomonas-ciproflo",
+      "group": "Cardiorespiratory",
+      "cluster": "Bronchiectasis exacerbation",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 58-year-old woman with bronchiectasis has an exacerbation with more purulent sputum. Pseudomonas aeruginosa has grown in past sputum cultures. She is well enough for outpatient care: empirical oral antibiotic?",
+      "items": [
+        {
+          "short": "Ciprofloxacin",
+          "detail": "750 mg orally 12-hourly for 10 to 14 days. Send sputum first and tailor to previous susceptibilities.",
+          "accept": [
+            "Oral ciprofloxacin",
+            "Cipro"
+          ],
+          "dose": {
+            "text": "750 mg orally 12-hourly for 10 to 14 days",
+            "quote": "750 mg orally 12-hourly for 10 to 14 days",
+            "accept": [
+              "750 mg oral twice daily for 10-14 days",
+              "750 mg PO BD for 10 to 14 days",
+              "750 mg orally every 12 hours for 10-14 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Without prior Pseudomonas, amoxicillin is used instead (amoxicillin-clavulanate if beta-lactamase-producing H. influenzae has grown). A severe exacerbation needs IV antipseudomonal therapy such as piperacillin-tazobactam or ceftazidime.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.ccm.health.qld.gov.au/management-of-diagnosed-conditions/bronchiectasis",
+          "title": "Bronchiectasis",
+          "quote": "Ciprofloxacin 750 mg PO, 12-hourly"
+        },
+        {
+          "url": "https://thoracic.org.au/wp-content/uploads/2023/05/Respirology-2023-Chang-Thoracic-Society-of-Australia-and-New-Zealand-TSANZ-position-statement-on-chronic.pdf",
+          "title": "Thoracic Society of Australia and New Zealand (TSANZ) position statement on chronic suppurative lung disease and bronchiectasis",
+          "quote": "aeruginosa Ciprofloxacin (max 14-days) Piperacillin-tazobactam or ceftazidime ± tobramycin"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "pneumonia",
+      "format": "scenario"
+    },
+    {
+      "id": "pneumonia--pertussis-adult-azithromycin",
+      "group": "Cardiorespiratory",
+      "cluster": "Pertussis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 34-year-old non-pregnant woman has a 10-day paroxysmal cough and PCR-confirmed pertussis. She lives with her 6-week-old baby: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Azithromycin",
+          "detail": "500 mg orally day 1, then 250 mg daily days 2 to 5. Infant contact (<6 months): 10 mg/kg daily for 5 days.",
+          "accept": [
+            "Oral azithromycin",
+            "Azithro"
+          ],
+          "dose": {
+            "text": "500 mg orally on day 1, then 250 mg daily on days 2 to 5",
+            "quote": "500 mg orally day 1, then 250 mg daily days 2 to 5",
+            "accept": [
+              "500 mg PO day 1 then 250 mg once daily days 2-5",
+              "5-day course: 500 mg day 1, 250 mg days 2 to 5, oral"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Treat if within 21 days of cough onset, since after that it does not reduce transmission. Clarithromycin is the macrolide alternative, and trimethoprim-sulfamethoxazole is used if macrolides are contraindicated. Azithromycin is preferred in neonates because erythromycin carries a risk of pyloric stenosis.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2016-0006.pdf",
+          "title": "Pertussis",
+          "quote": "adults: 500 mg orally, for the first dose, then 250 mg orally, daily for a further 4 days"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/whooping_cough_pertussis/",
+          "title": "Clinical Practice Guidelines : Whooping cough (pertussis)",
+          "quote": "<6 months old: 10 mg/kg oral daily for 5 days"
+        },
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2006-8339.pdf",
+          "title": "Pertussis - Management of Patients and Exposed Staff",
+          "quote": "Azithromycin is the first line treatment based on its safety, efficacy and tolerability"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "pneumonia",
+      "format": "scenario"
+    }
+  ]
+}

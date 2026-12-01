@@ -1,0 +1,123 @@
+{
+  "id": "emergency_asthma",
+  "key": "asthma",
+  "name": "Acute severe / life-threatening asthma",
+  "type": "structured",
+  "group": "Cardiorespiratory",
+  "stems": [
+    "A 24-year-old woman with known asthma comes into the ED by ambulance. She can only speak single words and is drowsy. RR 34, HR 135, BP 125/80, SpO2 88% on room air. Her chest is almost silent. Assess and manage her using an A–E approach.",
+    "A 45-year-old man with asthma has been short of breath for 2 days. He was seen in the ED for asthma 3 weeks ago. He speaks a few words at a time and is using his accessory muscles. RR 28, HR 120, BP 140/85, SpO2 91% on room air, with a widespread wheeze. Assess and manage him using an A–E approach.",
+    "An 19-year-old man is brought into the ED during a thunderstorm. He is exhausted and slumped forward. RR 10 and shallow, HR 140, BP 110/70, SpO2 86%, with soft breath sounds. Assess and manage him using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is life-threatening acute asthma",
+        "Put out a MET call",
+        "Senior ED doctor and early ICU notification",
+        "Continuous SpO2, cardiac monitoring and BP",
+        "Salbutamol now: continuous nebuliser, driven by oxygen",
+        "Salbutamol 2 × 5 mg nebules"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Can she speak in sentences, words or not at all?",
+        "Airway patent; sit her upright"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "Respiratory rate and accessory muscle use",
+        "Auscultate: a silent chest means life-threatening",
+        "Oxygen if SpO2 <92%, target 92–96%",
+        "Blood gas: a normal or rising CO2 is ominous",
+        "Check for pneumothorax",
+        "No sedatives"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "Heart rate and blood pressure",
+        "IV cannula",
+        "Bloods: FBC and UEC, watching potassium on salbutamol"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "GCS: drowsiness means life-threatening asthma",
+        "Check BGL"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Temperature: look for an infective trigger",
+        "Look for anaphylaxis: urticaria or angioedema"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Severe: salbutamol 12 puffs via pMDI and spacer, repeated",
+        "Ipratropium 8 puffs, every 20 minutes for the first hour",
+        "Prednisolone 37.5–50 mg PO or hydrocortisone 100 mg IV, within 1 hour",
+        "Magnesium sulfate 10 mmol IV over 20 minutes",
+        "If deteriorating, trial of NIV",
+        "If no improvement, intubate and ventilate"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "ICU for life-threatening asthma or ventilatory support",
+        "Discharge only if FEV1 >75% and salbutamol needed ≤3–4-hourly",
+        "Complete prednisolone: 5–10 days total",
+        "Start or step up an ICS-containing preventer",
+        "Written asthma action plan, with spacer technique checked",
+        "GP review within 24–48 hours"
+      ]
+    }
+  ],
+  "pearls": [
+    "Give salbutamol and oxygen first, then finish the assessment. Life-threatening asthma gets continuous nebulised salbutamol driven by oxygen.",
+    "In the ED, give oxygen if SpO2 <92% and titrate to 92–96% (88–92% if at risk of hypercapnoea). Over-oxygenation causes CO2 retention.",
+    "A normal or rising CO2, drowsiness or a silent chest means the patient is tiring. Call ICU and never sedate.",
+    "Start steroids within 1 hour. IV magnesium is the second-line add-on; IV salbutamol is not recommended."
+  ],
+  "sources": [
+    {
+      "url": "https://www.asthmahandbook.org.au/acute-asthma/adults-and-adolescents/managing-acute-asthma-in-adults-and-adolescents-in-the-ed",
+      "title": "Australian Asthma Handbook – Managing acute asthma in adults and adolescents in the ED",
+      "quote": "Adults and adolescents: 0.2 mmol/kg (maximum 10 mmol) diluted in a compatible solution as a single IV infusion over 20 minutes"
+    },
+    {
+      "url": "https://files.nationalasthma.org.au/resources/NAC039-Asthma-in-Adults_Quick-Reference-Guide_Oct-2024_WEB.pdf",
+      "title": "NAC Asthma in adults – Quick reference guide (Oct 2024)",
+      "quote": "Salbutamol: 2 x 5 mg nebules"
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/respiratory/asthma/discharge-aathma-patient",
+      "title": "NSW ACI – Discharge: asthma patient",
+      "quote": "Ensure GP follow up within 24-48 hours from discharge"
+    },
+    {
+      "url": "https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/emergency/asthma",
+      "title": "Safer Care Victoria – Asthma (emergency clinical guidance)",
+      "quote": "consult ICU and respiratory teams to determine appropriateness of add on treatments"
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/shortness-of-breath-asthma",
+      "title": "NSW ACI ECAT – Shortness of breath with a history of asthma",
+      "quote": "Bradypnoea indicates respiratory exhaustion"
+    }
+  ],
+  "version_note": "This checklist follows the current online Australian Asthma Handbook page on managing acute asthma in adults and adolescents in the ED (National Asthma Council Australia). That page uses the TSANZ oxygen guidance (Barnett 2022), with an ED oxygen target of 92–96%. The older NAC primary-care quick guide (Oct 2024, based on the 2022 Handbook update) uses 93–95%. I also used NSW ACI asthma discharge/ECAT pages and Safer Care Victoria emergency asthma guidance. The hydrocortisone 100 mg IV dose was not shown in the pages I found; it is the standard eTG dose. I couldn't find a current SA Health adult acute asthma pathway (only an old paediatric document from 2013), so check your local SA protocol.",
+  "searches": 14,
+  "dropped_citations": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "wwqqaab",
+  "name": "WWQQAAB — pain",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "pain",
+    "ache",
+    "sore"
+    ],
+  "items": [
+    {
+      "letter": "W",
+      "label": "Where is the pain?"
+    },
+    {
+      "letter": "W",
+      "label": "When did the pain start?"
+    },
+    {
+      "letter": "Q",
+      "label": "Quantity (/10)"
+    },
+    {
+      "letter": "Q",
+      "label": "Quality (Sharp, dull, etc.)"
+    },
+    {
+      "letter": "A",
+      "label": "Aggrivating/Alleviating Factors"
+    },
+    {
+      "letter": "A",
+      "label": "Associated Symptoms / Radiation"
+    },
+    {
+      "letter": "B",
+      "label": "Before - prior episode"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "emergency_acs",
+  "key": "acs",
+  "name": "STEMI / acute coronary syndrome",
+  "type": "structured",
+  "group": "Cardiorespiratory",
+  "stems": [
+    "A 58-year-old man arrives at a metropolitan emergency department with 40 minutes of crushing central chest pain that spreads to his left arm. He is sweaty. HR 98, BP 145/90, RR 20, SpO2 96% on room air, temp 36.8 °C. The hospital has a 24-hour cath lab. Assess and manage him using an A–E approach.",
+    "A 64-year-old woman comes to a rural hospital with no cath lab after 2 hours of chest heaviness and nausea. Her ECG shows ST elevation in II, III and aVF. HR 52, BP 105/70, RR 18, SpO2 93% on room air. The nearest PCI centre is a 3-hour retrieval away. Assess and manage her using an A–E approach.",
+    "A 71-year-old man with type 2 diabetes on a surgical ward becomes acutely short of breath with chest tightness. His ECG shows anterior ST elevation. HR 112, BP 100/60, RR 26, SpO2 87% on room air, with bibasal crackles. Assess and manage him using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is a STEMI: time-critical emergency",
+        "Call ED senior or MET call",
+        "Activate code STEMI: interventional cardiologist",
+        "Continuous cardiac monitoring",
+        "12-lead ECG reviewed within 10 minutes",
+        "Aspirin 300 mg chewed or dissolved"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Airway patent: talking in full sentences"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "Respiratory rate and SpO2",
+        "Auscultate for crackles of pulmonary oedema",
+        "Oxygen only if SpO2 below 90%",
+        "Titrate oxygen so SpO2 stays at or below 96%"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "Heart rate and rhythm: watch for VF and heart block",
+        "Blood pressure: look for cardiogenic shock",
+        "Defibrillator pads on",
+        "IV cannula",
+        "High-sensitivity troponin; don't wait for result to reperfuse",
+        "Bloods: FBC, EUC, coags, lipids"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "GCS",
+        "Blood glucose level",
+        "Screen lysis contraindications: stroke, bleeding, recent surgery"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Look for active bleeding before antithrombotics"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "GTN sublingual unless hypotensive or on PDE5 inhibitor",
+        "Ongoing pain: morphine or fentanyl IV, titrated",
+        "P2Y12 inhibitor: ticagrelor 180 mg or prasugrel 60 mg",
+        "Anticoagulation: unfractionated heparin or enoxaparin",
+        "Primary PCI if achievable within 120 min of first medical contact",
+        "PCI delayed over 120 min: tenecteplase IV, within 12 h of onset"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "Cath lab, then coronary care unit",
+        "After lysis: transfer to PCI centre, angiography within 2–24 h",
+        "Continue dual antiplatelet therapy",
+        "Highest-intensity statin, continued indefinitely",
+        "Beta blocker if LV impairment",
+        "Refer to cardiac rehabilitation before discharge"
+      ]
+    }
+  ],
+  "pearls": [
+    "Oxygen is not routine in ACS: give it only if SpO2 is below 90%, and keep SpO2 at or below 96%.",
+    "STEMI is diagnosed on the ECG: send a troponin but never wait for it before activating reperfusion.",
+    "PCI time targets: within 60 min of arrival at a PCI centre, within 90 min if transferred. If PCI will take more than 120 min, give lysis.",
+    "After tenecteplase, the P2Y12 partner is clopidogrel, not ticagrelor or prasugrel, plus heparin or enoxaparin. Use a half dose of tenecteplase if aged 70 or over."
+  ],
+  "sources": [
+    {
+      "url": "https://www.csanz.edu.au/Common/Uploaded%20files/Smart%20Suite/Smart%20Library/fcb5a889-fb1b-49e1-bf83-9078a2c6cef6/0225_HF_ACS_Summary_of_recommendations.pdf",
+      "title": "Australian clinical guideline for diagnosing and managing acute coronary syndromes – Summary of recommendations (NHFA/CSANZ 2025)",
+      "quote": "give aspirin (300 mg orally, dissolved or chewed) unless contraindicated"
+    },
+    {
+      "url": "https://www.csanz.edu.au/Common/Uploaded%20files/Smart%20Suite/Smart%20Library/27eaa826-3ee2-4eae-a5a4-1da05ca08eed/NHFA-CSANZ-Comprehensive%20Australian%20Clinical%20Guideline%20for%20Diagnosing-Managing%20Acute%20Coronary%20Syndromes%202025%20(April%202025).pdf",
+      "title": "NHFA/CSANZ Comprehensive Australian Clinical Guideline for Diagnosing and Managing ACS 2025 (Heart Lung Circ 2025;34:309–397)",
+      "quote": "Angiography should be performed within 2–24 hours of arrival."
+    },
+    {
+      "url": "https://www.heartfoundation.org.au/for-professionals/acs-guideline?tab=3",
+      "title": "Heart Foundation – ACS Guideline 2025 (acute management)",
+      "quote": "Fibrinolysis should be considered when primary PCI is delayed by more than 120 minutes"
+    },
+    {
+      "url": "https://www.mja.com.au/system/files/2026-02/mja270127.pdf",
+      "title": "MJA 2026 guideline summary: NHFA/CSANZ Australian Clinical Guideline for Diagnosing and Managing ACS 2025",
+      "quote": "In people with suspected or confirmed ACS receiving oxygen therapy, SpO 2"
+    },
+    {
+      "url": "https://www.anzcor.org/home/acute-coronary-syndromes/guideline-14-2-acute-coronary-syndromes-initial-medical-therapy",
+      "title": "ANZCOR Guideline 14.2 – Acute Coronary Syndromes: Initial Medical Therapy",
+      "quote": "Opioids such as morphine or fentanyl can be used as first-line analgesia for ongoing chest discomfort that is unresponsive to nitrates"
+    },
+    {
+      "url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Specialised-Medication---Tenecteplase-for-Cardiac-Thrombolysis-Guideline.pdf?thn=0",
+      "title": "WACHS Tenecteplase for Cardiac Thrombolysis Guideline (Dec 2025, v1.01)",
+      "quote": "use clopidogrel post thrombolysis, not ticagrelor"
+    }
+  ],
+  "version_note": "Main source: the NHFA/CSANZ Australian clinical guideline for diagnosing and managing acute coronary syndromes 2025 (Heart Lung Circ 2025;34:309–397; MJA 2026 summary). It replaces the 2016 guideline and introduces the term ACOMI (acute coronary occlusion MI) alongside STEMI. Also used: ANZCOR Guidelines 14.2 and 14.3 for GTN, opioids and the pharmaco-invasive strategy, and the WACHS tenecteplase guideline (Dec 2025) for clopidogrel after lysis and half-dose tenecteplase at 70 or over. Not found in the searches, so not used: an SA Health ACS pathway (check your local pathway), and a source for a GTN blood pressure cut-off (so no number is given).",
+  "searches": 14,
+  "dropped_citations": []
+}

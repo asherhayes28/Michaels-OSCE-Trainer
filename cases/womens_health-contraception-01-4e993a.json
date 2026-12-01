@@ -1,0 +1,371 @@
+{
+  "id": "womens_health-contraception-01-4e993a",
+  "domain": "reproductive_health",
+  "station_type": "physical_exam",
+  "door_stem": "You are a medical student on placement in a general practice clinic. Emma Whitfield, a 24-year-old retail assistant, attends asking to discuss her contraception options. She has recently started a new relationship and would like advice.",
+  "reading_time_sec": 150,
+  "station_time_sec": 600,
+  "hidden_brief": {
+    "patient_facts": [
+      "Currently uses condoms only, inconsistent use, no regular partner previously; new partner for 2 months, sexually active now",
+      "LMP 10 days ago, cycles regular 28 days, no intermenstrual or postcoital bleeding",
+      "Smokes 10 cigarettes/day for the past 6 years, has tried to quit twice",
+      "Gets migraines about once a month, describes them as throbbing, unilateral, with nausea; on further questioning admits to seeing zigzag lines/flashing lights before some of these headaches (migraine with aura)",
+      "No history of DVT/PE personally; mother had a DVT after a long-haul flight at age 50 (not on OCP)",
+      "BMI is 23 (height 165cm, weight 63kg)",
+      "BP today is 118/76",
+      "No current medications, no known drug allergies",
+      "Nil significant past medical or surgical history; up to date with cervical screening (last normal 18 months ago)",
+      "Never been pregnant, no history of STIs, had chlamydia test 6 months ago which was negative",
+      "Wants something reliable as she is not planning children for at least 3-5 years, does not want to think about it daily if possible",
+      "Concerned about weight gain and acne from hormonal methods because a friend had a bad experience with the pill",
+      "Would consider an IUD if it's explained properly but is scared of the insertion process",
+      "ICE: worried about getting pregnant accidentally now that she's in a new relationship; wants to know what's 'safest' for her given she smokes and gets headaches; expects to leave with a clear plan or referral for a device"
+    ],
+    "examiner_notes": "If the candidate does not ask about aura/visual symptoms with migraine, examiner may prompt: 'Does she describe any warning symptoms before her headaches?' If the candidate proposes COCP without recognising migraine with aura as an absolute contraindication (UKMEC 4), examiner should prompt: 'Is there anything in her headache history that would change your choice?' Award critical item only if candidate correctly identifies migraine with aura + smoking as contraindications to combined hormonal contraception and instead recommends progestogen-only or non-hormonal/LARC options."
+  },
+  "checklist": [
+    {
+      "id": "t1-intro",
+      "task": "Task 1 - History",
+      "section": "Intro & Consent",
+      "domain": "communication",
+      "items": []
+    },
+    {
+      "id": "t1-intro-real",
+      "task": "Task 1 - History",
+      "section": "Intro",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-intro-1",
+          "item": "Introduces self and role",
+          "detection": "Candidate states their name and role (e.g. 'medical student')",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-intro-2",
+          "item": "Confirms patient identity and gains consent for the consultation",
+          "detection": "Candidate confirms patient's name/age and asks permission to discuss her contraception needs",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-intro-3",
+          "item": "Uses open question to establish reason for attendance",
+          "detection": "Candidate asks an open question such as 'What brings you in today?' or 'Tell me about what you're hoping to discuss'",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-current",
+      "task": "Task 1 - History",
+      "section": "Current contraception & sexual history",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-current-1",
+          "item": "Asks about current contraception method and consistency of use",
+          "detection": "Candidate asks what she currently uses for contraception and how consistently (patient reveals condoms only, inconsistent use)",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-current-2",
+          "item": "Asks about relationship status/number of partners and STI risk",
+          "detection": "Candidate asks about new partner, exclusivity, or STI testing history",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-current-3",
+          "item": "Asks about last menstrual period and cycle regularity",
+          "detection": "Candidate asks LMP and whether cycles are regular (patient reveals LMP 10 days ago, regular 28-day cycles)",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-current-4",
+          "item": "Asks about abnormal bleeding (intermenstrual/postcoital)",
+          "detection": "Candidate specifically asks about intermenstrual or postcoital bleeding",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-current-5",
+          "item": "Asks about obstetric history (pregnancies, parity, future fertility wishes)",
+          "detection": "Candidate asks about prior pregnancies and future plans to have children (patient reveals never pregnant, wants children in 3-5 years)",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-pmhx",
+      "task": "Task 1 - History",
+      "section": "PMHx / Medications / Allergies",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-pmhx-1",
+          "item": "Asks about past medical and surgical history",
+          "detection": "Candidate asks about any past medical conditions or surgeries (patient reveals nil significant)",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-pmhx-2",
+          "item": "Asks specifically about migraine and headache history including aura",
+          "detection": "Candidate asks about headaches/migraines and follows up asking about visual disturbance, flashing lights, or aura symptoms",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t1-pmhx-3",
+          "item": "Asks about personal or family history of VTE/DVT/PE",
+          "detection": "Candidate asks about blood clots in the patient or her family (patient reveals mother had DVT post-flight at 50)",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-pmhx-4",
+          "item": "Asks about current medications and doses",
+          "detection": "Candidate asks what medications, including over-the-counter or herbal, she currently takes and at what dose (patient reveals none)",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-pmhx-5",
+          "item": "Asks about drug allergies",
+          "detection": "Candidate asks about any known drug allergies",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-social",
+      "task": "Task 1 - History",
+      "section": "Social & risk factor history",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-social-1",
+          "item": "Asks about smoking status and quantity",
+          "detection": "Candidate asks whether she smokes and how much (patient reveals 10/day for 6 years)",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t1-social-2",
+          "item": "Asks about alcohol/recreational drug use",
+          "detection": "Candidate asks about alcohol or recreational drug use",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-social-3",
+          "item": "Establishes height/weight or BMI relevance",
+          "detection": "Candidate asks about or references her weight/height/BMI in assessing suitability",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-social-4",
+          "item": "Explores ideas, concerns and expectations",
+          "detection": "Candidate explicitly asks what she is worried about, what she has heard about methods, or what she is hoping to leave with today (patient reveals fear of weight gain/acne, fear of IUD insertion)",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t2-discuss",
+      "task": "Task 2 - Discussion with examiner",
+      "section": "Risk assessment / contraindications",
+      "domain": "problem_formation",
+      "items": [
+        {
+          "id": "t2-discuss-1",
+          "item": "Identifies migraine with aura as a key contraindication to combined hormonal contraception",
+          "detection": "Candidate states that migraine with aura is a contraindication (e.g. UKMEC 4) to the combined oral contraceptive pill, patch, or ring",
+          "weight": 2,
+          "critical": true
+        },
+        {
+          "id": "t2-discuss-2",
+          "item": "Identifies smoking (with age) as an additional/compounding risk factor against combined hormonal contraception",
+          "detection": "Candidate mentions that smoking increases cardiovascular/VTE risk and further supports avoiding oestrogen-containing contraception",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-discuss-3",
+          "item": "Recognises family history of VTE as relevant but not an absolute contraindication given no personal history/provoked event",
+          "detection": "Candidate comments on the maternal DVT being provoked (post-flight) and not a strong personal risk factor, or appropriately weighs it in overall risk",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t2-options",
+      "task": "Task 2 - Discussion with examiner",
+      "section": "Options generation",
+      "domain": "problem_formation",
+      "items": [
+        {
+          "id": "t2-options-1",
+          "item": "Lists progestogen-only options as appropriate given contraindications",
+          "detection": "Candidate names at least two of: progestogen-only pill, implant (Implanon), depot medroxyprogesterone injection, hormonal IUD (Mirena) as safe options",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-options-2",
+          "item": "Lists non-hormonal option (copper IUD) as an alternative",
+          "detection": "Candidate mentions the copper intrauterine device as a non-hormonal alternative",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-options-3",
+          "item": "Ranks/recommends a long-acting reversible method (LARC) given her desire for reliability and delay in childbearing",
+          "detection": "Candidate explicitly recommends a LARC (implant or IUD) as most suitable given she wants 3-5 years without pregnancy and low daily burden",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t3-explain",
+      "task": "Task 3 - Counselling",
+      "section": "Explaining the recommended method",
+      "domain": "management",
+      "items": [
+        {
+          "id": "t3-explain-1",
+          "item": "Explains how the recommended method works in plain language",
+          "detection": "Candidate explains mechanism of action of chosen method (e.g. implant releases progestogen preventing ovulation) without excessive jargon",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-explain-2",
+          "item": "Explains how/when it is inserted or started and its duration of efficacy",
+          "detection": "Candidate describes the insertion process/timing and how long the method lasts (e.g. implant lasts 3 years, IUD 5-10 years)",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-explain-3",
+          "item": "Explains efficacy compared to condoms alone",
+          "detection": "Candidate states the chosen method is more effective than condoms/current method at preventing pregnancy",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t3-risks",
+      "task": "Task 3 - Counselling",
+      "section": "Side effects, risks and safety-netting",
+      "domain": "management",
+      "items": [
+        {
+          "id": "t3-risks-1",
+          "item": "Discusses common side effects (bleeding changes, acne, weight)",
+          "detection": "Candidate mentions likely side effects such as irregular bleeding, and addresses her specific worry about weight/acne with reassurance or realistic expectation",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-risks-2",
+          "item": "Advises that STI protection is not provided and recommends continued condom use",
+          "detection": "Candidate explicitly states the chosen method does not protect against STIs and advises condom use with new partner/for STI protection",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t3-risks-3",
+          "item": "Advises on smoking cessation as part of overall risk reduction",
+          "detection": "Candidate advises or offers support for smoking cessation given her cardiovascular risk profile",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-risks-4",
+          "item": "Provides safety-netting advice on when to seek review (e.g. worsening headaches, signs of infection at insertion site, or if she changes her mind)",
+          "detection": "Candidate advises to seek medical review if she develops new or worsening headaches, visual symptoms, calf pain/swelling, or other concerning symptoms",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t3-shared",
+      "task": "Task 3 - Counselling",
+      "section": "Shared decision-making & closing",
+      "domain": "management",
+      "items": [
+        {
+          "id": "t3-shared-1",
+          "item": "Checks patient's understanding and directly addresses her fear of IUD insertion (if IUD discussed) or her concerns",
+          "detection": "Candidate checks understanding using teach-back or open question, and responds to her stated fear about insertion pain/procedure with reassurance and information (e.g. local anaesthetic, analgesia options)",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-shared-2",
+          "item": "Arranges appropriate follow-up (e.g. referral for insertion, review appointment)",
+          "detection": "Candidate arranges a booking/referral for the procedure or a follow-up review appointment",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-shared-3",
+          "item": "Offers written information/resources and opportunity for questions",
+          "detection": "Candidate offers a pamphlet, website, or explicitly invites further questions before ending the consultation",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    }
+  ],
+  "persona": "24-year-old woman, mildly anxious about making the 'right' choice, talkative once rapport is built, gives full answers if asked directly but does not volunteer smoking or migraine history unless specifically asked",
+  "discipline": "womens_health",
+  "exam_domains": [
+    "history_taking",
+    "problem_formation",
+    "management"
+  ],
+  "tasks": [
+    {
+      "label": "Take a focused history to assess her suitability for contraception, including relevant medical, gynaecological, and social history",
+      "recommended_minutes": 5
+    },
+    {
+      "label": "Discuss the case with the examiner: give your assessment of her risk factors (including any contraindications, using UKMEC or similar reasoning) and outline appropriate contraceptive options",
+      "recommended_minutes": 2
+    },
+    {
+      "label": "Counsel Emma on your recommended contraceptive method, including how it works, how to use it, and key risks/side effects",
+      "recommended_minutes": 3
+    }
+  ],
+  "media": [],
+  "checklist_refs": [
+    {
+      "id": "generalhistoryapproach",
+      "relevant_labels": []
+    },
+    {
+      "id": "smocc",
+      "relevant_labels": []
+    }
+  ]
+}

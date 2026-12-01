@@ -1,0 +1,118 @@
+{
+  "id": "emergency_dka",
+  "key": "dka",
+  "name": "Diabetic ketoacidosis",
+  "type": "structured",
+  "group": "Abdominal & endocrine",
+  "stems": [
+    "A 19-year-old woman with type 1 diabetes comes to ED with 2 days of vomiting and abdominal pain. HR 124, BP 92/60, RR 30 and deep, SpO2 98% on room air, T 37.9 °C, GCS 14, capillary BGL 28 mmol/L, capillary ketones 5.8 mmol/L. Assess and manage her using an A–E approach.",
+    "A 58-year-old man with type 2 diabetes on empagliflozin is on the surgical ward, day 2 after laparoscopic cholecystectomy. He is nauseated and breathless. HR 110, BP 118/70, RR 28, SpO2 96% on room air, T 36.8 °C, GCS 15, BGL 11 mmol/L, capillary ketones 4.2 mmol/L. Assess and manage him using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is DKA, a life-threatening emergency",
+        "MET call or senior ED registrar",
+        "Continuous cardiac monitoring for potassium shifts",
+        "12-lead ECG for potassium changes and silent MI"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Airway patent: talking, not vomiting",
+        "If GCS 8 or less: protect airway, call ICU"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "RR: deep, sighing Kussmaul breathing",
+        "Oxygen only to keep SpO2 above 94%"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "HR, BP, cap refill: is she shocked?",
+        "Two large-bore IV cannulas",
+        "VBG: DKA if pH below 7.35 and HCO3 below 15",
+        "Send UEC with potassium, FBC, lactate, blood cultures",
+        "SBP below 90: 0.9% saline 500–1000 mL over 15 min",
+        "Otherwise 0.9% saline 1 L/h, then 500 mL/h"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "GCS: below 12 means HDU/ICU discussion",
+        "Capillary BGL: may be near-normal on SGLT2 inhibitor",
+        "Capillary blood ketones: above 1.5 means check VBG",
+        "Hourly neuro obs for cerebral oedema"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Temperature: look for an infection source",
+        "Remove insulin pump if wearing one",
+        "Septic screen: urine MCS, chest X-ray",
+        "βhCG in women of childbearing age"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Actrapid fixed-rate 0.1 units/kg/h IV, max 10 units/h",
+        "K+ below 3.5: replace first, delay insulin",
+        "K+ 3.5–5: KCl 10 mmol/h; withhold if above 5",
+        "Continue usual long-acting basal insulin subcut",
+        "BGL below 14: add 10% glucose 100 mL/h",
+        "Stop SGLT2 inhibitor immediately"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "HDU/ICU if severe, K+ below 3.5, GCS below 12, shock",
+        "Hourly BGL and blood ketones",
+        "VBG and potassium every 1–2 hours",
+        "Switch to subcut insulin when ketones below 0.6 and eating",
+        "Stop IV insulin 30 min after subcut rapid-acting",
+        "Endocrinology review and sick-day education"
+      ]
+    }
+  ],
+  "pearls": [
+    "Check K+ before starting insulin: if below 3.5, replace it first, because insulin drives potassium into cells.",
+    "When BGL falls below 14, add 10% glucose and keep insulin running until ketones are below 0.6. Treat the ketones, not the glucose.",
+    "A normal BGL does not rule out DKA on an SGLT2 inhibitor. Check blood ketones, not urine ketones.",
+    "No bicarbonate in routine DKA. Keep basal insulin going throughout, and cerebral oedema is the rare complication that kills."
+  ],
+  "sources": [
+    {
+      "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0019/621640/diabetic-ketoacidosis.pdf",
+      "title": "Management of diabetic ketoacidosis in adults (age 16 years and over) – Queensland Health",
+      "quote": "commence soluble insulin intravenously at 0.1unit/kg/hr (maximum starting dose 10 units/hr)"
+    },
+    {
+      "url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Adult-Diabetic-Ketoacidosis-Guideline.pdf?thn=0",
+      "title": "Adult Diabetic Ketoacidosis Guideline – WA Country Health Service",
+      "quote": "When this occurs use additional glucose rather than reducing the insulin infusion."
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/699097/ACI-Management-diabetic-ketoacidosis-hyperosmolar-hyperglycaemic-state-adults-ED-flow-chart.pdf",
+      "title": "Management of diabetic ketoacidosis and hyperosmolar hyperglycaemic state in adults in the ED – NSW ACI",
+      "quote": "No insulin infusion until K+ >3.5mmol/L (Insulin will lower the K+)"
+    },
+    {
+      "url": "https://www.diabetessociety.com.au/wp-content/uploads/2023/05/ADS-ADEA-ANZCA-NZSSD_DKA_SGLT2i_Alert_Ver-May-2023.pdf",
+      "title": "ADS/ADEA/ANZCA/NZSSD Alert Update May 2023: DKA with SGLT2 inhibitor use",
+      "quote": "Blood ketone testing is strongly recommended to detect and monitor DKA as urine ketone testing may be unreliable."
+    }
+  ],
+  "version_note": "This checklist is built mainly on the Queensland Health protocol for DKA in adults aged 16 and over (V5.0, 2023): diagnosis (pH below 7.35 and HCO3 below 15), saline rates, insulin at 0.1 units/kg/h (max 10), potassium thresholds, and 10% glucose at 100 mL/h once BGL is below 14. The WACHS Adult DKA Guideline fills in the details on shock bolus, oxygen, when to escalate, ketones below 0.6 for resolution, and stopping IV insulin 30 min after subcut insulin. The NSW ACI ED flow chart supports the potassium rules and the monitoring frequency. Note that ACI starts insulin at 0.05 units/kg/h in ED (0.1 in ICU), so follow your local chart. The ADS SGLT2i alert (May 2023) covers DKA with a normal BGL. I couldn't find SA Health's current adult DKA guideline, so check your exam hospital's local protocol.",
+  "searches": 14,
+  "dropped_citations": []
+}

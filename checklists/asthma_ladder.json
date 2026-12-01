@@ -1,0 +1,87 @@
+{
+  "id": "asthma_ladder",
+  "name": "Asthma — Australian Asthma Handbook v3.0 (adults & adolescents)",
+  "type": "structured",
+  "trigger_keywords": [
+    "asthma",
+    "wheeze",
+    "bronchospasm"
+  ],
+  "items": [
+    {
+      "label": "Assess recent symptom control (previous 4 weeks)",
+      "items": [
+        "Daytime symptoms more than 2 days a week",
+        "Reliever use more than 2 days a week (not counting pre-exercise doses)",
+        "Any limitation of activities due to asthma",
+        "Any symptoms at night or on waking",
+        "Classify: good (none), partial (1–2 features), poor (3 or more)"
+      ]
+    },
+    {
+      "label": "Starting treatment",
+      "items": [
+        "As-needed low-dose budesonide-formoterol (anti-inflammatory reliever, AIR-only) — up to 12 inhalations a day",
+        "Never SABA-only treatment, even with infrequent symptoms",
+        "Every regimen includes an inhaled corticosteroid"
+      ]
+    },
+    {
+      "label": "Treatment levels (preferred: ICS-formoterol reliever)",
+      "items": [
+        "Level 1: AIR-only — as-needed low-dose budesonide-formoterol",
+        "Level 2: low-dose maintenance-and-reliever therapy (MART)",
+        "Level 3: medium-dose MART",
+        "Still uncontrolled: check blood eosinophils and refer to a specialist",
+        "Alternative (SABA reliever) path: low-dose ICS → low-dose ICS-LABA → medium-dose ICS-LABA, each with as-needed SABA"
+      ]
+    },
+    {
+      "label": "Before stepping up",
+      "items": [
+        "Confirm symptoms are due to asthma (comorbidities and alternative diagnoses)",
+        "Check inhaler technique",
+        "Check adherence",
+        "Check trigger exposure",
+        "Ask about smoking and vaping",
+        "Check for SABA overuse and psychosocial factors"
+      ]
+    },
+    {
+      "label": "Stepping down",
+      "items": [
+        "Consider once stable and well controlled for 2–3 months",
+        "Step down one level at a time (e.g. low-dose MART → AIR-only)"
+      ]
+    },
+    {
+      "label": "Written asthma action plan",
+      "items": [
+        "Usual asthma and allergy medicines",
+        "What to do when worsening — reliever increase and when to start prednisolone",
+        "When and how to get medical and emergency care",
+        "Name of the person preparing it, and the date",
+        "Review yearly and whenever treatment or asthma status changes"
+      ]
+    },
+    {
+      "label": "Acute asthma severity",
+      "items": [
+        "Mild/moderate: walks and speaks in whole sentences, SpO2 above 94%",
+        "Severe: any one severe feature (e.g. accessory muscle use)",
+        "Life-threatening: any one feature (e.g. reduced consciousness, exhaustion)"
+      ]
+    },
+    {
+      "label": "Acute asthma — initial ED management",
+      "items": [
+        "Start salbutamol immediately while assessing",
+        "Oxygen only if SpO2 below 92% — target 92–96% (88–92% if hypercapnia risk)",
+        "Systemic steroids within 1 hour — prednisolone 37.5–50 mg, 5–10 days in total",
+        "Blood gas if severe or life-threatening",
+        "Life-threatening or refractory: ICU/respiratory input (IV magnesium, IV salbutamol)",
+        "Review or write the action plan after every acute episode"
+      ]
+    }
+  ]
+}

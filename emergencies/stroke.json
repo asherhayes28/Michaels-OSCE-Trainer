@@ -1,0 +1,127 @@
+{
+  "id": "emergency_stroke",
+  "key": "stroke",
+  "name": "Acute ischaemic stroke (code stroke)",
+  "type": "structured",
+  "group": "Neurology",
+  "stems": [
+    "A 68-year-old man is brought to the ED by ambulance. His left face and arm went weak and his speech became slurred 50 minutes ago. HR 112 irregular, BP 178/96, RR 18, SpO2 96% on room air, T 36.8 °C, GCS 14, capillary BGL 6.8 mmol/L. Assess and manage him using an A–E approach.",
+    "A 74-year-old woman on apixaban for atrial fibrillation woke at 0700 with right-sided weakness and difficulty finding words. She was last seen well going to bed at 2300. BP 196/104, HR 88 irregular, SpO2 95% on room air, GCS 15, BGL 7.2 mmol/L. Assess and manage her using an A–E approach.",
+    "A 59-year-old man on the surgical ward, day 2 after a hernia repair, is found by the nurse with a facial droop and a weak, flaccid right arm. He was normal on the 1-hour observations 40 minutes ago. BP 168/92, HR 84, SpO2 93% on room air, GCS 13, BGL 5.9 mmol/L. Assess and manage him using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is a suspected acute stroke and time-critical",
+        "Activate a code stroke and call the stroke team",
+        "Establish the time last known well",
+        "Cardiac monitoring, SpO2 and BP monitoring"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Check the airway is patent and protected",
+        "Nil by mouth, including oral medications",
+        "Swallow screen within 4 hours of arrival"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "Respiratory rate and SpO2",
+        "No routine oxygen in stroke",
+        "Oxygen only if SpO2 below 92%, target 92–96%"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "Blood pressure",
+        "12-lead ECG, looking for AF",
+        "Two IV cannulas",
+        "Bloods: FBC, EUC, coags, group and hold",
+        "If thrombolysing: BP below 185/110",
+        "If not thrombolysing: lower BP only if above 220/120"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "GCS and pupils",
+        "BGL to exclude hypoglycaemia as a mimic",
+        "NIHSS by a trained clinician"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Temperature, and treat fever",
+        "Look for trauma or bleeding sites"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Urgent non-contrast CT brain",
+        "CT angiography and CT perfusion",
+        "Check lysis contraindications: bleed, INR above 1.7, DOAC",
+        "Tenecteplase 0.25 mg/kg IV (max 25 mg) within 4.5 h",
+        "Clot retrieval for large vessel occlusion, up to 24 h",
+        "Not lysed: aspirin 300 mg once haemorrhage excluded"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "Admit directly to the stroke unit",
+        "Neuro obs and close BP monitoring for 48 h",
+        "After lysis: no antiplatelet for 24 h",
+        "Rehabilitation needs assessed within 24–48 h",
+        "Secondary prevention and risk factor management"
+      ]
+    }
+  ],
+  "pearls": [
+    "Check the BGL before anything else, because hypoglycaemia can look exactly like a stroke.",
+    "The clock starts at last known well. In a wake-up stroke that means when they went to bed, or the midpoint of sleep.",
+    "BP must be below 185/110 before and for 24 h after lysis. If not lysed, only lower BP when it's above 220/120, and by no more than about 20%.",
+    "Lysis is standard to 4.5 h, or up to 9 h with perfusion mismatch (off-label). Clot retrieval for large vessel occlusion is possible up to 24 h. Give no aspirin within 24 h of lysis."
+  ],
+  "sources": [
+    {
+      "url": "https://files.magicapp.org/guideline/6908a2ac-9fbd-4501-811e-11bf06a29ba1/published_guideline_10631-12_0.pdf",
+      "title": "Australian and New Zealand Living Clinical Guidelines for Stroke Management – Chapter 3: Acute medical and surgical management",
+      "quote": "intravenous tenecteplase (0.25mg/kg, maximum 25mg) should be administered up to 4.5 hours of onset"
+    },
+    {
+      "url": "https://files.magicapp.org/guideline/1f71df73-ade3-4154-96d7-0cb4a8b06748/published_guideline_7406-11_0.pdf",
+      "title": "Australian and New Zealand Living Clinical Guidelines for Stroke Management",
+      "quote": "endovascular therapy should be undertaken when the procedure can be commenced within 24 hours of stroke onset"
+    },
+    {
+      "url": "https://files.magicapp.org/guideline/fb685216-206f-4889-a49a-accd232015b8/published_guideline_4277-6_4.pdf",
+      "title": "(Australian) Clinical Guidelines for Stroke Management – Acute blood pressure management",
+      "quote": "reduced to below 185/110 mmHg before treatment and in the first 24 hours after treatment"
+    },
+    {
+      "url": "https://informme.org.au/media/ghkh23cu/pharmacy-clinical-guidelines-summary_jun25.pdf",
+      "title": "Clinical Guidelines for Stroke Management – Pharmacy summary (June 2025)",
+      "quote": "Acute antiplatelet therapy should not be given within 24 hours of thrombolysis administration"
+    },
+    {
+      "url": "https://www.anzcor.org/assets/anzcor-guidelines/guideline-11-6-1-targeted-oxygen-therapy-in-adult-advanced-life-support-249.pdf",
+      "title": "ANZCOR Guideline 11.6.1 – Targeted oxygen therapy in adult advanced life support",
+      "quote": "Patients with oxygen saturation <92% should be given supplemental oxygen."
+    },
+    {
+      "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/ae53950047066243b403fc22d29d99f6/Clinical+Guideline_Stroke_Management_Procedures_and_Protocols_V3.1_25.06.....pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-ae53950047066243b403fc22d29d99f6-niRHSKx",
+      "title": "SA Health Clinical Guideline CG002 – Stroke Management Procedures and Protocols",
+      "quote": "Perform ECG, BGL and weight"
+    }
+  ],
+  "version_note": "This checklist follows the Stroke Foundation's Australian and New Zealand Living Clinical Guidelines for Stroke Management, Chapter 3 (current MAGICapp version and June 2025 InformMe summaries). Thrombolysis contraindications follow the NSW ACI IV thrombolysis guide. Also used: SA Health CG002 Stroke Management Procedures and Protocols V3.1 for code stroke workup and the 24-hour treatment window, and ANZCOR Guideline 11.6.1 for oxygen. Some steps are standard A–E or bedside practice rather than from a source I retrieved: the specific blood tests (beyond coags), the 30-day aspirin, repeat CT at 24 h, and the content of secondary prevention. I ran out of searches before I could confirm the exact Stroke Foundation wording on the 6–24 h perfusion criteria for clot retrieval; the 24 h window itself comes from the guideline and SA Health. Thrombolysis between 4.5 and 9 h is supported by the guideline but not approved by the TGA. Confirm the antihypertensive drug and the exact contraindication thresholds with your local code stroke protocol.",
+  "searches": 14,
+  "dropped_citations": []
+}

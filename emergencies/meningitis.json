@@ -1,0 +1,127 @@
+{
+  "id": "emergency_meningitis",
+  "key": "meningitis",
+  "name": "Bacterial meningitis",
+  "type": "structured",
+  "group": "Neurology",
+  "stems": [
+    "A 21-year-old university student is brought to the Emergency Department by his housemate. He has had a headache, fever and vomiting for 12 hours and is now drowsy. On examination: GCS 14 (E3V5M6), temperature 39.4 °C, HR 124, BP 94/56, RR 24, SpO2 95% on room air, capillary refill 4 s, neck stiffness, photophobia and a few non-blanching purpuric spots on his legs. Assess and manage him using an A–E approach.",
+    "A 68-year-old woman on prednisolone and methotrexate for rheumatoid arthritis is brought in by her husband. She has been confused since this morning and has had a fever and headache for 2 days. On examination: GCS 12 (E3V4M5), temperature 38.8 °C, HR 112, BP 118/72, RR 20, SpO2 96% on room air, BGL 7.2, neck stiffness and no rash. Assess and manage her using an A–E approach.",
+    "A 45-year-old man has had a right ear infection for a week. He presents to ED with a severe headache, fever and neck stiffness. On examination: GCS 15, temperature 39.1 °C, HR 108, BP 128/80, RR 18, SpO2 98% on room air, pus in the right ear canal and no focal neurology. Assess and manage him using an A–E approach, and outline your antibiotic choice."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is suspected bacterial meningitis: time-critical",
+        "Call senior help or MET call",
+        "Droplet precautions: surgical mask, single room",
+        "Continuous monitoring: SpO2, ECG, BP, GCS"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Assess airway patency: talking, snoring, vomit",
+        "Call anaesthetics/ICU if not protecting airway"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "Respiratory rate and SpO2",
+        "Oxygen to target SpO2 94–98%"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "HR, BP, capillary refill: look for septic shock",
+        "Two large-bore IV cannulas",
+        "Two sets of blood cultures, without delaying antibiotics",
+        "Bloods: FBC, UEC, coags, lactate, meningococcal PCR",
+        "Crystalloid bolus 500 mL if hypotensive, reassess"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "GCS and pupils",
+        "Neck stiffness, photophobia, focal neurology, papilloedema",
+        "Check BGL",
+        "CT before LP if reduced GCS, focal deficit, seizure, papilloedema, immunocompromised or CNS disease"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Temperature",
+        "Look for petechial or purpuric non-blanching rash",
+        "Look for source: ears, sinuses"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Don't delay antibiotics for CT or LP",
+        "Dexamethasone 10 mg IV before or with first antibiotic",
+        "Ceftriaxone 2 g IV 12-hourly",
+        "Add benzylpenicillin 2.4 g IV 4-hourly if Listeria risk",
+        "Add vancomycin if otitis/sinusitis or recent penicillin",
+        "Lumbar puncture once safe: CSF microscopy, culture, PCR"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "ICU if shocked or GCS falling",
+        "Notify public health on suspicion of meningococcal disease",
+        "Clearance antibiotics for household and intimate contacts",
+        "Contact prophylaxis: ciprofloxacin 500 mg orally, single dose",
+        "Infectious diseases referral; adjust antibiotics to cultures",
+        "Audiology follow-up for hearing loss"
+      ]
+    }
+  ],
+  "pearls": [
+    "Give antibiotics first: get blood cultures, give dexamethasone with the first ceftriaxone dose, then do CT/LP. Never wait for a scan.",
+    "Listeria isn't covered by ceftriaxone. Add benzylpenicillin if the patient is older, pregnant, immunocompromised or has significant comorbidities.",
+    "Notify public health as soon as you suspect meningococcal disease (in SA: CDCB, 1300 232 272, 24/7). Don't wait for lab confirmation.",
+    "Benzylpenicillin alone doesn't clear meningococcal carriage from the throat. If the patient hasn't had ceftriaxone, they need clearance antibiotics before discharge."
+  ],
+  "sources": [
+    {
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/meningitis-or-encephalitis",
+      "title": "Meningitis or encephalitis (suspected) – NSW ACI ECAT (adult)",
+      "quote": "Patients should be treated with first dose of empirical antibiotics without delay until diagnosis is confirmed."
+    },
+    {
+      "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0033/1383963/SW1283-v2.pdf",
+      "title": "Queensland Health Adult Sepsis Antimicrobial Prescribing Guideline SW1283 v2.00 (03/2025)",
+      "quote": "ADD Benzylpenicillin 2.4g IV, 4 hourly"
+    },
+    {
+      "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0030/1446627/adult-sepsis-antimicrobial-prescribing-guideline.pdf",
+      "title": "Queensland Health Adult sepsis antimicrobial guidelines (downtime form)",
+      "quote": "Before or with the first dose of antibiotic: Dexamethasone 10 mg IV, 6 hourly"
+    },
+    {
+      "url": "http://www.imagingpathways.health.wa.gov.au/index.php/imaging-pathways/neurological/suspected-meningitis",
+      "title": "Diagnostic Imaging Pathways (WA Health) – Meningitis (Suspected)",
+      "quote": "Consider CT head before LP in the following scenarios"
+    },
+    {
+      "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/clinical+resources/clinical+programs+and+practice+guidelines/infectious+disease+control/meningococcal+disease+invasive/meningococcal+disease+invasive+for+health+professionals",
+      "title": "SA Health – Meningococcal disease (invasive) for health professionals",
+      "quote": "should be notified on suspicion of invasive meningococcal disease on 1300 232 272 (24 hours, 7 days)"
+    },
+    {
+      "url": "https://www.rch.org.au/uploadedFiles/Main/Content/clinicalguide/meningo_pacckage_DoH.pdf",
+      "title": "Victorian Department of Health – Meningococcal disease clearance antibiotics: information for clinicians",
+      "quote": "Ciprofloxacin — 500 mg orally, as single stat dose (minimum weight 40kg)"
+    }
+  ],
+  "version_note": "Empirical antibiotics and dexamethasone follow the Queensland Health Adult Sepsis Antimicrobial Prescribing Guideline SW1283 v2.00 (03/2025) and the NSW ACI ECAT adult meningitis/encephalitis protocol. Both are aligned with Therapeutic Guidelines (eTG): ceftriaxone 2 g IV 12-hourly, plus dexamethasone 10 mg IV 6-hourly given before or with the first dose, plus benzylpenicillin for Listeria risk and vancomycin when indicated. In a penicillin allergy that is life-threatening or uncertain, ECAT gives moxifloxacin 400 mg IV with the dexamethasone. CT-before-LP criteria come from WA Diagnostic Imaging Pathways. Notification follows SA Health CDCB. Clearance antibiotics follow the Victorian Department of Health guidance, which is based on the CDNA Series of National Guidelines. I could not open eTG directly, and I found no public SA Health adult meningitis pathway, so check your local hospital or SA guideline before the exam.",
+  "searches": 14,
+  "dropped_citations": []
+}

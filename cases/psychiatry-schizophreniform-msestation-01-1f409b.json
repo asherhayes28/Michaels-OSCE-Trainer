@@ -1,0 +1,369 @@
+{
+  "id": "psychiatry-schizophreniform-msestation-01-1f409b",
+  "domain": "psychiatry",
+  "station_type": "history",
+  "door_stem": "You are a medical student in the psychiatric assessment unit. You will first watch a short video of an interview with Thomas Reyes, a 21-year-old university student, who was brought in by his flatmates after several weeks of unusual behaviour. After watching the video, the patient (played by the same actor) will be available for you to continue the interview and ask further questions to complete your mental state assessment. His flatmates report he has become increasingly withdrawn, has been overheard talking to himself, and told them he believes the student union is 'monitoring his thoughts through the wifi'. Symptoms have been present for about 5 weeks. Nil known past psychiatric history. Nil known illicit substance use, though this needs to be confirmed.",
+  "reading_time_sec": 150,
+  "station_time_sec": 600,
+  "hidden_brief": {
+    "patient_facts": [
+      "Believes his flatmates and the student union are monitoring him through the wifi router and his laptop camera (persecutory/paranoid delusion)",
+      "Reports hearing a male voice commenting on his actions when alone in his room, occurring most days for the past 3-4 weeks (second-person auditory hallucination)",
+      "Describes his thoughts sometimes being 'taken out of his head' by the people watching him (thought withdrawal) if asked specifically about thought interference",
+      "Has stopped attending university lectures for the past 3 weeks and has fallen behind on assignments",
+      "Sleep has been poor, going to bed very late and sleeping in patches, denies clear mood elevation or depression",
+      "Denies use of cannabis, stimulants, or other illicit drugs but admits to occasional alcohol on weekends only if pushed",
+      "No family history of psychiatric illness that he is aware of, though he has not spoken to his parents recently",
+      "Denies current suicidal or homicidal ideation, but admits to feeling 'trapped and scared' most days",
+      "No prior contact with mental health services, no medications",
+      "Insight is poor - he does not believe anything is wrong with him and thinks his flatmates are the ones acting strangely",
+      "He lives in shared university accommodation, is a second-year engineering student, previously social and high-achieving before this change",
+      "Denies any head injury, seizures, or significant past medical history"
+    ],
+    "examiner_notes": "The video shows an initial 2-3 minute portion of the interview establishing rapport and eliciting the paranoid ideation and initial reluctance to engage. If the candidate does not ask about hallucinations, thought interference, mood, substance use, or risk after the video, the examiner should prompt once: 'Is there anything else about his mental state you would want to clarify?' If the candidate jumps straight to a diagnosis without a full MSE, prompt: 'Can you describe his mental state systematically for me?' Award critical marks only if risk assessment (suicide, self-harm, harm to others) is explicitly asked."
+  },
+  "checklist": [
+    {
+      "id": "t1-intro",
+      "task": "Task 1 - Continue history and MSE",
+      "section": "Intro and rapport",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t1-intro-1",
+          "item": "Introduces self and role to the patient",
+          "detection": "Candidate states their name and that they are a medical student/doctor at the start of the continued interview",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-intro-2",
+          "item": "Explains purpose of continuing the conversation and checks patient is comfortable to proceed",
+          "detection": "Candidate explains they would like to ask some more questions to understand how Thomas has been feeling and checks he is okay to continue",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-intro-3",
+          "item": "Uses non-judgmental, calm, and validating communication style throughout",
+          "detection": "Candidate avoids confrontational or dismissive language when patient expresses paranoid beliefs, uses phrases acknowledging distress rather than arguing the beliefs are false",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-psychotic-sx",
+      "task": "Task 1 - Continue history and MSE",
+      "section": "Psychotic symptoms",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-psy-1",
+          "item": "Explores persecutory/paranoid delusional content in more detail",
+          "detection": "Candidate asks Thomas to elaborate on his belief that he is being watched or monitored, e.g. asks who, how, why he thinks this is happening",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-psy-2",
+          "item": "Asks specifically about auditory or other hallucinations",
+          "detection": "Candidate asks whether Thomas hears voices or sees/senses things others do not, uncovering the second-person auditory hallucination",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t1-psy-3",
+          "item": "Asks about thought interference phenomena (insertion, withdrawal, broadcast)",
+          "detection": "Candidate asks whether Thomas feels his thoughts are being interfered with, controlled, taken away, or broadcast, uncovering thought withdrawal",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-psy-4",
+          "item": "Establishes timeline and functional impact of symptoms",
+          "detection": "Candidate asks how long symptoms have been present and confirms the approximately 5-week duration and impact such as missing lectures/assignments",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-other-hx",
+      "task": "Task 1 - Continue history and MSE",
+      "section": "Mood, sleep, substances, background history",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-oth-1",
+          "item": "Screens for mood symptoms (depressive or manic)",
+          "detection": "Candidate asks about mood, energy, or elevated mood symptoms distinct from psychotic symptoms",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-oth-2",
+          "item": "Asks about sleep pattern",
+          "detection": "Candidate asks about sleep quality/pattern and elicits the poor, fragmented sleep",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-oth-3",
+          "item": "Directly asks about alcohol and illicit substance use",
+          "detection": "Candidate asks specifically about alcohol, cannabis, stimulants, or other drug use and elicits occasional weekend alcohol use with denial of illicits",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-oth-4",
+          "item": "Enquires about past psychiatric history and any prior treatment/medications",
+          "detection": "Candidate asks whether Thomas has had mental health problems before or taken any psychiatric medications, and elicits no prior history",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-oth-5",
+          "item": "Enquires about past medical history, current medications and allergies",
+          "detection": "Candidate asks about any other medical conditions, current medications (including doses/frequency if any) and drug allergies",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-oth-6",
+          "item": "Asks about family history of mental illness",
+          "detection": "Candidate asks whether anyone in the family has had mental health problems and notes the patient is unsure/unaware of any",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-oth-7",
+          "item": "Briefly explores social/functional history (living situation, university, relationships)",
+          "detection": "Candidate asks about living arrangements, university course, or social supports and elicits shared accommodation and declining academic engagement",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-oth-8",
+          "item": "Explores patient's ICE (ideas, concerns, expectations) about what is happening to him",
+          "detection": "Candidate explicitly asks what Thomas thinks is going on, what worries him about it, and what he hopes will happen, distinct from simply eliciting delusional content",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-risk",
+      "task": "Task 1 - Continue history and MSE",
+      "section": "Risk assessment",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-risk-1",
+          "item": "Directly asks about suicidal ideation, self-harm, and thoughts of harming others",
+          "detection": "Candidate asks explicitly whether Thomas has thoughts of harming himself or others, or thoughts of ending his life",
+          "weight": 2,
+          "critical": true
+        },
+        {
+          "id": "t1-risk-2",
+          "item": "Assesses for command hallucinations or delusions driving risk to self or others",
+          "detection": "Candidate asks whether the voice he hears tells him to do anything, or whether his beliefs about being watched make him want to act against anyone",
+          "weight": 1,
+          "critical": true
+        }
+      ]
+    },
+    {
+      "id": "t1-mse-conduct",
+      "task": "Task 1 - Continue history and MSE",
+      "section": "Mental state examination technique",
+      "domain": "examination",
+      "items": [
+        {
+          "id": "t1-mse-1",
+          "item": "Comments on/verbally checks appearance and behaviour",
+          "detection": "Candidate describes or asks about Thomas's grooming, eye contact, and behaviour during the interview (e.g. guarded, distracted, poor eye contact)",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-mse-2",
+          "item": "Assesses speech (rate, volume, tone)",
+          "detection": "Candidate comments on or notes the rate, volume and coherence of Thomas's speech during the interview",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-mse-3",
+          "item": "Assesses affect and mood congruence",
+          "detection": "Candidate comments on Thomas's affect (e.g. blunted, anxious) and whether it is congruent with the content of his thoughts",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-mse-4",
+          "item": "Assesses thought form (checks for tangentiality, thought disorder, loosening of associations)",
+          "detection": "Candidate notes or asks follow-up questions to check whether Thomas's speech is logical and on-topic, identifying any tangentiality noted during the video/interview",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-mse-5",
+          "item": "Formally assesses insight and judgement",
+          "detection": "Candidate asks Thomas whether he believes anything is wrong with him or that he needs help, establishing poor insight",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-mse-6",
+          "item": "Assesses cognition at a basic level (orientation, concentration)",
+          "detection": "Candidate asks orientation questions (time, place, person) or a simple concentration check (e.g. serial 7s or spelling a word backwards)",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t2-mse-summary",
+      "task": "Task 2 - Present findings and differential",
+      "section": "MSE summary to examiner",
+      "domain": "problem_formation",
+      "items": [
+        {
+          "id": "t2-mse-1",
+          "item": "Presents a structured, systematic MSE summary covering appearance/behaviour, speech, mood/affect, thought form and content, perception, cognition, insight/judgement",
+          "detection": "Candidate verbally summarises findings under each MSE heading in a logical order rather than describing symptoms randomly",
+          "weight": 2,
+          "critical": false
+        },
+        {
+          "id": "t2-mse-2",
+          "item": "Correctly identifies the paranoid persecutory delusion as a key positive finding",
+          "detection": "Candidate explicitly states Thomas holds a persecutory delusion about being monitored/watched",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-mse-3",
+          "item": "Correctly identifies auditory hallucinations as a key positive finding",
+          "detection": "Candidate explicitly states Thomas experiences auditory hallucinations (hearing a voice commenting on him)",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-mse-4",
+          "item": "Notes negative symptoms (social withdrawal, blunted affect, functional decline)",
+          "detection": "Candidate mentions social withdrawal, reduced university attendance, or blunted affect as part of the presentation",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t2-ddx",
+      "task": "Task 2 - Present findings and differential",
+      "section": "Differential diagnosis and reasoning",
+      "domain": "problem_formation",
+      "items": [
+        {
+          "id": "t2-ddx-1",
+          "item": "Gives schizophreniform disorder or first-episode psychosis as leading differential with duration-based reasoning",
+          "detection": "Candidate states schizophreniform disorder or first-episode psychosis as most likely diagnosis, explicitly noting symptom duration (under 6 months, over 1 month) as key to this diagnosis",
+          "weight": 2,
+          "critical": true
+        },
+        {
+          "id": "t2-ddx-2",
+          "item": "Considers substance-induced psychosis as a differential and states reasoning",
+          "detection": "Candidate mentions substance-induced psychotic disorder as a differential, referencing the need to confirm/exclude illicit drug use",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-ddx-3",
+          "item": "Considers a mood disorder with psychotic features (e.g. mania or depression with psychosis) as a differential",
+          "detection": "Candidate mentions bipolar affective disorder or major depression with psychotic features as a differential with reference to mood symptom findings",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-ddx-4",
+          "item": "Considers an organic/medical cause for psychosis",
+          "detection": "Candidate mentions ruling out organic causes such as delirium, encephalitis, or a space-occupying lesion, or mentions need for physical examination/investigations to exclude these",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-ddx-5",
+          "item": "Distinguishes schizophreniform disorder from schizophrenia based on duration criteria",
+          "detection": "Candidate explains that if symptoms persist beyond 6 months the diagnosis would be reclassified as schizophrenia, demonstrating understanding of diagnostic duration thresholds",
+          "weight": 1,
+          "critical": true
+        }
+      ]
+    },
+    {
+      "id": "t2-risk-mgmt",
+      "task": "Task 2 - Present findings and differential",
+      "section": "Risk formulation and next steps",
+      "domain": "problem_formation",
+      "items": [
+        {
+          "id": "t2-risk-1",
+          "item": "States an overall risk assessment (risk to self, risk to others, risk of self-neglect)",
+          "detection": "Candidate gives an explicit statement about the level of risk Thomas poses to himself and others based on findings elicited",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t2-risk-2",
+          "item": "Recommends appropriate next steps (e.g. psychiatry review, consideration of admission, collateral history from flatmates/family, baseline investigations to exclude organic cause)",
+          "detection": "Candidate suggests referral for psychiatric assessment/admission, obtaining collateral history, and basic investigations (bloods, urine drug screen, possibly imaging) to exclude organic causes",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    }
+  ],
+  "persona": "21-year-old male, guarded and suspicious in manner, slow to warm up, gives brief and sometimes tangential answers, occasionally stops mid-sentence as if distracted by internal stimuli, denies being unwell, mild blunting of affect but not overtly hostile.",
+  "discipline": "mental_health",
+  "exam_domains": [
+    "problem_formation",
+    "history_taking",
+    "examination"
+  ],
+  "tasks": [
+    {
+      "label": "Continue the interview with Thomas to complete a focused history and mental state examination, building on what you observed in the video",
+      "recommended_minutes": 6
+    },
+    {
+      "label": "Describe the mental state examination findings and formulate your differential diagnosis to the examiner",
+      "recommended_minutes": 4
+    }
+  ],
+  "media": [],
+  "checklist_refs": [
+    {
+      "id": "generalhistoryapproach",
+      "relevant_labels": []
+    },
+    {
+      "id": "sssss",
+      "relevant_labels": []
+    },
+    {
+      "id": "sigecaps",
+      "relevant_labels": []
+    },
+    {
+      "id": "headsss",
+      "relevant_labels": []
+    },
+    {
+      "id": "athletics",
+      "relevant_labels": []
+    }
+  ]
+}

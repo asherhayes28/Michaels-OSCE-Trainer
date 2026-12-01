@@ -1,0 +1,35 @@
+{
+  "id": "scoff",
+  "name": "SCOFF — eating disorder screen",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "eating disorder",
+    "anorexia",
+    "bulimia",
+    "weight loss",
+    "body image",
+    "adolescent"
+  ],
+  "items": [
+    {
+      "letter": "S",
+      "label": "Sick — do you make yourself sick because you feel uncomfortably full?"
+    },
+    {
+      "letter": "C",
+      "label": "Control — do you worry you have lost control over how much you eat?"
+    },
+    {
+      "letter": "O",
+      "label": "One stone — have you recently lost more than 6 kg in 3 months?"
+    },
+    {
+      "letter": "F",
+      "label": "Fat — do you believe yourself to be fat when others say you are too thin?"
+    },
+    {
+      "letter": "F",
+      "label": "Food — would you say food dominates your life?"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "emergency_adrenal",
+  "key": "adrenal",
+  "name": "Adrenal crisis",
+  "type": "structured",
+  "group": "Abdominal & endocrine",
+  "stems": [
+    "A 42-year-old woman with known Addison's disease comes to ED after 2 days of vomiting and diarrhoea. She has kept nothing down, including her hydrocortisone. She is drowsy (GCS 14). HR 124, BP 78/44, RR 24, SpO2 97% on room air, T 37.9 °C, BGL 3.1 mmol/L. VBG: Na 124 mmol/L, K 6.0 mmol/L. Assess and manage her using an A–E approach.",
+    "A 68-year-old man with COPD has taken prednisolone 25 mg daily for 6 months. He stopped it abruptly 4 days ago and now presents with cough, confusion and collapse. HR 118, BP 82/50, RR 26, SpO2 87% on room air, T 38.6 °C, BGL 3.6 mmol/L. Assess and manage him using an A–E approach.",
+    "You are the ward intern, called to a 55-year-old woman on day 1 after a laparotomy. She has panhypopituitarism and her usual hydrocortisone was not charted after surgery. She is now hypotensive at 80/45, HR 120, nauseated and lethargic, with SpO2 95% on room air. Assess and manage her using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is an adrenal crisis: life-threatening",
+        "MET call and senior doctor now",
+        "Hydrocortisone 100 mg IV, or IM if no access",
+        "Ask for the patient's adrenal crisis management plan",
+        "Continuous cardiac monitoring, SpO2 and BP"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Airway patent? Talking, any vomitus",
+        "Lateral position if drowsy and vomiting"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "RR, SpO2, auscultate for pneumonia",
+        "Oxygen to SpO2 92–96% (88–92% if COPD)",
+        "Chest X-ray to look for infective source"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "HR, BP, CRT: expect hypotension and shock",
+        "Two large-bore IV cannulas",
+        "Bloods: EUC for sodium, potassium, creatinine",
+        "Random cortisol and ACTH, without delaying hydrocortisone",
+        "Sodium chloride 0.9% 250 mL bolus, repeat to 1 L",
+        "12-lead ECG for hyperkalaemia"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "GCS: confusion and drowsiness common",
+        "Bedside BGL: hypoglycaemia is part of the triad",
+        "If BGL under 4: glucose 10% 150 mL IV"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Temperature: fever suggests an infective trigger",
+        "Look for a source: chest, abdomen, wounds, urine",
+        "Look for hyperpigmentation and a medical alert bracelet"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Hydrocortisone 50 mg IV 6-hourly or 200 mg/24 h infusion",
+        "Continue sodium chloride 0.9%, titrated to BP and urine output",
+        "Repeat sodium, potassium and BGL frequently",
+        "Correct hyponatraemia slowly per local protocol",
+        "Septic screen: cultures, urine, FBC, CRP, lactate",
+        "Treat precipitant, e.g. early antibiotics for sepsis"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "HDU or ICU if shock persists",
+        "Early endocrinology referral",
+        "Taper to oral maintenance once stable and eating",
+        "Sick-day rules: double oral hydrocortisone when unwell",
+        "Emergency kit: hydrocortisone 100 mg IM self-injection",
+        "Medical alert bracelet and written adrenal crisis action plan"
+      ]
+    }
+  ],
+  "pearls": [
+    "Give hydrocortisone first. Do not wait for a cannula, the cortisol result or completion of A–E; give it IM if there is no IV access.",
+    "Triad: low sodium, high potassium, low glucose. Hyperkalaemia usually corrects with fluid and hydrocortisone.",
+    "Stress-dose hydrocortisone covers mineralocorticoid needs, so fludrocortisone is not needed acutely.",
+    "Always look for the trigger, usually infection, vomiting or abrupt steroid withdrawal (including in patients on long-term prednisolone)."
+  ],
+  "sources": [
+    {
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/adrenal-insufficiency",
+      "title": "Adrenal insufficiency (adult) – NSW ACI ECAT",
+      "quote": "If a plan is unavailable, give 100 mg hydrocortisone IV/IM, once only"
+    },
+    {
+      "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/services/outpatients/cpc/specialities/endocrinology/adrenal+insufficiency+adult+cpc",
+      "title": "Adrenal Insufficiency - Adult CPC – SA Health",
+      "quote": "it is imperative to promptly engage in discussion with an endocrinologist."
+    },
+    {
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Adrenal_crisis_and_acute_adrenal_insufficiency/",
+      "title": "Adrenal crisis and acute adrenal insufficiency – RCH Clinical Practice Guidelines",
+      "quote": "Children with known adrenal insufficiency should have an adrenal action plan for managing sick days"
+    }
+  ],
+  "version_note": "Main source is the NSW ACI ECAT adult adrenal insufficiency protocol (current web version, references ESA resources cited 2023). It gives hydrocortisone 100 mg IV/IM and 250 mL sodium chloride 0.9% boluses up to 1000 mL. SA Health's Adult Adrenal Insufficiency CPC supports early endocrinology input. Ongoing dosing (50 mg 6-hourly or 200 mg/24 h) comes from the Society for Endocrinology 2016 guidance and the EJE 2020 statement; the RCH CPG supports sick-day plans. I could not open eTG directly. These steps follow standard A–E practice and were not checked against a source: the oxygen targets, the glucose 10% 150 mL dose, the 'double the dose' sick-day rule, and slow sodium correction. Check these against your local protocol.",
+  "searches": 14,
+  "dropped_citations": [
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7938015/",
+    "https://cdn.clinicaltrials.gov/large-docs/48/NCT04157348/Prot_016.pdf"
+  ]
+}

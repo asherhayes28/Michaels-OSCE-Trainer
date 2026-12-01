@@ -1,0 +1,30 @@
+{
+  "id": "cage",
+  "name": "CAGE — alcohol screen",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "alcohol",
+    "drinking",
+    "substance use",
+    "liver",
+    "withdrawal"
+  ],
+  "items": [
+    {
+      "letter": "C",
+      "label": "Cut down — ever felt you should cut down on your drinking?"
+    },
+    {
+      "letter": "A",
+      "label": "Annoyed — have people annoyed you by criticising your drinking?"
+    },
+    {
+      "letter": "G",
+      "label": "Guilty — ever felt bad or guilty about your drinking?"
+    },
+    {
+      "letter": "E",
+      "label": "Eye-opener — ever had a drink first thing in the morning to steady nerves or a hangover?"
+    }
+  ]
+}

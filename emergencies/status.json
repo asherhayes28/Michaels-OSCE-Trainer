@@ -1,0 +1,119 @@
+{
+  "id": "emergency_status",
+  "key": "status",
+  "name": "Status epilepticus",
+  "type": "structured",
+  "group": "Neurology",
+  "stems": [
+    "A 34-year-old man (about 70 kg) with known epilepsy is brought into a regional ED by ambulance. He has had a generalised tonic-clonic seizure for 12 minutes, and paramedics gave midazolam 5 mg IM 6 minutes ago. He is still seizing. HR 128, BP 165/95, RR 28, SpO2 89% on room air, T 37.6 °C, capillary BGL not yet checked. Assess and manage him using an A–E approach.",
+    "A 52-year-old woman with heavy alcohol use is found by her partner having a seizure that has not stopped. She has been jerking on and off for about 15 minutes in ED and has not woken between seizures. HR 118, BP 150/90, SpO2 92% on room air, T 36.9 °C, BGL 2.9 mmol/L, and she has a tongue laceration. Assess and manage her using an A–E approach.",
+    "You are the ward intern. A 68-year-old man admitted 2 days ago with pneumonia starts a generalised tonic-clonic seizure. It is still going after 6 minutes, and the nurse reports SpO2 88% and that his levetiracetam doses have been missed since admission. Assess and manage him using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is convulsive status epilepticus – an emergency",
+        "Note the time the seizure started",
+        "Call a MET or the senior ED team",
+        "Continuous SpO2, ECG and BP monitoring",
+        "Protect from injury; do not restrain"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Roll into the recovery position",
+        "Suction the oropharynx",
+        "Nasopharyngeal airway; nothing in the mouth"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "Check respiratory rate, SpO2 and chest for aspiration",
+        "High-flow oxygen, target SpO2 94–98%",
+        "Bag-valve-mask if hypoventilating after benzodiazepines"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "Check heart rate, BP and capillary refill",
+        "IV cannula",
+        "VBG for glucose, sodium and lactate",
+        "Bloods: UEC, calcium, magnesium, FBC, LFT, CK",
+        "Antiseizure drug levels and toxicology screen"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "Bedside BGL now",
+        "Thiamine 300 mg IV if alcohol use or malnourished",
+        "BGL below 4: glucose 10% 200 mL IV",
+        "Check GCS and pupils",
+        "Look for focal signs or gaze deviation"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Temperature – fever suggests CNS infection",
+        "Look for head injury and tongue bite"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Midazolam 5 mg IV or IM; 2.5 mg if 65 or older",
+        "Repeat once after 5 minutes; maximum two doses",
+        "Second-line: levetiracetam 60 mg/kg, phenytoin 20 mg/kg, or valproate 40 mg/kg IV",
+        "Phenytoin on cardiac monitor, no faster than 50 mg/min",
+        "Still seizing: RSI and intubation with ICU",
+        "Find the cause: urgent non-contrast CT brain"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "ICU if intubated or refractory",
+        "Continuous EEG if not waking up",
+        "Neurology referral",
+        "Restart or adjust regular antiseizure medication",
+        "Advise no driving until medically cleared"
+      ]
+    }
+  ],
+  "pearls": [
+    "Benzodiazepines count across the whole episode, including the ambulance: give at most two doses, then go straight to second-line treatment.",
+    "Give thiamine before glucose (or as soon as possible) in anyone at risk of Wernicke's, such as alcohol use or malnutrition.",
+    "No second-line drug is clearly better: in ESETT, levetiracetam, phenytoin and valproate each stopped seizures in about half of patients. Avoid valproate in pregnancy and liver disease.",
+    "If they don't wake after the jerking stops, think non-convulsive status: get an EEG and find the cause (sodium, infection, toxins, missed medication)."
+  ],
+  "sources": [
+    {
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/seizures",
+      "title": "Seizures – Adult ECAT protocol (NSW Agency for Clinical Innovation)",
+      "quote": "A maximum of 2 doses of benzodiazepines should be given in any seizure episode, inclusive of ambulance treatment"
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/seizures",
+      "title": "Seizures – Status epilepticus (NSW ACI Emergency Care Institute)",
+      "quote": "If the seizure continues for 10 minutes despite benzodiazapines, further anticonvulsant loading is required."
+    },
+    {
+      "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/160d86004eeddacab485b76a7ac0d6e4/Seizures+in+pregnancy_June2015.pdf?MOD=AJPERES",
+      "title": "South Australian Perinatal Practice Guideline – Epilepsy and Seizures in Pregnancy",
+      "quote": "A prolonged seizure of ≥ 5 minutes or recurrent seizure activity without recovery"
+    },
+    {
+      "url": "https://www.schn.health.nsw.gov.au/epilepsy-clinician-handbook/syndromes/status-epilepticus-epilepsy-clinician-handbook",
+      "title": "Status Epilepticus – Epilepsy clinician handbook (Sydney Children's Hospitals Network)",
+      "quote": "Each drug led to seizure cessation and improved alertness by 60 minutes in approximately half the patients."
+    }
+  ],
+  "version_note": "Benzodiazepine doses, the two-dose limit, thiamine 300 mg IV/IM before glucose, and glucose 10% 200 mL IV come from the current NSW ACI Adult ECAT Seizures protocol (issued under PD2025_025). Many eTG-based protocols give weight-based midazolam (about 0.1–0.2 mg/kg, maximum 10 mg) or diazepam 10 mg IV instead; both approaches are usually accepted. I could not retrieve those doses or eTG itself (it is paywalled), so treat them as unverified and check against your hospital's protocol. The 10-minute escalation trigger comes from the ACI Emergency Care Institute page. The 5-minute definition comes from the SA Health perinatal epilepsy guideline. I found no publicly retrievable SA Health adult status epilepticus pathway. The second-line doses (levetiracetam 60 mg/kg up to 4.5 g, phenytoin 20 mg/kg no faster than 50 mg/min, valproate 40 mg/kg up to 3 g) are the ESETT-trial doses. They match standard Australian adult practice, but I could not retrieve an Australian adult source that states them. The SCHN handbook supports treating the three drugs as equivalent. Check all doses against your local protocol before the exam.",
+  "searches": 14,
+  "dropped_citations": []
+}

@@ -1,0 +1,912 @@
+{
+  "group": "Surgery",
+  "cards": [
+    {
+      "id": "acute-cholecystitis--cholecystitis-empirical-abx",
+      "group": "Surgery",
+      "cluster": "Acute cholecystitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Acute calculous cholecystitis, febrile, no penicillin allergy: first-line empirical IV antibiotics?",
+      "items": [
+        {
+          "short": "Amoxicillin",
+          "detail": "Amoxicillin (or ampicillin) 2 g IV 6-hourly",
+          "accept": [
+            "Amoxycillin",
+            "IV amoxicillin"
+          ],
+          "dose": {
+            "text": "2 g IV 6-hourly",
+            "quote": "2 g IV 6-hourly",
+            "accept": [
+              "2 grams IV every 6 hours",
+              "2 g IV q6h",
+              "2 g intravenously six-hourly"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Ampicillin",
+              "accept": [
+                "Ampicillin"
+              ],
+              "dose": {
+                "text": "2 g IV 6-hourly",
+                "quote": "ampicillin 2 g IV, 6-hourly",
+                "accept": []
+              }
+            }
+          ]
+        },
+        {
+          "short": "Gentamicin",
+          "detail": "Gentamicin 4–7 mg/kg IV, then review need for further doses",
+          "accept": [
+            "IV gentamicin"
+          ],
+          "dose": {
+            "text": "4–7 mg/kg IV, then review need for further doses",
+            "quote": "4–7 mg/kg IV, then review need for further doses",
+            "accept": [
+              "4 to 7 mg/kg IV",
+              "4–7 mg per kg intravenously, then review",
+              "4-7 mg/kg IV single dose then review"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Antibiotics are a bridge to early laparoscopic cholecystectomy in the same admission; if gentamicin is contraindicated, eTG suggests ceftriaxone, or piperacillin-tazobactam if severe.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Empirical-Antibiotics-for-Common-Conditions-in-Adult-Patients-Guideline---Goldfields.pdf?thn=0",
+          "title": "Empirical Antibiotics for Common Conditions in Adult Patients ...",
+          "quote": "Metronidazole should be omitted from the regimen in the setting of acute cholecystitis"
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/Adult-sepsis-intravenous-antibiotic-guideline-adult-inpatient.pdf",
+          "title": "LOCAL OPERATING PROCEDURE CLINICAL POLICIES, PROCEDURES & GUIDELINES",
+          "quote": "ampicillin 2 g IV, 6-hourly"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "diverticulitis--uncomplicated-diverticulitis",
+      "group": "Surgery",
+      "cluster": "Diverticulitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Mild uncomplicated diverticulitis in a well, immunocompetent adult: first-line management?",
+      "items": [
+        {
+          "short": "Supportive care, no antibiotics",
+          "detail": "Oral analgesia (paracetamol), clear fluids, outpatient review; antibiotics not routinely needed",
+          "accept": [
+            "No antibiotics",
+            "Analgesia and clear fluids",
+            "Conservative management"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "The trap is reflexively prescribing antibiotics; reserve them for systemic features, immunosuppression or complicated disease, and arrange colonoscopy after recovery if not recently done.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/getattachment/cb6fe88b-74fb-497f-bf08-eecad0057cab/Diverticular-disease-practice-points.aspx",
+          "title": "829 CLINICAL © The Royal Australian College of General Practitioners 2017",
+          "quote": "acute uncomplicated diverticulitis can. be safely treated without antibiotics"
+        },
+        {
+          "url": "https://www1.racgp.org.au/newsgp/clinical/calls-to-change-age-old-diverticulitis-practices",
+          "title": "RACGP - Calls to change 'age-old' diverticulitis practices",
+          "quote": "Inflammation does not require antibiotics – just time and rest."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "small-bowel-obstruction--adhesional-sbo",
+      "group": "Surgery",
+      "cluster": "Small bowel obstruction",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Adhesional small bowel obstruction with no signs of strangulation: first-line management?",
+      "items": [
+        {
+          "short": "Nil by mouth",
+          "detail": "Bowel rest, with analgesia and antiemetic",
+          "accept": [
+            "NBM",
+            "Bowel rest"
+          ],
+          "dose": null,
+          "alternatives": []
+        },
+        {
+          "short": "NG tube decompression",
+          "detail": "Wide-bore NG tube on free drainage with regular aspiration",
+          "accept": [
+            "Nasogastric tube",
+            "NGT",
+            "Drip and suck"
+          ],
+          "dose": null,
+          "alternatives": []
+        },
+        {
+          "short": "IV fluids",
+          "detail": "Crystalloid resuscitation and electrolyte replacement, catheter for fluid balance",
+          "accept": [
+            "IV crystalloid",
+            "IV fluid resuscitation",
+            "Hartmann's"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Gastrografin challenge is diagnostic and therapeutic; peritonism, fever, tachycardia or rising lactate suggests strangulation and needs urgent laparotomy.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/SESLHDGL%20055%20-%20Gastrografin%20in%20the%20treatment%20of%20Adhesional%20Small%20Bowel%20-%20Administration%20of1.pdf",
+          "title": "Gastrografin™ in the treatment of Adhesional Small Bowel ...",
+          "quote": "First Line Therapy – Nil by Mouth and Insertion of Nasogastric Drainage Tube"
+        },
+        {
+          "url": "https://www.health.vic.gov.au/Api/downloadmedia/%7B8602CB21-62C6-4C05-BB72-0CABEC4639B3%7D",
+          "title": "NASOGASTRIC TUBE INTUBATION IN THE TREATMENT OF ILEUS OR BOWEL OBSTRUCTION",
+          "quote": "Non-operative, consisting of early NG intubation and drainage in conjunction with adequate IV fluid and electrolyte replacement"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "acute-appendicitis--appendicitis-definitive",
+      "group": "Surgery",
+      "cluster": "Acute appendicitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Uncomplicated acute appendicitis in an adult: first-line definitive management?",
+      "items": [
+        {
+          "short": "Laparoscopic appendicectomy",
+          "detail": "Pre-op IV antibiotics (e.g. cefazolin plus metronidazole), keep NBM, IV fluids, analgesia",
+          "accept": [
+            "Appendicectomy",
+            "Lap appendicectomy",
+            "Laparoscopic appendectomy"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Antibiotics-only management is not routine first-line; perforation or abscess changes management, and an abscess may need percutaneous drainage first.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/uploadedFiles/Main/Content/infectious_diseases/Surgical%20Antimicrobial%20Prophylaxis%20card%20updated%20Jan%202023.pdf",
+          "title": "Surgical Antibiotic Prophylaxis Guidelines SELECTED PROCEDURES ONLY",
+          "quote": "If intra-abdominal, pelvic, deep wound debridement, ischaemic limb, risk of bowel lumen entry, open fracture: Add Metronidazole"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "post-operative-wound-haemorrhage--post-op-wound-haemorrhage",
+      "group": "Surgery",
+      "cluster": "Post-operative wound haemorrhage",
+      "kind": "condition",
+      "yield": "core",
+      "question": "Day-1 post-op wound bleeding through the dressing, patient haemodynamically stable: immediate first-line management?",
+      "items": [
+        {
+          "short": "Firm direct pressure",
+          "detail": "Apply sustained direct pressure with a pad, then assess A–E, FBC, coags, group and hold",
+          "accept": [
+            "Direct pressure",
+            "Apply pressure to wound",
+            "Pressure dressing"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "If bleeding persists or the patient becomes unstable, resuscitate, reverse anticoagulants and escalate early for return to theatre.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2015-9088.pdf",
+          "title": "Cerebral Angiogram - Post-Operative Management and Care",
+          "quote": "Bleeding from wound site - management includes applying continuous pressure to the"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0014/1430114/wound-care.pdf",
+          "title": "This factsheet was last reviewed in March 2023 What is a wound?",
+          "quote": "Apply pressure over the wound with your hands to stop the bleeding. Keep the pressure on for at least five minutes"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/trauma/resources/traumatic-haemorrhagic-shock",
+          "title": "Management of traumatic haemorrhagic shock: Quick reference guide",
+          "quote": "Apply direct pressure and/or elevate external bleeding."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "post-operative-ileus--post-op-ileus-first-line",
+      "group": "Surgery",
+      "cluster": "Post-operative ileus",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Day-3 post bowel resection, vomiting and distended, CT shows no mechanical obstruction: first-line management?",
+      "items": [
+        {
+          "short": "NBM and NG decompression",
+          "detail": "Nil by mouth; NG tube on free drainage if vomiting or distended.",
+          "accept": [
+            "nil by mouth",
+            "nasogastric tube",
+            "NG tube on free drainage",
+            "gut rest"
+          ],
+          "dose": null,
+          "alternatives": []
+        },
+        {
+          "short": "IV fluids and electrolytes",
+          "detail": "Maintenance IV fluids; correct K+, Mg2+ and phosphate.",
+          "accept": [
+            "IV fluids",
+            "correct electrolytes",
+            "replace potassium and magnesium",
+            "fluid and electrolyte correction"
+          ],
+          "dose": null,
+          "alternatives": []
+        },
+        {
+          "short": "Minimise opioids",
+          "detail": "Switch to opioid-sparing analgesia (regular paracetamol); encourage early mobilisation.",
+          "accept": [
+            "opioid-sparing analgesia",
+            "reduce opioids",
+            "cease opioids where possible"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "If it fails to settle or the patient becomes septic, suspect anastomotic leak or mechanical obstruction and re-image rather than just waiting.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.vic.gov.au/Api/downloadmedia/%7B8602CB21-62C6-4C05-BB72-0CABEC4639B3%7D",
+          "title": "NASOGASTRIC TUBE INTUBATION IN THE TREATMENT OF ILEUS OR BOWEL OBSTRUCTION",
+          "quote": "will benefit from NG intubation in conjunction with intravenous therapy and electrolyte"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/836104/ACI-ERAS-Key-Principles-for-implementation-of-models.pdf",
+          "title": "Enhanced recovery after surgery: Key Principles",
+          "quote": "avoidance of long-acting opioids (multimodal analgesia"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "post-operative-atelectasis--post-op-atelectasis",
+      "group": "Surgery",
+      "cluster": "Post-operative atelectasis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "Day-1 post-laparotomy low-grade fever, reduced basal breath sounds, saturating well: first-line management?",
+      "items": [
+        {
+          "short": "Chest physiotherapy",
+          "detail": "Deep breathing, incentive spirometry, early mobilisation, with adequate analgesia so the patient can cough.",
+          "accept": [
+            "incentive spirometry",
+            "deep breathing exercises",
+            "physiotherapy",
+            "breathing exercises and mobilisation"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Antibiotics are the trap: day-1 fever is usually atelectasis or the inflammatory response, and pneumonia is considered only if it persists or progresses.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://metronorth.health.qld.gov.au/rbwh/wp-content/uploads/sites/2/2023/12/breathe-wriggle-walk-after-surgery-physio.pdf",
+          "title": "Breathe, Wriggle and Walk after surgery",
+          "quote": "Breathing exercises reduce your risk of chest infections after surgery by helping to reinflate your lungs"
+        },
+        {
+          "url": "https://cdn.townsville.health.qld.gov.au/tgh/listingforms/page317/physiotherapy_for_abdominal_surgery.pdf",
+          "title": "Physiotherapy for Abdominal Surgery",
+          "quote": "It is vital that you are comfortable enough to breathe deeply, move, and cough strongly."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "testicular-torsion--testicular-torsion-mx",
+      "group": "Surgery",
+      "cluster": "Testicular torsion",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Adolescent with sudden severe testicular pain, high-riding testis, absent cremasteric reflex: first-line management?",
+      "items": [
+        {
+          "short": "Urgent scrotal exploration",
+          "detail": "Theatre immediately with detorsion and bilateral orchidopexy; salvage best within 6 hours.",
+          "accept": [
+            "surgical exploration",
+            "emergency scrotal exploration",
+            "detorsion and orchidopexy",
+            "urgent surgery"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "The classic trap is delaying theatre for an ultrasound when clinical suspicion is high.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/acute-scrotum/suspected-testicular-torsion",
+          "title": "Suspected testicular torsion",
+          "quote": "Definitive management: Immediate surgical exploration"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_scrotal_pain_or_swelling/",
+          "title": "Clinical Practice Guidelines : Acute scrotal pain or swelling",
+          "quote": "Torsion within 4 to 6 hours: 80 to 100 percent viability"
+        },
+        {
+          "url": "https://cec.health.nsw.gov.au/__data/assets/pdf_file/0004/1047451/Paediatric-Watch-Testicular-Torsion.pdf",
+          "title": "Paediatric Watch: Testicular Torsion",
+          "quote": "Using ultrasound to diagnose testicular torsion could result in a critical delay!"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "hernias--strangulated-inguinal-hernia",
+      "group": "Surgery",
+      "cluster": "Hernias",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Irreducible, tender inguinal hernia with overlying erythema and vomiting: first-line definitive management?",
+      "items": [
+        {
+          "short": "Emergency surgical repair",
+          "detail": "Resuscitate, NBM, analgesia, then emergency hernia repair with bowel inspection and resection if non-viable.",
+          "accept": [
+            "emergency hernia repair",
+            "emergency surgery",
+            "urgent operative repair"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Do not attempt forceful reduction of a suspected strangulated hernia, which risks reducing dead bowel into the abdomen.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/acute-scrotum/inguinal-hernia",
+          "title": "Inguinal hernia",
+          "quote": "Incarcerated and/or strangulated: urgent surgical review Gentle reduction only if NO signs of strangulation"
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/POWHED/docs/Tintinalli_Summary/Gastroenterology_and_GS/HERNIASINADULTS.pdf",
+          "title": "HERNIAS IN ADULTS",
+          "quote": "assume strangulation and consult surgery immediately and administer broad spectrum IV antibiotics"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "diverticulitis--perforated-diverticulitis-peritonitis",
+      "group": "Surgery",
+      "cluster": "Diverticulitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Perforated diverticulitis with generalised peritonitis and free gas, resuscitated and on IV antibiotics: definitive management?",
+      "items": [
+        {
+          "short": "Emergency laparotomy",
+          "detail": "Typically Hartmann's procedure: sigmoid resection with end colostomy.",
+          "accept": [
+            "Hartmann's procedure",
+            "emergency surgery",
+            "laparotomy and sigmoid resection"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Percutaneous drainage suits a localised abscess, not generalised purulent or faecal peritonitis, which needs source control in theatre.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/getattachment/311e9fae-0384-4872-9eca-8b02988646d5/attachment.aspx",
+          "title": "Diverticular disease (DD) is present in 10% of people",
+          "quote": "Surgery is indicated for recurrent diverticulitis, complicated diverticulitis, perforation and severe bleeding. This involves resection of the affected colon segment"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "acute-cholecystitis--cholecystitis-definitive-timing",
+      "group": "Surgery",
+      "cluster": "Acute cholecystitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Acute calculous cholecystitis in a surgically fit patient, on IV antibiotics: definitive management?",
+      "items": [
+        {
+          "short": "Early laparoscopic cholecystectomy",
+          "detail": "Same admission, ideally within 48–72 hours of admission.",
+          "accept": [
+            "laparoscopic cholecystectomy",
+            "lap chole",
+            "index admission cholecystectomy",
+            "early cholecystectomy"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Delaying surgery risks recurrent attacks; percutaneous cholecystostomy is reserved for patients too unwell or unfit for surgery.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/non-urgent-elective-surgery/interval-cholecystectomy-following-acute-cholecystitis-or-gall-stone-pancreatitis",
+          "title": "Interval cholecystectomy following acute cholecystitis or gall stone pancreatitis",
+          "quote": "Early cholecystectomy between 48–72 hours of admission for acute cholecystitis is considered best care."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "acute-pancreatitis--gallstone-pancreatitis-prevention",
+      "group": "Surgery",
+      "cluster": "Acute pancreatitis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "Mild gallstone pancreatitis, now settled, no cholangitis: definitive management to prevent recurrence?",
+      "items": [
+        {
+          "short": "Laparoscopic cholecystectomy",
+          "detail": "During the same admission once clinically settled.",
+          "accept": [
+            "cholecystectomy",
+            "lap chole",
+            "same-admission cholecystectomy"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "ERCP is reserved for concurrent cholangitis or persistent biliary obstruction, not routine mild gallstone pancreatitis.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/non-urgent-elective-surgery/interval-cholecystectomy-following-acute-cholecystitis-or-gall-stone-pancreatitis",
+          "title": "Interval cholecystectomy following acute cholecystitis or gall stone pancreatitis",
+          "quote": "A cholecystectomy can be performed for gall stone pancreatitis during the same admission after the patient's symptoms have settled"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "pre-operative-medication-management--preop-warfarin-af",
+      "group": "Surgery",
+      "cluster": "Pre-operative medication management",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Elective major surgery, patient on warfarin for AF with no prior stroke or mechanical valve: first-line peri-operative plan?",
+      "items": [
+        {
+          "short": "Withhold warfarin 5 days",
+          "detail": "Stop 5 days pre-op, check INR day before (aim below 1.5), no bridging needed.",
+          "accept": [
+            "cease warfarin 5 days before",
+            "stop warfarin 5 days pre-op",
+            "withhold warfarin without bridging"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Routine heparin bridging in AF increases bleeding without reducing stroke; bridging is reserved for high thrombotic risk such as mechanical mitral valves.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/anticoag16.pdf",
+          "title": "bridging anticoagulation",
+          "quote": "Cease warfarin 5 days prior (i.e. omit 4 doses) · Check INR one day pre-op, if > 1.5 administer vitamin K"
+        },
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0006/458988/Guidelines-on-perioperative-management-of-anticoagulant-and-antiplatelet-agents.pdf",
+          "title": "Guidelines on Perioperative Managem Guidelines on Periprocedural",
+          "quote": "Cease warfarin five days prior to surgery. Bridging therapy is not required"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "diverticulitis--diverticular-abscess-drainage",
+      "group": "Surgery",
+      "cluster": "Diverticulitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Diverticulitis with a 6 cm pericolic abscess on CT, haemodynamically stable, on IV antibiotics: first-line intervention?",
+      "items": [
+        {
+          "short": "CT-guided percutaneous drainage",
+          "detail": "Radiologically guided drain into abscess, continue IV antibiotics; colonoscopy about 6 weeks after recovery to exclude cancer.",
+          "accept": [
+            "Percutaneous drainage",
+            "Radiological drainage",
+            "Image-guided drainage",
+            "CT-guided drain"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Small abscesses (under about 3 cm) usually settle on antibiotics alone; failure of drainage or generalised peritonitis means surgery.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/POWHED/docs/Tintinalli_Summary/Gastroenterology_and_GS/DIVERTICULITIS.pdf",
+          "title": "DIVERTICULITIS DIVERTICULAR DISEASE IS A COMMON GI DISORDER WITH A SPECTRUM OF",
+          "quote": "Abscesses <4cm and phlegmon are admitted for IV antibiotics and do not require percutaneous drainage"
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/cb6fe88b-74fb-497f-bf08-eecad0057cab/Diverticular-disease-practice-points.aspx",
+          "title": "829 CLINICAL © The Royal Australian College of General Practitioners 2017",
+          "quote": "Percutaneous. drainage. Operative. intervention."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "biliary-colic--recurrent-biliary-colic",
+      "group": "Surgery",
+      "cluster": "Biliary colic",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Recurrent uncomplicated biliary colic, gallstones on ultrasound, fit adult: definitive management?",
+      "items": [
+        {
+          "short": "Elective laparoscopic cholecystectomy",
+          "detail": "Book elective lap chole; advise low-fat diet meanwhile, and NSAID analgesia for acute attacks.",
+          "accept": [
+            "Laparoscopic cholecystectomy",
+            "Lap chole",
+            "Cholecystectomy"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Asymptomatic incidental gallstones do not need surgery; the trap is offering cholecystectomy to everyone with stones.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/sites/default/files/migrated/4.4-Laparoscopic-cholecystectomy-1.pdf",
+          "title": "4.4 Laparoscopic cholecystectomy hospitalisations",
+          "quote": "Cholecystectomy is used to treat symptomatic gallstones."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/sites/default/files/migrated/4.4-Laparoscopic-cholecystectomy-1.pdf",
+          "title": "4.4 Laparoscopic cholecystectomy hospitalisations",
+          "quote": "Surgery is not recommended for people with asymptomatic gallstones."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "pre-operative-medications--sglt2i-preop",
+      "group": "Surgery",
+      "cluster": "Pre-operative medications",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Patient with T2DM on empagliflozin, booked for elective major surgery: first-line peri-operative plan for this drug?",
+      "items": [
+        {
+          "short": "Withhold SGLT2 inhibitor",
+          "detail": "Cease 2 days before surgery and on the day of surgery; restart once eating and drinking normally.",
+          "accept": [
+            "Withhold empagliflozin",
+            "Stop empagliflozin",
+            "Cease SGLT2 inhibitor",
+            "Hold empagliflozin"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "The risk is euglycaemic DKA, so check ketones in any unwell post-op patient on an SGLT2 inhibitor even if glucose is normal.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.diabetessociety.com.au/documents/August2019_ALERT-ADS_SGLT2i_PerioperativeKetoacidosisfinal.pdf",
+          "title": "AUSTRALIAN DIABETES SOCIETY ALERT UPDATE AUGUST 2019",
+          "quote": "Cease SGLT2i at least 3 days pre-operatively (2 days prior to surgery and the day of surgery)."
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2021/april/use-of-sodium-glucose-co-transporter-2-inhibitors",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "Withhold SGLT2 inhibitors for two days prior and on day of elective surgery"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "anastomotic-leak--anastomotic-leak-peritonitis",
+      "group": "Surgery",
+      "cluster": "Anastomotic leak",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Day-5 post anterior resection, febrile, tachycardic with generalised peritonitis, resuscitated and on IV antibiotics: definitive management?",
+      "items": [
+        {
+          "short": "Urgent return to theatre",
+          "detail": "Emergency relaparotomy and washout, usually with takedown of the anastomosis and a stoma.",
+          "accept": [
+            "Relaparotomy",
+            "Emergency laparotomy",
+            "Return to theatre",
+            "Surgical washout"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "A small contained leak in a stable patient may be managed with percutaneous drainage; the trap is attributing new tachycardia to pain or ileus.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.vic.gov.au/Api/downloadmedia/%7B5D64F26B-962D-4EE2-BD24-A0E0EF202559%7D",
+          "title": "SEPSIS FOLLOWING COLORECTAL SURGERY",
+          "quote": "Anastomotic leak may present with obvious signs of peritonitis and the need for emergency laparotomy is obvious."
+        },
+        {
+          "url": "https://cec.health.nsw.gov.au/__data/assets/pdf_file/0005/1071671/CHASM-2023-Annual-Report.pdf",
+          "title": "CHASM 2023 Annual Report Page 1 of 33 NSW Collaborating Hospitals'",
+          "quote": "raised a high degree of suspicion of anastomotic leak, necessitating a return to theatre."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "post-operative-vte-prophylaxis--postop-vte-prophylaxis",
+      "group": "Surgery",
+      "cluster": "Post-operative VTE prophylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Day-1 after major abdominal surgery, normal renal function, no bleeding concerns: first-line pharmacological VTE prophylaxis?",
+      "items": [
+        {
+          "short": "Enoxaparin",
+          "detail": "40 mg subcut once daily (20 mg if CrCl under 30 mL/min), plus mechanical prophylaxis (stockings or compression devices).",
+          "accept": [
+            "LMWH",
+            "Low molecular weight heparin",
+            "Subcutaneous enoxaparin"
+          ],
+          "dose": {
+            "text": "40 mg subcut once daily",
+            "quote": "40 mg subcut once daily",
+            "accept": [
+              "40 mg subcutaneously daily",
+              "40 mg SC once a day",
+              "40 mg SC daily"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If there is active bleeding or a high bleeding risk, use mechanical prophylaxis alone and add enoxaparin once safe.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://cec.health.nsw.gov.au/__data/assets/pdf_file/0003/647049/ED-VTE-Risk-Assessment-Tool.PDF",
+          "title": "NO YES Consider VTE prophylaxis on an individual patient basis",
+          "quote": "Enoxaparin 40 mg subcutaneous daily  Enoxaparin 20 mg subcutaneous daily if Creatinine Clearance < 30 mL/min"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0031/812938/vte-prevention-guideline.pdf",
+          "title": "Medication Services Queensland Guideline for the Prevention of Venous",
+          "quote": "Enoxaparin 40 mg subcut 12 hours preoperatively then daily thereafter"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "post-operative-urinary-retention--postop-urinary-retention",
+      "group": "Surgery",
+      "cluster": "Post-operative urinary retention",
+      "kind": "condition",
+      "yield": "core",
+      "question": "Day-1 post inguinal hernia repair, unable to void, suprapubic discomfort, bladder scan 800 mL: first-line management?",
+      "items": [
+        {
+          "short": "Urinary catheterisation",
+          "detail": "Aseptic urethral catheter; drain and record residual volume. Review opioids and anticholinergics.",
+          "accept": [
+            "Urethral catheter",
+            "IDC insertion",
+            "In-out catheter",
+            "Indwelling catheter"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Do a trial of void once the cause has resolved; older men with prostatic symptoms may need a tamsulosin-assisted trial of void.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/adult/urinary-retention",
+          "title": "Urinary retention (suspected)",
+          "quote": "insert or change indwelling catheter (IDC)"
+        },
+        {
+          "url": "http://m.health.vic.gov.au/intern/Urinary%20retention.html",
+          "title": "Intern manual 3rd edition - Urinary retention",
+          "quote": "Immediate intern management 1. Acute retention Insert a Foley catheter"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "hernias--femoral-hernia-elective",
+      "group": "Surgery",
+      "cluster": "Hernias",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Asymptomatic reducible femoral hernia in a fit adult: first-line management?",
+      "items": [
+        {
+          "short": "Early surgical repair",
+          "detail": "Arrange prompt elective repair because the narrow femoral canal carries a high strangulation risk.",
+          "accept": [
+            "Surgical repair",
+            "Femoral hernia repair",
+            "Elective repair",
+            "Herniorrhaphy"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "The classic trap is watchful waiting, which is acceptable for small asymptomatic inguinal hernias but not for femoral hernias.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/getattachment/3af7f4a2-169c-4b2c-aea6-8bbe10505551/General-practitioner-primer-on-groin-hernias.aspx",
+          "title": "A general practitioner primer on groin hernias",
+          "quote": "Clinically evident femoral hernias, even. with minimal symptoms, should be. referred for surgery, given the higher risk. of strangulation."
+        },
+        {
+          "url": "https://metronorth.health.qld.gov.au/specialist_service/refer-your-patient/general-surgery/hernia-repair",
+          "title": "Hernia repair",
+          "quote": "Category 2 Appointment within 90 days is desirable"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "pyloric-stenosis--pyloric-stenosis-preop",
+      "group": "Surgery",
+      "cluster": "Pyloric stenosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "6-week-old with pyloric stenosis and hypochloraemic hypokalaemic metabolic alkalosis: first-line management before surgery?",
+      "items": [
+        {
+          "short": "IV fluid and electrolyte correction",
+          "detail": "IV 0.9% sodium chloride with 5% glucose, adding potassium chloride once voiding; keep NBM and consider an NG tube.",
+          "accept": [
+            "IV fluid resuscitation",
+            "IV rehydration",
+            "Correct electrolytes",
+            "Correct alkalosis"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Pyloromyotomy is never an emergency; operating before the alkalosis is corrected risks post-op apnoea.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Pyloric_stenosis/",
+          "title": "Clinical Practice Guidelines : Pyloric stenosis",
+          "quote": "Correction of dehydration, electrolyte disturbances and acid-base abnormalities"
+        },
+        {
+          "url": "https://www.cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Pyloric-Stenosis.pdf",
+          "title": "Child and Adolescent Health Service Neonatology - Pyloric Stenosis",
+          "quote": "It is preferable to correct alkalosis prior to surgery to decrease the risk of post-operative apnoea’s."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "pre-operative-aspirin--preop-aspirin-secondary-prevention",
+      "group": "Surgery",
+      "cluster": "Pre-operative aspirin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Elective laparoscopic cholecystectomy, patient on low-dose aspirin for secondary prevention after MI, no coronary stent: first-line peri-operative plan for the aspirin?",
+      "items": [
+        {
+          "short": "Continue aspirin",
+          "detail": "Continue low-dose aspirin throughout the peri-operative period without interruption; confirm with surgeon and anaesthetist.",
+          "accept": [
+            "Continue it",
+            "Do not stop aspirin",
+            "Keep taking aspirin"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "The classic trap is reflexively stopping it: aspirin withdrawal increases peri-operative MI and cardiovascular events, so it is withheld only for very high bleeding-risk surgery (e.g. intracranial, spinal, posterior eye) after specialist discussion.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0006/458988/Guidelines-on-perioperative-management-of-anticoagulant-and-antiplatelet-agents.pdf",
+          "title": "Guidelines on Periprocedural Management of Anticoagulant and Antiplatelet Agents (Clinical Excellence Commission NSW)",
+          "quote": "antiplatelet agents can usually be continued throughout the periprocedural period (except for intra-cranial or spinal procedures)"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2014/december/new-oral-anticoagulants-and-perioperative-manageme",
+          "title": "RACGP - New oral anticoagulants and perioperative management of anticoagulant/antiplatelet agents",
+          "quote": "perioperative interruption of aspirin confers a 3-fold increased risk for adverse cardiovascular events"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2013/october/dual-antiplatelet-therapy",
+          "title": "RACGP - Dual antiplatelet therapy",
+          "quote": "Aspirin should be continued in most patients up to the time of surgery"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "emergency_tension",
+  "key": "tension",
+  "name": "Tension pneumothorax",
+  "type": "structured",
+  "group": "Cardiorespiratory",
+  "stems": [
+    "A 22-year-old tall, thin man on the respiratory ward is waiting for review of a known left pneumothorax. He suddenly becomes very breathless and distressed. HR 135, BP 82/50, RR 36, SpO2 84% on room air. His trachea is deviated to the right, and the left chest is hyper-resonant with absent breath sounds. Assess and manage him using an A–E approach.",
+    "A 68-year-old woman with COPD had a right subclavian central line inserted in ED 20 minutes ago. She is now acutely short of breath and confused. HR 128, BP 78/40, RR 34, SpO2 82% on 2 L nasal prongs, JVP raised, and breath sounds are reduced on the right. Assess and manage her using an A–E approach.",
+    "A 45-year-old man is intubated in ICU for life-threatening asthma. Over a few minutes his airway pressures rise and his left chest stops moving. HR 140, BP 70/40, SpO2 78% on FiO2 1.0. Assess and manage him using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is a tension pneumothorax: a life-threatening emergency",
+        "Put out a MET call or Code Blue",
+        "Call the ED or ICU senior now",
+        "Get a decompression kit and chest drain tray",
+        "Continuous ECG, SpO2 and BP monitoring"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Assess airway: is the patient talking?",
+        "Sit the patient upright if conscious",
+        "If ventilated: check the tube and rising airway pressures"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "Check RR, work of breathing and SpO2",
+        "Trachea deviated away from the affected side",
+        "Reduced expansion and hyper-resonance on the affected side",
+        "Absent breath sounds on the affected side",
+        "High-flow oxygen 15 L/min via non-rebreather"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "Tachycardia and hypotension: obstructive shock",
+        "Raised JVP with distended neck veins",
+        "Large-bore IV cannula",
+        "Bloods: FBC, coags, group and hold"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "GCS or AVPU: hypoxic agitation or drowsiness",
+        "Check BGL"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Expose the chest: wounds and surgical emphysema",
+        "Look for the cause: central line, ventilation, trauma"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Clinical diagnosis: decompress before any CXR",
+        "Keep high-flow oxygen on throughout",
+        "Needle decompression on the affected side: 2nd ICS MCL or 4th/5th ICS MAL",
+        "Finger thoracostomy if ventilated or the needle fails",
+        "Intercostal catheter, 5th ICS mid-axillary, on underwater seal",
+        "CXR after to confirm drain position and re-expansion"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "Reassess A–E after decompression",
+        "Admit to ICU or HDU if still unstable",
+        "Never clamp a bubbling drain",
+        "Cardiothoracic referral if trauma or persistent air leak",
+        "Incident report and open disclosure if iatrogenic",
+        "Respiratory physician follow-up"
+      ]
+    }
+  ],
+  "pearls": [
+    "Tension pneumothorax is a clinical diagnosis: ordering a CXR before decompressing is a critical error.",
+    "ANZCOR accepts either needle site: 2nd ICS mid-clavicular or 4th/5th ICS mid-axillary line.",
+    "Needle decompression only buys time; it must always be followed by an intercostal catheter.",
+    "Hypotension is a late sign and tracheal deviation is often hard to see, so don't wait for them."
+  ],
+  "sources": [
+    {
+      "url": "https://www.anzcor.org/home/adult-advanced-life-support/guideline-11-10-resuscitation-in-special-circumstances",
+      "title": "ANZCOR Guideline 11.10 Resuscitation in Special Circumstances",
+      "quote": "Needle-cannula decompression either in the 2nd intercostal space (just above the 3rd rib) mid-clavicular line, or the 4th/5th"
+    },
+    {
+      "url": "https://www.anzcor.org/home/adult-advanced-life-support/guideline-11-10-1-management-of-cardiac-arrest-due-to-trauma",
+      "title": "ANZCOR Guideline 11.10.1 Management of Cardiac Arrest due to Trauma",
+      "quote": "Finger thoracostomy (initially on the most affected side of the chest) is the preferred method of chest decompression."
+    },
+    {
+      "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2009-8031.pdf",
+      "title": "Spontaneous Pneumothorax - Primary Management - CHW",
+      "quote": "Chest X-ray (CXR) is diagnostic (however tension pneumothorax is a clinical diagnosis)."
+    },
+    {
+      "url": "https://pch.health.wa.gov.au/For-health-professionals/Emergency-Department-Guidelines/Chest-trauma",
+      "title": "Chest trauma - Perth Children's Hospital - WA Health",
+      "quote": "Treatment precedes radiology in clear-cut or unstable cases"
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/respiratory/spontaneous-pneumothorax",
+      "title": "Spontaneous pneumothorax - ACI NSW ECI",
+      "quote": "These require immediate management with needle decompression followed by a chest drain."
+    },
+    {
+      "url": "https://www.rch.org.au/trauma-service/manual/chest-injury/",
+      "title": "RCH Trauma Service: Chest injury",
+      "quote": "This procedure must be followed up by a chest x-ray and insertion of an intercostal catheter."
+    }
+  ],
+  "version_note": "Main sources are the current online ANZCOR Guideline 11.10 (Resuscitation in Special Circumstances) and 11.10.1 (Cardiac Arrest due to Trauma). ANZCOR gives the two needle sites as equal options and prefers finger thoracostomy in traumatic arrest. Other sources: the ACI NSW ECI spontaneous pneumothorax tool, the ACI Pleural Drains in Adults consensus guideline (2016) for the 5th ICS mid-axillary drain site, Perth Children's Hospital chest trauma, the SCHN/CHW spontaneous pneumothorax guideline, and RCH Trauma (2018) for the CXR after decompression and the ventilated-patient advice. SA Health has no specific tension pneumothorax pathway; its Pleural Disorders CPC only says to consider tension pneumothorax needing immediate drainage. I did not find ATLS or BTS documents, so nothing here relies on them. Catastrophic haemorrhage is left out because the stems are not trauma; add it if a trauma stem is used.",
+  "searches": 13,
+  "dropped_citations": []
+}

@@ -1,0 +1,64 @@
+{
+  "id": "generalhistoryapproach",
+  "name": "General History Approach (consistent structure, every station)",
+  "type": "structured",
+  "trigger_keywords": [
+    "history",
+    "focused history",
+    "history taking",
+    "presenting complaint",
+    "consultation"
+  ],
+  "items": [
+    {
+      "label": "Symptom review",
+      "items": [
+        "Pain — if relevant, use WWQQAAB (separate checklist)",
+        "Weave in system-specific symptoms relevant to the presenting complaint — use Systems Review (separate checklist) for the affected system(s)",
+        "Any other symptoms?"
+      ]
+    },
+    {
+      "label": "General / constitutional questions",
+      "items": [
+        "Fatigue / energy levels (3-6 mo)",
+        "Weight change (3-6 mo)",
+        "Appetite change (3-6 mo)",
+        "Fever / night sweats (3-6 mo)",
+        "Mood (3-6 mo)",
+        "Sleep (3-6 mo)"
+      ]
+    },
+    {
+       "label": "ICEE",
+       "items": [
+        "Ideas",
+        "Concerns",
+        "Expectations",
+        "Effect on Life"     
+       ]
+    },
+    {
+      "label": "Additional Questions",
+      "items": [
+        "Past medical history",
+        "Medications — including compliance, OTC, supplements",
+        "Allergies",
+        "Family history",
+        "Social history"
+      ]
+    },
+    {
+      "label": "SNAPIIT",
+      "items": [
+        "Smoking",
+        "Nutrition",
+        "Alcohol",
+        "Physical activity",
+        "Injecting / illicit drug use",
+        "Immunisations",
+        "Travel"
+      ]
+    }
+  ]
+}

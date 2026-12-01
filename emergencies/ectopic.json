@@ -1,0 +1,123 @@
+{
+  "id": "emergency_ectopic",
+  "key": "ectopic",
+  "name": "Ruptured ectopic pregnancy",
+  "type": "structured",
+  "group": "Women's health",
+  "stems": [
+    "A 26-year-old woman comes to ED with sudden severe left iliac fossa pain, shoulder-tip pain and light PV spotting. Her last period was 7 weeks ago. HR 128, BP 82/50, RR 24, SpO2 97% on room air, temp 36.4 °C. She is pale and clammy and her abdomen is distended and guarded. Assess and manage her using an A–E approach.",
+    "A 31-year-old woman with a pregnancy of unknown location (serum beta-hCG 2,400 IU/L two days ago) collapses in the ED waiting room. She is drowsy (GCS 14) with a lower abdomen tender to touch. HR 140, BP 70/40, cap refill 4 s, RR 28, SpO2 95% on room air, BGL 6.2. Assess and manage her using an A–E approach.",
+    "A 22-year-old woman with a copper IUD is brought in by ambulance after fainting at work. She has right-sided pelvic pain, little PV bleeding and a positive urine pregnancy test. HR 54 (thready), BP 78/45, RR 22, SpO2 98%, cool peripheries. Assess and manage her using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is haemorrhagic shock: presume ruptured ectopic",
+        "Put out a MET call",
+        "Urgent call to O&G registrar and consultant",
+        "Alert anaesthetist and emergency theatre now",
+        "Continuous ECG, SpO2, BP every 5 minutes"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Airway patent: talking in full sentences",
+        "Keep nil by mouth for theatre"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "Respiratory rate and SpO2",
+        "Oxygen via non-rebreather, target SpO2 94–98%"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "Heart rate and blood pressure: tachycardic, hypotensive",
+        "Capillary refill and cool peripheries",
+        "Two large-bore IV cannulas, 16G or bigger",
+        "Group and crossmatch red cells",
+        "Bloods: FBE, coags, fibrinogen, UEC",
+        "Warmed crystalloid bolus while blood arrives"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "GCS: drowsy means poor perfusion",
+        "Check BGL",
+        "IV opioid analgesia, titrated"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Abdomen: distended, guarded, peritonism",
+        "Ask about shoulder-tip pain",
+        "Check pads to estimate PV loss"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Urgent urine or serum beta-hCG",
+        "Activate massive transfusion protocol",
+        "O-negative blood until crossmatched blood ready",
+        "Bedside ultrasound: free fluid, Morison's pouch",
+        "Straight to theatre: laparoscopy or laparotomy",
+        "Anti-D 250 IU IM if Rh negative"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "Post-op HDU or ICU if massive transfusion",
+        "Offer psychological support and grief counselling",
+        "GP review 14 days after surgery",
+        "Weekly beta-hCG until negative if salpingostomy",
+        "Early ultrasound at 5–6 weeks next pregnancy",
+        "Explain recurrence risk of about 10%"
+      ]
+    }
+  ],
+  "pearls": [
+    "Shock plus a positive pregnancy test means ruptured ectopic until proven otherwise. Do a urine hCG on every woman of reproductive age with abdominal pain.",
+    "Unstable means theatre. Don't delay surgery waiting for a formal scan; laparotomy is the choice if she is haemodynamically unstable.",
+    "A massive haemoperitoneum can cause a vagal bradycardia, so a normal or low heart rate does not rule out a big bleed.",
+    "Check her blood group: Rh-negative women get anti-D 250 IU, and every woman needs psychological support and follow-up."
+  ],
+  "sources": [
+    {
+      "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/fead0f004ee4554cb7ecbfd150ce4f37/Bleeding+in+Early+Pregnancy_PPG_v1_3.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-fead0f004ee4554cb7ecbfd150ce4f37-otj-Oyl",
+      "title": "South Australian Perinatal Practice Guideline: Bleeding in Early Pregnancy",
+      "quote": "Women who are shocked require two large gauge intravenous cannulae with blood sent for:"
+    },
+    {
+      "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0023/143906/f-epl-ectopic.pdf",
+      "title": "Queensland Clinical Guidelines Flowchart: Ectopic pregnancy",
+      "quote": "Laparoscopy method of choice"
+    },
+    {
+      "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Early-Pregnancy-Complications.pdf?thn=0",
+      "title": "KEMH (WNHS) Early Pregnancy Complications",
+      "quote": "appropriate surgical intervention should not be delayed by lack of imaging"
+    },
+    {
+      "url": "https://ranzcog.edu.au/wp-content/uploads/Anti-D-Guidelines.pdf",
+      "title": "RANZCOG Guidelines for the use of Rh(D) Immunoglobulin (Anti-D) in obstetrics",
+      "quote": "First trimester (dose 250 IU)"
+    },
+    {
+      "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/401c51004ee1e329ade5add150ce4f37/Blood+Transfusion+and+Massive+Blood+Transfusion+(perinatal)_PPG_v7_0.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-401c51004ee1e329ade5add150ce4f37-nDEZ.BF",
+      "title": "South Australian Perinatal Practice Guideline: Blood Transfusion and Massive Blood Transfusion",
+      "quote": "The trigger for activation of the Massive Transfusion Protocol/Critical Bleeding protocol is any life-threatening haemorrhage."
+    }
+  ],
+  "version_note": "Main source: SA Health Perinatal Practice Guideline 'Bleeding in Early Pregnancy (Ectopic Pregnancy, Miscarriage & PUL)' v1.3, 14 Feb 2023. Also used: Queensland Clinical Guideline 'Early pregnancy loss' and its ectopic flowchart (surgery choice, follow-up, psychological support); KEMH/WNHS 'Early Pregnancy Complications' (surgery not delayed for imaging); RANZCOG Anti-D guideline (July 2019, interim update Nov 2023; 250 IU in the first trimester); SA PPG 'Blood Transfusion and Massive Blood Transfusion (perinatal)' v7.0. Four steps are standard A–E practice rather than from these sources: the SpO2 target, warmed fluids, opioid analgesia and BGL. The guideline gives no crystalloid volume, so the checklist says crystalloid while blood arrives, then O-negative blood. Tranexamic acid is left out because none of the ectopic guidelines found recommend it. Your local MTP and hospital protocol take precedence.",
+  "searches": 14,
+  "dropped_citations": []
+}

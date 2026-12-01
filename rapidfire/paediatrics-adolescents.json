@@ -1,0 +1,1270 @@
+{
+  "group": "Paediatrics & adolescents",
+  "cards": [
+    {
+      "id": "croup--croup-mild-moderate-steroid",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Croup",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Child with mild–moderate croup, stridor only when upset, managed in ED: first-line drug?",
+      "items": [
+        {
+          "short": "Oral dexamethasone",
+          "detail": "0.15 mg/kg orally as a single dose; can be repeated the next day if needed.",
+          "accept": [
+            "Dexamethasone",
+            "Oral corticosteroid",
+            "Oral steroid"
+          ],
+          "dose": {
+            "text": "0.15 mg/kg orally, single dose",
+            "quote": "0.15 mg/kg orally as a single dose",
+            "accept": [
+              "0.15 mg/kg PO once",
+              "0.15 mg per kg oral, single dose"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Prednisolone",
+              "accept": [
+                "Prednisolone"
+              ],
+              "dose": {
+                "text": "1 mg/kg orally",
+                "quote": "Oral steroids: dexamethasone 0.15 mg/kg oral or prednisolone 1 mg/kg oral",
+                "accept": []
+              }
+            }
+          ]
+        }
+      ],
+      "explanation": "If stridor occurs at rest or there is increased work of breathing, give nebulised adrenaline and observe for at least 3 hours, because its effect wears off after about 2 hours.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/croup_laryngotracheobronchitis/",
+          "title": "Clinical Practice Guidelines : Croup (Laryngotracheobronchitis)",
+          "quote": "Oral steroids: dexamethasone 0.15 mg/kg oral or prednisolone 1 mg/kg oral"
+        },
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2009-0052.pdf",
+          "title": "SCHN Croup guideline",
+          "quote": "Dexamethasone. Prednisolone. repeat dose the. following evening."
+        },
+        {
+          "url": "https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/croup",
+          "title": "Croup",
+          "quote": "0.15 mg/kg is an effective dose in most cases."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "bronchiolitis--bronchiolitis-hydration",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Bronchiolitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Infant with bronchiolitis unable to maintain adequate oral feeds: first-line method of hydration?",
+      "items": [
+        {
+          "short": "Nasogastric fluids",
+          "detail": "Give NG hydration in preference to IV, at about two-thirds of maintenance, monitoring for fluid overload and hyponatraemia.",
+          "accept": [
+            "NG feeds",
+            "NG hydration",
+            "Nasogastric tube feeding"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Classic trap: salbutamol, steroids, antibiotics and nebulised adrenaline have no role in bronchiolitis, and oxygen is only given if SpO2 is persistently below 90%.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Bronchiolitis/",
+          "title": "Clinical Practice Guidelines : Bronchiolitis",
+          "quote": "When non-oral hydration is required, nasogastric (NG) hydration is the route of choice"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Bronchiolitis/",
+          "title": "Clinical Practice Guidelines : Bronchiolitis",
+          "quote": "NG bolus feeding is safe and should be commenced at two-thirds maintenance rate"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "febrile-seizures--febrile-seizure-prolonged",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Febrile seizures",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Child with a febrile seizure still convulsing at 5 minutes, no IV access: first-line drug?",
+      "items": [
+        {
+          "short": "Midazolam",
+          "detail": "0.3 mg/kg buccal or intranasal (max 10 mg), or 0.15 mg/kg IM (max 10 mg).",
+          "accept": [
+            "Buccal midazolam",
+            "Intranasal midazolam",
+            "IM midazolam"
+          ],
+          "dose": {
+            "text": "0.3 mg/kg buccal or intranasal (max 10 mg)",
+            "quote": "0.3 mg/kg buccal or intranasal (max 10 mg), or 0.15 mg/kg IM (max 10 mg)",
+            "accept": [
+              "0.15 mg/kg IM (max 10 mg)",
+              "0.3 mg/kg buccal, max 10 mg",
+              "0.3 mg/kg intranasal, max 10 mg"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Repeat the benzodiazepine once if seizures continue after 5 minutes (max 2 doses total), then escalate to levetiracetam or phenytoin and seek senior/ICU help; antipyretics do not prevent recurrence.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/afebrile_seizures/",
+          "title": "Clinical Practice Guidelines : Seizures - acute management",
+          "quote": "1^st line** **Midazolam** 0.15 mg/kg IV/IM/IO (max 10 mg) 0.3 mg/kg buccal/IN (max 10 mg)"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/paediatric/seizures",
+          "title": "Seizures",
+          "quote": "No IV access Give: midazolam 0.15 mg/kg IM once only. Maximum dose 10 mg"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/",
+          "title": "Clinical Practice Guidelines : Febrile seizure",
+          "quote": "Antipyretics do not prevent febrile convulsions"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "pyloric-stenosis--pyloric-stenosis-definitive",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Pyloric stenosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "6-week-old with confirmed pyloric stenosis, fluid and electrolyte derangement already corrected: definitive management?",
+      "items": [
+        {
+          "short": "Pyloromyotomy",
+          "detail": "Ramstedt pyloromyotomy, either laparoscopic or open, done once the alkalosis and hypokalaemia have resolved.",
+          "accept": [
+            "Ramstedt pyloromyotomy",
+            "Laparoscopic pyloromyotomy",
+            "Ramstedt's procedure"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Classic trap: never rush to theatre before correcting the hypochloraemic hypokalaemic metabolic alkalosis with IV saline plus dextrose and potassium, because uncorrected alkalosis risks post-operative apnoea.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Pyloric_stenosis/",
+          "title": "Clinical Practice Guidelines : Pyloric stenosis",
+          "quote": "Definitive treatment is by pyloromyotomy."
+        },
+        {
+          "url": "https://www.cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Pyloric-Stenosis.pdf",
+          "title": "Child and Adolescent Health Service Neonatology - Pyloric Stenosis",
+          "quote": "It is preferable to correct alkalosis prior to surgery to decrease the risk of post-. operative apnoea's."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "pertussis--pertussis-child-antibiotic",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Pertussis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "4-year-old with confirmed pertussis, cough onset within the last 3 weeks: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Azithromycin",
+          "detail": "10 mg/kg (max 500 mg) orally on day 1, then 5 mg/kg (max 250 mg) daily for days 2–5.",
+          "accept": [
+            "Azithro",
+            "Macrolide"
+          ],
+          "dose": {
+            "text": "10 mg/kg (max 500 mg) orally on day 1, then 5 mg/kg (max 250 mg) daily for days 2–5",
+            "quote": "10 mg/kg (max 500 mg) orally on day 1, then 5 mg/kg (max 250 mg) daily for days 2–5",
+            "accept": [
+              "10 mg/kg day 1 then 5 mg/kg daily days 2 to 5, orally"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Clarithromycin",
+              "accept": [
+                "Clarithromycin"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Antibiotics mainly reduce transmission rather than cough duration; exclude the child from childcare until 5 days of treatment are complete and give prophylaxis to high-risk contacts such as infants and pregnant women.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.nsw.gov.au/Infectious/controlguideline/Pages/pertussis.aspx",
+          "title": "Control guidelines - Pertussis control guideline",
+          "quote": "Macrolide: Azithromycin (oral): 10mg/kg (up to 500mg) on Day 1, followed by 5mg/kg (up to 250mg) on Days 2-5."
+        },
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2006-8339.pdf",
+          "title": "Guideline No: 2006-8339 v7.1",
+          "quote": "Azithromycin is the first line treatment based on its safety, efficacy and tolerability, especially  in children"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "testicular-torsion--testicular-torsion-mgmt",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Testicular torsion",
+      "kind": "condition",
+      "yield": "high",
+      "question": "13-year-old with 2 hours of acute scrotal pain, suspected testicular torsion: first-line management?",
+      "items": [
+        {
+          "short": "Urgent scrotal exploration",
+          "detail": "Emergency detorsion and bilateral orchidopexy, ideally within 6 hours of onset; nil by mouth, analgesia.",
+          "accept": [
+            "Emergency surgical exploration",
+            "Surgical exploration",
+            "Detorsion and orchidopexy",
+            "Bilateral orchidopexy"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Classic trap: do not delay theatre for an ultrasound when clinical suspicion is high, because testicular salvage falls sharply after 6 hours.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/acute-scrotal-pain",
+          "title": "Acute scrotal pain",
+          "quote": "Boys with presumptive testicular torsion require surgical exploration and, if necessary, orchidopexy."
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_scrotal_pain_or_swelling/",
+          "title": "Clinical Practice Guidelines : Acute scrotal pain or swelling",
+          "quote": "Ultrasound should only be considered in selected cases of testicular pain, after surgical assessment, to avoid delays in management"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "paediatric-pneumonia--paeds-cap-outpatient",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Paediatric pneumonia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Previously well 3-year-old with mild community-acquired pneumonia, managed as an outpatient: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Oral amoxicillin",
+          "detail": "25 mg/kg (max 1 g) orally 8-hourly for 3–5 days, with review if not improving.",
+          "accept": [
+            "Amoxicillin",
+            "Amoxycillin"
+          ],
+          "dose": {
+            "text": "25 mg/kg (max 1 g) orally 8-hourly for 3–5 days",
+            "quote": "25 mg/kg (max 1 g) orally 8-hourly for 3–5 days",
+            "accept": [
+              "25 mg/kg PO three times daily for 3 to 5 days",
+              "25 mg/kg orally tds, max 1 g, 3–5 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If the child is hypoxic, septic or unable to tolerate oral intake, admit for IV benzylpenicillin, or ceftriaxone if severe.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2018-176.pdf",
+          "title": "Paediatric Community Acquired Pneumonia on Home ...",
+          "quote": "Standard First Line** **amoxicillin** 25 mg/kg (max **ceftriaxone**  1g), 8-hourly for 3-5 days"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Community_acquired_pneumonia/",
+          "title": "Clinical Practice Guidelines : Community acquired pneumonia",
+          "quote": "High dose oral amoxicillin is as effective as IV benzylpenicillin."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "nocturnal-enuresis--enuresis-first-line",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Nocturnal enuresis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "8-year-old with primary monosymptomatic nocturnal enuresis, motivated family, long-term treatment: first-line management?",
+      "items": [
+        {
+          "short": "Enuresis alarm",
+          "detail": "Use nightly; review at 4 weeks, stop if no early response, else continue until 14 consecutive dry nights.",
+          "accept": [
+            "Bedwetting alarm",
+            "Bell and pad alarm",
+            "Moisture alarm"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Desmopressin is used if the alarm fails or is impractical (e.g. for school camps), and fluids must be restricted for 1 hour before and 8 hours after a dose because of hyponatraemia risk.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Enuresis_-_Bed_wetting_and_Monosymptomatic_Enuresis/",
+          "title": "Clinical Practice Guidelines : Enuresis - Bed wetting and Monosymptomatic Enuresis",
+          "quote": "If a child is showing early signs of response after 4 weeks, continue treatment until 2 weeks of uninterrupted dry nights are achieved"
+        },
+        {
+          "url": "https://www.rch.org.au/kidsconnect/prereferral_guidelines/Continence_Enuresis_Wetting/",
+          "title": "Primary Care Liaison : Continence - Enuresis - Wetting",
+          "quote": "Oral Desmopressin. Authority for failed alarm treatment and when alarm not suitable (eg school camp)."
+        },
+        {
+          "url": "https://pch.health.wa.gov.au/For-health-professionals/Referrals-to-PCH/Prereferral-guidelines/Enuresis",
+          "title": "Enuresis",
+          "quote": "Restrict fluids from 1 hour before until at least 8 hours after the dose"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "croup--severe-croup-nebulised-adrenaline",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Croup",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Child with severe croup, stridor at rest and marked recession: first-line immediate drug?",
+      "items": [
+        {
+          "short": "Nebulised adrenaline",
+          "detail": "5 mL of undiluted 1:1000 (1 mg/mL) adrenaline via nebuliser; also give dexamethasone 0.6 mg/kg (max 12 mg).",
+          "accept": [
+            "Adrenaline nebuliser",
+            "Nebulised epinephrine",
+            "Adrenaline neb"
+          ],
+          "dose": {
+            "text": "5 mL of undiluted 1:1000 adrenaline via nebuliser",
+            "quote": "5 mL of undiluted 1:1000 (1 mg/mL) adrenaline via nebuliser",
+            "accept": [
+              "5 mL of 1 mg/mL adrenaline nebulised",
+              "5 mL 1 in 1000 adrenaline neb, undiluted"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "The effect lasts only about 2 hours, so observe for rebound for at least 3 hours after the last dose. Repeat it and get senior airway help early if the response is poor.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/croup_laryngotracheobronchitis/",
+          "title": "Clinical Practice Guidelines : Croup (Laryngotracheobronchitis)",
+          "quote": "For severe and life-threatening croup, use nebulised adrenaline and seek a skilled senior clinician for airway support"
+        },
+        {
+          "url": "https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/croup",
+          "title": "Croup",
+          "quote": "5 mL of undiluted 1:1000 Adrenaline nebulised with oxygen as a single dose."
+        },
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2009-0052.pdf",
+          "title": "Guideline No: 2009-0052 v4.0 Guideline: Croup",
+          "quote": "< 1 month 0.5 mL/kg of 1: 1000  > 1 month 5 mL of 1:1000"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "acute-otitis-media--aom-antibiotic-indicated",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Acute otitis media",
+      "kind": "medication",
+      "yield": "high",
+      "question": "2-year-old with acute otitis media, systemically unwell so antibiotics indicated, no penicillin allergy: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Amoxicillin",
+          "detail": "15 mg/kg (max 500 mg) orally 8-hourly for 5 days.",
+          "accept": [
+            "Oral amoxicillin",
+            "Amoxycillin"
+          ],
+          "dose": {
+            "text": "15 mg/kg (max 500 mg) orally 8-hourly for 5 days",
+            "quote": "15 mg/kg (max 500 mg) orally 8-hourly for 5 days",
+            "accept": [
+              "15 mg/kg PO three times daily for 5 days",
+              "15 mg/kg orally tds, max 500 mg, 5 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Switch to amoxicillin-clavulanate if there is no response after 48 hours or amoxicillin was taken recently; most well children over 1 year need only analgesia and watchful waiting.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/kidsconnect/prereferral_guidelines/Otitis_media_acute_suppurative_otitis_media_ASOM/",
+          "title": "Primary Care Liaison : Otitis media - acute suppurative otitis media ASOM",
+          "quote": "if the child is more unwell initially- amoxicillin 15 mg/kg(max 500 mg) orally, 8 hourly for 5 days"
+        },
+        {
+          "url": "https://www1.racgp.org.au/getattachment/114ecfc4-6c09-4038-8971-1849cff737bf/Antimicrobials-for-respiratory-infections-1.aspx",
+          "title": "Antimicrobials for respiratory infections",
+          "quote": "Amoxicillin 15 mg/kg up to 500 mg orally, eight-hourly."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "kawasaki-disease--kawasaki-ivig-aspirin",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Kawasaki disease",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Child with confirmed Kawasaki disease, day 6 of fever: first-line treatment?",
+      "items": [
+        {
+          "short": "IV immunoglobulin",
+          "detail": "IVIG 2 g/kg as a single IV infusion, ideally within 10 days of fever onset.",
+          "accept": [
+            "IVIG",
+            "Intravenous immunoglobulin",
+            "IV immunoglobulin"
+          ],
+          "dose": {
+            "text": "2 g/kg as a single IV infusion",
+            "quote": "IVIG 2 g/kg as a single IV infusion",
+            "accept": [
+              "IVIG 2 g/kg IV once",
+              "2 g per kg IV infusion, single dose"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Aspirin",
+          "detail": "Low-dose oral aspirin (3–5 mg/kg daily) continued until echo is normal at 6–8 weeks.",
+          "accept": [
+            "Low-dose aspirin",
+            "Oral aspirin"
+          ],
+          "dose": {
+            "text": "3–5 mg/kg orally daily (low dose)",
+            "quote": "Low-dose oral aspirin (3–5 mg/kg daily)",
+            "accept": [
+              "3 to 5 mg/kg PO once daily",
+              "low-dose aspirin 3–5 mg/kg daily orally"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Kawasaki is the classic exception to avoiding aspirin in children. Get a baseline echocardiogram for coronary aneurysms, and consider a second IVIG dose or steroids if fever persists.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Kawasaki_disease/",
+          "title": "Clinical Practice Guidelines : Kawasaki disease",
+          "quote": "Intravenous immunoglobulin (IVIg): 2 g/kg as a single infusion, usually given at incrementing rates over 8-12 hours"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2013/july/kawasaki-disease",
+          "title": "RACGP - Kawasaki disease",
+          "quote": "aspirin is continued in a low 'anti-platelet' dose (3–5 mg/kg once per day), at least until the ECHO at 6–8 weeks"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "paediatric-anaphylaxis--paed-anaphylaxis-im-adrenaline",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Paediatric anaphylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "15 kg child with anaphylaxis after eating peanut: first-line drug?",
+      "items": [
+        {
+          "short": "IM adrenaline",
+          "detail": "0.01 mg/kg IM (0.15 mg), i.e. 150 microgram autoinjector, anterolateral thigh; lay child flat.",
+          "accept": [
+            "Intramuscular adrenaline",
+            "Adrenaline autoinjector",
+            "IM epinephrine"
+          ],
+          "dose": {
+            "text": "0.01 mg/kg IM (0.15 mg), 150 microgram autoinjector, anterolateral thigh",
+            "quote": "0.01 mg/kg IM (0.15 mg), i.e. 150 microgram autoinjector, anterolateral thigh",
+            "accept": [
+              "0.15 mg IM",
+              "150 micrograms IM into the thigh",
+              "150 microgram autoinjector IM"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Repeat every 5 minutes if there is no response. The trap is giving an antihistamine first, since antihistamines do not treat airway or circulatory compromise.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/paediatric/anaphylaxis",
+          "title": "Anaphylaxis",
+          "quote": "Give adrenaline (epinephrine) 10 microg/kg (0.01 mL/kg of 1:1000) IM injection into lateral thigh."
+        },
+        {
+          "url": "https://allergy.org.au/images/pc/ASCIA_PC_Checklist_Anaphylaxis_2026.pdf",
+          "title": "ASCIA Anaphylaxis Checklist 2026",
+          "quote": "150 mcg adrenaline injector devices for children weighing 7.5 to 20kg."
+        },
+        {
+          "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0028/177373/CHQ-GDL-60011-allergy-anaphylaxis.pdf",
+          "title": "Allergy and anaphylaxis – Emergency management in children",
+          "quote": "Adrenaline (IM)  10 microgram/kg (maximum 0.5 mg)  ~ 0.01 mL/kg of 1:1000 solution (undiluted)  Repeat as necessary every five minutes"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "paediatric-dehydration--gastro-mild-moderate-dehydration-ors",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Paediatric dehydration",
+      "kind": "condition",
+      "yield": "high",
+      "question": "18-month-old with gastroenteritis and mild–moderate dehydration: first-line method of rehydration?",
+      "items": [
+        {
+          "short": "Oral rehydration solution",
+          "detail": "Small frequent sips (about 1 mL/kg every 5 minutes), aiming for 10 mL/kg/hr, e.g. Gastrolyte or Hydralyte.",
+          "accept": [
+            "ORS",
+            "Oral rehydration therapy",
+            "Oral rehydration"
+          ],
+          "dose": {
+            "text": "about 1 mL/kg every 5 minutes, aiming for 10 mL/kg/hr orally",
+            "quote": "Small frequent sips (about 1 mL/kg every 5 minutes), aiming for 10 mL/kg/hr",
+            "accept": [
+              "1 mL/kg every 5 min, 10 mL/kg per hour",
+              "small frequent sips to 10 mL/kg/hr"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If oral intake fails, use nasogastric rehydration before IV fluids. Avoid undiluted juice or soft drinks, which can worsen diarrhoea.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/gastroenteritis/",
+          "title": "Clinical Practice Guidelines : Gastroenteritis",
+          "quote": "Aim for 10 mL/kg/hr of oral rehydration solution (ORS) eg GastrolyteTM, HydralyteTM, PedialyteTM."
+        },
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2015-9076.pdf",
+          "title": "Guideline No: 2015-9076 v4.0 Guideline: Gastroenteritis: Acute Management",
+          "quote": "approximately 1 mL/kg every 5 minutes"
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/59f4e819-af9d-4947-ba6e-d94a294abf7e/attachment.aspx",
+          "title": "Evidence based guideline for the management of diarrhoea with or without vomiting in children",
+          "quote": "There is clear evidence for the use of oral rehydration in the management of mild to moderate dehydration."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "otitis-media-with-effusion--ome-watchful-waiting",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Otitis media with effusion",
+      "kind": "condition",
+      "yield": "core",
+      "question": "3-year-old with bilateral otitis media with effusion, no hearing or speech concerns: first-line management?",
+      "items": [
+        {
+          "short": "Watchful waiting",
+          "detail": "Reassure and review in about 3 months, with a hearing test if the effusion persists.",
+          "accept": [
+            "Active observation",
+            "Watch and wait",
+            "Review in 3 months"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Antibiotics, steroids and decongestants don't help. Refer to ENT for grommets if the effusion persists beyond 3 months with hearing loss or speech/learning impact.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/cpc/ent/otitis-media-with-effusion-ome-or-glue-ear",
+          "title": "Otitis media – with effusion / Glue Ear (OME/Glue Ear)",
+          "quote": "Antihistamines, decongestants and antibiotics have no beneficial effect in the management of otitis media with effusion (OME)"
+        },
+        {
+          "url": "https://www.rch.org.au/primary-care-liaison/prereferral_guidelines/Otitis_media_with_effusion/",
+          "title": "Primary Care Liaison : Otitis media with effusion",
+          "quote": "Review at 3 months – for persistent middle ear effusion or hearing loss."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "coeliac-disease--coeliac-gluten-free-diet",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Coeliac disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Child with faltering growth and biopsy-confirmed coeliac disease: first-line management?",
+      "items": [
+        {
+          "short": "Lifelong gluten-free diet",
+          "detail": "Strict gluten elimination with dietitian referral; monitor growth and coeliac serology.",
+          "accept": [
+            "Gluten-free diet",
+            "Strict gluten-free diet",
+            "GFD"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "The classic trap is removing gluten before serology and biopsy, which can give false-negative results.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0026/149930/gastro-coeliac.pdf",
+          "title": "Gluten free diet for coeliac disease",
+          "quote": "The only treatment is a strict lifelong gluten free diet."
+        },
+        {
+          "url": "https://www.childrens.health.qld.gov.au/health-a-to-z/coeliac-disease",
+          "title": "Coeliac disease",
+          "quote": "It is important that your child continues to eat gluten-containing foods until all testing is complete"
+        },
+        {
+          "url": "https://www.rch.org.au/uploadedFiles/Main/Content/gastro/Ongoing%20Surveillance%20Plan%20For%20Patients%20with%20Coeliac%20Disease.pdf",
+          "title": "Ongoing Surveillance Plan For Patients with Coeliac Disease",
+          "quote": "It is generally recommended that children with coeliac disease be followed up long-term, to monitor their disease activity"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "paediatric-osa--paed-osa-adenotonsillectomy",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Paediatric OSA",
+      "kind": "condition",
+      "yield": "core",
+      "question": "5-year-old with moderate–severe obstructive sleep apnoea due to adenotonsillar hypertrophy: first-line management?",
+      "items": [
+        {
+          "short": "Adenotonsillectomy",
+          "detail": "ENT referral for surgery; confirm severity with polysomnography or overnight oximetry where available.",
+          "accept": [
+            "Tonsillectomy and adenoidectomy",
+            "T&A",
+            "Adenotonsillectomy surgery"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Mild OSA may first be trialled on intranasal corticosteroids; if OSA persists after surgery, especially in obese children, consider weight management and CPAP.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/getmedia/8d9b9fa7-d854-4ea2-b868-068d4c754fd2/595-July-respiratory-conditions-V7.pdf.aspx",
+          "title": "check Unit 595 July 2022 Respiratory conditions",
+          "quote": "adenotonsillectomy is the mainstay of treatment for children with OSA"
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/c8c75c71-3386-454d-8096-9b15f6b33343/Sleep-apnoea-in-the-child.aspx",
+          "title": "Sleep apnoea in the child",
+          "quote": "Milder disease may respond to intranasal steroids or anti-inflammatory agents."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "acute-asthma-child--acute-asthma-child-reliever",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Acute asthma (child)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "4-year-old with a mild–moderate acute asthma flare: first-line drug?",
+      "items": [
+        {
+          "short": "Salbutamol via spacer",
+          "detail": "100 microgram pMDI via spacer (± mask): 6 puffs if <6 years, 12 puffs if ≥6 years; repeat every 20 min in first hour.",
+          "accept": [
+            "Salbutamol",
+            "Inhaled salbutamol",
+            "Short-acting beta-agonist via spacer",
+            "SABA"
+          ],
+          "dose": {
+            "text": "6 puffs of 100 microgram pMDI via spacer (under 6 years), repeat every 20 min in first hour",
+            "quote": "100 microgram pMDI via spacer (± mask): 6 puffs if <6 years, 12 puffs if ≥6 years; repeat every 20 min in first hour",
+            "accept": [
+              "6 puffs via spacer every 20 minutes for the first hour",
+              "6 puffs if under 6, 12 puffs if 6 or over, every 20 min for an hour"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If moderate, add oral prednisolone; if severe or life-threatening, add ipratropium. Nebulisers are no better than a spacer and should not be routine.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/asthma",
+          "title": "Asthma",
+          "quote": "Metered dose inhaler (MDI)* 100 micrograms (spacer recommended) · Age 5 years: 6 puffs Age 6 years or more: 12 puffs"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_asthma/",
+          "title": "Clinical Practice Guidelines : Acute asthma",
+          "quote": "Short acting beta agonist (SABA) therapy is crucial to the management of asthma"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "strep-pharyngitis--strep-pharyngitis-arf-risk",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Strep pharyngitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "7-year-old Aboriginal child in a remote community with sore throat, high risk of acute rheumatic fever: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Benzathine benzylpenicillin",
+          "detail": "Single deep IM dose: 1,200,000 units if ≥20 kg, 600,000 units if 10 to <20 kg, 450,000 units if <10 kg.",
+          "accept": [
+            "BPG",
+            "Bicillin L-A",
+            "IM benzathine penicillin",
+            "Benzathine penicillin G"
+          ],
+          "dose": {
+            "text": "single deep IM dose: 1,200,000 units if ≥20 kg, 600,000 units if 10 to <20 kg, 450,000 units if <10 kg",
+            "quote": "Single deep IM dose: 1,200,000 units if ≥20 kg, 600,000 units if 10 to <20 kg, 450,000 units if <10 kg",
+            "accept": [
+              "600,000 units deep IM once if 10 to under 20 kg"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If IM injection isn't possible, give oral phenoxymethylpenicillin. The trap is stopping early: the full 10-day course is needed to prevent rheumatic fever.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/getmedia/711ff1d6-eaef-4af0-9ed7-eff4534f0e67/AJGP-05-2021-Focus-Wyber-Primary-Prevention-Acute-Fig-1.pdf.aspx",
+          "title": "Primary prevention of acute rheumatic fever Focus",
+          "quote": "First line: benzathine benzylpenicillin G immediate intramuscular (IM) dose. If IM injection not possible: phenoxymethylpenicillin, twice daily for 10 days."
+        },
+        {
+          "url": "https://ahs.health.wa.gov.au/-/media/Files/Hospitals/PCH/General-documents/Health-professionals/ChAMP-Monographs/Benzathine-Benzylpenicillin.pdf",
+          "title": "Perth Children’s Hospital Children’s Antimicrobial Management Program (ChAMP)",
+          "quote": "< 10 kg: 450,000 units IM as a single dose • 10 to <20 kg: 600,000 units IM as a single dose • ≥20 kg: 1,200,000 units IM"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "meningococcal-disease--meningococcal-prehospital",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Meningococcal disease",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Febrile child with a non-blanching purpuric rash in general practice, suspected meningococcal sepsis: first-line immediate drug?",
+      "items": [
+        {
+          "short": "Benzylpenicillin",
+          "detail": "60 mg/kg (max 2.4 g) IV or IM immediately, before transfer.",
+          "accept": [
+            "Penicillin G",
+            "IM benzylpenicillin",
+            "IV benzylpenicillin"
+          ],
+          "dose": {
+            "text": "60 mg/kg (max 2.4 g) IV or IM immediately",
+            "quote": "60 mg/kg (max 2.4 g) IV or IM immediately, before transfer",
+            "accept": [
+              "60 mg/kg IM or IV stat, max 2.4 g",
+              "60 mg per kg IV/IM before transfer"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Ceftriaxone",
+              "accept": [
+                "Ceftriaxone"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Never delay antibiotics for an LP or transfer. Notify public health so close contacts receive clearance antibiotics.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/clinical+resources/clinical+programs+and+practice+guidelines/infectious+disease+control/meningococcal+disease+invasive/meningococcal+disease+invasive+for+health+professionals",
+          "title": "Meningococcal disease (invasive) for health professionals",
+          "quote": "Use: benzylpenicillin 2.4 g (child: 60 mg/kg up to 2.4 g) IV or IM."
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/acute_meningococcal_disease/",
+          "title": "Clinical Practice Guidelines : Acute meningococcal disease",
+          "quote": "Give ceftriaxone/cefotaxime as soon as meningococcal disease is suspected, within 15 min. If unavailable, give benzylpenicillin"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "febrile-seizures--simple-febrile-seizure-longterm",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Febrile seizures",
+      "kind": "condition",
+      "yield": "high",
+      "question": "3-year-old fully recovered after a first simple febrile seizure: long-term management?",
+      "items": [
+        {
+          "short": "Reassurance and education",
+          "detail": "Explain benign prognosis and recurrence risk (~30%). Teach seizure first aid; call an ambulance if seizure lasts >5 minutes.",
+          "accept": [
+            "Parental reassurance",
+            "Education only",
+            "No prophylaxis",
+            "Seizure first aid education"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Classic trap: no prophylactic anticonvulsants, and antipyretics do not prevent recurrence (use them only for comfort).",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/",
+          "title": "Clinical Practice Guidelines : Febrile seizure",
+          "quote": "Most febrile seizures are benign and do not require further investigation"
+        },
+        {
+          "url": "https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/febrile-seizure",
+          "title": "Febrile seizure",
+          "quote": "The simple febrile seizure recurrence rate is 30 –35%."
+        },
+        {
+          "url": "https://www.rch.org.au/kidsinfo/fact_sheets/febrile_convulsions/",
+          "title": "Kids Health Info : Febrile seizures",
+          "quote": "If your child’s seizure lasts more than five minutes, it is their first seizure, or they do not wake up after it stops, call an ambulance"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "paediatric-gastroenteritis--gastro-vomiting-ondansetron",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Paediatric gastroenteritis",
+      "kind": "medication",
+      "yield": "core",
+      "question": "3-year-old with gastroenteritis and mild dehydration, vomiting preventing oral rehydration: first-line drug?",
+      "items": [
+        {
+          "short": "Ondansetron",
+          "detail": "Single oral dose (wafer) 0.15 mg/kg, then restart small frequent ORS; only for children over 6 months.",
+          "accept": [
+            "Oral ondansetron",
+            "Ondansetron wafer"
+          ],
+          "dose": {
+            "text": "0.15 mg/kg orally (wafer), single dose",
+            "quote": "Single oral dose (wafer) 0.15 mg/kg",
+            "accept": [
+              "0.15 mg/kg PO once",
+              "0.15 mg/kg wafer, single dose"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If oral fluids still fail, use nasogastric rehydration before IV. Avoid metoclopramide in children because of dystonic reactions.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/gastroenteritis",
+          "title": "Gastroenteritis",
+          "quote": "A single dose of oral ondansetron can be prescribed to reduce vomiting."
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/gastroenteritis/",
+          "title": "Clinical Practice Guidelines : Gastroenteritis",
+          "quote": "Ondansetron can be administered to support hydration therapy in children and infants >6 months with persistent nausea or vomiting"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "paediatric-anaphylaxis--anaphylaxis-discharge-autoinjector",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Paediatric anaphylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "25 kg child recovered from peanut anaphylaxis, being discharged from ED: what must be provided?",
+      "items": [
+        {
+          "short": "Adrenaline autoinjector",
+          "detail": "300 microgram device for children over 20 kg (150 microgram for 7.5–20 kg). Teach how to use it.",
+          "accept": [
+            "Adrenaline auto-injector",
+            "Adrenaline pen",
+            "Adrenaline auto-injector 300 microgram"
+          ],
+          "dose": {
+            "text": "300 microgram autoinjector (over 20 kg)",
+            "quote": "300 microgram device for children over 20 kg",
+            "accept": [
+              "300 mcg adrenaline autoinjector"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "ASCIA action plan",
+          "detail": "Red ASCIA Action Plan for Anaphylaxis; copies for school/childcare; refer to an allergist/immunologist.",
+          "accept": [
+            "Anaphylaxis action plan",
+            "ASCIA anaphylaxis plan"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Trap: an antihistamine-only plan. Adrenaline is first-line; antihistamines do not treat airway or circulatory compromise.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/images/ASCIA_HP_Guidelines_Acute_Management_Anaphylaxis_2026_v2.pdf",
+          "title": "1 Acute Management of Anaphylaxis",
+          "quote": "Prescribe and, if possible, dispense an adrenaline device before discharge. Teach the patient/carer how to use the adrenaline device using a trainer device."
+        },
+        {
+          "url": "https://www.allergy.org.au/images/stories/anaphylaxis/2024/ASCIA_PC_Adrenaline_Injector_FAQ_2024.pdf",
+          "title": "1 Adrenaline (Epinephrine) Injectors Frequently Asked Questions",
+          "quote": "For children over 20kg (aged around five years or over) and adults, a device containing 300 micrograms of adrenaline should be used."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "bronchiolitis--bronchiolitis-hypoxia",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Bronchiolitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Infant with bronchiolitis, oxygen saturations persistently below 90%: first-line respiratory support?",
+      "items": [
+        {
+          "short": "Supplemental oxygen",
+          "detail": "Low-flow oxygen via nasal prongs; target saturations of 90% or above.",
+          "accept": [
+            "Low-flow oxygen",
+            "Nasal prong oxygen",
+            "Oxygen"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Escalate to high-flow nasal cannula if low-flow oxygen fails. Salbutamol, steroids, antibiotics and adrenaline have no role.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Bronchiolitis/",
+          "title": "Clinical Practice Guidelines : Bronchiolitis",
+          "quote": "Use nasal prong oxygen for persistent SpO_2 <90%. High flow nasal prong (HFNP) therapy should be reserved for failure of nasal prong supplemental oxygen"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Bronchiolitis/",
+          "title": "Clinical Practice Guidelines : Bronchiolitis",
+          "quote": "Titrate oxygen down to achieve target SpO_2 ≥90%."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "childhood-immunisation--mmr-egg-allergy",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Childhood immunisation",
+      "kind": "medication",
+      "yield": "core",
+      "question": "12-month-old with a history of egg anaphylaxis, due for MMR: first-line management?",
+      "items": [
+        {
+          "short": "Give MMR routinely",
+          "detail": "Vaccinate in the usual setting with standard observation; egg allergy (even anaphylaxis) is not a contraindication.",
+          "accept": [
+            "Vaccinate as normal",
+            "Give MMR as usual",
+            "Routine MMR vaccination"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Trap: delaying the vaccine or referring for hospital vaccination. True contraindications are anaphylaxis to a vaccine component, immunosuppression and pregnancy.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://immunisationhandbook.health.gov.au/contents/vaccine-preventable-diseases/measles",
+          "title": "Measles",
+          "quote": "People with an egg allergy can safely receive an MMR or MMRV vaccine. Skin testing is not needed before vaccination."
+        },
+        {
+          "url": "https://refer.metrosouth.health.qld.gov.au/sites/default/files/content/11._measles_vaccines_for_australians_ncirs_fact_sheet.pdf",
+          "title": "Measles vaccines for Australians",
+          "quote": "It is therefore safe in egg-allergic individuals, even in those with a history of anaphylaxis"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "paediatric-dehydration-and-fluids--iv-maintenance-fluid-child",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Paediatric dehydration and fluids",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Euvolaemic child, nil by mouth, needing IV maintenance fluids: first-line fluid?",
+      "items": [
+        {
+          "short": "0.9% saline + 5% glucose",
+          "detail": "± potassium. Holliday–Segar 4-2-1 rate; most unwell children need ~2/3 maintenance. Serial weights and electrolytes.",
+          "accept": [
+            "Sodium chloride 0.9% with glucose 5%",
+            "Normal saline with 5% dextrose",
+            "0.9% NaCl/5% glucose"
+          ],
+          "dose": {
+            "text": "IV at Holliday–Segar 4-2-1 rate (most unwell children ~2/3 maintenance)",
+            "quote": "Holliday–Segar 4-2-1 rate; most unwell children need ~2/3 maintenance",
+            "accept": [
+              "4-2-1 rule maintenance rate",
+              "two-thirds maintenance by Holliday–Segar"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "The classic trap is hypotonic fluid (e.g. 0.18% saline/4% glucose), which risks fatal hyponatraemia; most unwell children retain water (ADH excess), so give about two-thirds maintenance.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/intravenous_fluids/",
+          "title": "Clinical Practice Guidelines : Intravenous fluids",
+          "quote": "In most situations, the preferred maintenance fluid type is sodium chloride 0.9% with glucose 5% +/- potassium"
+        },
+        {
+          "url": "https://blogs.rch.org.au/clinicalguide/intravenous-fluids/",
+          "title": "Intravenous fluids",
+          "quote": "In most situations, the preferred fluid type is sodium chloride 0.9% (with glucose 5% +/- potassium for maintenance fluid)."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "benzathine-benzylpenicillin--reverse",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Benzathine benzylpenicillin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Benzathine benzylpenicillin: what is it used for?",
+      "items": [
+        {
+          "short": "Strep throat in high ARF-risk patients",
+          "detail": "Single IM dose for sore throat in high-risk groups, e.g. Aboriginal and Torres Strait Islander people in remote communities.",
+          "accept": [
+            "Streptococcal pharyngitis",
+            "Sore throat at high risk of rheumatic fever",
+            "Group A strep pharyngitis"
+          ]
+        },
+        {
+          "short": "ARF/RHD secondary prophylaxis",
+          "detail": "IM every 28 days (21 days in selected cases) for years, preventing recurrent rheumatic fever.",
+          "accept": [
+            "Rheumatic heart disease prophylaxis",
+            "Prevention of recurrent rheumatic fever",
+            "Bicillin prophylaxis"
+          ]
+        },
+        {
+          "short": "Syphilis",
+          "detail": "Single IM dose for early syphilis, weekly for 3 weeks if late latent. The only proven treatment in pregnancy.",
+          "accept": [
+            "Early syphilis",
+            "Latent syphilis",
+            "Syphilis in pregnancy"
+          ]
+        },
+        {
+          "short": "Impetigo in remote communities",
+          "detail": "Single IM dose, an alternative to oral co-trimoxazole for skin sores where streptococcal disease is endemic.",
+          "accept": [
+            "Skin sores",
+            "School sores"
+          ]
+        }
+      ],
+      "explanation": "Bicillin L-A gives long-acting penicillin from a single IM injection, the backbone of strep throat treatment and RHD prophylaxis in high-risk communities and of syphilis treatment.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.vic.gov.au/infectious-diseases/acute-rheumatic-fever-arf-and-rheumatic-heart-disease-rhd",
+          "title": "Acute rheumatic fever (ARF) and rheumatic heart disease (RHD)",
+          "quote": "antimicrobial prophylaxis after ARF e.g., intramuscular benzathine penicillin G every 21 – 28 days"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0035/736883/g-sip.pdf",
+          "title": "Queensland Health Clinical Excellence Queensland Syphilis and pregnancy",
+          "quote": "Long acting benzathine benzylpenicillin is the only effective  treatment during pregnancy"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/public+health/alerts/health+alerts/be+alert+for+acute+rheumatic+fever+arf",
+          "title": "Be alert for Acute Rheumatic Fever (ARF)",
+          "quote": "Give** a single dose of intramuscular (IM) benzathine benzylpenicillin G (unless contraindicated)."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Benzathine benzylpenicillin",
+      "source_checked": true
+    },
+    {
+      "id": "ondansetron--reverse",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Ondansetron",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Ondansetron: what is it used for?",
+      "items": [
+        {
+          "short": "Paediatric gastroenteritis with vomiting",
+          "detail": "Single oral wafer dose (≥6 months) to enable oral rehydration and reduce IV fluid need.",
+          "accept": [
+            "Vomiting in children with gastro",
+            "Gastroenteritis vomiting"
+          ]
+        },
+        {
+          "short": "Chemotherapy-induced nausea and vomiting",
+          "detail": "5-HT3 antagonist, often combined with dexamethasone ± NK1 antagonist for emetogenic chemotherapy.",
+          "accept": [
+            "CINV",
+            "Chemo nausea"
+          ]
+        },
+        {
+          "short": "Postoperative nausea and vomiting",
+          "detail": "Prophylaxis or treatment of PONV after anaesthesia.",
+          "accept": [
+            "PONV",
+            "Post-op nausea"
+          ]
+        },
+        {
+          "short": "Radiotherapy-induced nausea and vomiting",
+          "detail": "Prevents nausea with radiotherapy, especially abdominal fields.",
+          "accept": [
+            "Radiation-induced nausea",
+            "RINV"
+          ]
+        },
+        {
+          "short": "Hyperemesis gravidarum",
+          "detail": "Second-line after doxylamine/pyridoxine or metoclopramide; discuss small possible orofacial cleft risk in first trimester.",
+          "accept": [
+            "Severe nausea and vomiting of pregnancy",
+            "Morning sickness, severe"
+          ]
+        }
+      ],
+      "explanation": "Ondansetron is a 5-HT3 antagonist antiemetic, notably a single dose in children with gastro to allow oral rehydration; watch QT prolongation and constipation.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://healthdirect.gov.au/medicines/brand/amt,1501281000168100/ondansetron-odt-apx",
+          "title": "Ondansetron ODT (APX)",
+          "quote": "Ondansetron is indicated for the prevention and treatment of nausea and vomiting induced by cytotoxic therapy and radiotherapy."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/zofran-zydis-wafers",
+          "title": "ZOFRAN ZYDIS wafers",
+          "quote": "ZOFRAN ZYDIS wafers are used to help stop the nausea (sick feeling) and vomiting which can occur after medical treatments and operations."
+        },
+        {
+          "url": "https://kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Hyperemesis-Gravidarum---Management-of.pdf?thn=0",
+          "title": "Hyperemesis Gravidarum clinical practice guideline (KEMH)",
+          "quote": "Ondansetron should be considered as a non-first line agent for the treatment of nausea and vomiting in pregnancy."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Ondansetron",
+      "source_checked": true
+    }
+  ]
+}

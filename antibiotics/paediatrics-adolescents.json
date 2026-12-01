@@ -1,0 +1,299 @@
+{
+  "group": "Paediatrics & adolescents",
+  "cards": [
+    {
+      "id": "ent--gas-pharyngitis-high-arf-risk-adherence",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Streptococcal pharyngitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 12-year-old Torres Strait Islander girl at a remote clinic has a sore throat and tonsillar exudate. She is at high risk of acute rheumatic fever, and completing a 10-day oral course is unlikely. No penicillin allergy. First-line antibiotic?",
+      "items": [
+        {
+          "short": "Benzathine benzylpenicillin",
+          "detail": "Single deep IM dose: under 10 kg 450 000 units; 10 to under 20 kg 600 000 units; 20 kg or more 1 200 000 units.",
+          "accept": [
+            "Benzathine penicillin",
+            "Benzathine penicillin G",
+            "BPG",
+            "IM benzathine benzylpenicillin"
+          ],
+          "dose": {
+            "text": "Single deep IM dose by weight: under 10 kg 450 000 units; 10 to under 20 kg 600 000 units; 20 kg or more 1 200 000 units",
+            "quote": "Single deep IM dose: under 10 kg 450 000 units; 10 to under 20 kg 600 000 units; 20 kg or more 1 200 000 units.",
+            "accept": [
+              "1 200 000 units IM single dose (20 kg or more), 600 000 units if 10 to under 20 kg, 450 000 units if under 10 kg",
+              "single IM dose, weight-banded: 450 000 / 600 000 / 1 200 000 units"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If adherence is assured, oral phenoxymethylpenicillin twice daily for a full 10 days is the alternative; a shorter course does not prevent rheumatic fever.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/sore_throat/",
+          "title": "Clinical Practice Guidelines : Sore throat",
+          "quote": "Poor adherence or oral therapy not tolerated** Benzathine benzylpenicillin ... IM <10 kg 450,000 units (0.9 mL)  10-20 kg 600,000 units (1.2 mL) ≥20 kg 1,200,000 units (2.3 mL) Single dose"
+        },
+        {
+          "url": "https://pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/ChAMP-Monographs/Benzathine-Benzylpenicillin.pdf",
+          "title": "Perth Children’s Hospital Children’s Antimicrobial Management Program (ChAMP)",
+          "quote": "< 10 kg: 450,000 units IM as a single dose  • 10 to < 20 kg: 600,000 units IM as a single dose"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "ent",
+      "format": "scenario"
+    },
+    {
+      "id": "ent--aom-child-bilateral-under-2",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Acute otitis media",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 14-month-old has bilateral acute otitis media, so antibiotics are indicated. No penicillin allergy. First-line antibiotic?",
+      "items": [
+        {
+          "short": "Amoxicillin",
+          "detail": "15 mg/kg (max 500 mg) orally 8-hourly for 5 days.",
+          "accept": [
+            "Oral amoxicillin",
+            "Amoxycillin"
+          ],
+          "dose": {
+            "text": "15 mg/kg (max 500 mg) orally 8-hourly for 5 days",
+            "quote": "15 mg/kg (max 500 mg) orally 8-hourly for 5 days.",
+            "accept": [
+              "15 mg/kg orally three times daily for 5 days, max 500 mg per dose",
+              "15 mg/kg PO TDS for 5 days (max 500 mg)"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If it fails or amoxicillin was used recently, switch to amoxicillin with clavulanate; use cefuroxime for non-severe penicillin allergy.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2022/january-february/antimicrobials-for-respiratory-infections-1",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "First-line recommendation · Amoxicillin 15 mg/kg up to 500 mg orally, eight-hourly for five days"
+        },
+        {
+          "url": "https://www.rch.org.au/kidsconnect/prereferral_guidelines/Otitis_media_acute_suppurative_otitis_media_ASOM/",
+          "title": "Primary Care Liaison : Otitis media - acute suppurative otitis media ASOM",
+          "quote": "amoxicillin 15 mg/kg(max 500 mg) orally, 8 hourly for 5 days"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "ent",
+      "format": "scenario"
+    },
+    {
+      "id": "ent--acute-bacterial-sinusitis-adult",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Acute bacterial sinusitis",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 40-year-old woman has 12 days of purulent nasal discharge and facial pain that worsened after initial improvement, so antibiotics are indicated. No penicillin allergy. First-line antibiotic?",
+      "items": [
+        {
+          "short": "Amoxicillin",
+          "detail": "500 mg orally 8-hourly for 5 days.",
+          "accept": [
+            "Oral amoxicillin",
+            "Amoxycillin"
+          ],
+          "dose": {
+            "text": "500 mg orally 8-hourly for 5 days",
+            "quote": "500 mg orally 8-hourly for 5 days.",
+            "accept": [
+              "500 mg PO TDS for 5 days",
+              "500 mg orally three times daily for 5 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Most sinusitis is viral and needs no antibiotics; for non-severe penicillin allergy use cefuroxime, and for severe allergy use doxycycline.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/afp/2016/june/sinusitis",
+          "title": "RACGP - Sinusitis",
+          "quote": "Acute bacterial rhinosinusitis can be treated with antibiotics such as amoxicillin for five days."
+        },
+        {
+          "url": "https://www.rch.org.au/Persistent_nasal_discharge_rhinosinusitis/.aspx",
+          "title": "Clinical Practice Guidelines : Rhinitis and rhinosinusitis",
+          "quote": "1st line Amoxicillin 15 mg/kg (max 500 mg) oral tds for 5 days"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "ent",
+      "format": "scenario"
+    },
+    {
+      "id": "ent--quinsy-post-drainage-iv",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Peritonsillar abscess (quinsy)",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 24-year-old has a peritonsillar abscess that was needle-aspirated in ED. He is admitted for IV therapy. No penicillin allergy. First-line IV antibiotic?",
+      "items": [
+        {
+          "short": "Benzylpenicillin",
+          "detail": "1.2 g IV 6-hourly; step down to oral phenoxymethylpenicillin when improving, for a total of 10 days.",
+          "accept": [
+            "IV benzylpenicillin",
+            "Penicillin G",
+            "IV penicillin"
+          ],
+          "dose": {
+            "text": "1.2 g IV 6-hourly, then step down to oral phenoxymethylpenicillin for a total of 10 days",
+            "quote": "1.2 g IV 6-hourly; step down to oral phenoxymethylpenicillin when improving, for a total of 10 days.",
+            "accept": [
+              "1.2 g IV qid, switch to oral penicillin V, 10 days total",
+              "1.2 g IV every 6 hours, then oral phenoxymethylpenicillin to complete 10 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Drainage is the key treatment; for non-severe penicillin allergy use cefazolin, and for severe allergy use clindamycin.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Sore_throat/",
+          "title": "Clinical Practice Guidelines : Sore throat",
+          "quote": "Benzylpenicillin 50 mg/kg (max 1.2 g) IV 6 hourly  - Phenoxymethylpenicillin 15 mg/kg (max 500 mg) oral BD to complete a total of 10 days of therapy"
+        },
+        {
+          "url": "https://pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/ChAMP-Guidelines/Ear-Nose-Throat-and-Dental-Infections.pdf?sc_lang=en",
+          "title": "Ear, Nose, Throat and Dental Paediatric empiric guidelines",
+          "quote": "IV benzylpenicillin 50 mg/kg/dose (to a  maximum of 1.2 grams) 6 hourly  Consider oral switch 1-2 days following clindamycin^o  surgical drainage."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "ent",
+      "format": "scenario"
+    },
+    {
+      "id": "ent--otitis-externa-uncomplicated",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Acute otitis externa",
+      "kind": "medication",
+      "yield": "core",
+      "question": "An adult swimmer has a painful, itchy, swollen ear canal consistent with uncomplicated acute otitis externa. The tympanic membrane is intact and she is not diabetic. First-line topical treatment?",
+      "items": [
+        {
+          "short": "Dexamethasone-framycetin-gramicidin drops",
+          "detail": "3 drops into the affected ear 8-hourly for 7 days, after aural toilet; keep the canal dry.",
+          "accept": [
+            "Framycetin + gramicidin + dexamethasone ear drops",
+            "Steroid-antibiotic ear drops"
+          ],
+          "dose": {
+            "text": "3 drops into the affected ear 8-hourly for 7 days",
+            "quote": "3 drops into the affected ear 8-hourly for 7 days",
+            "accept": [
+              "3 drops three times daily for 7 days",
+              "3 drops TDS into the ear for a week"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Flumetasone-clioquinol ear drops",
+              "accept": [
+                "Flumetasone + clioquinol drops"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "If the drum is perforated or grommets are present, avoid ototoxic aminoglycoside drops and use ciprofloxacin with hydrocortisone drops instead.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://pch.health.wa.gov.au/For-health-professionals/Emergency-Department-Guidelines/Otitis-externa",
+          "title": "Otitis externa",
+          "quote": "Dexamethasone 0.05%, framycetin 0.5% and gramicidin 0.005% ear drops (e.g. Sofradex® / Otodex®) for bacterial infection"
+        },
+        {
+          "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0034/176884/gdl-00720.pdf",
+          "title": "CHQ-GDL-00720",
+          "quote": "Administer combination corticosteroid and antibiotic ear drops."
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2024/december/approach-to-otitis-externa-in-australian-general-p",
+          "title": "Approach to otitis externa in Australian general practice",
+          "quote": "3 drops into the affected ear, 3–4 times a day until a few days after symptoms have cleared"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "ent",
+      "format": "scenario"
+    },
+    {
+      "id": "ent--bacterial-conjunctivitis-child",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Bacterial conjunctivitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 6-year-old has purulent conjunctivitis that has not settled after 3 days of eye cleaning. He wears no contact lenses, has normal vision and no photophobia. First-line antibiotic?",
+      "items": [
+        {
+          "short": "Chloramphenicol eye drops",
+          "detail": "0.5% drops, 1–2 drops 2-hourly on day 1, then 4 times daily; up to 7 days, with eye toilet.",
+          "accept": [
+            "Topical chloramphenicol",
+            "Chloramphenicol 0.5% drops"
+          ],
+          "dose": {
+            "text": "0.5% drops, 1–2 drops 2-hourly on day 1, then 4 times daily, up to 7 days",
+            "quote": "0.5% drops, 1–2 drops 2-hourly on day 1, then 4 times daily; up to 7 days",
+            "accept": [
+              "1-2 drops of 0.5% every 2 hours on day 1, then QID for up to 7 days",
+              "0.5% drops 2-hourly first day, then four times a day, up to a week"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Chloramphenicol eye ointment",
+              "accept": [
+                "Chloramphenicol ointment"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Contact lens wearers need Pseudomonas cover with ciprofloxacin or ofloxacin drops; hyperacute or neonatal conjunctivitis suggests gonococcus and needs systemic ceftriaxone.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_red_eye/",
+          "title": "Clinical Practice Guidelines : Acute red eye",
+          "quote": "Treat with eye toilet, topical chloramphenicol 0.5% eye drops 4–6 times per day for 5–7 days."
+        },
+        {
+          "url": "https://pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/ChAMP-Guidelines/Eye-Infections.pdf?sc_lang=en",
+          "title": "[Insert Document Title] Perth Children’s Hospital",
+          "quote": "Topical chloramphenicol 0.5% eye drops; instil one to two (1-2) drops into the. affected eye(s) every two (2) hours on day one (1), then reduce to four (4) times."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "ent",
+      "format": "scenario"
+    }
+  ]
+}

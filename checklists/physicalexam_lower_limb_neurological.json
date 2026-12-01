@@ -1,0 +1,109 @@
+{
+  "id": "physicalexam_lower_limb_neurological",
+  "name": "Physical Examination — Lower Limb Neurological Examination",
+  "type": "structured",
+  "trigger_keywords": [
+    "lower limb neuro exam",
+    "lower limb neurological examination",
+    "leg weakness",
+    "gait assessment",
+    "power and tone",
+    "reflexes",
+    "sensory examination",
+    "stroke",
+    "peripheral neuropathy",
+    "myelopathy",
+    "foot drop"
+  ],
+  "items": [
+    {
+      "label": "Initiating the examination",
+      "items": [
+        "Introduces self; identifies patient name and age; obtains consent",
+        "Hand hygiene",
+        "Positions patient and ensures adequate exposure for lower limb examination"
+      ]
+    },
+    {
+      "label": "Inspection",
+      "items": [
+        {
+          "label": "On standing",
+          "items": [
+            "Inspects for posturing and muscle wasting"
+          ]
+        },
+        {
+          "label": "On lying",
+          "items": [
+            "Inspects for posturing; muscle wasting and fasciculations; involuntary movements"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Gait",
+      "items": [
+        "Assess gait",
+        "Reports gait as normal or antalgic or shuffling or high-stepping or broad-based; comments on any posturing",
+        "Assesses heel-toe gait as appropriate",
+        "Assesses patient capacity to sit in a chair and stand up without upper limb stabilization",
+        "Assesses Romberg test"
+      ]
+    },
+    {
+      "label": "Tone",
+      "items": [
+        "Assesses tone through hip flexion and extension, knee flexion and extension",
+        "Assesses for ankle clonus",
+        "Reports tone as normal or hypertonic or hypotonic"
+      ]
+    },
+    {
+      "label": "Power",
+      "items": [
+        {
+          "label": "Assesses resisted movements",
+          "items": [
+            "Hip flexion and extension (L&R)",
+            "Hip abduction and adduction (L&R)",
+            "Knee flexion and extension (L&R)",
+            "Ankle dorsiflexion and plantarflexion (L&R)",
+            "Ankle inversion and eversion (L&R)"
+          ]
+        },
+        "Scores power correctly on a 1 to 5 scale [5 – normal, 4 – reduced, 3 – over gravity, 2 – movement, 1 – absent]"
+      ]
+    },
+    {
+      "label": "Reflexes",
+      "items": [
+        "Knee (L&R)",
+        "Ankle (L&R)",
+        "Babinski (L&R)",
+        "Augmentation as needed",
+        "Reports reflexes as normal or hyper-reflexic or hypo-reflexic"
+      ]
+    },
+    {
+      "label": "Coordination",
+      "items": [
+        "Heel along shin and big toe to student hand (L&R)"
+      ]
+    },
+    {
+      "label": "Sensation",
+      "items": [
+        "Bilaterally assesses light touch and sharp discrimination across dermatomes following calibration",
+        "Bilaterally assesses joint vibration and proprioception distal to proximal"
+      ]
+    },
+    {
+      "label": "Concluding the examination",
+      "items": [
+        "Thank patient. Be sensitive to patient exposure.",
+        "Hand hygiene"
+      ]
+    }
+  ]
+}

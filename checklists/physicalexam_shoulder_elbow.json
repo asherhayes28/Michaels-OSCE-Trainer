@@ -1,0 +1,127 @@
+{
+  "id": "physicalexam_shoulder_elbow",
+  "name": "Physical Examination — Shoulder and Elbow",
+  "type": "structured",
+  "trigger_keywords": [
+    "shoulder exam",
+    "elbow exam",
+    "rotator cuff",
+    "shoulder pain",
+    "elbow pain",
+    "epicondylitis",
+    "impingement",
+    "musculoskeletal exam",
+    "upper limb joint exam",
+    "apprehension test"
+  ],
+  "items": [
+    {
+      "label": "Initiating the examination",
+      "items": [
+        "Introduces self",
+        "Obtains consent",
+        "Hand hygiene",
+        "Adequate exposure",
+        "Addresses importance of vital signs"
+      ]
+    },
+    {
+      "label": "Shoulder",
+      "items": [
+        {
+          "label": "Inspection",
+          "items": [
+            "Inspects anteriorly, posteriorly, laterally",
+            "Inspects for symmetry",
+            "Inspects for: scars, deformity, erythema and swelling, muscle wasting"
+          ]
+        },
+        {
+          "label": "Palpation",
+          "items": [
+            "Palpates surrounding muscles including: Pectoralis, Trapezius, Rhomboids, Latissimus Dorsi and Teres Major, Long head of Triceps, Biceps Brachii, Supraspinatus, Infraspinatus and Teres Minor, Deltoid (Anterior, Lateral, Posterior)",
+            "Palpates accessory joints and bony structures including: Sterno-Clavicular Joint, Clavicle, Acromio-Clavicular Joint, Coracoid Process, Scapula (borders, spine)",
+            "Palpates Gleno-Humeral joint capsule (anterior and posterior)"
+          ]
+        },
+        {
+          "label": "Movement (active and passive)",
+          "items": [
+            {
+              "label": "Actively assesses",
+              "items": [
+                "Abduction and Adduction into Circumduction",
+                "Flexion and Extension"
+              ]
+            },
+            {
+              "label": "Passively assesses",
+              "items": [
+                "Abduction (including for glenohumeral crepitus) and Adduction",
+                "Flexion (including for glenohumeral crepitus) and Extension",
+                "Internal Rotation and External Rotation"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Special tests",
+          "items": [
+            "Apprehension Test",
+            {
+              "label": "Rotator cuff syndromes",
+              "items": [
+                "Supraspinatus / Anterior Impingement (resisted mid-range flexion with internal rotation at shoulder and extension at elbow)",
+                "Infraspinatus and Teres Minor (resisted external rotation at end of range with flexion at elbow but no abduction at shoulder)",
+                "Subscapularis (resisted internal rotation at end of range)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Elbow",
+      "items": [
+        {
+          "label": "Inspection",
+          "items": [
+            "Inspects anteriorly, posteriorly, laterally",
+            "Inspects for symmetry",
+            "Inspects for: scars, deformity, erythema and swelling, muscle wasting"
+          ]
+        },
+        {
+          "label": "Palpation",
+          "items": [
+            "Palpates surrounding muscles (Biceps Brachii and Brachialis, Triceps, Brachioradialis, Flexor Compartment of Forearm, Extensor Compartment of Forearm)",
+            "Palpates Biceps Tendon and Triceps Tendon",
+            "Palpates Medial and Lateral Epicondyles",
+            "Palpates Olecranon"
+          ]
+        },
+        {
+          "label": "Range of motion",
+          "items": [
+            "Actively assesses Flexion and Extension",
+            "Passively assesses Flexion and Extension, Pronation and Supination"
+          ]
+        },
+        {
+          "label": "Special tests",
+          "items": [
+            "Resisted wrist flexion at end of range for Medial Epicondylitis",
+            "Resisted wrist extension at end of range for Lateral Epicondylitis"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Concluding the examination",
+      "items": [
+        "Thanks patient",
+        "Hand hygiene"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>OSCE Simulator</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="app">
+
+  <header class="app-bar">
+    <span class="app-bar-mark">OSCE</span>
+    <span class="app-bar-title">Simulator</span>
+    <button id="btn-open-drills" class="progress-link" type="button" title="Checklist Drills">🧠</button>
+    <button id="btn-open-progress" class="progress-link progress-link-next" type="button" title="My Progress">📊</button>
+  </header>
+
+  <main id="stage">
+
+    <section id="screen-select" class="screen active">
+      <label class="voice-toggle-row">
+        <input type="checkbox" id="toggle-voice-enabled" checked />
+        <span>🔊 Voice — patient/examiner replies are spoken aloud (uncheck for text-only, faster pace, no ElevenLabs usage)</span>
+      </label>
+
+      <div class="card drill-entry-card">
+        <div>
+          <h1 style="font-size: 1.1rem;">🧠 Checklist drills</h1>
+          <p class="subtle" style="margin-bottom: 0;">Quick-fire recall of your mnemonics and exam checklists — weakest ones come up most.</p>
+        </div>
+        <button id="btn-open-drills-card" class="btn-primary">Start →</button>
+      </div>
+
+      <div class="card" style="margin-top: 16px;">
+        <h1>Generate a fresh case</h1>
+        <p class="subtle">A new AI-generated station every time — nothing is saved unless you choose to keep it.</p>
+        <label for="gen-domain">Domain (optional)</label>
+        <input id="gen-domain" type="text" placeholder="e.g. endocrine, respiratory…" />
+        <label for="gen-station-type">Station type (optional)</label>
+        <select id="gen-station-type">
+          <option value="">Any</option>
+          <option value="history">History</option>
+          <option value="history_and_counselling">History + counselling</option>
+          <option value="examiner_qa">Examiner Q&A</option>
+          <option value="physical_exam">Physical exam (verbal)</option>
+        </select>
+        <button id="btn-generate" class="btn-primary full-width">✨ Generate &amp; Begin →</button>
+        <div id="generate-status" class="subtle" hidden></div>
+      </div>
+
+      <div class="card" style="margin-top: 16px;">
+        <h1 style="font-size: 1.1rem;">📚 Browse cases</h1>
+        <p class="subtle" id="curated-topics-summary">Loading…</p>
+        <button id="btn-open-curated-topics" class="btn-primary full-width">Browse past-exam &amp; saved cases →</button>
+      </div>
+
+      <div class="card" style="margin-top: 16px;">
+        <h1 style="font-size: 1.1rem;">Or replay a saved case</h1>
+        <label for="case-select">Case</label>
+        <select id="case-select"></select>
+        <div class="button-row">
+          <button id="btn-random" class="btn-ghost">🎲 Random saved</button>
+          <button id="btn-begin" class="btn-primary" disabled>Begin Station →</button>
+        </div>
+        <button id="btn-export-case" class="btn-ghost full-width" disabled>📤 Export for peer practice</button>
+        <div id="export-status" class="subtle" hidden></div>
+      </div>
+    </section>
+
+    <section id="screen-reading" class="screen">
+      <div class="timer-ring-wrap">
+        <svg class="timer-ring" viewBox="0 0 120 120">
+          <circle class="ring-track" cx="60" cy="60" r="52"></circle>
+          <circle id="reading-ring-progress" class="ring-progress reading" cx="60" cy="60" r="52"></circle>
+        </svg>
+        <div class="timer-ring-label">
+          <span class="timer-value" id="reading-timer">2:30</span>
+          <span class="timer-caption">reading time</span>
+        </div>
+      </div>
+      <div class="phase-pill muted">🔇 Mic is off — read the door stem</div>
+      <div id="station-badges" class="station-badges"></div>
+      <div id="door-stem" class="door-stem"></div>
+      <div id="task-list" class="task-list"></div>
+      <button id="btn-skip-reading" class="btn-primary full-width">Start Station Now →</button>
+    </section>
+
+    <section id="screen-station" class="screen">
+      <div class="station-header">
+        <div class="timer-ring-wrap small">
+          <svg class="timer-ring" viewBox="0 0 120 120">
+            <circle class="ring-track" cx="60" cy="60" r="52"></circle>
+            <circle id="station-ring-progress" class="ring-progress station" cx="60" cy="60" r="52"></circle>
+          </svg>
+          <div class="timer-ring-label">
+            <span class="timer-value" id="station-timer">10:00</span>
+          </div>
+        </div>
+        <div class="phase-pill listening" id="mic-status"><span class="pulse-dot" id="mic-pulse-dot"></span><span id="mic-status-text">Listening…</span></div>
+        <button id="btn-speed" class="btn-ghost speed-btn" title="Voice playback speed">1.5x</button>
+      </div>
+
+      <div class="tab-bar" role="tablist">
+        <button id="tab-btn-consultation" class="tab-btn active" type="button" role="tab">💬 Consultation</button>
+        <button id="tab-btn-tasks" class="tab-btn" type="button" role="tab">📝 Tasks</button>
+        <button id="tab-btn-checklist" class="tab-btn" type="button" role="tab">📋 Checklist Helper</button>
+        <button id="tab-btn-media" class="tab-btn" type="button" role="tab" hidden>🖼️ Media</button>
+      </div>
+
+      <div id="tab-consultation" class="tab-pane active">
+        <div id="transcript" class="transcript"></div>
+        <div class="target-toggle" role="group" aria-label="Who you're speaking to">
+          <button id="btn-target-patient" class="target-btn active" type="button">🗣️ Patient</button>
+          <button id="btn-target-examiner" class="target-btn" type="button">🧑‍⚕️ Examiner</button>
+        </div>
+        <div class="text-fallback">
+          <input id="text-input" type="text" placeholder="Type instead of speaking…" />
+          <button id="btn-send-text" class="btn-primary">Send</button>
+        </div>
+      </div>
+
+      <div id="tab-checklist" class="tab-pane">
+        <div class="checklist-helper-toolbar">
+          <span class="subtle" id="checklist-helper-hint">Auto-ticked as you talk — click a letter/item for details.</span>
+          <button id="btn-show-full-library" class="btn-ghost" type="button" title="Browse the whole checklist library, not just what's matched to this station">📚 Full library</button>
+          <button id="btn-reload-checklists" class="btn-ghost" type="button" title="Re-scan checklists/*.json after editing in VS Code">🔄</button>
+          <button id="btn-new-checklist" class="btn-ghost" type="button">+ New</button>
+        </div>
+        <div id="checklist-helper-list" class="checklist-helper-list"></div>
+      </div>
+
+      <div id="tab-tasks" class="tab-pane">
+        <p class="subtle">What this station is asking you to do — same as the reading screen, for reference mid-station.</p>
+        <div id="task-list-tab" class="task-list"></div>
+      </div>
+
+      <div id="tab-media" class="tab-pane">
+        <p class="subtle">Investigations/images available for this station — reveal one once you've done the step that would normally show it to you (e.g. asked to see the ECG).</p>
+        <div id="media-tab-list" class="media-tab-list"></div>
+      </div>
+
+      <button id="btn-end-station" class="btn-danger full-width">End Station</button>
+    </section>
+
+    <div id="curated-topics-modal" class="modal-overlay" hidden>
+      <div class="modal-box modal-box-large">
+        <div class="curated-modal-header">
+          <h2 style="margin: 0;">Browse cases</h2>
+          <button id="btn-curated-close" class="btn-ghost" type="button">✕</button>
+        </div>
+        <div class="curated-filter-row">
+          <label class="curated-filter-toggle"><input type="checkbox" id="curated-filter-starred" /> ⭐ Starred only</label>
+          <label class="curated-filter-toggle"><input type="checkbox" id="curated-filter-unpracticed" /> Unpracticed only</label>
+        </div>
+        <div class="curated-filter-row">
+          <span class="subtle">Type:</span>
+          <label class="curated-filter-toggle"><input type="checkbox" id="curated-filter-type-past" checked /> 🗂️ Past</label>
+          <label class="curated-filter-toggle"><input type="checkbox" id="curated-filter-type-peer" checked /> 🤝 Peer</label>
+          <label class="curated-filter-toggle"><input type="checkbox" id="curated-filter-type-fresh" checked /> ✨ Fresh</label>
+        </div>
+        <div id="curated-discipline-tabs" class="curated-discipline-tabs"></div>
+        <div class="curated-table-wrap">
+          <table class="curated-table">
+            <thead>
+              <tr>
+                <th class="col-star"></th>
+                <th class="sortable" data-sort="label">Case</th>
+                <th class="sortable" data-sort="case_type">Type</th>
+                <th class="sortable col-discipline-cell" data-sort="discipline">Discipline</th>
+                <th class="sortable" data-sort="year_seen">Year</th>
+                <th class="sortable" data-sort="attempt_count">Attempts</th>
+                <th class="sortable" data-sort="last_score">Score</th>
+                <th class="col-action"></th>
+              </tr>
+            </thead>
+            <tbody id="curated-topic-list"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div id="checklist-edit-modal" class="modal-overlay" hidden>
+      <div class="modal-box">
+        <h2 style="margin-top:0;">Edit Checklist</h2>
+        <p class="subtle">Raw JSON — keep the shape: <code>{"id","name","type","trigger_keywords","items"}</code>. Each item is either a plain string, or <code>{"label","letter"?,"items"?}</code> nested to any depth. "mnemonic" type shows top-level items as click-to-expand letter tiles; "structured" always shows the full tree.</p>
+        <textarea id="checklist-edit-textarea" class="checklist-edit-textarea"></textarea>
+        <div id="checklist-edit-status" class="subtle" hidden></div>
+        <div class="button-row">
+          <button id="btn-checklist-delete" class="btn-danger">Delete</button>
+          <button id="btn-checklist-cancel" class="btn-ghost">Cancel</button>
+          <button id="btn-checklist-save" class="btn-primary">Save</button>
+        </div>
+      </div>
+    </div>
+
+    <section id="screen-grading" class="screen">
+      <div class="grading-card">
+        <div class="spinner"></div>
+        <div class="phase-pill muted">Grading against the checklist…</div>
+      </div>
+    </section>
+
+    <section id="screen-report" class="screen">
+      <h1>Retrospective</h1>
+      <div id="critical-misses" class="critical-block"></div>
+
+      <div class="score-hero">
+        <svg class="score-ring" viewBox="0 0 140 140">
+          <circle class="ring-track" cx="70" cy="70" r="60"></circle>
+          <circle id="score-ring-progress" class="ring-progress score" cx="70" cy="70" r="60"></circle>
+        </svg>
+        <div class="score-hero-label">
+          <span id="overall-pct" class="score-value"></span>
+          <span class="score-caption">overall</span>
+        </div>
+      </div>
+
+      <h2>Exam domains (this station, out of 3)</h2>
+      <div id="domain-breakdown" class="domain-breakdown"></div>
+      <h2>Checklist</h2>
+      <div class="checklist-master-detail">
+        <div id="section-list" class="section-list"></div>
+        <div id="section-detail" class="section-detail">
+          <p class="subtle section-detail-placeholder">Select a section to see its items.</p>
+        </div>
+      </div>
+      <h2>Remember next time</h2>
+      <ul id="remember-list" class="remember-list"></ul>
+      <button id="btn-save-case" class="btn-ghost full-width" hidden>💾 Save this case to my bank</button>
+      <button id="btn-restart" class="btn-primary full-width">New Station</button>
+    </section>
+
+    <section id="screen-drills" class="screen">
+      <div class="progress-header drill-header">
+        <button id="btn-close-drills" class="btn-ghost" type="button">← Back</button>
+        <h1 style="margin: 0;">Checklist Drills</h1>
+        <div class="drill-header-actions">
+          <button id="btn-drill-search" class="btn-ghost" type="button" title="Search drills — questions and answers">🔍</button>
+          <button id="btn-drill-stats" class="btn-ghost" type="button">📈 Stats</button>
+          <button id="btn-drill-settings" class="btn-ghost" type="button" title="Settings">⚙</button>
+        </div>
+      </div>
+
+      <div id="drill-daily" class="drill-daily" hidden>
+        <div class="drill-daily-head">
+          <span id="drill-daily-label" class="drill-daily-label"></span>
+          <span id="drill-daily-pct" class="drill-daily-pct"></span>
+        </div>
+        <div class="drill-daily-track" role="progressbar" aria-label="Today's drills" aria-valuemin="0" aria-valuemax="100" id="drill-daily-bar">
+          <span id="drill-daily-fill" class="drill-daily-fill"></span>
+        </div>
+      </div>
+
+      <div class="drill-source" role="group" aria-label="Drill source">
+        <button type="button" class="drill-source-btn" data-source="final" title="Just the must-know mnemonics for the exam — a door stem, then which checklist and every part of it">🏁 Final checklists</button>
+        <button type="button" class="drill-source-btn" data-source="mine" title="Only your own checklists (checklists/*.json)">My checklists</button>
+        <button type="button" class="drill-source-btn" data-source="mix" title="Mostly your checklists, ~30% station extras">Mix</button>
+        <button type="button" class="drill-source-btn" data-source="extras" title="Only content from station marking checklists that goes beyond your own">Station extras</button>
+        <button type="button" class="drill-source-btn" data-source="grill" title="Only examiner grilling questions — medications and must-know facts">⚡ Grilling</button>
+        <button type="button" class="drill-source-btn" data-source="full" title="Whole physical exams, every step from introduction to conclusion">🩺 Full exams</button>
+        <button type="button" class="drill-source-btn" data-source="rapid" title="Rapid-fire first-line management: condition in, drug out">💊 Rx</button>
+        <button type="button" class="drill-source-btn" data-source="frame" title="Staged management frameworks: scores, categories, management, worked cases and door stems">🧭 Frameworks</button>
+        <button type="button" class="drill-source-btn" data-source="emerg" title="Acute emergencies: A–E approach, then the condition's specific management">🚨 Emergencies</button>
+        <button type="button" class="drill-source-btn" data-source="abx" title="Scenario-based antibiotic choice (Australian guidance) — every antibiotic card in one place">🦠 Antibiotics</button>
+        <button type="button" class="drill-source-btn" data-source="peds" title="Everything on children's health — every card style, plus clinical image cards">👶 Paediatrics</button>
+        <button type="button" class="drill-source-btn" data-source="wh" title="Everything on women's health — every card style, plus clinical image cards">🤰 Women's health</button>
+        <button type="button" class="drill-source-btn" data-source="hx" title="Just the history-taking mnemonics: PDFBINDS, SIGECAPS, DIG FAST, TRAUMA, SCOFF…">📝 Hx mnemonics</button>
+        <button type="button" class="drill-source-btn" data-source="cond" title="Every condition on the progression tracker: symptoms & signs, differentials, investigations, first-line management">📚 Conditions</button>
+      </div>
+
+      <div class="drill-toolbar">
+        <select id="drill-group" aria-label="Topic">
+          <option value="">All topics (related drills follow each other)</option>
+        </select>
+        <select id="drill-facet" aria-label="Card type" hidden>
+          <option value="">All card types</option>
+          <option value="presentation">Symptoms &amp; signs</option>
+          <option value="ddx">Differentials</option>
+          <option value="ix">Investigations</option>
+          <option value="mx">First-line management</option>
+        </select>
+        <label class="drill-breakouts-toggle" title="Every 3 checklist drills, 4 quick grilling questions on the same topic"><input type="checkbox" id="drill-breakouts" checked /> ⚡ Breakouts</label>
+        <span id="drill-session-score" class="drill-session-score"></span>
+      </div>
+
+      <div id="drill-search-panel" class="card drill-search-panel" hidden>
+        <input id="drill-search-input" class="drill-search-input" type="search" autocomplete="off" spellcheck="false"
+               placeholder="Search drills — titles, questions and answers (e.g. shifting dullness, lithium, Romberg)" />
+        <p id="drill-search-status" class="subtle drill-search-status"></p>
+        <ul id="drill-search-results" class="drill-search-results"></ul>
+      </div>
+
+      <div id="drill-stats-panel" class="card drill-stats-panel" hidden></div>
+
+      <div id="drill-card" class="card drill-card">
+        <div id="drill-loading" class="drill-loading" hidden><div class="spinner"></div></div>
+        <div id="drill-error" class="subtle" hidden></div>
+
+        <div id="drill-body" hidden>
+          <div class="drill-meta">
+            <span class="drill-badges">
+              <span id="drill-source-badge" class="drill-source-badge" hidden title="From a station's marking checklist — beyond your own checklists">Station extra</span>
+              <span id="drill-group-badge" class="drill-group-badge"></span>
+            </span>
+            <span id="drill-count" class="drill-count"></span>
+          </div>
+          <p id="drill-scope" class="drill-scope"></p>
+          <p id="drill-prompt" class="drill-prompt"></p>
+          <figure id="drill-image" class="drill-image" hidden><img alt="Clinical image for this question" /></figure>
+
+          <div id="drill-answer-phase">
+            <div class="drill-board">
+              <div id="drill-tiles" class="drill-tiles" aria-live="polite"></div>
+              <ol id="drill-ticked" class="drill-ticked"></ol>
+              <p id="drill-tile-note" class="drill-tile-note"></p>
+            </div>
+
+            <div id="drill-acronym-row" hidden>
+              <label for="drill-acronym">Mnemonic</label>
+              <input id="drill-acronym" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="type it, or just say it" />
+            </div>
+            <div class="drill-input-head">
+              <label for="drill-answer">Your recall</label>
+              <button id="btn-drill-mic" class="drill-mic-toggle" type="button" aria-pressed="false">🎤 Voice off</button>
+            </div>
+            <div id="drill-mic-status" class="drill-mic-status" hidden></div>
+            <textarea id="drill-answer" class="drill-answer" rows="5" placeholder="Rattle them off — speak or type, shorthand is fine. Items tick off as you go."></textarea>
+
+            <div class="drill-actions">
+              <button id="btn-drill-skip" class="btn-ghost" type="button">Skip</button>
+              <button id="btn-drill-hint" class="btn-ghost" type="button">💡 Hint</button>
+              <button id="btn-drill-check" class="btn-primary" type="button">Done ✓</button>
+            </div>
+            <p class="subtle drill-rule">Anything you name after opening the hint counts as a miss. <span id="drill-voice-cmds" hidden>Say “hint”, “skip” or “done”.</span> <span class="kbd-hint">Ctrl/⌘+Enter = done.</span></p>
+          </div>
+
+          <div id="drill-result-phase" hidden>
+            <div class="drill-result-head">
+              <span id="drill-result-title" class="drill-result-title"></span>
+              <span id="drill-result-score" class="drill-result-score"></span>
+            </div>
+            <p id="drill-result-breakdown" class="drill-result-breakdown"></p>
+            <p id="drill-result-case" class="drill-result-case" hidden></p>
+            <p id="drill-result-explain" class="drill-result-explain" hidden></p>
+            <ul id="drill-result-items" class="drill-result-items"></ul>
+            <div id="drill-result-guesses" class="drill-result-guesses" hidden></div>
+            <p id="drill-result-note" class="subtle drill-result-note"></p>
+            <div id="drill-readback" class="drill-readback" hidden>
+              <div class="drill-readback-head">
+                <span id="drill-readback-label" class="drill-readback-label"></span>
+                <button id="btn-drill-readback-skip" class="drill-readback-skip" type="button">skip read-back</button>
+              </div>
+              <div class="drill-readback-track"><span id="drill-readback-fill" class="drill-readback-fill"></span></div>
+              <p id="drill-readback-heard" class="drill-readback-heard"></p>
+            </div>
+            <button id="btn-drill-next" class="btn-primary full-width" type="button">Next drill →</button>
+            <button id="btn-drill-flag" class="btn-ghost full-width drill-flag-btn" type="button" title="The question pointed you at the wrong thing — this attempt won't count, and the question is taken out of rotation">⚑ Question was misleading — don't count this one</button>
+            <button id="btn-drill-edit" class="btn-ghost full-width drill-flag-btn" type="button" hidden title="Change the answer (drug, dose, alternatives) to match what you're studying from">✏️ Edit this card</button>
+            <div id="drill-flag-panel" class="drill-flag-panel" hidden>
+              <p class="drill-flag-title">What went wrong? This attempt won't count, and the question gets repaired.</p>
+              <div class="drill-flag-reasons" role="group" aria-label="Reason">
+                <button type="button" data-reason="giveaway">Gave part of the answer away</button>
+                <button type="button" data-reason="unclear">Unclear / pointed at the wrong thing</button>
+                <button type="button" data-reason="unrealistic">Unrealistic or unsafe scenario</button>
+                <button type="button" data-reason="answer_key">Answer key is wrong</button>
+                <button type="button" data-reason="marking">Marking was wrong</button>
+                <button type="button" data-reason="other">Other</button>
+              </div>
+              <textarea id="drill-flag-comment" class="drill-flag-comment" rows="2" placeholder="Optional — what should it have asked, or what did you mean? (type, or just say it; say “send” when done)"></textarea>
+              <div class="button-row">
+                <button id="btn-drill-flag-cancel" class="btn-ghost" type="button">Cancel</button>
+                <button id="btn-drill-flag-send" class="btn-primary" type="button" disabled>Send flag</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="drill-card-modal" class="modal-overlay" hidden>
+      <div class="modal-box modal-box-large drill-card-box" role="dialog" aria-modal="true" aria-labelledby="drill-card-title">
+        <h2 id="drill-card-title" style="margin-top:0;">Edit card</h2>
+        <p class="subtle drill-settings-note">Your version replaces the card's answer key. It's kept through every rebuild, and the card keeps its history.</p>
+        <div id="drill-card-body"></div>
+        <div id="drill-card-status" class="subtle" hidden></div>
+        <div class="button-row">
+          <button id="btn-drill-card-cancel" class="btn-ghost" type="button">Cancel</button>
+          <button id="btn-drill-card-save" class="btn-primary" type="button">Save</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="drill-settings-modal" class="modal-overlay" hidden>
+      <div class="modal-box drill-settings-box" role="dialog" aria-modal="true" aria-labelledby="drill-settings-title">
+        <h2 id="drill-settings-title" style="margin-top:0;">Drill settings</h2>
+        <label class="drill-settings-field" for="drill-settings-goal">
+          <span>Daily goal</span>
+          <span class="drill-settings-input"><input id="drill-settings-goal" type="number" min="1" max="2000" step="1" inputmode="numeric" /> drills a day</span>
+        </label>
+        <p class="subtle drill-settings-note">Every recorded drill counts, including skips and grilling questions. Flagged ones don't. The day resets at midnight local time.</p>
+        <label class="drill-settings-field" for="drill-settings-exam">
+          <span>Exam date</span>
+          <span class="drill-settings-input"><input id="drill-settings-exam" type="date" /></span>
+        </label>
+        <p class="subtle drill-settings-note">Spaced repetition paces never-seen drills to finish before this date, and keeps review gaps short enough to see everything again before it.</p>
+        <label class="drill-settings-field" for="drill-settings-readback">
+          <span>Read-back on the answer screen</span>
+          <select id="drill-settings-readback">
+            <option value="all">Everything — read the whole answer aloud</option>
+            <option value="missed">Only what I missed</option>
+            <option value="off">Off</option>
+          </select>
+        </label>
+        <p class="subtle drill-settings-note">When you miss something, Next stays locked until you've read the answers out loud (voice on). It moves on by itself once the last line is read.</p>
+        <label class="drill-settings-check" for="drill-settings-sounds">
+          <input id="drill-settings-sounds" type="checkbox" />
+          <span>Sounds: ding for each item you get, muted thud for anything off the list</span>
+        </label>
+        <label class="drill-settings-field drill-settings-volume" for="drill-settings-volume">
+          <span>Sound volume</span>
+          <input id="drill-settings-volume" type="range" min="0.2" max="2" step="0.1" />
+        </label>
+        <label class="drill-settings-check" for="drill-settings-mic-clean">
+          <input id="drill-settings-mic-clean" type="checkbox" />
+          <span>Clean up mic audio (noise suppression &amp; auto-gain)</span>
+        </label>
+        <p class="subtle drill-settings-note">Helps in noisy rooms. In a quiet room, turning it off often gives clearer consonants and better recognition of medical terms. Saved on this device.</p>
+        <div id="drill-settings-status" class="subtle" hidden></div>
+        <div class="button-row">
+          <button id="btn-drill-settings-cancel" class="btn-ghost" type="button">Cancel</button>
+          <button id="btn-drill-settings-save" class="btn-primary" type="button">Save</button>
+        </div>
+      </div>
+    </div>
+
+    <section id="screen-progress" class="screen">
+      <div class="progress-header">
+        <button id="btn-close-progress" class="btn-ghost" type="button">← Back</button>
+        <h1 style="margin: 0;">My Progress</h1>
+        <button id="btn-rescan-feedback" class="btn-ghost" type="button">🔄 Rescan feedback</button>
+      </div>
+      <div id="progress-status" class="subtle" hidden></div>
+
+      <h2>Score over time</h2>
+      <div class="chart-legend">
+        <span class="legend-item"><span class="legend-dot peer"></span>Peer sessions (weighted higher)</span>
+        <span class="legend-item"><span class="legend-dot app"></span>In-app sessions</span>
+      </div>
+      <svg id="timeline-chart" class="timeline-chart" viewBox="0 0 600 220" preserveAspectRatio="none"></svg>
+      <p id="timeline-empty" class="subtle" hidden>No sessions logged yet.</p>
+
+      <h2>Weakest exam domains right now</h2>
+      <div id="domain-weakness-bars" class="domain-weakness-bars"></div>
+
+      <h2>Recent specific weaknesses</h2>
+      <p class="subtle" style="margin-top: -8px;">Recency + peer-weighted — this list is what guides fresh case generation.</p>
+      <div id="weakness-list" class="weakness-list"></div>
+    </section>
+
+  </main>
+</div>
+<audio id="tts-player" hidden></audio>
+<script src="app.js"></script>
+</body>
+</html>

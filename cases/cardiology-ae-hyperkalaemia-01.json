@@ -1,0 +1,292 @@
+{
+  "id": "cardiology-ae-hyperkalaemia-01",
+  "domain": "cardiology",
+  "station_type": "examiner_qa",
+  "door_stem": "You are the medical registrar on-call, asked to urgently review Mr Alan Whitfield, a 74-year-old man with known chronic kidney disease (stage 4), on the medical ward. Nursing staff report he has become generally weak and 'off his legs' over the past few hours. A routine blood test taken this morning has just come back with a potassium of 9.3 mmol/L. His regular medications include ramipril 10mg daily and spironolactone 25mg daily (started two weeks ago for resistant hypertension), and his daughter mentions he has also been taking over-the-counter ibuprofen for knee pain for the past week. Please assess him using an A-E approach, narrating your findings and immediate actions as you go, and be ready to discuss the ECG and further management with the examiner.",
+  "reading_time_sec": 150,
+  "station_time_sec": 660,
+  "discipline": "acute_health",
+  "exam_domains": [
+    "examination",
+    "management",
+    "communication"
+  ],
+  "tasks": [
+    {
+      "label": "Assess Mr Whitfield using a systematic A-E approach, narrating findings and immediate actions",
+      "recommended_minutes": 6
+    },
+    {
+      "label": "Request and interpret the ECG, then discuss the key findings with the examiner",
+      "recommended_minutes": 2
+    },
+    {
+      "label": "Discuss your definitive management plan with the examiner, including stabilising the cardiac membrane and removing potassium",
+      "recommended_minutes": 3
+    }
+  ],
+  "persona": "Mr Whitfield is alert and cooperative but generally weak and tires quickly mid-sentence; answers are short. He does not volunteer the ibuprofen use himself - this only comes out if the candidate specifically asks about painkillers, over-the-counter medications, or recent changes to his tablets (otherwise his daughter mentions it only if directly asked what medications he takes at home).",
+  "hidden_brief": {
+    "patient_facts": [
+      "Airway: patent, talking to you in short sentences, no stridor or drooling",
+      "Breathing: RR 20, SpO2 97% on room air, chest clear on auscultation, no increased work of breathing",
+      "Circulation: HR 42 and irregular, BP 96/58, cap refill <2s centrally, cool peripheries, JVP not raised, heart sounds normal, no peripheral oedema",
+      "Disability: GCS 15 (alert), generalised weakness worse proximally in the legs, no focal neurology, capillary glucose 5.6 mmol/L",
+      "Exposure: temperature 36.6, abdomen soft and non-tender, no rash, no dialysis fistula or tunnelled line (not currently on dialysis), urinary catheter in situ draining only 10-15ml/hour over the last 2 hours, drug chart confirms ramipril and spironolactone (started 2 weeks ago); ibuprofen use is not on the drug chart and only emerges if asked directly about painkillers/OTC medication",
+      "Repeat venous blood gas if requested: K+ 9.3 mmol/L, pH 7.28, bicarbonate 17, lactate 1.4, glucose 5.7",
+      "U&E: creatinine 340 micromol/L (baseline ~170), urea 24 mmol/L - acute-on-chronic kidney injury",
+      "12-lead ECG (candidate's own printed copy is used for this station): sinus bradycardia at 42/min, markedly widened QRS (~170ms) with a sine-wave morphology, tall tented T waves, P waves not clearly visible",
+      "No chest pain, no shortness of breath at rest, no recent vomiting or diarrhoea, no missed dialysis (not a dialysis patient)"
+    ],
+    "examiner_notes": "This is a peri-arrest hyperkalaemia (K+ 9.3, sine-wave ECG, symptomatic bradycardia) - candidate should treat urgency as very high and call for senior/ICU/peri-arrest help early; do not let the candidate work through a slow, unhurried A-E without prompting 'the nurse looks worried and asks if she should call anyone' if they haven't escalated by about 2 minutes in. If the candidate has not requested a 12-lead ECG by minute 3, the nurse can prompt: 'do you want any tests done while you're examining him?'. For the ECG discussion, expect the candidate to recognise the sine-wave pattern specifically as a pre-terminal/life-threatening finding requiring immediate treatment regardless of waiting for the formal potassium result. For management, expect IV calcium gluconate (or calcium chloride) first for membrane stabilisation, insulin-dextrose (and often nebulised salbutamol) to shift potassium intracellularly, and correct identification that calcium resonium/patiromer are too slow for this scenario - definitive removal here requires urgent renal/dialysis input given oliguric AKI. Candidate should also identify stopping ramipril, spironolactone and ibuprofen as a precipitant-directed action."
+  },
+  "checklist": [
+    {
+      "id": "t1-airway-breathing",
+      "task": "Task 1 - A-E Assessment",
+      "section": "Airway & Breathing",
+      "domain": "examination",
+      "items": [
+        {
+          "id": "t1-ab-1",
+          "item": "Assesses airway patency before moving on",
+          "detection": "Candidate states they are checking the airway is patent/clear (e.g. patient talking, no stridor) before proceeding to breathing",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-ab-2",
+          "item": "Assesses breathing systematically (rate, saturation, auscultation)",
+          "detection": "Candidate asks for/states respiratory rate, oxygen saturation, and auscultates the chest",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-circulation",
+      "task": "Task 1 - A-E Assessment",
+      "section": "Circulation",
+      "domain": "examination",
+      "items": [
+        {
+          "id": "t1-circ-1",
+          "item": "Assesses heart rate/rhythm, blood pressure, and perfusion",
+          "detection": "Candidate checks pulse rate and regularity, blood pressure, and capillary refill/peripheral warmth",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-circ-2",
+          "item": "Recognises the bradycardia/irregular pulse as clinically concerning given the context",
+          "detection": "Candidate verbally flags the slow and/or irregular pulse as concerning in the context of a very high potassium",
+          "weight": 2,
+          "critical": true
+        },
+        {
+          "id": "t1-circ-3",
+          "item": "Gains IV access and sends urgent bloods including a venous or arterial blood gas",
+          "detection": "Candidate states they would gain IV access and send bloods, specifically including a blood gas for a rapid potassium result",
+          "weight": 2,
+          "critical": true
+        },
+        {
+          "id": "t1-circ-4",
+          "item": "Requests a 12-lead ECG and continuous cardiac monitoring",
+          "detection": "Candidate explicitly requests a 12-lead ECG and asks for the patient to be placed on a cardiac monitor",
+          "weight": 2,
+          "critical": true
+        }
+      ]
+    },
+    {
+      "id": "t1-disability-exposure",
+      "task": "Task 1 - A-E Assessment",
+      "section": "Disability & Exposure",
+      "domain": "examination",
+      "items": [
+        {
+          "id": "t1-de-1",
+          "item": "Assesses conscious level and checks capillary glucose",
+          "detection": "Candidate checks/states GCS or AVPU and checks capillary blood glucose",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-de-2",
+          "item": "Fully exposes the patient and checks urine output/fluid status",
+          "detection": "Candidate examines for fluid overload (JVP, oedema, chest) and asks about/checks urine output",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-de-3",
+          "item": "Reviews the drug chart and identifies both prescribed and non-prescribed precipitants",
+          "detection": "Candidate reviews recent medications and identifies ramipril and spironolactone as precipitants, and specifically asks about analgesia/over-the-counter medication use to elicit the ibuprofen",
+          "weight": 2,
+          "critical": true
+        }
+      ]
+    },
+    {
+      "id": "t1-escalation",
+      "task": "Task 1 - A-E Assessment",
+      "section": "Escalation & communication",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t1-esc-1",
+          "item": "Escalates early to a senior/appropriate team given the severity",
+          "detection": "Candidate calls for senior medical review, the renal team, or peri-arrest/ICU outreach without being prompted more than once",
+          "weight": 2,
+          "critical": true
+        },
+        {
+          "id": "t1-esc-2",
+          "item": "Communicates findings and concerns clearly to the nursing staff/examiner throughout",
+          "detection": "Candidate narrates findings and plan out loud in a clear, structured way as they go",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t2-ecg",
+      "task": "Task 2 - ECG interpretation",
+      "section": "ECG findings",
+      "domain": "examination",
+      "items": [
+        {
+          "id": "t2-ecg-1",
+          "item": "Describes the rate and rhythm",
+          "detection": "Candidate describes a bradycardia (rate in the 40s) and comments on the rhythm",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-ecg-2",
+          "item": "Identifies peaked/tented T waves",
+          "detection": "Candidate specifically describes tall, tented, or peaked T waves",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t2-ecg-3",
+          "item": "Identifies loss of P waves and QRS widening",
+          "detection": "Candidate describes absent/flattened P waves and a widened QRS complex",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-ecg-4",
+          "item": "Recognises the sine-wave pattern as a pre-terminal, life-threatening finding",
+          "detection": "Candidate specifically names the sine-wave morphology and states this indicates an immediately life-threatening arrhythmia risk requiring treatment now, without waiting for lab confirmation",
+          "weight": 2,
+          "critical": true
+        }
+      ]
+    },
+    {
+      "id": "t3-stabilise",
+      "task": "Task 3 - Management",
+      "section": "Stabilising the cardiac membrane",
+      "domain": "management",
+      "items": [
+        {
+          "id": "t3-stab-1",
+          "item": "Gives IV calcium gluconate (or calcium chloride) as the first-line treatment",
+          "detection": "Candidate states IV calcium gluconate (e.g. 10ml of 10%) or calcium chloride should be given first given the ECG changes",
+          "weight": 2,
+          "critical": true
+        },
+        {
+          "id": "t3-stab-2",
+          "item": "Correctly explains that calcium stabilises the membrane but does not lower potassium",
+          "detection": "Candidate states that calcium protects the myocardium/stabilises the membrane but does not reduce the serum potassium, and that it may need repeating if ECG changes persist",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t3-shift",
+      "task": "Task 3 - Management",
+      "section": "Shifting potassium intracellularly",
+      "domain": "management",
+      "items": [
+        {
+          "id": "t3-shift-1",
+          "item": "Gives IV insulin-dextrose",
+          "detection": "Candidate states an insulin-dextrose regimen (e.g. 10 units of short-acting insulin in 50ml of 50% dextrose, or local equivalent) should be given to shift potassium intracellularly",
+          "weight": 2,
+          "critical": true
+        },
+        {
+          "id": "t3-shift-2",
+          "item": "Mentions monitoring for hypoglycaemia after insulin-dextrose",
+          "detection": "Candidate mentions the need for regular capillary glucose monitoring after giving insulin-dextrose because of hypoglycaemia risk",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-shift-3",
+          "item": "Mentions nebulised salbutamol as an adjunct",
+          "detection": "Candidate mentions nebulised salbutamol as an additional/adjunct measure to shift potassium into cells",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t3-remove",
+      "task": "Task 3 - Management",
+      "section": "Removing potassium from the body",
+      "domain": "management",
+      "items": [
+        {
+          "id": "t3-remove-1",
+          "item": "Recognises that potassium-binding resins (e.g. calcium resonium, patiromer) are too slow for this scenario",
+          "detection": "Candidate states that oral/rectal potassium binders are too slow-acting to be appropriate as emergency treatment here",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-remove-2",
+          "item": "Identifies the need for urgent renal review/dialysis given oliguric AKI",
+          "detection": "Candidate states that given the low urine output and acute-on-chronic kidney injury, urgent renal team involvement and likely dialysis is needed for definitive potassium removal",
+          "weight": 2,
+          "critical": true
+        }
+      ]
+    },
+    {
+      "id": "t3-cause-monitoring",
+      "task": "Task 3 - Management",
+      "section": "Treating the precipitant and ongoing monitoring",
+      "domain": "management",
+      "items": [
+        {
+          "id": "t3-cause-1",
+          "item": "Stops the precipitating medications",
+          "detection": "Candidate states ramipril, spironolactone, and ibuprofen should all be stopped/withheld",
+          "weight": 2,
+          "critical": true
+        },
+        {
+          "id": "t3-cause-2",
+          "item": "Plans repeat bloods/ECG and continuous monitoring to assess response to treatment",
+          "detection": "Candidate states they would recheck the potassium (e.g. via repeat blood gas) and repeat the ECG within an hour or so, with the patient on continuous cardiac monitoring",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "id": "vault_ecg_hyperkalemia",
+      "reveal_condition": "Candidate requests to see/review the 12-lead ECG"
+    }
+  ],
+  "checklist_refs": []
+}

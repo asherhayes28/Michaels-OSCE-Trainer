@@ -1,0 +1,35 @@
+{
+  "id": "sexual_history_5ps",
+  "name": "5 Ps — sexual history",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "sexual history",
+    "sti",
+    "sexually transmitted",
+    "contraception",
+    "discharge",
+    "dysuria"
+  ],
+  "items": [
+    {
+      "label": "Partners — number, gender, new partner, casual or regular",
+      "letter": "P"
+    },
+    {
+      "label": "Practices — vaginal, oral, anal; overseas partners; sex work",
+      "letter": "P"
+    },
+    {
+      "label": "Protection from STIs — condom use, PrEP",
+      "letter": "P"
+    },
+    {
+      "label": "Past history of STIs and last STI/HIV test",
+      "letter": "P"
+    },
+    {
+      "label": "Prevention of pregnancy — contraception, LMP",
+      "letter": "P"
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "id": "neuro-lp-meningitis-01",
+  "domain": "neurology",
+  "station_type": "history_and_counselling",
+  "door_stem": "You are the on-call JMO in the Emergency Department. A 24-year-old man has presented with severe headache, neck stiffness and fever for 12 hours. The treating team suspects bacterial meningitis and has ordered an urgent lumbar puncture for diagnosis.\n\nTASK:\n1. Consent the patient for a lumbar puncture (7 minutes)\n2. Answer examiner questions on problem formulation and management (3 minutes)",
+  "reading_time_sec": 150,
+  "station_time_sec": 600,
+  "discipline": "acute_health",
+  "exam_domains": ["communication", "problem_formation", "management"],
+  "tasks": [
+    {"label": "Consent the patient for a lumbar puncture", "recommended_minutes": 7},
+    {"label": "Answer examiner questions on problem formulation and management", "recommended_minutes": 3}
+  ],
+  "hidden_brief": {
+    "patient_facts": [
+      "Not on any anticoagulants or antiplatelet medications",
+      "No known bleeding disorder or family history of bleeding problems",
+      "No focal neurological weakness, no seizures, no papilloedema symptoms (no visual changes)",
+      "No known local skin infection over the lower back",
+      "Has not had a CT head yet",
+      "Very worried about being paralysed by the needle and about the headache afterwards",
+      "Willing to proceed once reassured about safety and urgency",
+      "No known allergies to local anaesthetic or antiseptic"
+    ],
+    "examiner_notes": "If candidate does not ask about anticoagulant use or signs of raised ICP (focal deficits, papilloedema, reduced GCS, seizures) before consenting, examiner prompts: 'Is there anything you would want to check before doing this procedure?' If candidate fails to mention urgency/life-threatening nature of meningitis, examiner may prompt: 'How urgent is this test?'"
+  },
+  "checklist": [
+    {
+      "id": "t1-intro",
+      "task": "Task 1 - Consent for lumbar puncture",
+      "section": "Intro",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t1-intro-1",
+          "item": "Introduces self and role",
+          "detection": "Candidate states their name and role (e.g. 'I'm the junior doctor looking after you')",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-intro-2",
+          "item": "Confirms patient identity",
+          "detection": "Candidate confirms patient's name and/or date of birth",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-intro-3",
+          "item": "Gains verbal consent to discuss/examine",
+          "detection": "Candidate asks permission to talk through the procedure and obtain consent",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-intro-4",
+          "item": "Mentions hand hygiene",
+          "detection": "Candidate states they would perform hand hygiene at some point",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-intro-5",
+          "item": "Assesses prior knowledge and information needs",
+          "detection": "Candidate asks patient what they already know about the procedure and what they would like explained",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-indication",
+      "task": "Task 1 - Consent for lumbar puncture",
+      "section": "Indication",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t1-ind-1",
+          "item": "Explains procedure is to check for infection in CSF around brain/spine",
+          "detection": "Candidate explains the lumbar puncture checks the fluid around the brain and spinal cord for infection",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-ind-2",
+          "item": "Explains it can determine bacterial vs viral cause and check for bleeding",
+          "detection": "Candidate mentions the test can distinguish bacterial from viral infection and can also detect bleeding around the brain",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-ind-3",
+          "item": "Explains urgency due to life-threatening nature of meningitis",
+          "detection": "Candidate states that meningitis is potentially life-threatening and the test/treatment needs to happen urgently",
+          "weight": 1,
+          "critical": true
+        }
+      ]
+    },
+    {
+      "id": "t1-procedure-before",
+      "task": "Task 1 - Consent for lumbar puncture",
+      "section": "Procedure - Before",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t1-before-1",
+          "item": "Screens for coagulopathy/anticoagulant use",
+          "detection": "Candidate asks whether patient is on blood thinners or has any known bleeding disorder",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t1-before-2",
+          "item": "Screens for signs of raised intracranial pressure / need for CT first",
+          "detection": "Candidate asks about focal weakness, seizures, visual changes, reduced consciousness or other signs suggesting raised ICP and mentions a CT may be needed first if present",
+          "weight": 1,
+          "critical": true
+        }
+      ]
+    },
+    {
+      "id": "t1-procedure-during",
+      "task": "Task 1 - Consent for lumbar puncture",
+      "section": "Procedure - During",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t1-during-1",
+          "item": "Describes positioning (lying on side, knees to chest)",
+          "detection": "Candidate explains patient will lie on their side curled up with knees toward chest to widen the space between vertebrae",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-during-2",
+          "item": "Describes marking, cleaning and draping of the site",
+          "detection": "Candidate mentions the lower back will be marked, cleaned with antiseptic and covered with sterile drapes",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-during-3",
+          "item": "Mentions local anaesthetic to numb the skin",
+          "detection": "Candidate explains a local anaesthetic/numbing injection will be given first",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-during-4",
+          "item": "Describes needle insertion into spinal canal and CSF collection",
+          "detection": "Candidate explains a thin needle is inserted into the spinal canal to measure pressure and collect fluid samples",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-during-5",
+          "item": "States approximate procedure duration",
+          "detection": "Candidate states the procedure takes roughly 30 minutes",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-during-6",
+          "item": "Sets expectation of pressure/soreness rather than significant pain",
+          "detection": "Candidate explains the patient may feel pressure or slight discomfort but significant pain is uncommon due to local anaesthetic",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-procedure-after",
+      "task": "Task 1 - Consent for lumbar puncture",
+      "section": "Procedure - After",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t1-after-1",
+          "item": "Mentions dressing applied to site",
+          "detection": "Candidate states a sterile dressing/bandage will be applied after the procedure",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-after-2",
+          "item": "Mentions lying flat for a period afterwards",
+          "detection": "Candidate advises the patient will need to lie flat for a few hours after the procedure",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-after-3",
+          "item": "Mentions remaining in hospital for empirical treatment",
+          "detection": "Candidate explains the patient will stay in hospital to start antibiotics/treatment while awaiting results",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-contraindications",
+      "task": "Task 1 - Consent for lumbar puncture",
+      "section": "Contraindications",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t1-contra-1",
+          "item": "Checks for local skin infection at puncture site",
+          "detection": "Candidate asks about or mentions infection/rash over the lower back as a contraindication",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-contra-2",
+          "item": "Identifies bleeding disorder/anticoagulation as contraindication",
+          "detection": "Candidate mentions bleeding disorders or anticoagulant use as reasons the procedure may be unsafe",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-contra-3",
+          "item": "Identifies raised ICP as contraindication",
+          "detection": "Candidate mentions raised intracranial pressure as a reason to delay or avoid the procedure without imaging",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-contra-4",
+          "item": "Identifies haemodynamic instability/sepsis as a consideration",
+          "detection": "Candidate mentions that being severely unwell/septic or haemodynamically unstable needs to be addressed/considered first",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-benefits",
+      "task": "Task 1 - Consent for lumbar puncture",
+      "section": "Benefits",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t1-ben-1",
+          "item": "States benefit of confirming diagnosis",
+          "detection": "Candidate states the test will confirm whether the patient has meningitis and what type",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-ben-2",
+          "item": "States benefit of guiding targeted therapy",
+          "detection": "Candidate states the results will help tailor antibiotic/antiviral treatment specifically",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-risks",
+      "task": "Task 1 - Consent for lumbar puncture",
+      "section": "Risks",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t1-risk-1",
+          "item": "Mentions anaesthetic/allergy risk",
+          "detection": "Candidate mentions a small risk of allergic reaction to the local anaesthetic or antiseptic",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-risk-2",
+          "item": "Mentions procedural failure or damage to local structures",
+          "detection": "Candidate mentions the procedure may fail to obtain fluid or rarely cause damage to nearby structures",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-risk-3",
+          "item": "Mentions post-LP headache",
+          "detection": "Candidate mentions the patient may develop a headache afterwards that can last days",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-risk-4",
+          "item": "Mentions backache",
+          "detection": "Candidate mentions soreness or backache at the puncture site",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-risk-5",
+          "item": "Mentions bleeding at the site",
+          "detection": "Candidate mentions a small risk of bleeding from the needle insertion site",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-risk-6",
+          "item": "Mentions rare risk of introducing infection",
+          "detection": "Candidate mentions a rare risk of causing an infection in the central nervous system from the procedure",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-risk-7",
+          "item": "Mentions rare risk of brain herniation/coning",
+          "detection": "Candidate mentions a rare but serious risk of brain herniation or coning, particularly if there is raised pressure",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t1-risk-8",
+          "item": "Mentions rare risk of leg weakness/numbness",
+          "detection": "Candidate mentions a rare risk of leg pain, weakness or numbness after the procedure",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-risk-9",
+          "item": "Mentions risk of not doing the procedure (misdiagnosis/undertreatment)",
+          "detection": "Candidate explains that declining the test risks missing the diagnosis or giving less targeted treatment",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-alternatives",
+      "task": "Task 1 - Consent for lumbar puncture",
+      "section": "Alternatives",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t1-alt-1",
+          "item": "Mentions blood cultures as an inferior alternative",
+          "detection": "Candidate mentions blood cultures as an alternative but less reliable/sensitive test",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-alt-2",
+          "item": "Mentions empirical antibiotic therapy without LP as an alternative",
+          "detection": "Candidate mentions starting antibiotics empirically without doing the lumbar puncture as a less targeted alternative",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-closing",
+      "task": "Task 1 - Consent for lumbar puncture",
+      "section": "Check understanding & documentation",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t1-close-1",
+          "item": "Avoids excessive jargon",
+          "detection": "Candidate uses plain language throughout without unexplained medical jargon",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-close-2",
+          "item": "Checks patient understanding and invites questions",
+          "detection": "Candidate explicitly asks the patient if they understand or have any questions",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-close-3",
+          "item": "Mentions documentation of consent",
+          "detection": "Candidate states they will document the consent discussion in the notes",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t2-organisms",
+      "task": "Task 2 - Problem formulation",
+      "section": "Causative organisms",
+      "domain": "problem_formation",
+      "items": [
+        {
+          "id": "t2-org-1",
+          "item": "Lists Streptococcus pneumoniae as common cause",
+          "detection": "Candidate names Streptococcus pneumoniae as a common cause of bacterial meningitis",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-org-2",
+          "item": "Lists Neisseria meningitidis and mentions rash",
+          "detection": "Candidate names Neisseria meningitidis and mentions its association with a non-blanching petechial rash",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-org-3",
+          "item": "Lists a viral cause such as enterovirus",
+          "detection": "Candidate names a viral cause of meningitis such as enterovirus or herpes simplex virus",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t2-csf",
+      "task": "Task 2 - Problem formulation",
+      "section": "CSF interpretation",
+      "domain": "problem_formation",
+      "items": [
+        {
+          "id": "t2-csf-1",
+          "item": "Interprets CSF pattern as bacterial meningitis",
+          "detection": "Candidate concludes the CSF results (cloudy appearance, raised WCC, raised protein, low glucose) are consistent with bacterial meningitis",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t2-csf-2",
+          "item": "Links gram stain findings to likely organism",
+          "detection": "Candidate states the gram-positive cocci in chains on microscopy suggest Streptococcus pneumoniae",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t3-management",
+      "task": "Task 3 - Management",
+      "section": "Next steps",
+      "domain": "management",
+      "items": [
+        {
+          "id": "t3-mgmt-1",
+          "item": "Gives IV dexamethasone prior to or with antibiotics",
+          "detection": "Candidate states IV dexamethasone (around 10mg) should be given, ideally before or with the first dose of antibiotics",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t3-mgmt-2",
+          "item": "States antibiotics within 60 minutes with correct choice",
+          "detection": "Candidate states IV antibiotics should be given within 60 minutes, naming ceftriaxone (2g) or benzylpenicillin as appropriate options",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t3-mgmt-3",
+          "item": "Mentions supportive care",
+          "detection": "Candidate mentions analgesia, antiemetics and/or IV fluids as supportive management if the patient is not tolerating oral intake",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    }
+  ],
+  "persona": "24-year-old man, anxious and in obvious discomfort from headache and photophobia, cooperative but asks several clarifying questions, moderate health literacy"
+}

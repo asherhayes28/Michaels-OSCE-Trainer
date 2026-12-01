@@ -1,0 +1,122 @@
+{
+  "id": "physicalexam_vertebral_column_hip",
+  "name": "Physical Examination — Vertebral Column and Hip",
+  "type": "structured",
+  "trigger_keywords": [
+    "spine exam",
+    "back pain",
+    "vertebral column exam",
+    "hip exam",
+    "sciatica",
+    "trendelenburg test",
+    "scoliosis",
+    "low back pain",
+    "hip pain",
+    "musculoskeletal exam"
+  ],
+  "items": [
+    {
+      "label": "Initiating the Examination",
+      "items": [
+        "Introduces self",
+        "Obtains consent",
+        "Hand hygiene",
+        "Adequate exposure",
+        "Addresses importance of vital signs"
+      ]
+    },
+    {
+      "label": "Vertebral Column — Inspection",
+      "items": [
+        "Inspects anteriorly, posteriorly, laterally",
+        "Inspects for symmetry",
+        "Inspects for scoliosis",
+        "Inspects for scars, deformity, erythema and swelling",
+        "Inspects for normal kyphoses and lordoses"
+      ]
+    },
+    {
+      "label": "Gait (Vertebral Column)",
+      "items": [
+        "Stride length; walking pace",
+        "Symmetry of weight transfer",
+        "Ability to turn around comfortably"
+      ]
+    },
+    {
+      "label": "Vertebral Column — Palpation",
+      "items": [
+        "Palpates lateral occipital entheses of cervical paraspinal muscles",
+        "Palpates cervical and thoracic spinous processes",
+        "Palpates lumbar spinous processes with patient prone (if able)",
+        "Palpates thoracic facet and demi-facet joints",
+        "Palpates thoracic paraspinal muscles",
+        "Palpates lumbar paraspinal muscles with patient prone (if able)",
+        "Palpates iliac crest entheses",
+        "Palpates posterior superior iliac spines",
+        "Palpates sacro-iliac joints"
+      ]
+    },
+    {
+      "label": "Vertebral Column — Movement (Active Only)",
+      "items": [
+        "Assesses cervical flexion, extension, rotation, lateral flexion",
+        "Assesses thoracic rotation (seated)",
+        "Assesses lumbar flexion, extension, lateral flexion"
+      ]
+    },
+    {
+      "label": "Vertebral Column — Special Tests",
+      "items": [
+        "Performs passive straight leg raise test + passive dorsi-flexion assessing for evidence of sciatica syndrome"
+      ]
+    },
+    {
+      "label": "Hip — Inspection",
+      "items": [
+        "Inspects anteriorly, posteriorly, laterally",
+        "Inspects for symmetry with patient standing",
+        "Inspects for scars, deformity, erythema and swelling with patient lying",
+        "Inspects specifically for symmetry of leg length and symmetry of external rotation with patient lying"
+      ]
+    },
+    {
+      "label": "Gait (Hip)",
+      "items": [
+        "Stride length; walking pace",
+        "Symmetry of weight transfer",
+        "Ability to turn around comfortably"
+      ]
+    },
+    {
+      "label": "Hip — Palpation",
+      "items": [
+        "Palpates iliopsoas, rectus femoris, tensor fascia latae",
+        "Palpates gluteal muscles",
+        "Palpates hip joint",
+        "Palpates greater trochanter"
+      ]
+    },
+    {
+      "label": "Hip — Range of Motion (Active and Passive)",
+      "items": [
+        "Assesses hip extension actively with patient standing",
+        "Assesses hip flexion, abduction, adduction actively with patient supine or standing",
+        "Assesses hip flexion, abduction, adduction, internal rotation, external rotation passively with patient supine"
+      ]
+    },
+    {
+      "label": "Hip — Special Tests",
+      "items": [
+        "Performs Trendelenburg test assessing for gluteus medius function"
+      ]
+    },
+    {
+      "label": "Concluding the Examination",
+      "items": [
+        "Thanks patient",
+        "Hand hygiene"
+      ]
+    }
+  ]
+}

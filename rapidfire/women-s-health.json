@@ -1,0 +1,4038 @@
+{
+  "group": "Women's health",
+  "cards": [
+    {
+      "id": "emergency-contraception--ec-most-effective",
+      "group": "Women's health",
+      "cluster": "Emergency contraception",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Unprotected sex 3 days ago, wants the most effective emergency contraception: first-line option?",
+      "items": [
+        {
+          "short": "Copper IUD",
+          "detail": "Insert within 120 hours (5 days) of unprotected sex; also gives ongoing contraception.",
+          "accept": [
+            "Copper intrauterine device",
+            "Cu-IUD",
+            "Copper coil"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "If she declines an IUD, give ulipristal 30 mg (up to 120 h), which beats levonorgestrel 1.5 mg (best within 72 h).",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "http://conditions.health.qld.gov.au/HealthCondition/condition/21/72/44/Emergency-Contraception",
+          "title": "Emergency Contraception",
+          "quote": "A Copper intrauterine device (IUD) is the most effective method of emergency contraception preventing 99% of expected pregnancies if inserted any time within 5 days of having sex."
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2017/october/emergency-contraception-oral-and-intrauterine-opti",
+          "title": "RACGP - Emergency contraception: Oral and intrauterine options",
+          "quote": "UPA is more effective than LNG and can be used up to five days after intercourse. The copper IUD is the most effective method"
+        },
+        {
+          "url": "https://playsafe.health.nsw.gov.au/2023/11/28/what-is-contraception/",
+          "title": "What is contraception? - Play safe, NSW Health",
+          "quote": "A copper IUD can also be used as emergency contraception when inserted in the first 120 hours (5 days) after sex"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "pelvic-inflammatory-disease--pid-outpatient",
+      "group": "Women's health",
+      "cluster": "Pelvic inflammatory disease",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Mild-moderate PID in a non-pregnant woman, likely STI-related, managed as outpatient: first-line antibiotics?",
+      "items": [
+        {
+          "short": "Ceftriaxone",
+          "detail": "500 mg IM (with 2 mL 1% lidocaine) or IV, single dose.",
+          "accept": [
+            "Ceftriaxone IM",
+            "Ceftriaxone IV"
+          ],
+          "dose": {
+            "text": "500 mg IM (with 2 mL 1% lidocaine) or IV, single dose",
+            "quote": "500 mg IM (with 2 mL 1% lidocaine) or IV, single dose",
+            "accept": [
+              "500 mg IM single dose",
+              "500 mg IV once"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Doxycycline",
+          "detail": "100 mg orally twice daily for 14 days.",
+          "accept": [
+            "Doxy"
+          ],
+          "dose": {
+            "text": "100 mg orally twice daily for 14 days",
+            "quote": "100 mg orally twice daily for 14 days",
+            "accept": [
+              "100 mg PO BD for 14 days"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Metronidazole",
+          "detail": "400 mg orally twice daily for 14 days.",
+          "accept": [
+            "Metronidazole oral"
+          ],
+          "dose": {
+            "text": "400 mg orally twice daily for 14 days",
+            "quote": "400 mg orally twice daily for 14 days",
+            "accept": [
+              "400 mg PO BD for 14 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Review in 48-72 hours and admit for IV therapy if not improving; trace and treat partners; in pregnancy swap doxycycline for azithromycin.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/syndromes/pelvic-inflammatory-diseases-pid/",
+          "title": "Pelvic inflammatory diseases (PID)",
+          "quote": "Ceftriaxone 500 mg in 2 mL of 1% lignocaine IMI, or 500 mg IV, stat PLUS Metronidazole 400 mg PO, BD for 14 days PLUS Doxycycline 100 mg PO, BD for 14 days"
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/Reports%20and%20publications/Silverbook/quick-reference-to-sti-management.pdf",
+          "title": "Quick reference to STI management",
+          "quote": "Ceftriaxone 500mg in 2ml of 1% lignocaine intramuscularly, as a single dose PLUS Doxycycline 100mg orally, twice daily for 14 days"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "pre-eclampsia--eclampsia-seizure",
+      "group": "Women's health",
+      "cluster": "Pre-eclampsia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Eclamptic seizure in a pregnant woman: first-line drug?",
+      "items": [
+        {
+          "short": "Magnesium sulfate",
+          "detail": "4 g IV over 15-20 min loading, then 1 g/hour infusion for 24 hours.",
+          "accept": [
+            "MgSO4",
+            "Magnesium",
+            "IV magnesium sulfate"
+          ],
+          "dose": {
+            "text": "4 g IV over 15-20 min loading, then 1 g/hour infusion for 24 hours",
+            "quote": "4 g IV over 15-20 min loading, then 1 g/hour infusion for 24 hours",
+            "accept": [
+              "4 g IV load then 1 g per hour for 24 h",
+              "4 g IV bolus, then 1 g/h infusion for 24 hours"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Monitor reflexes, respiratory rate and urine output for toxicity; calcium gluconate is the antidote; definitive treatment is delivery.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/aa782c004ee49dd483df8fd150ce4f37/Hypertensive+Disorders+in+Pregnancy_PPG_V5_2.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-aa782c004ee49dd483df8fd150ce4f37-ocQEdJI",
+          "title": "South Australian Perinatal Practice Guideline Hypertensive Disorders in Pregnancy",
+          "quote": "intravenous loading dose of 4 g, followed by maintenance at 1g/hour for 24 hours"
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/Magnesium_Sulphate_Eclampsia.pdf",
+          "title": "Magnesium sulphate for eclampsia",
+          "quote": "Give 4g IV over 20 minutes (100mL premixed bag) irrespective of urine output (UO) or creatinine level"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "pre-eclampsia--preeclampsia-prophylaxis",
+      "group": "Women's health",
+      "cluster": "Pre-eclampsia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Pregnant woman at high risk of pre-eclampsia, 12 weeks: first-line prophylactic drug?",
+      "items": [
+        {
+          "short": "Low-dose aspirin",
+          "detail": "150 mg orally at bedtime, start before 16 weeks; stop between 34 and 36 weeks.",
+          "accept": [
+            "Aspirin",
+            "Aspirin 150 mg"
+          ],
+          "dose": {
+            "text": "150 mg orally at bedtime",
+            "quote": "150 mg orally at bedtime",
+            "accept": [
+              "150 mg PO nocte",
+              "150 mg orally at night"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Trap: starting after 16 weeks is much less effective; add calcium if dietary calcium intake is low.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0009/140121/s-hdp.pdf",
+          "title": "Guidelines Supplement: Hypertension and pregnancy",
+          "quote": "Cessation of aspirin between 34 weeks gestation and birth is conditionally recommended."
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/aa782c004ee49dd483df8fd150ce4f37/Hypertensive+Disorders+in+Pregnancy_PPG_V5_2.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-aa782c004ee49dd483df8fd150ce4f37-ocQEdJI",
+          "title": "South Australian Perinatal Practice Guideline Hypertensive Disorders in Pregnancy",
+          "quote": "Women at high risk of preeclampsia should start a daily dose of aspirin (150 mg), available over the counter, before 16 weeks' gestation"
+        },
+        {
+          "url": "https://www1.racgp.org.au/getattachment/9eb67301-5583-420d-8278-3ed40f4a005a/Early-preeclampsia-screening-and-prevention.aspx",
+          "title": "Early preeclampsia screening and prevention",
+          "quote": "should be started on 150 mg. of aspirin at night by 16 weeks of gestation. until 36 weeks of gestation"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "postpartum-haemorrhage--pph-atony",
+      "group": "Women's health",
+      "cluster": "Postpartum haemorrhage",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Primary PPH from uterine atony, fundal massage started: first-line uterotonic?",
+      "items": [
+        {
+          "short": "Oxytocin",
+          "detail": "5 IU slow IV (or 10 IU IM), then infusion 40 IU in 1 L.",
+          "accept": [
+            "IV oxytocin",
+            "Oxytocin infusion"
+          ],
+          "dose": {
+            "text": "5 IU slow IV (or 10 IU IM), then infusion of 40 IU in 1 L",
+            "quote": "5 IU slow IV (or 10 IU IM), then infusion 40 IU in 1 L",
+            "accept": [
+              "5 units slow IV then 40 units in 1 litre infusion",
+              "10 IU IM",
+              "5 IU IV then 40 IU in 1 L"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Next: ergometrine (avoid in hypertension), then carboprost or misoprostol, plus tranexamic acid 1 g IV within 3 hours.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0010/140005/s-pph.pdf",
+          "title": "Guidelines Supplement: Postpartum haemorrhage",
+          "quote": "First line uterotonic treatment for PPH with the use of oxytocin 5–10 IU IV or IM"
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/pphpreventmanage.pdf",
+          "title": "post partum haemorrhage",
+          "quote": "Add 40 units to 1 litre of Normal Saline (Sodium  Chloride 0.9%) and run at 250 mls/hour"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "heavy-menstrual-bleeding--hmb-lng-iud",
+      "group": "Women's health",
+      "cluster": "Heavy menstrual bleeding",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Heavy menstrual bleeding, no structural cause, also wants contraception: first-line treatment?",
+      "items": [
+        {
+          "short": "Levonorgestrel IUD",
+          "detail": "52 mg LNG-IUD; most effective medical therapy for HMB, and also contraceptive.",
+          "accept": [
+            "LNG-IUD",
+            "Hormonal IUD",
+            "Levonorgestrel intrauterine system",
+            "LNG-IUS"
+          ],
+          "dose": {
+            "text": "52 mg levonorgestrel IUD",
+            "quote": "52 mg LNG-IUD",
+            "accept": [
+              "52 mg LNG-IUD",
+              "52 mg levonorgestrel intrauterine device"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Always check FBC/ferritin and exclude pregnancy first; if she declines, offer COC or tranexamic acid/NSAIDs.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/clinical-care-standards/heavy-menstrual-bleeding",
+          "title": "Heavy Menstrual Bleeding Clinical Care Standard",
+          "quote": "currently the most effective medical therapy for heavy menstrual bleeding in women without significant pathology, in addition to its contraceptive action"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/surgical-care/resources/value-based/hysterectomy",
+          "title": "Hysterectomy for heavy menstrual bleeding",
+          "quote": "The levonorgestrel-releasing intrauterine device (LNG-IUD) is the most effective first-line, medical treatment for heavy menstrual bleeding."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "chlamydia--chlamydia-nonpregnant",
+      "group": "Women's health",
+      "cluster": "Chlamydia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Uncomplicated genital chlamydia, non-pregnant adult: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Doxycycline",
+          "detail": "100 mg orally twice daily for 7 days.",
+          "accept": [
+            "Doxy"
+          ],
+          "dose": {
+            "text": "100 mg orally twice daily for 7 days",
+            "quote": "100 mg orally twice daily for 7 days",
+            "accept": [
+              "100 mg PO BD for 7 days",
+              "100 mg oral bd for a week"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Trap: in pregnancy use azithromycin 1 g single dose instead; contact trace partners and retest at 3 months.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.wa.gov.au/Silver-book/Notifiable-infections/Chlamydia",
+          "title": "Chlamydia",
+          "quote": "Doxycycline 100 mg orally, 12-hourly for 7 days This is the preferred treatment"
+        },
+        {
+          "url": "https://www.health.nsw.gov.au/Infectious/factsheets/Pages/chlamydia.aspx",
+          "title": "Fact sheets - Chlamydia fact sheet",
+          "quote": "Treatment is doxycycline 100mg twice a day for 7 days."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "menopause--menopause-vasomotor",
+      "group": "Women's health",
+      "cluster": "Menopause",
+      "kind": "medication",
+      "yield": "high",
+      "question": "52yo with troublesome hot flushes, intact uterus, no contraindications: first-line treatment?",
+      "items": [
+        {
+          "short": "Combined MHT",
+          "detail": "Oestrogen plus progestogen (cyclic if perimenopausal, continuous if postmenopausal); transdermal oestrogen if VTE risk.",
+          "accept": [
+            "Menopausal hormone therapy",
+            "Oestrogen plus progestogen",
+            "HRT",
+            "Combined HRT"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Trap: unopposed oestrogen with an intact uterus causes endometrial hyperplasia; if MHT is contraindicated (e.g. breast cancer), use non-hormonal options.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://ranzcog.edu.au/wp-content/uploads/Managing-Menopausal-Symptoms.pdf?ext=.pdf",
+          "title": "Managing menopausal symptoms C-Gyn 9",
+          "quote": "Progestogen therapy is required for systemic MHT in all women with an intact uterus and may be    cyclical or continuo"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2026/april/demystifying-menopausal-hormone-therapy-prescribin",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "MHT comprises systemic oestrogen, and for those with an intact uterus, a progestogen."
+        },
+        {
+          "url": "https://menopause.org.au/hp/information-sheets/perimenopause",
+          "title": "Perimenopause or Menopausal Transition - Australasian Menopause Society",
+          "quote": "For those with an intact uterus, MHT is prescribed in a cyclical or sequential regime in the perimenopause"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "severe-hypertension-in-pregnancy--severe-htn-pregnancy-acute",
+      "group": "Women's health",
+      "cluster": "Severe hypertension in pregnancy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Pregnant at 34 weeks, BP sustained at 170/115: first-line drug to lower BP acutely?",
+      "items": [
+        {
+          "short": "IV labetalol",
+          "detail": "Labetalol 20–40 mg IV bolus over 2 min, repeat every 10–15 min; initial target BP below 160/110.",
+          "accept": [
+            "Labetalol"
+          ],
+          "dose": {
+            "text": "20–40 mg IV bolus over 2 min, repeat every 10–15 min",
+            "quote": "Labetalol 20–40 mg IV bolus over 2 min, repeat every 10–15 min",
+            "accept": [
+              "20 to 40 mg IV over 2 minutes, repeated every 10 to 15 minutes",
+              "20-40 mg IV bolus, repeat q10-15 min"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Nifedipine",
+              "accept": [
+                "Oral nifedipine",
+                "Nifedipine"
+              ],
+              "dose": null
+            },
+            {
+              "name": "Hydralazine",
+              "accept": [
+                "IV hydralazine",
+                "Hydralazine"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Also give magnesium sulfate for seizure prophylaxis if severe pre-eclampsia, and remember delivery is the definitive treatment.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0034/139948/g-hdp.pdf",
+          "title": "Maternity and Neonatal Clinical Guideline Queensland Health",
+          "quote": "Labetalol 20–40 mg IV bolus over 2 minutes,. every 10–15 minutes."
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0009/140121/s-hdp.pdf",
+          "title": "Guidelines Supplement: Hypertension and pregnancy",
+          "quote": "Short acting agents such as intravenous (IV) hydralazine, IV labetalol, oral immediate release (IR) nifedipine or IV diazoxide should be used in managing acute hypertension."
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0016/140821/ed-hdp.pdf",
+          "title": "Queensland Health Queensland Health Queensland Clinical Guidelines",
+          "quote": "Treat to target BP < 160/110 mmHg"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "ectopic-pregnancy--ectopic-stable-methotrexate",
+      "group": "Women's health",
+      "cluster": "Ectopic pregnancy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Stable, unruptured ectopic, low beta-hCG, no fetal cardiac activity, reliable follow-up: first-line medical treatment?",
+      "items": [
+        {
+          "short": "Methotrexate",
+          "detail": "Methotrexate 50 mg/m² IM single dose; check beta-hCG on days 4 and 7.",
+          "accept": [
+            "IM methotrexate",
+            "Methotrexate injection"
+          ],
+          "dose": {
+            "text": "50 mg/m² IM, single dose",
+            "quote": "Methotrexate 50 mg/m² IM single dose",
+            "accept": [
+              "50 mg per square metre IM once"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If beta-hCG falls less than 15% from day 4 to 7, repeat the dose or operate; a ruptured or unstable ectopic needs urgent laparoscopic salpingectomy.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/methotrexectopic.pdf",
+          "title": "Methotrexate for ectopic pregnancy",
+          "quote": "Calculate the dose of methotrexate (50mg/m^2) and prescribe on the NIMC as a stat intramuscular injection"
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Early-Pregnancy-Complications.pdf?thn=0",
+          "title": "Early Pregnancy Complications",
+          "quote": "On Days 4 and 7, a serum β-hCG concentration is checked and if the decrease in s erum β-hCG is less than 15 percent"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "rh-d-negative-pregnancy--rhd-neg-28wk-prophylaxis",
+      "group": "Women's health",
+      "cluster": "Rh D-negative pregnancy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Rh D-negative, non-sensitised woman at 28 weeks: routine prophylaxis?",
+      "items": [
+        {
+          "short": "Anti-D immunoglobulin",
+          "detail": "Rh D immunoglobulin 625 IU IM at 28 and 34 weeks, then within 72 h of birth if baby Rh D positive.",
+          "accept": [
+            "Anti-D",
+            "Rh D immunoglobulin",
+            "RhD immunoglobulin",
+            "Anti-D injection"
+          ],
+          "dose": {
+            "text": "625 IU IM at 28 and 34 weeks",
+            "quote": "Rh D immunoglobulin 625 IU IM at 28 and 34 weeks",
+            "accept": [
+              "625 units IM at 28 and 34 weeks",
+              "625 IU IM at 28 weeks and again at 34 weeks"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Trap: anti-D is also needed within 72 h of any sensitising event, such as antepartum bleeding, abdominal trauma or ECV.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://pch.health.wa.gov.au/-/media/Files/Corporate/general-documents/Patient-blood-management/Guidelines-for-use-of-RhD-Immunoglobulin-in-pregnant-women-formerly-Anti-D.doc",
+          "title": "Guidelines for the use of RhD Immunoglobulin in pregnant women",
+          "quote": "RhD immunoglobulin 625 IU should be administered at 28 and 34 weeks gestation to all RhD negative women who have no preformed anti-D antibodies."
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/1d9012804ee1d743ac48add150ce4f37/Anti-D+prophylaxis+PPG_v_5.0_.pdf?MOD=AJPERES",
+          "title": "South Australian Perinatal Practice Guideline Anti-D Prophylaxis",
+          "quote": "Rh(D) Immunoglobulin-VF 625 International Units should be administered within 72 hours postbirth unless the cord blood group is RhD Negative."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "preconception-care--preconception-supplements",
+      "group": "Women's health",
+      "cluster": "Preconception care",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Woman planning pregnancy, no increased neural tube defect risk: recommended supplements?",
+      "items": [
+        {
+          "short": "Folic acid",
+          "detail": "Folic acid 0.5 mg daily from at least 1 month before conception until 12 weeks.",
+          "accept": [
+            "Folate",
+            "Low-dose folic acid"
+          ],
+          "dose": {
+            "text": "0.5 mg daily from at least 1 month before conception until 12 weeks",
+            "quote": "Folic acid 0.5 mg daily from at least 1 month before conception until 12 weeks",
+            "accept": [
+              "0.5 mg orally daily until 12 weeks"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Iodine",
+          "detail": "Iodine 150 micrograms daily through pregnancy and breastfeeding.",
+          "accept": [
+            "Iodine supplement",
+            "Potassium iodide"
+          ],
+          "dose": {
+            "text": "150 micrograms daily through pregnancy and breastfeeding",
+            "quote": "Iodine 150 micrograms daily through pregnancy and breastfeeding",
+            "accept": [
+              "150 mcg daily"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Use folic acid 5 mg if there is a previous NTD, antiepileptic use, diabetes or BMI over 30; check with a doctor before iodine if pre-existing thyroid disease.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/preventive-activities-in-general-practice/reproductive-and-womens-health/preconception",
+          "title": "RACGP - Preconception",
+          "quote": "Folic acid supplementation, at least 0.4 mg daily, should be taken, for a minimum of one (1) month before conception"
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Mothersafe/documents/VitaminsmineralspandbupdateSept19.pdf",
+          "title": "Vitamins and Minerals in Pregnancy and Breastfeeding",
+          "quote": "In Australia, supplementation is usually with at least 500mcg (0.5mg) per day of folic acid"
+        },
+        {
+          "url": "https://ranzcog.edu.au/wp-content/uploads/Planning-for-Pregnancy.pdf",
+          "title": "RANZCOG © 07|2016 Planning for Pregnancy",
+          "quote": "An iodine supplementation of 150mcg per day is also recommended pre-pregnancy, during pregnancy and while breastfeeding"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "menopause--menopause-post-hysterectomy",
+      "group": "Women's health",
+      "cluster": "Menopause",
+      "kind": "medication",
+      "yield": "high",
+      "question": "51yo with troublesome hot flushes, previous hysterectomy, no contraindications: first-line treatment?",
+      "items": [
+        {
+          "short": "Oestrogen-only MHT",
+          "detail": "For example a transdermal oestradiol patch or gel; no progestogen needed without a uterus.",
+          "accept": [
+            "Oestrogen-only HRT",
+            "Oestradiol alone",
+            "Unopposed oestrogen",
+            "Estrogen-only therapy"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Classic trap: progestogen is only needed to protect an intact uterus; prefer transdermal if VTE risk is raised.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://hub.menopause.org.au/Play?pId=45753683-d0ca-44da-b396-6ffc24697964",
+          "title": "Oestrogen Only Menopausal Hormone Therapy",
+          "quote": "Oestrogen only therapy should be prescribed to women who have had a hysterectomy."
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Menopause.pdf?thn=0",
+          "title": "Menopause and menopausal symptoms",
+          "quote": "Unless hysterectomy has been performed, estrogen should be given in combination with progesterone"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "polycystic-ovary-syndrome--pcos-hirsutism-coc",
+      "group": "Women's health",
+      "cluster": "Polycystic ovary syndrome",
+      "kind": "medication",
+      "yield": "high",
+      "question": "PCOS with irregular cycles and hirsutism, not trying to conceive, lifestyle measures underway: first-line drug?",
+      "items": [
+        {
+          "short": "Combined oral contraceptive",
+          "detail": "Regulates cycles, protects the endometrium and reduces androgenic symptoms; check for COC contraindications.",
+          "accept": [
+            "COC",
+            "COCP",
+            "Combined pill",
+            "The pill"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "If hirsutism persists after 6 months, add an anti-androgen such as spironolactone with reliable contraception; metformin is for metabolic features.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/afp/2012/october/polycystic-ovary-syndrome",
+          "title": "RACGP - Polycystic ovary syndrome - An update",
+          "quote": "The COCP is first line medical therapy with no clear evidence to support the benefit of any particular COCP."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/5fd73f33-9d9b-42b3-9dce-91ef1d1b8ab4/Polycystic-ovary-syndrome.aspx",
+          "title": "Reproductive health Jacqueline Boyle Helena J Teede Polycystic ovary syndrome",
+          "quote": "The combined oral contraceptive pill (COCP) is effective in achieving menstrual cycle regularity"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "gonorrhoea--gonorrhoea-uncomplicated",
+      "group": "Women's health",
+      "cluster": "Gonorrhoea",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Uncomplicated urogenital gonorrhoea, non-pregnant adult: first-line treatment?",
+      "items": [
+        {
+          "short": "Ceftriaxone IM",
+          "detail": "Ceftriaxone 500 mg IM in 2 mL 1% lidocaine, single dose.",
+          "accept": [
+            "Ceftriaxone",
+            "IM ceftriaxone"
+          ],
+          "dose": {
+            "text": "500 mg IM (in 2 mL 1% lidocaine), single dose",
+            "quote": "Ceftriaxone 500 mg IM in 2 mL 1% lidocaine, single dose",
+            "accept": [
+              "500 mg IM stat"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Azithromycin",
+          "detail": "Azithromycin 1 g orally, single dose, given together with ceftriaxone.",
+          "accept": [
+            "Oral azithromycin"
+          ],
+          "dose": {
+            "text": "1 g orally, single dose",
+            "quote": "Azithromycin 1 g orally, single dose",
+            "accept": [
+              "1 g PO stat"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Do contact tracing and a test of cure; never use ciprofloxacin empirically because of widespread resistance.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/gonorrhoea/",
+          "title": "Gonorrhoea",
+          "quote": "Ceftriaxone 500 mg IMI, stat. in 2 mL 1% lignocaine PLUS Azithromycin 1 g PO, stat."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "antenatal-vaccination--antenatal-dtpa",
+      "group": "Women's health",
+      "cluster": "Antenatal vaccination",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Routine antenatal care: which vaccine is recommended in every pregnancy, ideally between 20 and 32 weeks?",
+      "items": [
+        {
+          "short": "dTpa",
+          "detail": "Single IM dose of dTpa each pregnancy, ideally at 20–32 weeks, even if recently vaccinated.",
+          "accept": [
+            "Pertussis vaccine",
+            "Whooping cough vaccine",
+            "Diphtheria-tetanus-acellular pertussis vaccine"
+          ],
+          "dose": {
+            "text": "Single IM dose each pregnancy, ideally at 20–32 weeks",
+            "quote": "Single IM dose of dTpa each pregnancy, ideally at 20–32 weeks",
+            "accept": [
+              "One IM dose every pregnancy at 20-32 weeks",
+              "single intramuscular dose each pregnancy"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Also offer influenza vaccine at any stage and RSV vaccine at 28–36 weeks; live vaccines (MMR, varicella) are contraindicated in pregnancy.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://immunisationhandbook.health.gov.au/contents/vaccination-for-special-risk-groups/vaccination-for-women-who-are-planning-pregnancy-pregnant-or-breastfeeding",
+          "title": "Vaccination for women who are planning pregnancy, pregnant or breastfeeding",
+          "quote": "Recommended as a single dose between mid 2nd trimester and early 3rd trimester of each pregnancy (ideally at 20–32 weeks)"
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/contents/vaccine-preventable-diseases/pertussis-whooping-cough",
+          "title": "Pertussis (whooping cough)",
+          "quote": "The optimal time for pertussis vaccination in pregnancy is between 20 and 32 weeks gestation."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "chlamydia-in-pregnancy--chlamydia-pregnancy",
+      "group": "Women's health",
+      "cluster": "Chlamydia in pregnancy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Uncomplicated genital chlamydia in a pregnant woman: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Azithromycin",
+          "detail": "1 g orally, single dose; test of cure 4 weeks later in pregnancy",
+          "accept": [
+            "Oral azithromycin",
+            "Azithromycin single dose"
+          ],
+          "dose": {
+            "text": "1 g orally, single dose",
+            "quote": "1 g orally, single dose",
+            "accept": [
+              "1 g PO stat"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Classic trap: doxycycline (non-pregnant first-line) is contraindicated in pregnancy; still do partner notification and retest at 3 months.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Sexually-Transmitted-Infections-Chlamydia-in-Pregnancy.pdf?thn=0",
+          "title": "Sexually Transmitted Infections: Chlamydia in Pregnancy",
+          "quote": "Azithromycin 1g orally, as a single dose. This is the preferred option and is considered safe to use in pregnancy."
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/Reports-and-publications/Silverbook/quick-reference-to-sti-management.pdf",
+          "title": "Infection First line treatment Quick guide to STI and BBV management 2026",
+          "quote": "Pregnant people Azithromycin 1 g orally, as a single dose"
+        },
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/chlamydia/",
+          "title": "Chlamydia",
+          "quote": "Test of cure by nucleic acid amplification test (NAAT) in these situations should be performed no earlier than 4 weeks after treatment is completed"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "primary-dysmenorrhoea--primary-dysmenorrhoea",
+      "group": "Women's health",
+      "cluster": "Primary dysmenorrhoea",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Primary dysmenorrhoea in a young woman, no contraception wanted: first-line drug?",
+      "items": [
+        {
+          "short": "NSAID",
+          "detail": "e.g. ibuprofen 400 mg orally TDS with food, regularly, ideally starting 1-2 days before menses",
+          "accept": [
+            "Ibuprofen",
+            "Naproxen",
+            "Mefenamic acid",
+            "Non-steroidal anti-inflammatory"
+          ],
+          "dose": {
+            "text": "Ibuprofen 400 mg orally three times daily with food",
+            "quote": "ibuprofen 400 mg orally TDS with food",
+            "accept": [
+              "ibuprofen 400 mg PO TDS",
+              "400 mg ibuprofen three times a day with food"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If NSAIDs fail over about 3 cycles, add a hormonal option such as the combined pill; refractory pain warrants assessment for endometriosis.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2024/january-february/dysmenorrhea",
+          "title": "Dysmenorrhea: An update on primary healthcare ...",
+          "quote": "They are considered the first-line therapy for primary dysmenorrhoea."
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0035/1474757/g-paed-menstruation.pdf",
+          "title": "Queensland Health Clinical Excellence Queensland",
+          "quote": "NSAIDs are preferred first line analgesics (per oral or per rectum)"
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Pain-Acute-on-Chronic-Pelvic-Pain-Management.pdf?thn=0",
+          "title": "KEMH Pain: Acute on Chronic Pelvic Pain Management",
+          "quote": "NSAID e.g. Ibuprofen 400mg PO TDS or mefenamic acid (e.g. Ponstan) 250mg PO TDS"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "bacterial-vaginosis--bacterial-vaginosis",
+      "group": "Women's health",
+      "cluster": "Bacterial vaginosis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Symptomatic bacterial vaginosis, non-pregnant woman: first-line treatment?",
+      "items": [
+        {
+          "short": "Metronidazole",
+          "detail": "400 mg orally twice daily for 7 days",
+          "accept": [
+            "Oral metronidazole"
+          ],
+          "dose": {
+            "text": "400 mg orally twice daily for 7 days",
+            "quote": "400 mg orally twice daily for 7 days",
+            "accept": [
+              "400 mg PO BD for 7 days",
+              "400 mg oral bd for a week"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Metronidazole vaginal gel",
+              "accept": [
+                "Metronidazole vaginal gel"
+              ],
+              "dose": {
+                "text": "0.75% gel 5 g intravaginally at night for 5 nights",
+                "quote": "Metronidazole 0.75% gel 5 g, intravaginally nocte for 5 nights",
+                "accept": []
+              }
+            },
+            {
+              "name": "Clindamycin vaginal cream",
+              "accept": [
+                "Clindamycin vaginal cream"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Recurrence is common (over half within a year), so reassess and consider extended suppressive vaginal metronidazole if it keeps returning.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/bacterial-vaginosis/",
+          "title": "Bacterial vaginosis",
+          "quote": "Metronidazole 400 mg PO, BD with food for 7 days. OR Metronidazole 0.75% gel 5 g, intravaginally nocte for 5 nights"
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/Reports-and-publications/Silverbook/quick-reference-to-sti-management.pdf",
+          "title": "Infection First line treatment Quick guide to STI and BBV management 2026",
+          "quote": "Metronidazole 400 mg orally, 12-hourly with food for 7 days"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "genital-herpes--first-episode-genital-herpes",
+      "group": "Women's health",
+      "cluster": "Genital herpes",
+      "kind": "medication",
+      "yield": "high",
+      "question": "First episode of genital herpes in an adult, non-pregnant: first-line drug?",
+      "items": [
+        {
+          "short": "Valaciclovir",
+          "detail": "500 mg orally twice daily for 5-10 days; start before swab results",
+          "accept": [
+            "Oral valaciclovir"
+          ],
+          "dose": {
+            "text": "500 mg orally twice daily for 5-10 days",
+            "quote": "500 mg orally twice daily for 5-10 days",
+            "accept": [
+              "500 mg PO BD for 5 to 10 days",
+              "500 mg oral bd 5-10 days"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Aciclovir",
+              "accept": [
+                "Aciclovir"
+              ],
+              "dose": {
+                "text": "400 mg orally three times daily for 5-10 days",
+                "quote": "Aciclovir 400mg PO, TDS for 5 -10 days",
+                "accept": []
+              }
+            }
+          ]
+        }
+      ],
+      "explanation": "Don't wait for the PCR to treat; for frequent recurrences offer daily suppressive therapy, and add analgesia and salt baths for symptoms.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/genital-herpes-simplex-virus-hsv/",
+          "title": "Genital herpes simplex virus (HSV)",
+          "quote": "Initial episode | Valaciclovir 500mg PO, BD for 5 -10 days | Aciclovir 400mg PO, TDS for 5 -10 days"
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/Reports-and-publications/Silverbook/quick-reference-to-sti-management.pdf",
+          "title": "Infection First line treatment Quick guide to STI and BBV management 2026",
+          "quote": "Herpes Valaciclovir 500 mg orally, 12-hourly for 5 to 10 days"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "lactational-mastitis--lactational-mastitis",
+      "group": "Women's health",
+      "cluster": "Lactational mastitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Lactational mastitis not settling after 24 hours of conservative measures, no penicillin allergy: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Dicloxacillin",
+          "detail": "500 mg orally 6-hourly for 5 days; keep breastfeeding",
+          "accept": [
+            "Oral dicloxacillin"
+          ],
+          "dose": {
+            "text": "500 mg orally 6-hourly for 5 days",
+            "quote": "500 mg orally 6-hourly for 5 days",
+            "accept": [
+              "500 mg PO QID for 5 days",
+              "500 mg orally four times daily for 5 days",
+              "500 mg q6h for 5 days"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Flucloxacillin",
+              "accept": [
+                "Flucloxacillin",
+                "Oral flucloxacillin"
+              ],
+              "dose": {
+                "text": "500 mg orally 6-hourly",
+                "quote": "Flucloxacillin or Dicloxacillin 500mg orally, 6-hourly",
+                "accept": []
+              }
+            }
+          ]
+        }
+      ],
+      "explanation": "Trap: stopping breastfeeding worsens it, so keep emptying the breast; a fluctuant tender lump needs ultrasound to look for an abscess.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/getattachment/ccf54e89-7e44-409a-afa9-c14f1bb40639/Lactational-mastitis-and-breast-abscess.aspx",
+          "title": "clinical Lactational mastitis and breast abscess",
+          "quote": "Flucloxacillin or dicloxacillin 500 mg qid for at least 5 days"
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/antiguideobstetrics.pdf",
+          "title": "Antimicrobial Guideline - Obstetrics",
+          "quote": "Oral treatment Flucloxacillin or Dicloxacillin 500mg orally, 6-hourly"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "termination-of-pregnancy--medical-termination-early",
+      "group": "Women's health",
+      "cluster": "Termination of pregnancy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Wants medical termination at 7 weeks, intrauterine pregnancy confirmed: first-line regimen?",
+      "items": [
+        {
+          "short": "Mifepristone",
+          "detail": "200 mg orally first",
+          "accept": [
+            "RU-486"
+          ],
+          "dose": {
+            "text": "200 mg orally",
+            "quote": "200 mg orally first",
+            "accept": [
+              "200 mg PO",
+              "200 mg orally, single dose first"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Misoprostol",
+          "detail": "800 micrograms buccally 24-48 hours after mifepristone",
+          "accept": [
+            "Prostaglandin analogue misoprostol"
+          ],
+          "dose": {
+            "text": "800 micrograms buccally 24-48 hours after mifepristone",
+            "quote": "800 micrograms buccally 24-48 hours after mifepristone",
+            "accept": [
+              "800 mcg buccal 24 to 48 h after mifepristone"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Exclude ectopic before starting, address Rh D status, and confirm completion with follow-up (serum beta-hCG or low-sensitivity urine test).",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://ranzcog.edu.au/wp-content/uploads/Clinical-Guideline-Abortion-Care.pdf",
+          "title": "RANZCOG Clinical Guideline Abortion Care",
+          "quote": "the recommended regimen comprises mifepristone 200 mg orally followed 24-48 hours later by misoprostol 800 mcg by buccal, sublingual or vaginal route"
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Corp/Documents/Health-for/Abortion/Abortion-care-clinical-guidelines.pdf",
+          "title": "Western Australian Abortion Care Clinical Guidelines (March 2025)",
+          "quote": "Day 1: Mifepristone 200 mg oral   Day 2: 24 to 48 hours after mifepristone:  o Misoprostol 800 micrograms vaginal, sublingual, or buccal."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "group-b-streptococcus-in-pregnancy--gbs-intrapartum",
+      "group": "Women's health",
+      "cluster": "Group B streptococcus in pregnancy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Known GBS carrier, now in labour at term, no penicillin allergy: first-line intrapartum prophylaxis?",
+      "items": [
+        {
+          "short": "IV benzylpenicillin",
+          "detail": "3 g IV loading, then 1.8 g IV 4-hourly until birth",
+          "accept": [
+            "Benzylpenicillin",
+            "Penicillin G",
+            "Intravenous penicillin"
+          ],
+          "dose": {
+            "text": "3 g IV loading, then 1.8 g IV 4-hourly until birth",
+            "quote": "3 g IV loading, then 1.8 g IV 4-hourly until birth",
+            "accept": [
+              "3 g IV load then 1.8 g IV every 4 hours until delivery",
+              "3 g IV then 1.8 g q4h"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Aim for at least 4 hours before birth; a non-severe penicillin allergy is covered with cefazolin instead.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0026/626732/g-gbs.pdf",
+          "title": "Queensland Clinical Guidelines Maternity and Neonatal Clinical Guideline",
+          "quote": "Benzylpenicillin 3 g IV loading dose at the onset of labour"
+        },
+        {
+          "url": "https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/maternity/group-b-streptococcus-gbs-screening-and-management",
+          "title": "Group B streptococcus (GBS)",
+          "quote": "IV Benzylpenicillin 3 g loading dose  then  - IV Benzylpenicillin 1.8 g every four hours until birth."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "vaginal-atrophy-menopause--genitourinary-syndrome-menopause",
+      "group": "Women's health",
+      "cluster": "Vaginal atrophy (menopause)",
+      "kind": "medication",
+      "yield": "core",
+      "question": "62yo with vaginal dryness and dyspareunia only, no hot flushes, moisturisers ineffective: first-line treatment?",
+      "items": [
+        {
+          "short": "Vaginal oestrogen",
+          "detail": "Low-dose oestriol vaginal cream or pessary nightly 2 weeks, then twice weekly",
+          "accept": [
+            "Topical vaginal oestrogen",
+            "Oestriol cream",
+            "Oestriol pessary",
+            "Vaginal oestradiol pessary",
+            "Vaginal estrogen"
+          ],
+          "dose": {
+            "text": "Low-dose oestriol vaginal cream or pessary nightly for 2 weeks, then twice weekly",
+            "quote": "Low-dose oestriol vaginal cream or pessary nightly 2 weeks, then twice weekly",
+            "accept": [
+              "oestriol vaginally every night for 2 weeks then twice a week",
+              "low-dose vaginal oestriol nightly 2 weeks, then twice weekly maintenance"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Low-dose vaginal oestrogen doesn't need a progestogen for endometrial protection, but any postmenopausal bleeding needs investigation.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.menopause.org.au/hp/information-sheets/ams-guide-to-mht-hrt-doses",
+          "title": "AMS Guide to MHT/HRT Doses - Australia",
+          "quote": "0.5mg oestriol = 1 application; daily for first 14 days, then twice weekly ongoing"
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Estrogen---Oestrogen---Vaginal.pdf?thn=0",
+          "title": "ADULT MEDICATION GUIDELINE Estrogen - Vaginal Scope (Staff): All WNHS Staff",
+          "quote": "Loading dose: ONE applicatorful (0.5mg) at night for 2 weeks"
+        },
+        {
+          "url": "https://australianprescriber.tg.org.au/articles/prescribing-and-the-menopause-regimens-for-hormone-replacement-therapy.html",
+          "title": "Prescribing and the menopause: Regimens for hormone replacement therapy",
+          "quote": "This is appropriate therapy for a woman with isolated atrophic urogenital symptoms."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "pcos--pcos-anovulatory-infertility-ovulation-induction",
+      "group": "Women's health",
+      "cluster": "PCOS",
+      "kind": "medication",
+      "yield": "high",
+      "question": "PCOS with anovulatory infertility, trying to conceive, lifestyle measures underway, other causes excluded: first-line drug for ovulation induction?",
+      "items": [
+        {
+          "short": "Letrozole",
+          "detail": "2.5 mg orally daily for 5 days from cycle day 3-5, titrated; off-label, specialist-guided with cycle monitoring.",
+          "accept": [
+            "Aromatase inhibitor",
+            "Letrozole ovulation induction"
+          ],
+          "dose": {
+            "text": "2.5 mg orally daily for 5 days from cycle day 3-5",
+            "quote": "2.5 mg orally daily for 5 days from cycle day 3-5",
+            "accept": [
+              "2.5 mg once daily for 5 days starting day 3 to 5"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Clomifene (± metformin) is the alternative, with gonadotrophins or laparoscopic ovarian drilling then IVF if induction fails; the classic trap is the COCP, which treats PCOS symptoms but prevents conception.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://gplearning.racgp.org.au/Content/2022/check/2022/594June.pdf",
+          "title": "www.racgp.org.au/check Unit 594 June 2022 Fertility and preconception",
+          "quote": "Currently, letrozole is considered first-line pharmacological treatment for women with PCOS and anovulatory infertility."
+        },
+        {
+          "url": "https://gplearning.racgp.org.au/Content/2022/check/2022/594June.pdf",
+          "title": "www.racgp.org.au/check Unit 594 June 2022 Fertility and preconception",
+          "quote": "she undergoes ovulation induction with letrozole, starting on 2.5 mg on days 3–7 of her cycle."
+        },
+        {
+          "url": "https://www1.racgp.org.au/newsgp/clinical/pcos-guidelines-shine-light-on-neglected-condition",
+          "title": "newsGP - PCOS guidelines shine light on 'neglected' condition",
+          "quote": "There are highly effective treatments such as letrozole that are available as ovulation inducers."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "dicloxacillin--reverse",
+      "group": "Women's health",
+      "cluster": "Dicloxacillin",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Dicloxacillin: what is it used for?",
+      "items": [
+        {
+          "short": "Lactational mastitis",
+          "detail": "Used if not settling after 12–24 hours of conservative measures. Breastfeeding can continue.",
+          "accept": [
+            "Mastitis",
+            "Breast infection",
+            "Puerperal mastitis"
+          ]
+        },
+        {
+          "short": "Cellulitis",
+          "detail": "Covers Staph aureus and Strep pyogenes in mild–moderate cellulitis (cefalexin is an alternative).",
+          "accept": [
+            "Skin infection",
+            "Erysipelas"
+          ]
+        },
+        {
+          "short": "Impetigo (extensive)",
+          "detail": "Oral therapy if impetigo is widespread or topical treatment fails.",
+          "accept": [
+            "School sores"
+          ]
+        },
+        {
+          "short": "Wound infections",
+          "detail": "Staphylococcal infection of traumatic or surgical wounds.",
+          "accept": [
+            "Infected wound",
+            "Surgical site infection"
+          ]
+        },
+        {
+          "short": "Boils/abscesses",
+          "detail": "Adjunct to incision and drainage when there is surrounding cellulitis or systemic features.",
+          "accept": [
+            "Furuncles",
+            "Skin abscess",
+            "Carbuncles"
+          ]
+        },
+        {
+          "short": "Staph bone/joint infection step-down",
+          "detail": "Oral step-down after IV flucloxacillin for MSSA osteomyelitis or septic arthritis.",
+          "accept": [
+            "Osteomyelitis",
+            "Septic arthritis",
+            "MSSA infection"
+          ]
+        }
+      ],
+      "explanation": "Dicloxacillin is an oral anti-staphylococcal penicillin for MSSA/strep skin and soft tissue infections; take it on an empty stomach and avoid in penicillin allergy.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.nps.org.au/assets/medicines/6fdeff1b-bf05-4e5f-805b-a53300fea657.pdf",
+          "title": "DICLOXSIG dicloxacillin sodium Consumer Medicine Information DICLOXSIG",
+          "quote": "These infections may affect the skin and skin structure, bones (osteomyelitis), the joints, or the chest (pneumonia)."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/ccf54e89-7e44-409a-afa9-c14f1bb40639/Lactational-mastitis-and-breast-abscess.aspx",
+          "title": "clinical Lactational mastitis and breast abscess",
+          "quote": "Flucloxacillin or dicloxacillin 500 mg qid for at least 5 days."
+        },
+        {
+          "url": "https://www.health.vic.gov.au/sites/default/files/2025-12/protocol-for-management-of-impetigo-december-2025.pdf",
+          "title": "OFFICIAL Protocol for Management of Impetigo",
+          "quote": "Empirical treatment for extensive non-bullous non-recurrent impetigo"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Dicloxacillin",
+      "source_checked": true
+    },
+    {
+      "id": "hydralazine--reverse",
+      "group": "Women's health",
+      "cluster": "Hydralazine",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Hydralazine: what is it used for?",
+      "items": [
+        {
+          "short": "Severe hypertension in pregnancy",
+          "detail": "IV for BP ≥160/110 in pre-eclampsia or postpartum; alternatives labetalol or oral nifedipine.",
+          "accept": [
+            "Pre-eclampsia hypertension",
+            "Acute severe hypertension in pregnancy",
+            "Postpartum severe hypertension"
+          ]
+        },
+        {
+          "short": "HFrEF with isosorbide dinitrate",
+          "detail": "When ACE inhibitor/ARB/ARNI not tolerated, or added in persistent symptoms (e.g. African descent).",
+          "accept": [
+            "Heart failure",
+            "Hydralazine-nitrate combination"
+          ]
+        },
+        {
+          "short": "Resistant hypertension",
+          "detail": "Oral add-on vasodilator when other agents fail; give with beta-blocker and diuretic.",
+          "accept": [
+            "Refractory hypertension",
+            "Hard-to-control hypertension"
+          ]
+        }
+      ],
+      "explanation": "Hydralazine is a direct arteriolar vasodilator whose main modern use is acute severe hypertension in pregnancy; expect reflex tachycardia and headache.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.tga.gov.au/resources/section-19a-approvals/hydrapres-hydralazine-hydrochloride-20mg-powder-injectable-solution-ampoules-spain",
+          "title": "HYDRAPRES hydralazine hydrochloride 20mg powder for injectable solution ampoules (Spain)",
+          "quote": "Hypertensive crises, especially during late pregnancy (pre-eclampsia and eclampsia)."
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0033/961467/heart-failure-guidelines-2018.pdf",
+          "title": "National Heart Foundation of Australia and Cardiac Society of Australia and New Zealand: Heart Failure in Australia 2018",
+          "quote": "Hydralazine plus nitrates may be considered in black patients of African descent with HFrEF"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/alphapress-tablets",
+          "title": "Alphapress",
+          "quote": "ALPHAPRESS is used to lower high blood pressure, also known as hypertension."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Hydralazine",
+      "source_checked": true
+    },
+    {
+      "id": "levonorgestrel--reverse",
+      "group": "Women's health",
+      "cluster": "Levonorgestrel",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Levonorgestrel: what is it used for?",
+      "items": [
+        {
+          "short": "Heavy menstrual bleeding",
+          "detail": "The 52 mg LNG-IUD is first-line when there is no structural cause, especially if contraception is also wanted.",
+          "accept": [
+            "Menorrhagia",
+            "HMB",
+            "Mirena for heavy periods"
+          ]
+        },
+        {
+          "short": "Contraception",
+          "detail": "Available as LNG-IUD (52 mg or 19.5 mg), progestogen-only pill, or in combined oral contraceptives.",
+          "accept": [
+            "Birth control",
+            "Hormonal IUD",
+            "Mini-pill"
+          ]
+        },
+        {
+          "short": "Emergency contraception",
+          "detail": "Single 1.5 mg oral dose as soon as possible. Approved within 72 h, ineffective after 96 h. Available from pharmacists.",
+          "accept": [
+            "Morning-after pill",
+            "Postcoital contraception",
+            "Emergency contraceptive pill",
+            "ECP"
+          ]
+        },
+        {
+          "short": "Endometrial protection in MHT",
+          "detail": "The 52 mg LNG-IUD supplies the progestogen for women with a uterus taking oestrogen.",
+          "accept": [
+            "Progestogen component of HRT",
+            "Endometrial protection with oestrogen"
+          ]
+        },
+        {
+          "short": "Dysmenorrhoea/endometriosis pain",
+          "detail": "The LNG-IUD reduces menstrual pain and endometriosis-associated pain.",
+          "accept": [
+            "Painful periods",
+            "Endometriosis",
+            "Period pain"
+          ]
+        }
+      ],
+      "explanation": "Levonorgestrel spans the LNG-IUD (heavy bleeding, contraception, MHT endometrial protection) and the single-dose oral emergency contraceptive.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://nps.org.au/medical-info/medicine-finder/mirena-intrauterine-device",
+          "title": "Mirena - NPS MedicineWise",
+          "quote": "Mirena may be used as a long term and reversible method of contraception, for the treatment of excessive menstrual bleeding (menorrhagia)"
+        },
+        {
+          "url": "https://australianprescriber.tg.org.au/articles/emergency-contraception-an-overview.html",
+          "title": "Emergency contraception: an overview - Australian Prescriber",
+          "quote": "Efficacy decreases rapidly with delayed administration, and it is ineffective if taken after 96 hours."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/0c97c319-8477-4b11-877f-d8a451b9d40c/attachment.aspx",
+          "title": "Why aren't IUDs used more often in Australia?",
+          "quote": "the management of other menstrual complaints such as dysmenorrhoea 14 and endometriosis, and in the provision of endometrial protection"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Levonorgestrel",
+      "source_checked": true
+    },
+    {
+      "id": "flucloxacillin--reverse",
+      "group": "Women's health",
+      "cluster": "Flucloxacillin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Flucloxacillin: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Cellulitis and skin infections",
+          "detail": "Covers Staph aureus and streptococci, e.g. cellulitis, wound infections and extensive impetigo.",
+          "accept": [
+            "Skin and soft tissue infection",
+            "Wound infection",
+            "SSTI"
+          ]
+        },
+        {
+          "short": "Lactational mastitis",
+          "detail": "If not settling within 12–24 hours of conservative measures or systemically unwell; continue breastfeeding.",
+          "accept": [
+            "Mastitis",
+            "Breast infection"
+          ]
+        },
+        {
+          "short": "Septic arthritis",
+          "detail": "High-dose IV empirical therapy in a native joint after aspiration if no MRSA risk.",
+          "accept": [
+            "Infected joint",
+            "Bacterial arthritis"
+          ]
+        },
+        {
+          "short": "Osteomyelitis",
+          "detail": "Staph aureus is the commonest cause; give prolonged IV then oral therapy.",
+          "accept": [
+            "Bone infection"
+          ]
+        },
+        {
+          "short": "MSSA bacteraemia / endocarditis",
+          "detail": "Drug of choice for methicillin-susceptible Staph aureus bloodstream infection and endocarditis.",
+          "accept": [
+            "Staph aureus bacteraemia",
+            "S. aureus endocarditis",
+            "MSSA sepsis"
+          ]
+        }
+      ],
+      "explanation": "Flucloxacillin is the anti-staphylococcal penicillin of choice for MSSA infections of skin, breast, joint, bone and blood; it does not cover MRSA and is contraindicated in penicillin allergy.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://fsfhg.health.wa.gov.au/-/media/Files/Corporate/general-documents/Health-Networks/Infections-and-immunology/PDF/Management-of-Staphylococcus-aureus-bacteraemia-guidelines.pdf",
+          "title": "MANAGEMENT OF STAPHYLOCOCCUS AUREUS BACTERAEMIA",
+          "quote": "SUSPECTED/PROVEN STAPHYLOCOCCUS AUREUS BACTERAEMIA. FLUCLOXACILLIN 2g (child: 50mg/kg up to 2g) IV 6-hourly"
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/St_George_Hospital/SGH_Documents/Breastfeeding/Mastitis_while_breastfeeding.pdf",
+          "title": "Mastitis English May 2023",
+          "quote": "The current recommendations are Flucloxacillin (preferred) or Clindamycin (if allergic to"
+        },
+        {
+          "url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Empirical-Antibiotics-for-Common-Conditions-in-Adult-Patients-Guideline---Goldfields.pdf?thn=0",
+          "title": "Empirical Antibiotics for Common Conditions in Adult Patients ...",
+          "quote": "For empiric therapy of bone, joint or soft tissue infection without features of systemic infection it is acceptable to use either"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Flucloxacillin",
+      "source_checked": true
+    },
+    {
+      "id": "misoprostol--reverse",
+      "group": "Women's health",
+      "cluster": "Misoprostol",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Misoprostol: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Medical termination of pregnancy",
+          "detail": "Buccal or vaginal 24-48 hours after mifepristone, up to 63 days in the community.",
+          "accept": [
+            "Medical abortion",
+            "Medical TOP",
+            "MS-2Step"
+          ]
+        },
+        {
+          "short": "Miscarriage management",
+          "detail": "Medical evacuation of missed or incomplete miscarriage, as an alternative to surgery.",
+          "accept": [
+            "Missed miscarriage",
+            "Incomplete miscarriage",
+            "Early pregnancy loss"
+          ]
+        },
+        {
+          "short": "Postpartum haemorrhage",
+          "detail": "Adjunct uterotonic (off-label) after oxytocin or ergometrine, or when these are unavailable.",
+          "accept": [
+            "PPH",
+            "Uterine atony"
+          ]
+        },
+        {
+          "short": "Cervical priming",
+          "detail": "Softens the cervix before surgical TOP, suction curettage for miscarriage, or hysteroscopy.",
+          "accept": [
+            "Cervical ripening before procedures",
+            "Pre-procedure cervical preparation"
+          ]
+        },
+        {
+          "short": "Fetal death / second-trimester induction",
+          "detail": "Induces delivery after intrauterine fetal death or for mid-trimester termination.",
+          "accept": [
+            "IUFD",
+            "Stillbirth induction",
+            "Mid-trimester termination"
+          ]
+        },
+        {
+          "short": "NSAID-induced ulcer prevention",
+          "detail": "Original prostaglandin E1 indication, now largely replaced by PPIs.",
+          "accept": [
+            "Gastroprotection with NSAIDs",
+            "NSAID gastric ulcer"
+          ]
+        }
+      ],
+      "explanation": "Misoprostol is a prostaglandin E1 analogue that contracts the uterus and ripens the cervix, used for medical termination, miscarriage and PPH.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0033/139947/g-epl.pdf",
+          "title": "Guideline: Early pregnancy loss",
+          "quote": "Misoprostol for cervical priming"
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/pphpreventmanage19.pdf",
+          "title": "Postpartum haemorrhage - prevention and management",
+          "quote": "it may be used as an adjunct  to other medications in cases of s"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/cytotec-tablets",
+          "title": "Cytotec",
+          "quote": "Cytotec is indicated for the prevention of gastric ulceration in patients in whom"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Misoprostol",
+      "source_checked": true
+    },
+    {
+      "id": "dtpa-vaccine--reverse",
+      "group": "Women's health",
+      "cluster": "dTpa vaccine",
+      "kind": "medication",
+      "yield": "high",
+      "question": "dTpa vaccine: what is it used for?",
+      "items": [
+        {
+          "short": "Every pregnancy, 20–32 weeks",
+          "detail": "Maternal antibodies cross the placenta and protect the newborn from pertussis before infant vaccines start. Funded on the NIP.",
+          "accept": [
+            "Antenatal whooping cough vaccine",
+            "Maternal pertussis vaccination",
+            "Pregnancy dTpa"
+          ]
+        },
+        {
+          "short": "Adults in contact with infants",
+          "detail": "Partners, grandparents and carers should have it at least 2 weeks before contact if no dose in the past 10 years.",
+          "accept": [
+            "Cocooning",
+            "Household contacts of newborns",
+            "Carers of babies"
+          ]
+        },
+        {
+          "short": "Adolescent school booster",
+          "detail": "Given at 12–13 years (Year 7) through the school program to boost diphtheria, tetanus and pertussis immunity.",
+          "accept": [
+            "Year 7 booster",
+            "Teenage booster dose"
+          ]
+        },
+        {
+          "short": "Tetanus-prone wound management",
+          "detail": "Booster if >5 years since last dose for a tetanus-prone wound, or >10 years for a clean minor wound. Add TIG if under 3 doses.",
+          "accept": [
+            "Tetanus booster after injury",
+            "Wound tetanus prophylaxis"
+          ]
+        },
+        {
+          "short": "Healthcare and childcare workers",
+          "detail": "Recommended every 10 years to protect vulnerable infants from pertussis.",
+          "accept": [
+            "Occupational pertussis vaccination",
+            "Health workers booster"
+          ]
+        },
+        {
+          "short": "Adult booster at 50 and 65",
+          "detail": "Recommended at 50 if no dose in the past 10 years, and at 65 if no dose in the past 10 years.",
+          "accept": [
+            "Older adult booster",
+            "Adult diphtheria-tetanus-pertussis booster"
+          ]
+        }
+      ],
+      "explanation": "dTpa is given in every pregnancy at 20–32 weeks to protect the newborn from whooping cough, and it doubles as the adult tetanus booster.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/clinical-practice/guidelines-procedures/diseases-infection/immunisation/priority-populations/pregnancy",
+          "title": "Immunisation during pregnancy",
+          "quote": "Pertussis (whooping cough) immunisation is recommended during pregnancy, between 20–32 weeks gestation."
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/contents/vaccine-preventable-diseases/tetanus",
+          "title": "Tetanus",
+          "quote": "Adults aged ≥65 years are recommended to receive a booster dose of dTpa if their last dose was more than 10 years ago."
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/recommendations/healthcare-workers-are-recommended-to-receive-pertussis-containing-vaccine-every-10-years",
+          "title": "Healthcare workers are recommended to receive pertussis-containing vaccine every 10 years",
+          "quote": "All healthcare workers are recommended to receive dTpa vaccine every 10 years"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "dTpa vaccine",
+      "source_checked": true
+    },
+    {
+      "id": "oestrogen--reverse",
+      "group": "Women's health",
+      "cluster": "Oestrogen",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Oestrogen: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Genitourinary syndrome of menopause",
+          "detail": "Low-dose vaginal oestrogen for dryness and dyspareunia; minimal systemic absorption, no progestogen needed.",
+          "accept": [
+            "Vaginal atrophy",
+            "Atrophic vaginitis",
+            "Vulvovaginal atrophy"
+          ]
+        },
+        {
+          "short": "Menopausal vasomotor symptoms",
+          "detail": "Systemic MHT most effective for hot flushes; add progestogen if uterus present.",
+          "accept": [
+            "Hot flushes",
+            "Night sweats",
+            "Menopausal hormone therapy"
+          ]
+        },
+        {
+          "short": "Premature ovarian insufficiency",
+          "detail": "Hormone replacement until average age of menopause (~50-51) to protect bone and heart.",
+          "accept": [
+            "POI",
+            "Premature menopause",
+            "Early menopause"
+          ]
+        },
+        {
+          "short": "Postmenopausal osteoporosis prevention",
+          "detail": "MHT reduces fractures; reasonable in women under 60 or within 10 years of menopause.",
+          "accept": [
+            "Osteoporosis prevention",
+            "Preventing bone loss after menopause"
+          ]
+        },
+        {
+          "short": "Contraception",
+          "detail": "Ethinylestradiol or estradiol combined with a progestogen in the combined pill or vaginal ring.",
+          "accept": [
+            "Combined oral contraceptive pill",
+            "COCP",
+            "Combined hormonal contraception"
+          ]
+        },
+        {
+          "short": "Recurrent UTIs postmenopause",
+          "detail": "Vaginal oestrogen reduces recurrent urinary tract infections in postmenopausal women.",
+          "accept": [
+            "Recurrent urinary tract infection prevention",
+            "Recurrent cystitis in older women"
+          ]
+        }
+      ],
+      "explanation": "Oestrogen is used as vaginal therapy for local atrophy symptoms or systemic MHT for vasomotor symptoms, and needs a progestogen for endometrial protection if the uterus is intact.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2026/april/demystifying-menopausal-hormone-therapy-prescribin",
+          "title": "RACGP - AJGP Demystifying menopausal hormone therapy prescribing",
+          "quote": "The recognised indications for MHT are for the management of menopausal symptoms, including genitourinary symptoms, and for the prevention or management of low bone density and osteoporosis."
+        },
+        {
+          "url": "https://www.menopause.org.au/hp/information-sheets/osteoporosis",
+          "title": "Osteoporosis",
+          "quote": "it is recommended that these women are treated with hormone replacement therapy until the age of 50-51"
+        },
+        {
+          "url": "https://www.menopause.org.au/hp/information-sheets/genitourinary-syndrome-of-menopause",
+          "title": "Genitourinary Syndrome of Menopause",
+          "quote": "The vaginal oestrogen options currently available in Australia contain oestriol (available as cream and vaginal ovules) or oestradiol (available as vaginal tablets)."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Oestrogen",
+      "source_checked": true
+    },
+    {
+      "id": "menopausal-hormone-therapy--athletics-a",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS A · Action: What does it do, and what is it used for?",
+      "items": [
+        {
+          "short": "Replaces oestrogen lost at menopause",
+          "detail": "Restores oestrogen that falls as the ovaries stop working, reversing deficiency symptoms.",
+          "accept": [
+            "Oestrogen replacement",
+            "Tops up oestrogen",
+            "Hormone replacement"
+          ]
+        },
+        {
+          "short": "Relieves hot flushes and night sweats",
+          "detail": "Most effective treatment for vasomotor symptoms, the main reason MHT is prescribed.",
+          "accept": [
+            "Treats vasomotor symptoms",
+            "Reduces flushes and sweats"
+          ]
+        },
+        {
+          "short": "Progestogen protects the uterine lining",
+          "detail": "Needed if the uterus is present; prevents endometrial hyperplasia and cancer from unopposed oestrogen.",
+          "accept": [
+            "Endometrial protection",
+            "Progestogen prevents womb cancer",
+            "Protects the endometrium"
+          ]
+        },
+        {
+          "short": "Prevents osteoporosis and fractures",
+          "detail": "Maintains bone density and reduces fractures while taken; bone benefit is lost after stopping.",
+          "accept": [
+            "Protects bones",
+            "Reduces bone loss",
+            "Fracture prevention"
+          ]
+        },
+        {
+          "short": "Treats vaginal dryness",
+          "detail": "Reverses genitourinary syndrome of menopause: dryness, painful sex, urgency, recurrent UTIs.",
+          "accept": [
+            "Treats genitourinary syndrome of menopause",
+            "Treats vaginal atrophy",
+            "Relieves painful intercourse"
+          ]
+        }
+      ],
+      "explanation": "MHT replaces oestrogen to relieve menopausal symptoms and protect bone, with a progestogen added to protect the uterus; it is not used to prevent heart disease or dementia.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Menopause.pdf?thn=0",
+          "title": "Menopause and menopausal symptoms",
+          "quote": "Menopausal hormone therapy is the most effective treatment for vasomotor symptoms, urogenital atrophy, vaginal dryness and reduces the risk of fractures."
+        },
+        {
+          "url": "https://www.health.gov.au/perimenopause/management-and-support/treatment-options?language=en",
+          "title": "Treatment options",
+          "quote": "MHT might also help with sleep problems, mood changes, and might also help maintain bone strength and reduce the risk of osteoporosis."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/estradot-transdermal-patch",
+          "title": "Estradot",
+          "quote": "Do not use Estradot or other estrogens, with or without a progestogen to prevent heart attacks, stroke or dementia."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "A",
+      "drug": "Menopausal hormone therapy",
+      "source_checked": true
+    },
+    {
+      "id": "menopausal-hormone-therapy--athletics-t1",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS T · Timing: When and how often is it taken?",
+      "items": [
+        {
+          "short": "Sequential (cyclical) progestogen if perimenopausal",
+          "detail": "Progestogen added 10–14 days (ideally 12–14) each month; expect a monthly withdrawal bleed.",
+          "accept": [
+            "Cyclical combined",
+            "Monthly progestogen",
+            "Sequential combined MHT"
+          ]
+        },
+        {
+          "short": "Continuous combined if postmenopausal",
+          "detail": "Daily oestrogen plus progestogen, no breaks, once over 12 months since last period; aims for no bleeding.",
+          "accept": [
+            "Daily progestogen",
+            "Continuous combined MHT",
+            "Period-free regimen"
+          ]
+        },
+        {
+          "short": "Missed tablet: take within 12 hours",
+          "detail": "If more than 12 hours late, skip it; never double up; missed doses may cause spotting.",
+          "accept": [
+            "Take missed dose if under 12 hours late",
+            "Don't double dose"
+          ]
+        }
+      ],
+      "explanation": "Oestrogen is always daily; progestogen is sequential while still perimenopausal and continuous once over a year since the last period.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.menopause.org.au/hp/information-sheets/combined-menopausal-hormone-therapy-mht",
+          "title": "Combined Menopausal Hormone Therapy (MHT)",
+          "quote": "\"cyclical\", where the oestrogen is given daily and the progestogen is given for 10-14 days of the month"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/july/making-choices-at-menopause",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "For women who had their last menstrual period less than 12 months ago, cyclical MHT (continuous oestrogen with cyclic progestogen) is recommended"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/estradot-transdermal-patch",
+          "title": "Estradot",
+          "quote": "You will apply a new patch twice weekly (every 3 or 4 days)."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/estrofem-tablets",
+          "title": "Estrofem",
+          "quote": "If you miss your dose at the usual time, take it when you remember if it is within 12 hours."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "T",
+      "drug": "Menopausal hormone therapy",
+      "source_checked": true
+    },
+    {
+      "id": "menopausal-hormone-therapy--athletics-h",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS H · How it's taken: How is it taken?",
+      "items": [
+        {
+          "short": "Combined if uterus present",
+          "detail": "Oestrogen plus progestogen to protect the endometrium in women with a uterus.",
+          "accept": [
+            "Oestrogen plus progestogen if womb present",
+            "Combined MHT with a uterus"
+          ]
+        },
+        {
+          "short": "Oestrogen-only if no uterus",
+          "detail": "After hysterectomy no progestogen is needed.",
+          "accept": [
+            "Oestrogen alone after hysterectomy",
+            "Unopposed oestrogen without a uterus"
+          ]
+        },
+        {
+          "short": "Oral tablet",
+          "detail": "Swallow with water; common and convenient but higher clot risk than transdermal.",
+          "accept": [
+            "Tablet",
+            "By mouth",
+            "Pill"
+          ]
+        },
+        {
+          "short": "Transdermal patch",
+          "detail": "Preferred if VTE risk, obesity, migraine or smoker; no first-pass liver effect.",
+          "accept": [
+            "Skin patch",
+            "Patch"
+          ]
+        },
+        {
+          "short": "Patch below waist, rotate sites",
+          "detail": "Clean, dry, hairless skin on buttock or abdomen; never on breasts; rotate sites.",
+          "accept": [
+            "Apply patch to buttock or abdomen",
+            "Rotate patch sites"
+          ]
+        }
+      ],
+      "explanation": "Women with a uterus need oestrogen plus a progestogen; transdermal oestrogen is preferred when clot risk is raised.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/osteoporosis/pharmacologic-approaches-to-prevention/menopausal-hormonal-therapy",
+          "title": "RACGP - Menopausal Hormonal Therapy",
+          "quote": "a transdermal approach is ideal to avoid a greater risk of thrombosis in women taking oral oestrogen preparations"
+        },
+        {
+          "url": "https://www.health.gov.au/perimenopause/management-and-support/treatment-options?language=en",
+          "title": "Treatment options",
+          "quote": "If you've had a hysterectomy (surgery to remove your uterus) your doctor might suggest an oestrogen only MHT."
+        },
+        {
+          "url": "https://ranzcog.edu.au/RANZCOG_SITE/media/RANZCOG-MEDIA/Women's%20Health/Statement%20and%20guidelines/Clinical%20-%20Gynaecology/Managing-Menopausal-Symptoms-(C-Gyn-9)_September-2020.pdf?ext=.pdf",
+          "title": "Managing menopausal symptoms C-Gyn 9",
+          "quote": "LNG-IUS can provide endometrial protection from systemic oestrogen."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "H",
+      "drug": "Menopausal hormone therapy",
+      "source_checked": true
+    },
+    {
+      "id": "menopausal-hormone-therapy--athletics-l",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS L · Length of treatment: How long is it taken for, and how soon does it work?",
+      "items": [
+        {
+          "short": "While benefits outweigh risks",
+          "detail": "Continue while treatment goals (symptoms or bone protection) are met and risk/benefit remains favourable.",
+          "accept": [
+            "As long as benefit persists",
+            "Ongoing while risk–benefit favourable"
+          ]
+        },
+        {
+          "short": "Benefit within weeks, maximal by 3 months",
+          "detail": "If no improvement by 3 months, review dose, route or diagnosis.",
+          "accept": [
+            "Works within a few weeks",
+            "Full effect by 3 months"
+          ]
+        },
+        {
+          "short": "Early menopause: until at least 51",
+          "detail": "In premature ovarian insufficiency or early menopause, continue to average menopause age even if asymptomatic.",
+          "accept": [
+            "Premature menopause until natural menopause age",
+            "POI until age 51"
+          ]
+        }
+      ],
+      "explanation": "There is no fixed time limit for MHT: continue while benefits outweigh risks, review yearly, and in early menopause continue until at least 51.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/july/making-choices-at-menopause",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "There is no mandatory duration of therapy in the absence of emerging contraindications."
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2026/april/demystifying-menopausal-hormone-therapy-prescribin",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "It is also recommended that women with POI take HRT until the usual age of menopause."
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Menopause.pdf?thn=0",
+          "title": "Menopause and menopausal symptoms",
+          "quote": "In postmenopausal women, long-term use (greater than five years) of combined"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "L",
+      "drug": "Menopausal hormone therapy",
+      "source_checked": true
+    },
+    {
+      "id": "menopausal-hormone-therapy--athletics-e",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS E · Effects: What are the expected effects and side effects, including red flags?",
+      "items": [
+        {
+          "short": "Red flag: blood clot symptoms",
+          "detail": "Calf pain or swelling, chest pain, breathlessness or coughing blood: seek urgent care.",
+          "accept": [
+            "DVT or PE signs",
+            "Leg swelling and chest pain"
+          ]
+        },
+        {
+          "short": "Red flag: stroke symptoms",
+          "detail": "Sudden weakness, facial droop, speech or vision loss, severe sudden headache: call 000.",
+          "accept": [
+            "Stroke signs",
+            "FAST symptoms"
+          ]
+        },
+        {
+          "short": "Red flag: breast lump",
+          "detail": "Any new lump or breast change needs prompt review.",
+          "accept": [
+            "Breast changes",
+            "New lump"
+          ]
+        },
+        {
+          "short": "Red flag: abnormal vaginal bleeding",
+          "detail": "Bleeding persisting beyond 6 months, heavy, or new after bleeding had stopped needs investigation.",
+          "accept": [
+            "Unexpected bleeding",
+            "Postmenopausal bleeding"
+          ]
+        },
+        {
+          "short": "Fewer hot flushes and sweats",
+          "detail": "Most effective treatment for vasomotor symptoms; improves over the first weeks, response reviewed at 6–12 weeks.",
+          "accept": [
+            "Vasomotor symptom relief",
+            "Hot flushes settle"
+          ]
+        },
+        {
+          "short": "Better vaginal comfort, sleep, mood",
+          "detail": "Less dryness and painful sex; sleep and mood often improve.",
+          "accept": [
+            "Less vaginal dryness",
+            "Improved sleep"
+          ]
+        },
+        {
+          "short": "Breakthrough bleeding or spotting",
+          "detail": "Common in first 3–6 months of continuous combined or long-cycle regimens; usually settles.",
+          "accept": [
+            "Irregular bleeding early on",
+            "Spotting"
+          ]
+        },
+        {
+          "short": "Breast tenderness",
+          "detail": "Common with oestrogen and progestogen; usually settles within a few months.",
+          "accept": [
+            "Sore breasts",
+            "Breast pain"
+          ]
+        },
+        {
+          "short": "Bloating and nausea",
+          "detail": "Oestrogenic effects, often early; taking tablets with food may help.",
+          "accept": [
+            "Feeling sick",
+            "Abdominal bloating"
+          ]
+        },
+        {
+          "short": "Headaches",
+          "detail": "Usually mild; transdermal route may help if troublesome.",
+          "accept": [
+            "Headache"
+          ]
+        },
+        {
+          "short": "Progestogenic PMS-like symptoms",
+          "detail": "Low mood, irritability, backache, pelvic pain, breast tenderness; changing progestogen may help.",
+          "accept": [
+            "PMS symptoms",
+            "Low mood from progestogen",
+            "Premenstrual-type symptoms"
+          ]
+        },
+        {
+          "short": "Leg cramps",
+          "detail": "Oestrogenic side effect, usually mild and transient.",
+          "accept": [
+            "Muscle cramps",
+            "Calf cramps"
+          ]
+        }
+      ],
+      "explanation": "Early side effects such as breast tenderness and spotting usually settle within 3–6 months, but clot, stroke, breast lump or unexpected bleeding symptoms need prompt review.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2026/april/demystifying-menopausal-hormone-therapy-prescribin",
+          "title": "RACGP - AJGP: Demystifying menopausal hormone therapy prescribing",
+          "quote": "Common side effects include breast tenderness, headache and bloating, which can often settle quickly. Uncommonly, progestogens can cause an adverse effect on mood."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/progynova",
+          "title": "Progynova",
+          "quote": "Musculoskeletal and connective tissue disorders: muscle cramps"
+        },
+        {
+          "url": "https://www.health.gov.au/perimenopause/management-and-support/treatment-options?language=en",
+          "title": "Treatment options",
+          "quote": "A follow-up appointment is usually recommended after 6 to 12 weeks to check how the treatment is working"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "E",
+      "drug": "Menopausal hormone therapy",
+      "source_checked": true
+    },
+    {
+      "id": "menopausal-hormone-therapy--athletics-t2",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS T · Tests and monitoring: What tests and monitoring are needed?",
+      "items": [
+        {
+          "short": "Review at 3 months, then yearly",
+          "detail": "Assess symptom benefit, side effects, bleeding pattern and ongoing risk/benefit.",
+          "accept": [
+            "Annual review",
+            "Regular review of need"
+          ]
+        },
+        {
+          "short": "Blood pressure",
+          "detail": "Baseline and at each review; uncontrolled hypertension should be treated before starting.",
+          "accept": [
+            "BP check",
+            "Measure blood pressure"
+          ]
+        },
+        {
+          "short": "Mammogram per BreastScreen",
+          "detail": "Every 2 years aged 50–74 (free from 40); MHT does not replace screening.",
+          "accept": [
+            "Breast screening",
+            "Mammography"
+          ]
+        },
+        {
+          "short": "Investigate abnormal bleeding",
+          "detail": "Transvaginal ultrasound ± endometrial biopsy or gynaecology referral for persistent or new bleeding.",
+          "accept": [
+            "Pelvic ultrasound for bleeding",
+            "Endometrial assessment"
+          ]
+        },
+        {
+          "short": "Baseline cardiovascular risk",
+          "detail": "Lipids, glucose and smoking history as part of assessment before starting.",
+          "accept": [
+            "Lipids and glucose",
+            "CV risk assessment"
+          ]
+        },
+        {
+          "short": "BMI and weight",
+          "detail": "Obesity raises VTE and breast cancer risk; favours transdermal oestrogen.",
+          "accept": [
+            "Weight",
+            "Body mass index"
+          ]
+        },
+        {
+          "short": "Bone density if indicated",
+          "detail": "DXA scan if risk factors for osteoporosis or fracture.",
+          "accept": [
+            "DXA",
+            "Bone mineral density scan"
+          ]
+        },
+        {
+          "short": "No routine hormone levels",
+          "detail": "FSH and oestradiol are not needed to monitor MHT; treatment is guided by symptoms.",
+          "accept": [
+            "Don't monitor FSH",
+            "No routine oestradiol levels"
+          ]
+        }
+      ],
+      "explanation": "MHT monitoring is clinical (BP, weight, symptoms, bleeding) plus routine breast and cervical screening; hormone levels are not needed.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2026/april/the-menopause-consultation",
+          "title": "RACGP - AJGP: The menopause consultation",
+          "quote": "A review within 3 months of starting MHT or non‑hormonal medications is useful to touch base and troubleshoot any issues or concerns"
+        },
+        {
+          "url": "https://ranzcog.edu.au/wp-content/uploads/Managing-Menopausal-Symptoms.pdf?ext=.pdf",
+          "title": "Managing menopausal symptoms C-Gyn 9",
+          "quote": "Bone density should be measured using DXA in those at increased risk of osteoporosis and fracture."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "T",
+      "drug": "Menopausal hormone therapy",
+      "source_checked": true
+    },
+    {
+      "id": "menopausal-hormone-therapy--athletics-i",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS I · Interactions: What are the important interactions?",
+      "items": [
+        {
+          "short": "Enzyme-inducing antiepileptics",
+          "detail": "Carbamazepine, phenytoin, phenobarbital, topiramate increase oestrogen metabolism, reducing effect.",
+          "accept": [
+            "Carbamazepine",
+            "Phenytoin",
+            "Enzyme inducers"
+          ]
+        },
+        {
+          "short": "Rifampicin",
+          "detail": "Potent enzyme inducer lowering oestrogen and progestogen levels.",
+          "accept": [
+            "Rifampicin and rifabutin",
+            "Rifamycins"
+          ]
+        },
+        {
+          "short": "St John's wort",
+          "detail": "Induces liver enzymes, reducing MHT effect and possibly causing bleeding.",
+          "accept": [
+            "Hypericum",
+            "Herbal enzyme inducer"
+          ]
+        },
+        {
+          "short": "Lamotrigine",
+          "detail": "Oestrogen lowers lamotrigine levels; risk of seizures, may need dose adjustment.",
+          "accept": [
+            "Lamotrigine levels fall"
+          ]
+        },
+        {
+          "short": "Tamoxifen or aromatase inhibitors",
+          "detail": "MHT opposes their action; not used together in breast cancer.",
+          "accept": [
+            "Anastrozole, letrozole",
+            "Breast cancer hormone therapy"
+          ]
+        },
+        {
+          "short": "Levothyroxine",
+          "detail": "Oral oestrogen raises thyroid-binding globulin; check TFTs, dose may need increasing.",
+          "accept": [
+            "Thyroxine",
+            "Thyroid replacement"
+          ]
+        },
+        {
+          "short": "Warfarin",
+          "detail": "Oestrogens can alter INR; monitor more closely when starting or stopping.",
+          "accept": [
+            "Anticoagulant",
+            "INR changes"
+          ]
+        },
+        {
+          "short": "CYP3A4 inhibitors",
+          "detail": "Azole antifungals, clarithromycin, grapefruit may raise oestrogen levels and side effects.",
+          "accept": [
+            "Ketoconazole, itraconazole",
+            "Grapefruit juice"
+          ]
+        },
+        {
+          "short": "HIV antiretrovirals",
+          "detail": "Ritonavir-boosted regimens and efavirenz can alter oestrogen levels; check interactions.",
+          "accept": [
+            "Ritonavir",
+            "Efavirenz",
+            "Antiretrovirals"
+          ]
+        },
+        {
+          "short": "Ciclosporin",
+          "detail": "Oestrogens may increase ciclosporin levels; monitor levels and renal function.",
+          "accept": [
+            "Cyclosporin"
+          ]
+        }
+      ],
+      "explanation": "Enzyme inducers reduce MHT effect, while oestrogen lowers lamotrigine levels and raises levothyroxine requirements.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/progynova",
+          "title": "Progynova",
+          "quote": "Phenytoin, barbiturates, primidone, carbamazepine, rifampicin and possibly also oxcarbazepine, topiramate, felbamate, griseofulvin and products containing St John's wort"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/estalis-continuous",
+          "title": "Estalis Continuous",
+          "quote": "concomitant administration of lamotrigine with estradiol has been shown to significantly decrease plasma concentrations of lamotrigine"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/levothox",
+          "title": "Levothox",
+          "quote": "oestrogen may increase the serum thyroxine-binding globulin, therefore generating an increase in levothyroxine requirements"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "I",
+      "drug": "Menopausal hormone therapy",
+      "source_checked": true
+    },
+    {
+      "id": "menopausal-hormone-therapy--athletics-c",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS C · Complications and contraindications: What are the complications and contraindications?",
+      "items": [
+        {
+          "short": "Breast or oestrogen-sensitive cancer",
+          "detail": "Current, past or suspected breast cancer or other oestrogen-dependent cancer contraindicates systemic MHT.",
+          "accept": [
+            "History of breast cancer",
+            "Hormone-sensitive cancer"
+          ]
+        },
+        {
+          "short": "Undiagnosed vaginal bleeding",
+          "detail": "Exclude endometrial cancer before starting.",
+          "accept": [
+            "Unexplained bleeding",
+            "Postmenopausal bleeding not investigated"
+          ]
+        },
+        {
+          "short": "Untreated endometrial hyperplasia",
+          "detail": "Oestrogen would worsen hyperplasia and cancer risk.",
+          "accept": [
+            "Endometrial hyperplasia"
+          ]
+        },
+        {
+          "short": "Previous VTE or thrombophilia",
+          "detail": "Avoid oral; transdermal only with specialist advice, e.g. if anticoagulated.",
+          "accept": [
+            "History of DVT or PE",
+            "Clotting disorder"
+          ]
+        },
+        {
+          "short": "Active arterial disease or untreated hypertension",
+          "detail": "Recent MI, stroke, angina, or uncontrolled BP should be addressed before MHT.",
+          "accept": [
+            "Recent heart attack or stroke",
+            "Uncontrolled hypertension"
+          ]
+        },
+        {
+          "short": "Pregnancy",
+          "detail": "MHT is not for use in pregnancy or breastfeeding.",
+          "accept": [
+            "Pregnant",
+            "Breastfeeding"
+          ]
+        },
+        {
+          "short": "Active liver disease or porphyria",
+          "detail": "Including porphyria cutanea tarda; oestrogen is hepatically metabolised and can trigger attacks.",
+          "accept": [
+            "Liver disease",
+            "Porphyria cutanea tarda"
+          ]
+        },
+        {
+          "short": "Venous thromboembolism risk",
+          "detail": "Oral oestrogen raises risk 2–3 times; standard-dose transdermal does not; preferred if high risk.",
+          "accept": [
+            "Blood clots",
+            "DVT/PE risk"
+          ]
+        },
+        {
+          "short": "Stroke risk with oral oestrogen",
+          "detail": "Small increase in ischaemic stroke, mainly oral and over 60; not with standard transdermal.",
+          "accept": [
+            "Ischaemic stroke"
+          ]
+        },
+        {
+          "short": "Breast cancer risk with combined MHT",
+          "detail": "Small absolute rise with duration; falls after stopping; oestrogen-only has little or no increase.",
+          "accept": [
+            "Increased breast cancer risk"
+          ]
+        },
+        {
+          "short": "Endometrial cancer if unopposed oestrogen",
+          "detail": "Oestrogen-only with a uterus causes hyperplasia and cancer; prevented by adequate progestogen.",
+          "accept": [
+            "Womb cancer",
+            "Uterine cancer risk"
+          ]
+        },
+        {
+          "short": "Gallbladder disease",
+          "detail": "Oral oestrogen increases risk of gallstones and cholecystitis.",
+          "accept": [
+            "Gallstones",
+            "Cholecystitis"
+          ]
+        }
+      ],
+      "explanation": "Breast cancer, undiagnosed bleeding and previous VTE are key contraindications, and most clot and stroke risk is avoided by using transdermal oestrogen.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2026/april/demystifying-menopausal-hormone-therapy-prescribin",
+          "title": "RACGP - AJGP: Demystifying menopausal hormone therapy prescribing",
+          "quote": "Contraindications: Breast cancer and other hormone dependent malignancies Undiagnosed vaginal bleeding Acute cardiovascular events (myocardial infarction or stroke) Severe liver disease"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/july/making-choices-at-menopause",
+          "title": "RACGP - AJGP: Making choices at menopause",
+          "quote": "breast, endometrial and other hormone-dependent cancers (current or previous)"
+        },
+        {
+          "url": "https://nps.org.au/medical-info/medicine-finder/progynova-tablets",
+          "title": "Progynova - NPS MedicineWise",
+          "quote": "Taking Progynova may increase your risk of gall bladder disease."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "C",
+      "drug": "Menopausal hormone therapy",
+      "source_checked": true
+    },
+    {
+      "id": "menopausal-hormone-therapy--athletics-s",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS S · Supplementary advice: What supplementary advice do you give the patient?",
+      "items": [
+        {
+          "short": "MHT is not contraception",
+          "detail": "Use contraception until 12 months after last period if over 50, or 2 years if under 50.",
+          "accept": [
+            "Not a contraceptive",
+            "Still need contraception"
+          ]
+        },
+        {
+          "short": "Mention MHT before surgery or immobility",
+          "detail": "Clot risk; may need to stop 4–6 weeks before major surgery or prolonged immobilisation.",
+          "accept": [
+            "Tell surgeon you're on MHT",
+            "Clot risk with surgery"
+          ]
+        },
+        {
+          "short": "Missed or loose patch: replace",
+          "detail": "Re-stick or apply a new patch as soon as remembered, then keep the usual change days.",
+          "accept": [
+            "Change patch immediately",
+            "Patch fell off, apply new one"
+          ]
+        },
+        {
+          "short": "Gel: avoid skin contact with others",
+          "detail": "Wash hands after; cover site once dry; avoid close skin contact for about an hour.",
+          "accept": [
+            "Wash hands after gel",
+            "Keep gel away from children"
+          ]
+        },
+        {
+          "short": "Stop smoking, limit alcohol",
+          "detail": "Smoking raises clot risk and worsens flushes; alcohol triggers flushes and raises breast cancer risk.",
+          "accept": [
+            "Quit smoking",
+            "Reduce alcohol"
+          ]
+        },
+        {
+          "short": "Symptoms may return on stopping",
+          "detail": "Many women have recurrent symptoms after stopping, whatever their age.",
+          "accept": [
+            "Symptoms can recur",
+            "Flushes may come back"
+          ]
+        },
+        {
+          "short": "Non-hormonal options exist",
+          "detail": "If MHT unsuitable: SSRIs/SNRIs, gabapentin, clonidine, fezolinetant; vaginal moisturisers for dryness.",
+          "accept": [
+            "Alternatives to hormones",
+            "Non-hormonal treatments"
+          ]
+        },
+        {
+          "short": "Regular review, breast checks, mammograms",
+          "detail": "See doctor at least yearly to review need for MHT; keep breast screening up to date.",
+          "accept": [
+            "Annual review",
+            "Keep up mammograms",
+            "Regular check-ups"
+          ]
+        }
+      ],
+      "explanation": "MHT is not contraception: give the correct missed-dose rules and clot-risk precautions, and frame starting it as the patient's informed, regularly reviewed choice.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/estrofem-tablets",
+          "title": "Estrofem",
+          "quote": "If you miss your dose at the usual time, take it when you remember if it is within 12 hours."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/sandrena-gel",
+          "title": "Sandrena Gel",
+          "quote": "wash your hands with soap and water after application - cover the application area with clothing as soon as the gel has dried"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/estrogel",
+          "title": "Estrogel",
+          "quote": "You may need to stop using Estrogel about 4 to 6 weeks before the operation to reduce the risk of a blood clot."
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/july/making-choices-at-menopause",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "There is no mandatory duration of therapy in the absence of emerging contraindications."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "S",
+      "drug": "Menopausal hormone therapy",
+      "source_checked": true
+    },
+    {
+      "id": "combined-oral-contraceptive-pill--athletics-a",
+      "group": "Women's health",
+      "cluster": "Combined oral contraceptive pill",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS A · Action: What does it do, and what is it used for?",
+      "items": [
+        {
+          "short": "Stops ovulation",
+          "detail": "Suppresses pituitary FSH and LH so no egg is released each month. This is the main mechanism.",
+          "accept": [
+            "Prevents egg release",
+            "Inhibits ovulation",
+            "Suppresses FSH and LH"
+          ]
+        },
+        {
+          "short": "Thickens cervical mucus",
+          "detail": "Makes it hard for sperm to enter the uterus.",
+          "accept": [
+            "Blocks sperm",
+            "Cervical mucus barrier"
+          ]
+        },
+        {
+          "short": "Contains oestrogen and progestogen",
+          "detail": "Usually ethinylestradiol or estradiol combined with a progestogen such as levonorgestrel, drospirenone or norethisterone.",
+          "accept": [
+            "Two hormones",
+            "Oestrogen plus progestin",
+            "Combined hormonal pill"
+          ]
+        },
+        {
+          "short": "Over 99% effective with perfect use",
+          "detail": "About 93% with typical use because pills are missed. Less effective than LARCs such as an implant or IUD.",
+          "accept": [
+            "About 93% typical use",
+            "Very effective if taken correctly",
+            "7 in 100 pregnancies typical use"
+          ]
+        },
+        {
+          "short": "Non-contraceptive benefits",
+          "detail": "More regular, lighter, less painful periods. Can improve acne and PMS symptoms.",
+          "accept": [
+            "Regulates cycle",
+            "Helps acne and period pain",
+            "Reduces heavy periods"
+          ]
+        }
+      ],
+      "explanation": "The COC works mainly by stopping ovulation and is over 99% effective when taken perfectly, but about 93% with typical use.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.menopause.org.au/hp/information-sheets/contraception",
+          "title": "Contraception | Australasian Menopause Society",
+          "quote": "It works primarily by inhibiting ovulation but also thickens cervical mucus and thins the endometrium with >99% efficacy with perfect use (93% in typical use)"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Contraception/",
+          "title": "Clinical Practice Guidelines : Contraception",
+          "quote": "With typical use, 93% effective. If used perfectly, up to 99% effective"
+        },
+        {
+          "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Oral_contraceptives_skipping_periods_when_taking_the_Pill/",
+          "title": "Kids Health Info : Skipping periods with the oral contraceptive pill",
+          "quote": "Making their periods lighter - Reducing period pain' - Clearing acne - Regulating their periods."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "A",
+      "drug": "Combined oral contraceptive pill",
+      "source_checked": true
+    },
+    {
+      "id": "combined-oral-contraceptive-pill--athletics-t1",
+      "group": "Women's health",
+      "cluster": "Combined oral contraceptive pill",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS T · Timing: When and how often is it taken?",
+      "items": [
+        {
+          "short": "Same time every day",
+          "detail": "Choose a routine time and set a phone alarm. Any time of day is fine.",
+          "accept": [
+            "Daily at a regular time",
+            "Consistent time each day"
+          ]
+        },
+        {
+          "short": "More than 24 h late: missed pill",
+          "detail": "Take the most recent missed pill, discard others, continue the pack, and use condoms or abstain for 7 days.",
+          "accept": [
+            "Missed pill rule",
+            "7-day rule",
+            "Over 24 hours late needs backup"
+          ]
+        },
+        {
+          "short": "Less than 24 h late: take it, continue",
+          "detail": "Take the late pill as soon as remembered, even if that means two pills in one day. Still protected.",
+          "accept": [
+            "Under 24 hours late is OK",
+            "Take as soon as you remember"
+          ]
+        }
+      ],
+      "explanation": "Start on day 1–5 for immediate cover, or quick start any day with 7 days of condoms.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0014/1215032/7.Sexual-and-reproductive-health.pdf",
+          "title": "7 Sexual and reproductive health - Primary Clinical Care Manual",
+          "quote": "Start on day 1–5 of period - immediately effective"
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/2cbd8b88-b771-4984-90c7-0735ece3b770/Catching-up-on-contraception.aspx",
+          "title": "Catching up on contraception - RACGP",
+          "quote": "other contraception is needed for 7 days following more than two missed hormone pills or starting the COCP at any time of the cycle other than days 1–5"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/isabelle",
+          "title": "Isabelle",
+          "quote": "Swallow whole one tablet daily at around the same time each day."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/yana",
+          "title": "Yana",
+          "quote": "If you are late taking a tablet but still take it within 24 hours, contraception is maintained. If you are more than 24 hours late, this is called a missed pill."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "T",
+      "drug": "Combined oral contraceptive pill",
+      "source_checked": true
+    },
+    {
+      "id": "combined-oral-contraceptive-pill--athletics-h",
+      "group": "Women's health",
+      "cluster": "Combined oral contraceptive pill",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS H · How it's taken: How is it taken?",
+      "items": [
+        {
+          "short": "One tablet daily, swallowed whole",
+          "detail": "Follow the arrows or days on the pack. Can be taken with or without food.",
+          "accept": [
+            "One pill a day",
+            "Swallow daily",
+            "Follow the pack order"
+          ]
+        },
+        {
+          "short": "Active then inactive pills",
+          "detail": "Usually 21–24 hormone pills, then 4–7 sugar pills or a break, when a withdrawal bleed occurs.",
+          "accept": [
+            "Sugar pill week",
+            "Hormone-free interval",
+            "Placebo pills"
+          ]
+        },
+        {
+          "short": "Start day 1–5 of period",
+          "detail": "Starting in the first 5 days of a period gives immediate protection, with no backup needed.",
+          "accept": [
+            "Start with your period",
+            "Start in first five days of cycle"
+          ]
+        },
+        {
+          "short": "Quick start: 7 days backup",
+          "detail": "Can start any day if pregnancy is reasonably excluded. Use condoms or abstain until 7 active pills are taken.",
+          "accept": [
+            "Start any day plus condoms for a week",
+            "Quick start method",
+            "Seven days extra precautions"
+          ]
+        },
+        {
+          "short": "Vomiting within 2–3 h: take another",
+          "detail": "Take another active pill. If vomiting or severe diarrhoea persists, follow the missed pill rules.",
+          "accept": [
+            "Vomiting counts as missed pill",
+            "Severe diarrhoea treat as missed"
+          ]
+        }
+      ],
+      "explanation": "Missed means more than 24 hours late: take it, keep going, use condoms for 7 days, and skip the sugar pills if it was in the last week of active pills.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0014/1215032/7.Sexual-and-reproductive-health.pdf",
+          "title": "7 Sexual and reproductive health - Primary Clinical Care Manual",
+          "quote": "Use condoms as well for the next 7 days • Continue active pills as usual; if you are within 7 days of the next hormone-free break, skip the inactive pills"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/yana",
+          "title": "Yana",
+          "quote": "If you are late taking a tablet but still take it within 24 hours, contraception is maintained. If you are more than 24 hours late, this is called a missed pill."
+        },
+        {
+          "url": "https://www.rch.org.au/teeninfo/fact-sheets/Skipping_periods_with_the_pill/",
+          "title": "Teen Health Info : Skipping periods with the pill",
+          "quote": "It’s safe to skip periods with the pill."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/2cbd8b88-b771-4984-90c7-0735ece3b770/Catching-up-on-contraception.aspx",
+          "title": "Catching up on contraception - RACGP",
+          "quote": "other contraception is needed for 7 days following more than two missed hormone pills or starting the COCP at any time of the cycle other than days 1–5"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "H",
+      "drug": "Combined oral contraceptive pill",
+      "source_checked": true
+    },
+    {
+      "id": "combined-oral-contraceptive-pill--athletics-l",
+      "group": "Women's health",
+      "cluster": "Combined oral contraceptive pill",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS L · Length of treatment: How long is it taken for, and how soon does it work?",
+      "items": [
+        {
+          "short": "As long as contraception wanted",
+          "detail": "Long-term use is fine if no contraindications develop. Medical eligibility is reviewed regularly.",
+          "accept": [
+            "Ongoing",
+            "Long term",
+            "As long as needed"
+          ]
+        },
+        {
+          "short": "Can use until age 50",
+          "detail": "Applies if there are no risk factors. After 50, switch to a progestogen-only or non-hormonal method.",
+          "accept": [
+            "Until menopause age",
+            "Stop at 50"
+          ]
+        },
+        {
+          "short": "No breaks needed",
+          "detail": "Taking time off the pill gives no health benefit and risks pregnancy.",
+          "accept": [
+            "No need for a rest from the pill",
+            "Breaks not required"
+          ]
+        }
+      ],
+      "explanation": "The COC can be taken continuously long term, up to age 50 in low-risk women, or until 35 in smokers, and fertility returns immediately on stopping.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/afp/2017/june/perimenopausal-contraception-a-practice-based-appr",
+          "title": "RACGP - Perimenopausal contraception: A practice-based approach",
+          "quote": "Switching from a combined hormonal contraceptive or depot injection to an alternative progestogen only or non-hormonal method is advised in women aged >50 years"
+        },
+        {
+          "url": "https://www.menopause.org.au/hp/information-sheets/contraception",
+          "title": "Contraception | Australasian Menopause Society",
+          "quote": "migraine with aura and smokers over the age of 35 year"
+        },
+        {
+          "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Oral_contraceptives_skipping_periods_when_taking_the_Pill/",
+          "title": "Kids Health Info : Skipping periods with the oral contraceptive pill",
+          "quote": "It is safe to be on the pill for a long period of time. - There is no need to take a break from the pill every few years."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "L",
+      "drug": "Combined oral contraceptive pill",
+      "source_checked": true
+    },
+    {
+      "id": "combined-oral-contraceptive-pill--athletics-e",
+      "group": "Women's health",
+      "cluster": "Combined oral contraceptive pill",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS E · Effects: What are the expected effects and side effects, including red flags?",
+      "items": [
+        {
+          "short": "Red flag: DVT",
+          "detail": "Painful, swollen, red calf or leg. Seek urgent medical help.",
+          "accept": [
+            "Blood clot in leg",
+            "Calf pain and swelling",
+            "Leg clot"
+          ]
+        },
+        {
+          "short": "Red flag: PE or heart attack",
+          "detail": "Sudden chest pain, breathlessness or coughing blood. Call 000.",
+          "accept": [
+            "Chest pain or shortness of breath",
+            "Blood clot in lung",
+            "Pulmonary embolism"
+          ]
+        },
+        {
+          "short": "Red flag: stroke or new migraine",
+          "detail": "Weakness, speech or visual loss, or a severe or new migraine with aura. Stop the pill and seek help.",
+          "accept": [
+            "Stroke symptoms",
+            "Severe headache with visual aura",
+            "Sudden vision change"
+          ]
+        },
+        {
+          "short": "Red flag: jaundice",
+          "detail": "Yellow skin or eyes suggests liver problems. Seek medical review.",
+          "accept": [
+            "Yellow skin",
+            "Yellow eyes",
+            "Liver problem"
+          ]
+        },
+        {
+          "short": "Breakthrough bleeding or spotting",
+          "detail": "Common in the first 3 months. Check for missed pills, interactions, STI or pregnancy if it persists.",
+          "accept": [
+            "Spotting",
+            "Irregular bleeding",
+            "Bleeding between periods"
+          ]
+        },
+        {
+          "short": "Lighter, regular, less painful periods",
+          "detail": "A withdrawal bleed occurs during inactive pills. It is not a true period and may be very light.",
+          "accept": [
+            "Withdrawal bleed",
+            "Better periods",
+            "Less period pain"
+          ]
+        },
+        {
+          "short": "Nausea",
+          "detail": "Usually settles. Taking it with food or at night can help.",
+          "accept": [
+            "Feeling sick",
+            "Queasiness"
+          ]
+        },
+        {
+          "short": "Breast tenderness",
+          "detail": "Common early and usually settles within a few months.",
+          "accept": [
+            "Sore breasts",
+            "Breast pain"
+          ]
+        },
+        {
+          "short": "Headache",
+          "detail": "Often in the hormone-free week. Continuous use may help.",
+          "accept": [
+            "Headaches"
+          ]
+        },
+        {
+          "short": "Mood changes",
+          "detail": "Low mood or irritability. Report depression. A different pill or method may suit better.",
+          "accept": [
+            "Low mood",
+            "Mood swings",
+            "Depression"
+          ]
+        },
+        {
+          "short": "Bloating, reduced libido",
+          "detail": "Usually mild. Good evidence shows no significant weight gain.",
+          "accept": [
+            "Fluid retention",
+            "Lower sex drive"
+          ]
+        },
+        {
+          "short": "Raised blood pressure",
+          "detail": "Usually small. This is why BP is checked before starting and at review.",
+          "accept": [
+            "Hypertension",
+            "High blood pressure"
+          ]
+        }
+      ],
+      "explanation": "Most side effects settle within 3 months; urgent help is needed for leg swelling, chest pain or breathlessness, stroke symptoms, severe headache or visual change, or jaundice.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.healthdirect.gov.au/blog/is-it-safe-to-get-a-prescription-for-the-contraceptive-pill-online",
+          "title": "The pill (combined oral contraceptive pill)",
+          "quote": "Most side effects get better after 3 months on the pill."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/yasmin",
+          "title": "Yasmin",
+          "quote": "Stop taking Yasmin and call your doctor immediately if you notice signs of a possible blood clot e.g. chest pains, breathlessness"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/micronelle-30-ed-tablets",
+          "title": "Micronelle 30 ED Tablets",
+          "quote": "Serious side effects: Blood clots, jaundice (yellowing skin or yellowing eyes), you cough up blood"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "E",
+      "drug": "Combined oral contraceptive pill",
+      "source_checked": true
+    },
+    {
+      "id": "combined-oral-contraceptive-pill--athletics-t2",
+      "group": "Women's health",
+      "cluster": "Combined oral contraceptive pill",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS T · Tests and monitoring: What tests and monitoring are needed?",
+      "items": [
+        {
+          "short": "Blood pressure before starting",
+          "detail": "Then check at least annually. A BP of 160/100 or above contraindicates the pill.",
+          "accept": [
+            "BP check",
+            "Blood pressure monitoring",
+            "Annual BP"
+          ]
+        },
+        {
+          "short": "Exclude pregnancy",
+          "detail": "Take a history and do a urine pregnancy test if unprotected sex in the last 3 weeks or there is doubt.",
+          "accept": [
+            "Pregnancy test",
+            "Beta-hCG if needed"
+          ]
+        },
+        {
+          "short": "Medical eligibility history",
+          "detail": "Ask about VTE, migraine with aura, smoking, age, cardiovascular disease, breast cancer and liver disease.",
+          "accept": [
+            "MEC screening",
+            "Risk factor history",
+            "Contraindication check"
+          ]
+        },
+        {
+          "short": "Weight and BMI",
+          "detail": "A BMI of 35 or above raises VTE risk, so other methods are usually preferred.",
+          "accept": [
+            "BMI check",
+            "Weigh patient"
+          ]
+        },
+        {
+          "short": "Family history of VTE",
+          "detail": "A clot in a first-degree relative under 45 needs further assessment. Routine thrombophilia screening is not needed.",
+          "accept": [
+            "Family clot history",
+            "Ask about family blood clots"
+          ]
+        },
+        {
+          "short": "Annual review",
+          "detail": "Reassess BP, side effects, new risk factors, missed pills, adherence and satisfaction with the method.",
+          "accept": [
+            "Yearly check-up",
+            "Regular review"
+          ]
+        },
+        {
+          "short": "No routine blood tests",
+          "detail": "Bloods are not needed before starting in healthy women.",
+          "accept": [
+            "Bloods not required",
+            "No routine pathology"
+          ]
+        },
+        {
+          "short": "STI screening if at risk",
+          "detail": "Chlamydia and gonorrhoea testing as per guidelines, especially for under-30s or new partners.",
+          "accept": [
+            "Sexual health check",
+            "Chlamydia test"
+          ]
+        }
+      ],
+      "explanation": "Check BP (and BMI) before starting and at least yearly, screen history for contraindications, and exclude pregnancy; routine bloods are not needed.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0021/1304391/hormonal-contraception-guideline.pdf",
+          "title": "hormonal-contraception-guideline.pdf",
+          "quote": "Patients are required to have a pharmacist consultation, including blood pressure (BP) measurement, before a hormonal contraceptive method may be prescribed"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2017/june/perimenopausal-contraception-a-practice-based-appr",
+          "title": "RACGP - Perimenopausal contraception: A practice-based approach",
+          "quote": "Combined hormonal contraception is generally contraindicated in women who smoke, have hypertension or have a BMI ≥35 kg/m^2"
+        },
+        {
+          "url": "https://www.cancer.org.au/about-us/policy-and-advocacy/treatment-care/medicines-devices/combined-oral-contraceptives-and-cancer-risk",
+          "title": "Combined Oral Contraceptives and Cancer Risk Position Statement",
+          "quote": "all women aged 25-74 years who have ever been sexually active have a Cervical Screening Test every five years"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "T",
+      "drug": "Combined oral contraceptive pill",
+      "source_checked": true
+    },
+    {
+      "id": "combined-oral-contraceptive-pill--athletics-i",
+      "group": "Women's health",
+      "cluster": "Combined oral contraceptive pill",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS I · Interactions: What are the important interactions?",
+      "items": [
+        {
+          "short": "Enzyme-inducing drugs",
+          "detail": "These reduce pill effectiveness. Use another method, such as an IUD or injection, during use and for 28 days after.",
+          "accept": [
+            "Liver enzyme inducers",
+            "CYP3A4 inducers",
+            "Reduce pill effectiveness"
+          ]
+        },
+        {
+          "short": "Rifampicin and rifabutin",
+          "detail": "Potent inducers. The pill is unreliable with them.",
+          "accept": [
+            "TB antibiotics",
+            "Rifamycins"
+          ]
+        },
+        {
+          "short": "Carbamazepine, phenytoin, phenobarbital",
+          "detail": "Enzyme-inducing antiepileptics. Also oxcarbazepine and topiramate at 200 mg/day or more.",
+          "accept": [
+            "Enzyme-inducing antiepileptics",
+            "Some epilepsy medicines"
+          ]
+        },
+        {
+          "short": "St John's wort",
+          "detail": "An over-the-counter herbal enzyme inducer that can cause contraceptive failure.",
+          "accept": [
+            "Hypericum",
+            "Herbal antidepressant"
+          ]
+        },
+        {
+          "short": "Lamotrigine",
+          "detail": "Oestrogen lowers lamotrigine levels, risking seizures, with toxicity in the pill-free week. Discuss with the neurologist.",
+          "accept": [
+            "Lamotrigine levels fall",
+            "Epilepsy medicine interaction"
+          ]
+        },
+        {
+          "short": "Some HIV medicines",
+          "detail": "Examples are efavirenz and ritonavir-boosted regimens. Check an HIV interaction checker.",
+          "accept": [
+            "Antiretrovirals",
+            "Efavirenz",
+            "Ritonavir"
+          ]
+        },
+        {
+          "short": "Other inducers",
+          "detail": "Modafinil, bosentan and griseofulvin also reduce pill effectiveness.",
+          "accept": [
+            "Modafinil",
+            "Bosentan",
+            "Griseofulvin"
+          ]
+        },
+        {
+          "short": "Ulipristal emergency contraception",
+          "detail": "Wait 5 days after ulipristal before restarting the pill, then use condoms for 7 days.",
+          "accept": [
+            "EllaOne",
+            "Ulipristal",
+            "Emergency pill interaction"
+          ]
+        },
+        {
+          "short": "Ordinary antibiotics are fine",
+          "detail": "Non-enzyme-inducing antibiotics, such as amoxicillin, do not reduce effectiveness. Vomiting or diarrhoea still might.",
+          "accept": [
+            "Most antibiotics do not interact",
+            "Antibiotics OK"
+          ]
+        },
+        {
+          "short": "Ciclosporin and some others",
+          "detail": "The pill can raise ciclosporin levels. Always tell the doctor or pharmacist you take the pill.",
+          "accept": [
+            "Ciclosporin levels increased",
+            "Tell pharmacist about the pill"
+          ]
+        }
+      ],
+      "explanation": "Enzyme inducers (rifampicin, carbamazepine, phenytoin, St John's wort, some antiretrovirals) make the pill unreliable, while the pill lowers lamotrigine levels; ordinary antibiotics are fine.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://ranzcog.edu.au/wp-content/uploads/Contraception-Clinical-Guideline.pdf",
+          "title": "C-Gyn 3 Contraception Clinical Guideline",
+          "quote": "CHC may interact with lamotrigine; this could result in reduced seizure control or lamotrigine toxicity."
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2012/october/contraception",
+          "title": "RACGP - Contraception",
+          "quote": "Only the anti-tuberculous antibiotic treatments, such as rifampicin, will inactivate the COCP."
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2017/may/ulipristal-acetate-an-update-for-australian-gps",
+          "title": "RACGP - Ulipristal acetate: An update for Australian GPs",
+          "quote": "If wanting to restart on combined oral contraception do not start for five days."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "I",
+      "drug": "Combined oral contraceptive pill",
+      "source_checked": true
+    },
+    {
+      "id": "combined-oral-contraceptive-pill--athletics-c",
+      "group": "Women's health",
+      "cluster": "Combined oral contraceptive pill",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS C · Complications and contraindications: What are the complications and contraindications?",
+      "items": [
+        {
+          "short": "Past or current VTE",
+          "detail": "Includes DVT or PE, or a known thrombogenic mutation such as factor V Leiden.",
+          "accept": [
+            "History of blood clots",
+            "DVT or PE",
+            "Thrombophilia"
+          ]
+        },
+        {
+          "short": "Migraine with aura",
+          "detail": "Greatly increases ischaemic stroke risk. This is an absolute contraindication at any age.",
+          "accept": [
+            "Focal migraine",
+            "Aura migraine"
+          ]
+        },
+        {
+          "short": "Smoker aged 35 or over",
+          "detail": "Absolute contraindication at 15 or more cigarettes a day. Avoid at any amount from 35.",
+          "accept": [
+            "Smoking over 35",
+            "Older smokers"
+          ]
+        },
+        {
+          "short": "Hypertension",
+          "detail": "BP of 160/100 or above is absolute. 140–159/90–99, or controlled hypertension, is generally avoided.",
+          "accept": [
+            "High blood pressure",
+            "Uncontrolled BP"
+          ]
+        },
+        {
+          "short": "Cardiovascular disease or stroke",
+          "detail": "Includes IHD, stroke, multiple CV risk factors, complicated valve disease and diabetes with vascular complications.",
+          "accept": [
+            "Heart disease",
+            "Previous stroke",
+            "Ischaemic heart disease"
+          ]
+        },
+        {
+          "short": "Current breast cancer",
+          "detail": "Absolute contraindication. Past breast cancer and other hormone-sensitive cancers are also generally avoided.",
+          "accept": [
+            "Breast cancer",
+            "Hormone-sensitive cancer"
+          ]
+        },
+        {
+          "short": "Severe liver disease",
+          "detail": "Includes decompensated cirrhosis, hepatocellular adenoma or carcinoma, and acute hepatitis.",
+          "accept": [
+            "Liver tumour",
+            "Cirrhosis",
+            "Hepatic disease"
+          ]
+        },
+        {
+          "short": "SLE with antiphospholipid antibodies",
+          "detail": "Very high thrombosis risk.",
+          "accept": [
+            "Antiphospholipid syndrome",
+            "Lupus with APL antibodies"
+          ]
+        },
+        {
+          "short": "Early postpartum",
+          "detail": "Avoid in the first 3 weeks, or 6 weeks if breastfeeding, because of VTE risk. Oestrogen may also reduce milk supply.",
+          "accept": [
+            "Recent childbirth",
+            "Breastfeeding under 6 weeks"
+          ]
+        },
+        {
+          "short": "Major surgery or immobilisation",
+          "detail": "Stop 4 weeks before major surgery with prolonged immobility. Use alternative contraception.",
+          "accept": [
+            "Prolonged immobility",
+            "Upcoming major operation"
+          ]
+        },
+        {
+          "short": "Complication: VTE",
+          "detail": "About 2–4 times baseline risk. This is still lower than the clot risk in pregnancy, and is highest in the first year.",
+          "accept": [
+            "Blood clots",
+            "Thrombosis risk"
+          ]
+        },
+        {
+          "short": "Complication: small cancer changes",
+          "detail": "Slightly increased breast and cervical cancer risk. Reduced ovarian, endometrial and colorectal cancer risk.",
+          "accept": [
+            "Slight breast cancer risk",
+            "Protects against ovarian cancer"
+          ]
+        }
+      ],
+      "explanation": "Never give the COC with VTE history or thrombophilia, migraine with aura, smoking at 35 or over, BP of 160/100 or above, cardiovascular disease, current breast cancer or severe liver disease.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/getattachment/75cbd753-e7b2-4f65-83dc-55bc411622bb/Oral-hormonal-contraception-in-special-circumstanc.aspx",
+          "title": "Oral hormonal contraception in special circumstances",
+          "quote": "positive antiphospholipid antibodies; known thrombogenic mutations; smoking (≥15 cigarettes per day) and aged ≥35 years"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/evelyn-150-30-ed-tablets",
+          "title": "Evelyn 150/30 ED",
+          "quote": "your doctor may tell you to stop taking (in the case of elective surgery at least 4 weeks in advance)"
+        },
+        {
+          "url": "https://www.cancer.org.au/about-us/policy-and-advocacy/treatment-care/medicines-devices/combined-oral-contraceptives-and-cancer-risk",
+          "title": "Combined Oral Contraceptives and Cancer Risk Position Statement",
+          "quote": "They are also associated with a slightly increased risk of breast cancer and, in a certain group of women, an increased risk of cervical cancer."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "C",
+      "drug": "Combined oral contraceptive pill",
+      "source_checked": true
+    },
+    {
+      "id": "combined-oral-contraceptive-pill--athletics-s",
+      "group": "Women's health",
+      "cluster": "Combined oral contraceptive pill",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS S · Supplementary advice: What supplementary advice do you give the patient?",
+      "items": [
+        {
+          "short": "Emergency contraception from pharmacy",
+          "detail": "No script needed. Levonorgestrel works up to 72 hours, ulipristal up to 120 hours. A copper IUD is most effective.",
+          "accept": [
+            "Morning-after pill",
+            "EC available over the counter"
+          ]
+        },
+        {
+          "short": "Use other contraception when stopping",
+          "detail": "Protection is lost once pills stop. Start a new method without a gap.",
+          "accept": [
+            "Backup when stopping",
+            "No protection after stopping"
+          ]
+        },
+        {
+          "short": "No STI protection",
+          "detail": "Use condoms with new or casual partners.",
+          "accept": [
+            "Use condoms for STIs",
+            "Doesn't prevent STIs"
+          ]
+        },
+        {
+          "short": "Stop smoking",
+          "detail": "Smoking greatly increases clot, heart attack and stroke risk on the pill. Quit support is available.",
+          "accept": [
+            "Quit smoking",
+            "Quitline"
+          ]
+        },
+        {
+          "short": "Tell health professionals",
+          "detail": "Mention the pill before surgery (may need stopping ~4 weeks before major surgery) or new medicines, e.g. St John's wort, some antibiotics.",
+          "accept": [
+            "Inform doctors and pharmacists",
+            "Tell surgeon"
+          ]
+        },
+        {
+          "short": "Long-haul travel precautions",
+          "detail": "Tell your doctor before flights over 4 hours. Keep moving, stay hydrated and do calf exercises.",
+          "accept": [
+            "Move on long flights",
+            "DVT prevention when travelling"
+          ]
+        },
+        {
+          "short": "Different pills available",
+          "detail": "If side effects persist, another formulation may suit better. Return for review.",
+          "accept": [
+            "Can switch brands",
+            "Other formulations"
+          ]
+        },
+        {
+          "short": "Fertility returns quickly",
+          "detail": "Can conceive straight after stopping. No waiting period is needed before trying for pregnancy.",
+          "accept": [
+            "Rapid return of fertility",
+            "No delay to fertility"
+          ]
+        }
+      ],
+      "explanation": "Remind the patient that the pill doesn't protect against STIs, that emergency contraception is available from pharmacies without a script, and that smoking greatly increases its risks.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/yasmin",
+          "title": "Yasmin",
+          "quote": "Tell your doctor if you are going to have surgery or if you plan to travel by air for more than 4 hours."
+        },
+        {
+          "url": "https://australianprescriber.tg.org.au/articles/emergency-contraception-an-overview.html",
+          "title": "Emergency contraception: an overview - Australian Prescriber",
+          "quote": "oral levonorgestrel should be taken within 72 hours (3 days), ulipristal acetate should be taken within 120 hours (5 days)"
+        },
+        {
+          "url": "https://www.rch.org.au/teeninfo/fact-sheets/Skipping_periods_with_the_pill/",
+          "title": "Teen Health Info : Skipping periods with the pill",
+          "quote": "Set an alarm or reminder if you might forget."
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2017/june/perimenopausal-contraception-a-practice-based-appr",
+          "title": "RACGP - Perimenopausal contraception: A practice-based approach",
+          "quote": "Switching from a combined hormonal contraceptive or depot injection to an alternative progestogen only or non-hormonal method is advised in women aged >50 years"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "S",
+      "drug": "Combined oral contraceptive pill",
+      "source_checked": true
+    },
+    {
+      "id": "anti-d-immunoglobulin--reverse",
+      "group": "Women's health",
+      "cluster": "Anti-D immunoglobulin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Anti-D immunoglobulin: what is it used for?",
+      "items": [
+        {
+          "short": "Routine antenatal prophylaxis",
+          "detail": "625 IU IM at 28 and 34 weeks in Rh D-negative non-sensitised women.",
+          "accept": [
+            "RAADP",
+            "28 and 34 week anti-D",
+            "Routine antenatal anti-D"
+          ]
+        },
+        {
+          "short": "Postpartum if baby Rh D-positive",
+          "detail": "625 IU IM within 72 h of birth; FMH (Kleihauer) test decides if extra doses needed.",
+          "accept": [
+            "Postnatal anti-D",
+            "After delivery of a Rh-positive baby"
+          ]
+        },
+        {
+          "short": "First-trimester sensitising events",
+          "detail": "Includes: First-trimester sensitising events; Later sensitising events",
+          "accept": [
+            "Miscarriage",
+            "Ectopic pregnancy",
+            "Termination of pregnancy",
+            "Later sensitising events",
+            "Antepartum haemorrhage",
+            "Abdominal trauma in pregnancy"
+          ]
+        }
+      ],
+      "explanation": "Anti-D prevents Rh D alloimmunisation and haemolytic disease of the newborn in Rh D-negative, non-sensitised women. Give it routinely and within 72 hours of any sensitising event.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0016/1219003/g-rhd-negative.pdf",
+          "title": "Queensland Clinical Guidelines: Rh D negative women",
+          "quote": "at 28 and 34 weeks gestation. o Administer Rh (D) immunoglobulin-VF* 625 international units (IU) IM."
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/fead0f004ee4554cb7ecbfd150ce4f37/Bleeding+in+Early+Pregnancy_PPG_v1_3.pdf?MOD=AJPERES&amp%3BCACHEID=ROOTWORKSPACE-fead0f004ee4554cb7ecbfd150ce4f37-otj-Oyl",
+          "title": "South Australian Perinatal Practice Guideline Bleeding in Early Pregnancy",
+          "quote": "250 IU (50 microg) of Rhesus D immunoglobulin (Anti-D) after any sensitising event in the first trimester"
+        },
+        {
+          "url": "https://www.nslhd.health.nsw.gov.au/Services/Documents/SDDocs/EPAS/FAQs%20Use%20of%20Rh%20(D)%20Immunoglobulin.pdf",
+          "title": "Frequently Asked Questions about the use of Rh(D) Immunoglobulin",
+          "quote": "chorionic villus sampling, amniocentesis, cordocentesis and fetoscopy; • abdominal trauma considered sufficient to cause FMH"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Anti-D immunoglobulin",
+      "source_checked": true
+    },
+    {
+      "id": "iodine--reverse",
+      "group": "Women's health",
+      "cluster": "Iodine",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Iodine: what is it used for?",
+      "items": [
+        {
+          "short": "Planning pregnancy, pregnancy, breastfeeding",
+          "detail": "Includes: Planning pregnancy; Pregnancy; Breastfeeding",
+          "accept": [
+            "Planning pregnancy",
+            "Preconception supplement",
+            "Trying to conceive",
+            "Pregnancy",
+            "Pregnant women",
+            "Antenatal supplement"
+          ]
+        },
+        {
+          "short": "Pre-thyroidectomy in Graves' disease",
+          "detail": "Lugol's iodine for ~10 days preoperatively reduces gland vascularity.",
+          "accept": [
+            "Before thyroid surgery",
+            "Lugol's iodine pre-op"
+          ]
+        },
+        {
+          "short": "Thyroid storm",
+          "detail": "Adjunct, given at least 1 hour after a thionamide to block hormone release.",
+          "accept": [
+            "Thyrotoxic crisis",
+            "Thyroid crisis"
+          ]
+        },
+        {
+          "short": "Radiation emergency",
+          "detail": "Potassium iodide blocks thyroid uptake of radioactive iodine.",
+          "accept": [
+            "Nuclear accident",
+            "Radioactive iodine exposure",
+            "Potassium iodide"
+          ]
+        }
+      ],
+      "explanation": "All women planning pregnancy, pregnant or breastfeeding should take 150 micrograms iodine daily (with folic acid), unless they have pre-existing thyroid disease without medical advice.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.nsw.gov.au/kidsfamilies/MCFhealth/maternity/Pages/iodine-supplements-factsheet.aspx",
+          "title": "Maternal and newborn - Iodine supplements factsheet for consumers and health professionals",
+          "quote": "A daily supplement that includes 150 micrograms of iodine is recommended for women when planning pregnancy, during pregnancy and while breastfeeding."
+        },
+        {
+          "url": "https://www1.health.gov.au/internet/publications/publishing.nsf/Content/ohp-radiological-toc~ohp-radiological-10-public",
+          "title": "Department of Health",
+          "quote": "The protective effect of KI in managing exposure to radioiodines is established"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Iodine",
+      "source_checked": true
+    },
+    {
+      "id": "letrozole--reverse",
+      "group": "Women's health",
+      "cluster": "Letrozole",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Letrozole: what is it used for?",
+      "items": [
+        {
+          "short": "Ovulation induction in PCOS",
+          "detail": "First-line for anovulatory infertility in PCOS (off-label). Gives higher live birth rates than clomifene.",
+          "accept": [
+            "PCOS infertility",
+            "Anovulatory infertility",
+            "Ovulation induction"
+          ]
+        },
+        {
+          "short": "Hormone receptor-positive breast cancer",
+          "detail": "Includes: Adjuvant hormone receptor-positive breast cancer; Advanced/metastatic HR-positive breast cancer; Extended adjuvant after tamoxifen",
+          "accept": [
+            "Adjuvant hormone receptor-positive breast cancer",
+            "ER-positive breast cancer",
+            "Early breast cancer adjuvant therapy",
+            "Aromatase inhibitor for breast cancer",
+            "Advanced/metastatic HR-positive breast cancer",
+            "Metastatic breast cancer"
+          ]
+        }
+      ],
+      "explanation": "Letrozole is an aromatase inhibitor used both for ER-positive breast cancer and, off-label, as first-line ovulation induction in PCOS.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/letrozole-apotex",
+          "title": "ARX-Letrozole",
+          "quote": "For the treatment of postmenopausal women with hormone receptor positive breast cancer"
+        },
+        {
+          "url": "https://gplearning.racgp.org.au/Content/2022/check/2022/594June.pdf",
+          "title": "www.racgp.org.au/check Unit 594 June 2022 Fertility and preconception",
+          "quote": "Currently, letrozole is considered first-line pharmacological. treatment for women with PCOS and anovulatory infertility."
+        },
+        {
+          "url": "https://www1.racgp.org.au/getattachment/ce8bf86b-4f22-4299-a346-0b0ad0c49277/Advanced-breast-cancer-An-update-to-systemic-thera.aspx",
+          "title": "Advanced breast cancer",
+          "quote": "Ribociclib, palbociclib,. abemaciclib. Hormone receptor–. positive. CDK 4/6 inhibitor."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Letrozole",
+      "source_checked": true
+    },
+    {
+      "id": "clindamycin--reverse",
+      "group": "Women's health",
+      "cluster": "Clindamycin",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Clindamycin: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Bacterial vaginosis",
+          "detail": "2% vaginal cream nightly for 7 nights; alternative to oral metronidazole.",
+          "accept": [
+            "BV",
+            "Gardnerella vaginosis"
+          ]
+        },
+        {
+          "short": "Cellulitis in penicillin allergy",
+          "detail": "Includes: Cellulitis in penicillin allergy; Community MRSA skin infections",
+          "accept": [
+            "Skin infection penicillin allergy",
+            "Soft tissue infection",
+            "Community MRSA skin infections",
+            "CA-MRSA",
+            "MRSA abscess"
+          ]
+        },
+        {
+          "short": "Necrotising fasciitis or toxic shock",
+          "detail": "Adjunct to suppress toxin production in streptococcal/staphylococcal toxin-mediated infection.",
+          "accept": [
+            "Toxic shock syndrome",
+            "Necrotising soft tissue infection",
+            "Toxin suppression"
+          ]
+        },
+        {
+          "short": "Surgical prophylaxis in penicillin allergy",
+          "detail": "Alternative to cefazolin when severe immediate beta-lactam hypersensitivity.",
+          "accept": [
+            "Pre-op antibiotic penicillin allergy",
+            "Perioperative prophylaxis"
+          ]
+        },
+        {
+          "short": "Acne",
+          "detail": "Topical, combined with benzoyl peroxide to reduce resistance.",
+          "accept": [
+            "Acne vulgaris",
+            "Topical acne treatment"
+          ]
+        }
+      ],
+      "explanation": "Clindamycin is the penicillin-allergy and toxin-suppression antibiotic, plus a topical option for BV and acne; warn about C. difficile diarrhoea.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.tga.gov.au/news/safety-updates/clindamycin-capsules-and-injections-acute-kidney-injury",
+          "title": "Clindamycin capsules and injections - acute kidney injury",
+          "quote": "Use should be reserved for penicillin-allergic patients or other patients for whom, in the judgement of the physician, a penicillin is inappropriate."
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/Reports-and-publications/Silverbook/quick-reference-to-sti-management.pdf",
+          "title": "Quick guide to STI and BBV management 2026",
+          "quote": "OR clindamycin 2% vaginal cream 5 g, daily for 7 days"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/clindamycin-lu",
+          "title": "Clindamycin Lu",
+          "quote": "also indicated in the treatment of serious infections due to susceptible strains of Streptococci, Pneumococci and Staphylococci"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Clindamycin",
+      "source_checked": true
+    },
+    {
+      "id": "labetalol--reverse",
+      "group": "Women's health",
+      "cluster": "Labetalol",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Labetalol: what is it used for?",
+      "items": [
+        {
+          "short": "Hypertension in pregnancy",
+          "detail": "Includes: Severe hypertension in pregnancy; Non-severe hypertension in pregnancy",
+          "accept": [
+            "Severe hypertension in pregnancy",
+            "Acute severe hypertension in pregnancy",
+            "Severe pre-eclampsia hypertension",
+            "Non-severe hypertension in pregnancy",
+            "Gestational hypertension",
+            "Pre-eclampsia"
+          ]
+        },
+        {
+          "short": "Postpartum hypertension",
+          "detail": "Compatible with breastfeeding.",
+          "accept": [
+            "Hypertension after delivery",
+            "Hypertension while breastfeeding"
+          ]
+        },
+        {
+          "short": "Hypertensive emergency",
+          "detail": "IV in non-pregnant adults with end-organ damage; lower BP gradually.",
+          "accept": [
+            "Hypertensive crisis",
+            "Malignant hypertension"
+          ]
+        },
+        {
+          "short": "Acute aortic dissection",
+          "detail": "IV to reduce heart rate and BP; alternative to esmolol.",
+          "accept": [
+            "Aortic dissection"
+          ]
+        }
+      ],
+      "explanation": "Labetalol, an alpha- and beta-blocker, is first-line for hypertension in pregnancy, both acute severe and maintenance; avoid it in asthma.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safercare.vic.gov.au/sites/default/files/2024-12/Hypertension%20in%20pregnancy%20October%202024.pdf",
+          "title": "Hypertension in pregnancy Clinical guidance",
+          "quote": "Labetalol for treatment of severe hypertension during pregnancy or the postpartum period."
+        },
+        {
+          "url": "https://www.pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/MedicationMonographs/Labetalol.pdf",
+          "title": "Perth Children's Hospital Medication Management Manual MONOGRAPH LABETALOL",
+          "quote": "to manage aortic dissection, hypertension and hypertensive emergencies"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0034/139948/g-hdp.pdf",
+          "title": "Maternity and Neonatal Clinical Guideline Queensland Health",
+          "quote": "First line oral antihypertensive agents, initial dose • Labetalol 100 mg BD"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Labetalol",
+      "source_checked": true
+    },
+    {
+      "id": "mifepristone--reverse",
+      "group": "Women's health",
+      "cluster": "Mifepristone",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Mifepristone: what is it used for?",
+      "items": [
+        {
+          "short": "Termination",
+          "detail": "Includes: Early medical termination; Second-trimester termination",
+          "accept": [
+            "Early medical termination",
+            "Medical abortion",
+            "Medical TOP",
+            "Early termination of pregnancy",
+            "MS-2Step",
+            "Second-trimester termination"
+          ]
+        },
+        {
+          "short": "Intrauterine fetal death",
+          "detail": "Before misoprostol, to induce delivery after fetal death.",
+          "accept": [
+            "IUFD",
+            "Stillbirth induction",
+            "Fetal demise"
+          ]
+        },
+        {
+          "short": "Missed miscarriage",
+          "detail": "Pre-treatment before misoprostol improves complete evacuation rates.",
+          "accept": [
+            "Early pregnancy loss",
+            "Silent miscarriage",
+            "Medical management of miscarriage"
+          ]
+        }
+      ],
+      "explanation": "Mifepristone is an antiprogestogen given before misoprostol (24-48 hours later) for medical termination up to 63 days' gestation.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/ms-2-step-gy-miso-tablet-pack",
+          "title": "MS-2 Step GyMiso Tablet Pack",
+          "quote": "MS-2 Step is indicated for medical termination of intrauterine pregnancy, up to 63 days of gestation."
+        },
+        {
+          "url": "https://ranzcog.edu.au/wp-content/uploads/Clinical-Guideline-Abortion-Care.pdf",
+          "title": "Clinical Guideline for Abortion Care",
+          "quote": "followed 24-48 hours later by misoprostol 800 mcg by buccal, sublingual or vaginal route"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0023/143087/g-stillbirth.pdf",
+          "title": "Stillbirth care Queensland Health Clinical Excellence Queensland",
+          "quote": "Effective for induction of labour in setting of intrauterine fetal death"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Mifepristone",
+      "source_checked": true
+    },
+    {
+      "id": "nifedipine--reverse",
+      "group": "Women's health",
+      "cluster": "Nifedipine",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Nifedipine: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Hypertension in pregnancy",
+          "detail": "Includes: Severe hypertension in pregnancy; Ongoing hypertension in pregnancy",
+          "accept": [
+            "Severe hypertension in pregnancy",
+            "Acute severe hypertension in pre-eclampsia",
+            "Hypertensive emergency in pregnancy",
+            "Ongoing hypertension in pregnancy",
+            "Gestational hypertension",
+            "Chronic hypertension in pregnancy"
+          ]
+        },
+        {
+          "short": "Tocolysis in preterm labour",
+          "detail": "Delays delivery to allow time for antenatal corticosteroids and in-utero transfer.",
+          "accept": [
+            "Preterm labour",
+            "Delaying preterm birth"
+          ]
+        },
+        {
+          "short": "Hypertension",
+          "detail": "Modified-release dihydropyridine CCB. Avoid immediate-release outside pregnancy because of reflex tachycardia and ischaemia.",
+          "accept": [
+            "High blood pressure",
+            "Essential hypertension"
+          ]
+        },
+        {
+          "short": "Stable angina",
+          "detail": "Modified-release form, often added to a beta-blocker.",
+          "accept": [
+            "Chronic stable angina",
+            "Angina pectoris"
+          ]
+        },
+        {
+          "short": "Raynaud phenomenon",
+          "detail": "Vasodilates digital arteries in severe or frequent attacks when warmth and avoiding triggers are not enough.",
+          "accept": [
+            "Raynaud's",
+            "Raynaud disease"
+          ]
+        }
+      ],
+      "explanation": "Nifedipine is a dihydropyridine CCB that can be used across pregnancy for acute BP control, maintenance and tocolysis; expect headache, flushing and ankle oedema.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0024/144168/f-hdp-summary.pdf",
+          "title": "Flowchart: Management of hypertension in pregnancy",
+          "quote": "Nifedipine^ 10–20 mg IR oral, every 30 minutes."
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0019/140149/g-ptl.pdf",
+          "title": "Maternity and Neonatal Clinical Guideline Queensland Health",
+          "quote": "If clinically appropriate, use tocolysis to enable in utero transfer"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/apo-nifedipine-xr",
+          "title": "APO-Nifedipine XR",
+          "quote": "APO-NIFEDIPINE XR is used to treat hypertension (high blood pressure) or to prevent chronic stable angina"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Nifedipine",
+      "source_checked": true
+    },
+    {
+      "id": "oxytocin--reverse",
+      "group": "Women's health",
+      "cluster": "Oxytocin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Oxytocin: what is it used for?",
+      "items": [
+        {
+          "short": "Postpartum haemorrhage treatment",
+          "detail": "First-line uterotonic for atonic PPH: slow IV bolus then infusion, with fundal massage.",
+          "accept": [
+            "PPH",
+            "Uterine atony",
+            "Treating bleeding after birth"
+          ]
+        },
+        {
+          "short": "Active management of third stage",
+          "detail": "Includes: Active management of third stage; Caesarean section uterine contraction",
+          "accept": [
+            "PPH prophylaxis",
+            "Third stage management",
+            "Preventing postpartum haemorrhage",
+            "Caesarean section uterine contraction",
+            "At caesarean delivery",
+            "Caesarean uterotonic"
+          ]
+        },
+        {
+          "short": "Induction of labour",
+          "detail": "IV infusion only (never bolus), usually after cervical ripening and artificial rupture of membranes.",
+          "accept": [
+            "IOL",
+            "Inducing labour"
+          ]
+        },
+        {
+          "short": "Augmentation of labour",
+          "detail": "IV infusion for slow progress in labour with inadequate contractions.",
+          "accept": [
+            "Labour augmentation",
+            "Slow labour",
+            "Prolonged labour"
+          ]
+        }
+      ],
+      "explanation": "Oxytocin is the first-line uterotonic for both preventing and treating PPH and the drug used by infusion to induce or augment labour.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/syntocinon-solution-for-injection",
+          "title": "Syntocinon",
+          "quote": "Induction of labour; inadequate uterine effort; management of third stage of labour; post-partum haemorrhage."
+        },
+        {
+          "url": "https://www1.health.nsw.gov.au/pds/ActivePDSDocuments/GL2025_013.pdf",
+          "title": "Postpartum Haemorrhage",
+          "quote": "Oxytocin (Syntocinon®) is the drug of choice for both vaginal and caesarean section births."
+        },
+        {
+          "url": "https://www.ranzcog.edu.au/wp-content/uploads/RCOG-Prevention-Management-Postpartum-Haemorrhage.pdf?ext=.pdf",
+          "title": "Prevention and Management of Postpartum Haemorrhage Green-top Guideline No. 52",
+          "quote": "For women delivering by caesarean section, oxytocin (5 iu by slow intravenous injection) should be used"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Oxytocin",
+      "source_checked": true
+    }
+  ]
+}

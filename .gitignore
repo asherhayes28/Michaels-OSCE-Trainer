@@ -1,0 +1,22 @@
+# Secrets — everyone uses their own keys (.env.example is the template)
+.env
+
+# Python / tooling
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.claude/
+
+# Personal data: your database (attempts, grades, flags, station extras), logs, exports
+data/
+*.db
+*.log
+exports/
+
+# Source material: university PDFs, your peer feedback, textbooks
+pipeline/inputs/
+pipeline/generated_cases/
+
+# Build / lesson logs (they record your flags and feedback)
+*/_*log*.txt

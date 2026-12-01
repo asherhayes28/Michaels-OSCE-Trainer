@@ -1,0 +1,72 @@
+{
+  "id": "ae_station",
+  "name": "A→E assessment — every A–E station",
+  "type": "structured",
+  "trigger_keywords": [
+    "a-e",
+    "a to e",
+    "abcde",
+    "acutely unwell",
+    "deteriorating patient",
+    "met call",
+    "emergency"
+  ],
+  "items": [
+    {
+      "label": "Airway",
+      "items": [
+        "Assess airway patency (is the patient talking?)",
+        "Look and listen for obstruction (stridor, gurgling, secretions)"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "End-of-bed inspection (work of breathing, colour)",
+        "Check for cyanosis (central and peripheral)",
+        "Respiratory rate",
+        "Oxygen saturations",
+        "Trachea position",
+        "Chest expansion",
+        "Percussion",
+        "Auscultation",
+        "Oxygen if needed",
+        "Request a chest X-ray"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "Pulse rate and rhythm",
+        "Blood pressure",
+        "Peripheral temperature",
+        "Capillary refill",
+        "JVP",
+        "Heart sounds",
+        "Fluid status (oedema, mucous membranes)",
+        "IV access",
+        "Bloods (incl. lactate / blood gas)",
+        "Fluid bolus if needed",
+        "Urine output / fluid balance",
+        "ECG"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "Conscious level (AVPU / GCS)",
+        "Pupils",
+        "Blood glucose",
+        "Temperature"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Expose and inspect the whole body (rashes, bleeding, bruising, scars)",
+        "Check calves for DVT",
+        "Palpate the abdomen"
+      ]
+    }
+  ]
+}

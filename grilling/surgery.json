@@ -1,0 +1,3882 @@
+{
+  "group": "Surgery",
+  "cards": [
+    {
+      "id": "acute-appendicitis--appendicitis-clinical-signs",
+      "group": "Surgery",
+      "cluster": "Acute appendicitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What examination signs would you look for in suspected acute appendicitis?",
+      "items": [
+        {
+          "short": "McBurney's point tenderness",
+          "detail": "Maximal tenderness one-third of the way from ASIS to umbilicus.",
+          "accept": [
+            "tenderness at McBurney's point",
+            "maximal tenderness in the right iliac fossa",
+            "point tenderness in the RIF",
+            "tender over McBurney's"
+          ]
+        },
+        {
+          "short": "Peritonism in RIF",
+          "detail": "Guarding, rebound or percussion tenderness, and pain on coughing or moving suggest localised peritonitis.",
+          "accept": [
+            "localised peritonitis",
+            "guarding and rebound tenderness in the right iliac fossa",
+            "localised peritonism",
+            "percussion tenderness in the RIF",
+            "pain on coughing or moving"
+          ]
+        },
+        {
+          "short": "Rovsing's sign",
+          "detail": "Palpating the LIF produces pain in the RIF.",
+          "accept": [
+            "Rovsing sign",
+            "pain in the right iliac fossa when pressing the left iliac fossa",
+            "RIF pain on LIF palpation"
+          ]
+        },
+        {
+          "short": "Psoas sign",
+          "detail": "Pain on passive right hip extension; suggests a retrocaecal appendix.",
+          "accept": [
+            "iliopsoas sign",
+            "pain on extending the right hip",
+            "pain on passive right hip extension"
+          ]
+        },
+        {
+          "short": "Obturator sign",
+          "detail": "Pain on internal rotation of the flexed right hip; suggests a pelvic appendix.",
+          "accept": [
+            "obturator test",
+            "pain on internally rotating the flexed right hip",
+            "pain on internal rotation of the right hip"
+          ]
+        },
+        {
+          "short": "Low-grade fever and tachycardia",
+          "detail": "High fever or sepsis raises concern for perforation or abscess.",
+          "accept": [
+            "mildly febrile and tachycardic",
+            "mild pyrexia and raised heart rate",
+            "low-grade temperature and fast pulse"
+          ]
+        }
+      ],
+      "explanation": "Appendicitis is a clinical diagnosis built on RIF peritonism. Psoas and obturator signs help localise atypical appendix positions, where RIF signs may be subtle.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-appendicitis--alvarado-score-components",
+      "group": "Surgery",
+      "cluster": "Acute appendicitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the components of the Alvarado score?",
+      "items": [
+        {
+          "short": "Migration of pain to RIF",
+          "detail": "Periumbilical pain shifting to the RIF; 1 point.",
+          "accept": [
+            "migratory pain",
+            "pain moving from the umbilicus to the right iliac fossa",
+            "periumbilical pain shifting to the RIF",
+            "migratory RIF pain"
+          ]
+        },
+        {
+          "short": "Anorexia",
+          "detail": "1 point.",
+          "accept": [
+            "loss of appetite",
+            "reduced appetite",
+            "off their food"
+          ]
+        },
+        {
+          "short": "Nausea or vomiting",
+          "detail": "1 point.",
+          "accept": [
+            "nausea",
+            "vomiting",
+            "N and V",
+            "nausea and vomiting"
+          ]
+        },
+        {
+          "short": "Tenderness in RIF",
+          "detail": "2 points.",
+          "accept": [
+            "RIF tenderness",
+            "right iliac fossa tenderness",
+            "right lower quadrant tenderness",
+            "RLQ tenderness"
+          ]
+        },
+        {
+          "short": "Rebound tenderness",
+          "detail": "1 point.",
+          "accept": [
+            "rebound",
+            "rebound pain",
+            "release tenderness"
+          ]
+        },
+        {
+          "short": "Elevated temperature",
+          "detail": "≥37.3°C; 1 point.",
+          "accept": [
+            "fever",
+            "pyrexia",
+            "febrile",
+            "temperature 37.3 or above"
+          ]
+        },
+        {
+          "short": "Leucocytosis",
+          "detail": "WCC >10 × 10⁹/L; 2 points.",
+          "accept": [
+            "raised white cell count",
+            "high WCC",
+            "raised white count",
+            "white cells over 10"
+          ]
+        },
+        {
+          "short": "Left shift",
+          "detail": "Neutrophilia >75%; 1 point.",
+          "accept": [
+            "neutrophilia",
+            "raised neutrophils",
+            "neutrophils over 75%",
+            "neutrophil left shift"
+          ]
+        }
+      ],
+      "explanation": "The mnemonic MANTRELS gives a total out of 10. A score ≤4 makes appendicitis unlikely, 5–6 is equivocal (consider imaging), and ≥7 is likely, so get a surgical review. The paediatric version (PAS) and AIR score are alternatives.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-appendicitis--appendicitis-imaging",
+      "group": "Surgery",
+      "cluster": "Acute appendicitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What imaging is used in suspected acute appendicitis, and in which patients?",
+      "items": [
+        {
+          "short": "Ultrasound",
+          "detail": "First line in children, pregnant women and young women; no radiation, but operator-dependent.",
+          "accept": [
+            "US",
+            "abdominal ultrasound",
+            "sonography",
+            "ultrasound in children and pregnant women"
+          ]
+        },
+        {
+          "short": "CT abdomen/pelvis with IV contrast",
+          "detail": "Investigation of choice in non-pregnant adults; highly sensitive and shows perforation or abscess.",
+          "accept": [
+            "CT abdomen",
+            "contrast CT",
+            "CT abdo-pelvis",
+            "CT scan with contrast",
+            "CT in adults"
+          ]
+        },
+        {
+          "short": "MRI",
+          "detail": "Used in pregnancy when ultrasound is non-diagnostic.",
+          "accept": [
+            "MR scan",
+            "MRI abdomen",
+            "MRI in pregnancy",
+            "magnetic resonance imaging"
+          ]
+        }
+      ],
+      "explanation": "Imaging is guided by risk score and patient group. Always do a β-hCG first in women of reproductive age to exclude ectopic pregnancy and to guide modality choice. Clear clinical cases may proceed straight to surgery.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-appendicitis--appendicitis-management",
+      "group": "Surgery",
+      "cluster": "Acute appendicitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the management of acute uncomplicated appendicitis?",
+      "items": [
+        {
+          "short": "Nil by mouth, IV fluids",
+          "detail": "Prepare for theatre and correct dehydration.",
+          "accept": [
+            "NBM and IV fluids",
+            "fasting and IV fluids",
+            "keep them nil by mouth and put up a drip",
+            "nil orally with intravenous fluids"
+          ]
+        },
+        {
+          "short": "Analgesia and antiemetics",
+          "detail": "Opioids do not mask the diagnosis and should not be withheld.",
+          "accept": [
+            "pain relief and antiemetics",
+            "pain relief and anti-sickness medication",
+            "opioids and antiemetics",
+            "analgesia and anti-nausea medication"
+          ]
+        },
+        {
+          "short": "IV antibiotics",
+          "detail": "Per eTG, cefazolin plus metronidazole preoperatively; no postoperative course needed if uncomplicated.",
+          "accept": [
+            "intravenous antibiotics",
+            "cefazolin and metronidazole",
+            "preoperative IV antibiotics",
+            "IV abx"
+          ]
+        },
+        {
+          "short": "Laparoscopic appendicectomy",
+          "detail": "Definitive treatment, ideally within 24 hours of diagnosis.",
+          "accept": [
+            "lap appendicectomy",
+            "laparoscopic appendectomy",
+            "keyhole appendicectomy",
+            "remove the appendix laparoscopically"
+          ]
+        },
+        {
+          "short": "Antibiotics-only option",
+          "detail": "Non-operative management for selected uncomplicated cases; roughly 40% recurrence within 5 years.",
+          "accept": [
+            "non-operative management with antibiotics",
+            "antibiotics alone",
+            "conservative antibiotic treatment",
+            "antibiotics instead of surgery"
+          ]
+        }
+      ],
+      "explanation": "Laparoscopic appendicectomy remains standard care. Perforated cases need ongoing antibiotics. An appendiceal mass or abscess is usually managed with antibiotics plus percutaneous drainage rather than immediate surgery.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "biliary-disease--biliary-colic-vs-cholecystitis-vs-cholangitis",
+      "group": "Surgery",
+      "cluster": "Biliary disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How do you clinically distinguish biliary colic, acute cholecystitis and acute cholangitis?",
+      "items": [
+        {
+          "short": "Biliary colic: transient pain, afebrile",
+          "detail": "RUQ or epigastric pain, often after fatty meals, settling within 6 hours; normal bloods.",
+          "accept": [
+            "biliary colic: pain settles within 6 hours with no fever",
+            "biliary colic is short-lived pain without fever",
+            "colic: self-limiting pain, no fever, normal bloods"
+          ]
+        },
+        {
+          "short": "Cholecystitis: persistent pain, fever",
+          "detail": "Pain >6 hours, positive Murphy's sign, raised WCC and CRP; LFTs usually near normal.",
+          "accept": [
+            "cholecystitis: pain over 6 hours with fever",
+            "cholecystitis: constant pain and febrile",
+            "cholecystitis: ongoing pain with fever and raised inflammatory markers"
+          ]
+        },
+        {
+          "short": "Cholangitis: Charcot's triad",
+          "detail": "Fever plus RUQ pain plus jaundice, with cholestatic LFTs and dilated CBD; often septic.",
+          "accept": [
+            "cholangitis: fever, RUQ pain and jaundice",
+            "cholangitis: jaundice plus fever and right upper quadrant pain",
+            "cholangitis has Charcot's triad"
+          ]
+        }
+      ],
+      "explanation": "The disease spectrum is defined by where the stone is and whether infection is present. Transient cystic duct obstruction causes colic, while persistent obstruction with inflammation causes cholecystitis. An infected obstructed CBD causes cholangitis, a surgical emergency.",
+      "provenance": "generated",
+      "sources": [
+        "Biliary Colic",
+        "Cholecystitis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "biliary-disease--charcots-triad",
+      "group": "Surgery",
+      "cluster": "Biliary disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is Charcot's triad?",
+      "items": [
+        {
+          "short": "Fever/rigors",
+          "detail": "Reflects biliary sepsis.",
+          "accept": [
+            "fever",
+            "rigors",
+            "pyrexia",
+            "fever or rigors"
+          ]
+        },
+        {
+          "short": "RUQ pain",
+          "detail": "From an obstructed, distended biliary tree.",
+          "accept": [
+            "right upper quadrant pain",
+            "right upper abdominal pain",
+            "RUQ abdominal pain"
+          ]
+        },
+        {
+          "short": "Jaundice",
+          "detail": "From CBD obstruction, usually by a stone.",
+          "accept": [
+            "jaundiced",
+            "icterus",
+            "yellow skin and eyes",
+            "yellowing of the skin"
+          ]
+        }
+      ],
+      "explanation": "Charcot's triad indicates acute ascending cholangitis. Adding hypotension and confusion gives Reynolds' pentad, which signals severe suppurative cholangitis needing urgent decompression.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "biliary-disease--cholecystitis-first-line-investigations",
+      "group": "Surgery",
+      "cluster": "Biliary disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the first-line investigations for suspected acute cholecystitis?",
+      "items": [
+        {
+          "short": "RUQ ultrasound",
+          "detail": "Look for gallstones, wall thickening >3 mm, pericholecystic fluid, sonographic Murphy's sign, and CBD diameter.",
+          "accept": [
+            "right upper quadrant ultrasound",
+            "abdominal ultrasound",
+            "ultrasound of the gallbladder",
+            "biliary ultrasound",
+            "US abdomen"
+          ]
+        },
+        {
+          "short": "FBC and CRP",
+          "detail": "Leucocytosis and raised CRP support inflammation.",
+          "accept": [
+            "full blood count and CRP",
+            "white cell count and CRP",
+            "inflammatory markers",
+            "FBC and C-reactive protein"
+          ]
+        },
+        {
+          "short": "LFTs",
+          "detail": "Marked cholestatic derangement suggests CBD stone or cholangitis rather than simple cholecystitis.",
+          "accept": [
+            "liver function tests",
+            "liver enzymes",
+            "LFT"
+          ]
+        },
+        {
+          "short": "Lipase",
+          "detail": "Excludes gallstone pancreatitis.",
+          "accept": [
+            "serum lipase",
+            "lipase level"
+          ]
+        },
+        {
+          "short": "Blood cultures",
+          "detail": "If febrile or septic.",
+          "accept": [
+            "blood culture",
+            "BCs",
+            "cultures if febrile"
+          ]
+        }
+      ],
+      "explanation": "Ultrasound is the imaging of choice for gallbladder disease. HIDA scan is reserved for equivocal cases, and MRCP is used when a CBD stone is suspected.",
+      "provenance": "generated",
+      "sources": [
+        "Cholecystitis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "biliary-disease--acute-cholecystitis-management",
+      "group": "Surgery",
+      "cluster": "Biliary disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the management of acute calculous cholecystitis?",
+      "items": [
+        {
+          "short": "Nil by mouth, IV fluids",
+          "detail": "Supportive care pending surgery.",
+          "accept": [
+            "NBM and IV fluids",
+            "fasting and IV fluids",
+            "keep them nil by mouth and put up a drip",
+            "nil orally with intravenous fluids"
+          ]
+        },
+        {
+          "short": "Analgesia and antiemetics",
+          "detail": "Opioids as required.",
+          "accept": [
+            "pain relief and antiemetics",
+            "pain relief and anti-sickness medication",
+            "opioids and antiemetics",
+            "analgesia and anti-nausea medication"
+          ]
+        },
+        {
+          "short": "IV antibiotics",
+          "detail": "Per eTG, e.g. amoxicillin plus gentamicin, or ceftriaxone if gentamicin contraindicated.",
+          "accept": [
+            "intravenous antibiotics",
+            "amoxicillin plus gentamicin",
+            "IV ceftriaxone",
+            "IV abx"
+          ]
+        },
+        {
+          "short": "Early laparoscopic cholecystectomy",
+          "detail": "Ideally within 72 hours or the same admission; reduces recurrence and readmission.",
+          "accept": [
+            "early lap chole",
+            "laparoscopic cholecystectomy within 72 hours",
+            "cholecystectomy in the same admission",
+            "early keyhole gallbladder removal"
+          ]
+        },
+        {
+          "short": "Percutaneous cholecystostomy",
+          "detail": "For patients too unwell or frail for surgery.",
+          "accept": [
+            "cholecystostomy",
+            "percutaneous gallbladder drainage",
+            "cholecystostomy tube",
+            "radiological drainage of the gallbladder"
+          ]
+        }
+      ],
+      "explanation": "Current practice favours early (index-admission) laparoscopic cholecystectomy over delayed interval surgery. Uncomplicated biliary colic is managed with analgesia and elective cholecystectomy.",
+      "provenance": "generated",
+      "sources": [
+        "Cholecystitis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "biliary-disease--acute-cholangitis-management",
+      "group": "Surgery",
+      "cluster": "Biliary disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the management of acute ascending cholangitis, including how you achieve biliary drainage and the alternative if the first route fails?",
+      "items": [
+        {
+          "short": "Sepsis resuscitation",
+          "detail": "IV fluids, oxygen and monitoring; take blood cultures before antibiotics.",
+          "accept": [
+            "resuscitate for sepsis",
+            "sepsis bundle",
+            "IV fluids, oxygen and blood cultures",
+            "treat as sepsis"
+          ]
+        },
+        {
+          "short": "IV broad-spectrum antibiotics",
+          "detail": "Per eTG, e.g. amoxicillin plus gentamicin; add metronidazole if severe or biliary-enteric anastomosis.",
+          "accept": [
+            "IV antibiotics",
+            "broad-spectrum antibiotics",
+            "amoxicillin plus gentamicin",
+            "intravenous abx"
+          ]
+        },
+        {
+          "short": "ERCP biliary drainage, PTC if ERCP fails",
+          "detail": "Includes: ERCP biliary drainage (Sphincterotomy with stone extraction or stent; urgent if severe or not responding.); PTC if ERCP fails (Percutaneous transhepatic drainage as an alternative route.)",
+          "accept": [
+            "ERCP biliary drainage",
+            "ERCP",
+            "endoscopic biliary drainage",
+            "ERCP with sphincterotomy and stone extraction",
+            "ERCP and stent",
+            "biliary decompression by ERCP"
+          ]
+        },
+        {
+          "short": "Interval cholecystectomy",
+          "detail": "After recovery, to prevent recurrent gallstone complications.",
+          "accept": [
+            "delayed cholecystectomy",
+            "cholecystectomy after recovery",
+            "interval lap chole",
+            "elective cholecystectomy later"
+          ]
+        }
+      ],
+      "explanation": "Cholangitis is pus under pressure. Antibiotics alone are insufficient, and source control by biliary decompression (usually ERCP) is the definitive step.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "small-bowel-obstruction--sbo-causes",
+      "group": "Surgery",
+      "cluster": "Small bowel obstruction",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the causes of small bowel obstruction?",
+      "items": [
+        {
+          "short": "Adhesions",
+          "detail": "Most common cause in developed countries; follows previous abdominal or pelvic surgery.",
+          "accept": [
+            "adhesional obstruction",
+            "post-surgical adhesions",
+            "adhesive bands"
+          ]
+        },
+        {
+          "short": "Hernias",
+          "detail": "Inguinal, femoral, incisional or umbilical; commonest cause if no previous surgery.",
+          "accept": [
+            "hernia",
+            "incarcerated hernia",
+            "obstructed hernia",
+            "strangulated hernia"
+          ]
+        },
+        {
+          "short": "Malignancy",
+          "detail": "Primary small bowel tumour, or extrinsic compression or peritoneal metastases.",
+          "accept": [
+            "tumour",
+            "cancer",
+            "neoplasm",
+            "peritoneal metastases",
+            "small bowel tumour"
+          ]
+        },
+        {
+          "short": "Crohn's stricture",
+          "detail": "Inflammatory or fibrotic stricturing disease.",
+          "accept": [
+            "Crohn's disease",
+            "stricturing Crohn's",
+            "Crohn's"
+          ]
+        },
+        {
+          "short": "Volvulus",
+          "detail": "Small bowel twisting, e.g. around an adhesion or malrotation.",
+          "accept": [
+            "small bowel volvulus",
+            "twisting of the bowel",
+            "midgut volvulus"
+          ]
+        },
+        {
+          "short": "Gallstone ileus",
+          "detail": "Stone erodes into bowel and impacts at the terminal ileum; pneumobilia on imaging.",
+          "accept": [
+            "gallstone impacted in the terminal ileum",
+            "gallstone obstructing the bowel"
+          ]
+        },
+        {
+          "short": "Intussusception",
+          "detail": "Common in children; in adults usually has a pathological lead point.",
+          "accept": [
+            "telescoping of the bowel",
+            "bowel telescoping"
+          ]
+        }
+      ],
+      "explanation": "Remember the main causes as adhesions, hernias and malignancy. Always examine the hernial orifices (especially femoral in older women) and look for surgical scars.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "small-bowel-obstruction--sbo-clinical-features",
+      "group": "Surgery",
+      "cluster": "Small bowel obstruction",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the cardinal clinical features of small bowel obstruction?",
+      "items": [
+        {
+          "short": "Colicky central abdominal pain",
+          "detail": "Becomes constant if strangulation or ischaemia develops.",
+          "accept": [
+            "colicky abdominal pain",
+            "crampy central abdominal pain",
+            "intermittent periumbilical pain",
+            "colicky pain"
+          ]
+        },
+        {
+          "short": "Early bilious vomiting",
+          "detail": "Occurs earlier in proximal obstruction; faeculent in late or distal obstruction.",
+          "accept": [
+            "bilious vomiting",
+            "early vomiting",
+            "vomiting bile",
+            "green vomit"
+          ]
+        },
+        {
+          "short": "Abdominal distension",
+          "detail": "Greater with distal obstruction; less marked than in large bowel obstruction.",
+          "accept": [
+            "distension",
+            "distended abdomen",
+            "swollen abdomen",
+            "bloating"
+          ]
+        },
+        {
+          "short": "Absolute constipation",
+          "detail": "No flatus or stool; a relatively late feature in SBO.",
+          "accept": [
+            "obstipation",
+            "not passing flatus or stool",
+            "no wind or stool",
+            "not opening bowels or passing wind"
+          ]
+        },
+        {
+          "short": "Tinkling bowel sounds",
+          "detail": "High-pitched and hyperactive early; absent late.",
+          "accept": [
+            "high-pitched bowel sounds",
+            "hyperactive bowel sounds",
+            "increased bowel sounds",
+            "tinkling"
+          ]
+        }
+      ],
+      "explanation": "Early vomiting and late constipation suggest SBO, whereas the reverse suggests large bowel obstruction. Examine for dehydration, scars and irreducible hernias.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "small-bowel-obstruction--sbo-axr-findings",
+      "group": "Surgery",
+      "cluster": "Small bowel obstruction",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the AXR findings in small bowel obstruction?",
+      "items": [
+        {
+          "short": "Dilated small bowel >3 cm",
+          "detail": "Per the 3-6-9 rule: small bowel 3 cm, colon 6 cm, caecum 9 cm.",
+          "accept": [
+            "dilated small bowel loops",
+            "small bowel over 3 cm",
+            "distended small bowel loops",
+            "3-6-9 rule small bowel over 3 cm"
+          ]
+        },
+        {
+          "short": "Central loops",
+          "detail": "Small bowel lies centrally; colon lies peripherally.",
+          "accept": [
+            "centrally located loops",
+            "loops in the centre of the abdomen",
+            "central distribution of dilated bowel"
+          ]
+        },
+        {
+          "short": "Valvulae conniventes",
+          "detail": "Mucosal folds crossing the full bowel width, unlike haustra.",
+          "accept": [
+            "plicae circulares",
+            "mucosal folds crossing the whole bowel width",
+            "folds going all the way across the bowel",
+            "stack of coins appearance"
+          ]
+        },
+        {
+          "short": "Multiple air-fluid levels",
+          "detail": "Seen on erect film, often stepladder pattern.",
+          "accept": [
+            "air-fluid levels",
+            "fluid levels",
+            "gas-fluid levels",
+            "stepladder pattern"
+          ]
+        },
+        {
+          "short": "Paucity of colonic gas",
+          "detail": "Collapsed bowel distal to the obstruction.",
+          "accept": [
+            "little or no gas in the colon",
+            "collapsed colon",
+            "absent large bowel gas",
+            "no gas in the large bowel"
+          ]
+        }
+      ],
+      "explanation": "AXR supports the diagnosis, but CT abdomen/pelvis with IV contrast is the investigation of choice. CT identifies the transition point, the cause, and signs of closed loop or ischaemia.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "small-bowel-obstruction--sbo-conservative-management",
+      "group": "Surgery",
+      "cluster": "Small bowel obstruction",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the conservative management of adhesive small bowel obstruction?",
+      "items": [
+        {
+          "short": "Nil by mouth",
+          "detail": "Rest the gut.",
+          "accept": [
+            "NBM",
+            "nothing by mouth",
+            "fasting",
+            "keep them nil orally",
+            "bowel rest"
+          ]
+        },
+        {
+          "short": "Nasogastric tube decompression",
+          "detail": "Free drainage with regular aspiration; reduces vomiting and aspiration risk.",
+          "accept": [
+            "NG tube",
+            "nasogastric tube",
+            "NGT on free drainage",
+            "decompress with an NG",
+            "Ryle's tube"
+          ]
+        },
+        {
+          "short": "IV fluids and electrolyte replacement",
+          "detail": "Correct dehydration and hypokalaemia; strict fluid balance with IDC and NG output replacement.",
+          "accept": [
+            "IV fluids and correct electrolytes",
+            "fluid and electrolyte replacement",
+            "IV fluids with potassium replacement",
+            "IV rehydration and replace electrolytes"
+          ]
+        },
+        {
+          "short": "Analgesia and antiemetics",
+          "detail": "Opioids as required.",
+          "accept": [
+            "pain relief and antiemetics",
+            "analgesia and anti-sickness medication",
+            "opioids and antiemetics",
+            "pain relief and something for the nausea"
+          ]
+        },
+        {
+          "short": "Gastrografin challenge",
+          "detail": "Water-soluble contrast via NG tube; contrast reaching colon by 24 hours predicts resolution.",
+          "accept": [
+            "water-soluble contrast study",
+            "water-soluble contrast challenge",
+            "Gastrografin follow-through",
+            "Gastrografin study",
+            "contrast challenge"
+          ]
+        },
+        {
+          "short": "Serial abdominal examination",
+          "detail": "Monitor for strangulation; repeat lactate; escalate to surgery if deteriorating.",
+          "accept": [
+            "serial examination",
+            "repeated abdominal examination",
+            "regular abdominal review",
+            "serial exams to watch for strangulation"
+          ]
+        }
+      ],
+      "explanation": "\"Drip and suck\" resolves most adhesive SBO without surgery. Gastrografin is both diagnostic and therapeutic, and failure to resolve (typically within 48–72 hours) prompts surgery.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "small-bowel-obstruction--sbo-indications-for-surgery",
+      "group": "Surgery",
+      "cluster": "Small bowel obstruction",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the indications for operative intervention in small bowel obstruction?",
+      "items": [
+        {
+          "short": "Peritonitis",
+          "detail": "Suggests perforation or ischaemic bowel.",
+          "accept": [
+            "peritonism",
+            "signs of peritonitis",
+            "generalised peritonitis",
+            "rigid abdomen with guarding"
+          ]
+        },
+        {
+          "short": "Signs of strangulation",
+          "detail": "Constant pain, fever, tachycardia, raised lactate and WCC.",
+          "accept": [
+            "strangulation",
+            "suspected strangulation",
+            "strangulated bowel",
+            "clinical signs of bowel ischaemia"
+          ]
+        },
+        {
+          "short": "Closed loop or ischaemia on CT",
+          "detail": "Closed loop, reduced wall enhancement, pneumatosis or mesenteric fluid indicate high ischaemia risk.",
+          "accept": [
+            "CT closed loop or ischaemia",
+            "closed loop obstruction",
+            "CT signs of ischaemia",
+            "reduced bowel wall enhancement on CT",
+            "pneumatosis on CT"
+          ]
+        },
+        {
+          "short": "Irreducible hernia",
+          "detail": "Obstructed or strangulated hernia needs operative repair.",
+          "accept": [
+            "obstructed hernia",
+            "strangulated hernia",
+            "incarcerated hernia",
+            "hernia that won't reduce"
+          ]
+        },
+        {
+          "short": "Failure of conservative management",
+          "detail": "No resolution after 48–72 hours or failed Gastrografin challenge.",
+          "accept": [
+            "failed conservative management",
+            "no improvement after 48 to 72 hours",
+            "not resolving with non-operative treatment",
+            "failed Gastrografin challenge"
+          ]
+        }
+      ],
+      "explanation": "The key question in SBO is whether the bowel is ischaemic. Strangulation is often clinically subtle, so lactate, serial examination and CT guide early laparotomy.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "perforated-peptic-ulcer--ppu-presentation",
+      "group": "Surgery",
+      "cluster": "Perforated peptic ulcer",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the classic clinical presentation of a perforated peptic ulcer?",
+      "items": [
+        {
+          "short": "Sudden severe epigastric pain",
+          "detail": "Abrupt onset, often recalled to the minute; spreads to become generalised as peritonitis develops.",
+          "accept": [
+            "sudden onset upper abdominal pain",
+            "abrupt severe epigastric pain",
+            "acute onset severe epigastric pain",
+            "sudden severe pain in the upper abdomen"
+          ]
+        },
+        {
+          "short": "Board-like rigidity",
+          "detail": "Generalised peritonism with guarding and rebound; the patient lies very still and avoids movement.",
+          "accept": [
+            "rigid abdomen",
+            "board-like abdomen",
+            "generalised peritonism",
+            "guarding and rebound tenderness"
+          ]
+        },
+        {
+          "short": "Shoulder tip pain",
+          "detail": "Referred pain from diaphragmatic irritation by free gas or gastric contents.",
+          "accept": [
+            "referred shoulder pain",
+            "pain in the shoulder tip",
+            "Kehr's sign",
+            "referred pain from diaphragmatic irritation"
+          ]
+        },
+        {
+          "short": "NSAID, steroid or ulcer history",
+          "detail": "Also ask about smoking, H. pylori, dyspepsia and heavy alcohol use.",
+          "accept": [
+            "history of NSAID use",
+            "NSAID or steroid use",
+            "known peptic ulcer disease",
+            "previous ulcers",
+            "risk factors like NSAIDs or a previous ulcer"
+          ]
+        },
+        {
+          "short": "Tachycardia, fever, shock",
+          "detail": "Develop over hours as chemical peritonitis becomes bacterial. The elderly or those on steroids may have muted signs.",
+          "accept": [
+            "tachycardic, febrile and hypotensive",
+            "signs of sepsis",
+            "septic shock",
+            "haemodynamic instability with fever"
+          ]
+        }
+      ],
+      "explanation": "Think perforated ulcer when sudden epigastric pain becomes a generalised rigid abdomen, especially in someone on NSAIDs or steroids. Elderly and immunosuppressed patients can look deceptively well.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "perforated-peptic-ulcer--ppu-erect-cxr",
+      "group": "Surgery",
+      "cluster": "Perforated peptic ulcer",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In suspected perforated peptic ulcer, what does the erect chest X-ray show, how should the patient be prepared for it, what does a normal film mean, and what imaging do you do if in doubt?",
+      "items": [
+        {
+          "short": "Free gas under diaphragm",
+          "detail": "Pneumoperitoneum is seen as a lucent crescent under the hemidiaphragms, best appreciated on the right.",
+          "accept": [
+            "pneumoperitoneum",
+            "air under the diaphragm",
+            "free air under the hemidiaphragm",
+            "subdiaphragmatic free gas"
+          ]
+        },
+        {
+          "short": "Sit upright 10–15 minutes first",
+          "detail": "This allows free gas to rise. Use a left lateral decubitus film if the patient cannot sit up.",
+          "accept": [
+            "sit the patient up for 10 to 15 minutes",
+            "upright for at least 10 minutes before the film",
+            "let the gas rise before taking the film",
+            "erect for 10 to 15 minutes beforehand"
+          ]
+        },
+        {
+          "short": "Normal film doesn't exclude",
+          "detail": "Free gas is absent in roughly 20–30% of perforations.",
+          "accept": [
+            "a normal X-ray doesn't rule out perforation",
+            "a negative chest X-ray doesn't exclude it",
+            "free gas absent in 20 to 30 percent",
+            "can be falsely negative"
+          ]
+        },
+        {
+          "short": "CT if doubt",
+          "detail": "CT abdomen with IV contrast is more sensitive for free gas and fluid, and can localise the perforation site.",
+          "accept": [
+            "CT abdomen if unclear",
+            "CT if equivocal",
+            "CT if diagnosis uncertain",
+            "CT is more sensitive"
+          ]
+        }
+      ],
+      "explanation": "The erect CXR is the quick bedside test, but a negative film with a convincing clinical picture needs a CT, not reassurance. Don't mistake Chilaiditi sign or gastric bubble for free gas.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "perforated-peptic-ulcer--ppu-initial-management",
+      "group": "Surgery",
+      "cluster": "Perforated peptic ulcer",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the initial (pre-operative) management of a perforated peptic ulcer?",
+      "items": [
+        {
+          "short": "Resuscitation",
+          "detail": "ABCDE, two large-bore cannulas, IV crystalloid, bloods including lipase, group and hold, and lactate.",
+          "accept": [
+            "resuscitate",
+            "ABCDE approach",
+            "fluid resuscitation",
+            "large-bore IV access and fluids"
+          ]
+        },
+        {
+          "short": "Nil by mouth and NGT",
+          "detail": "The nasogastric tube decompresses the stomach and limits ongoing peritoneal contamination.",
+          "accept": [
+            "nil by mouth and nasogastric tube",
+            "NBM and NG tube",
+            "fasting with NG decompression",
+            "NBM with nasogastric decompression"
+          ]
+        },
+        {
+          "short": "IV broad-spectrum antibiotics",
+          "detail": "eTG: amoxicillin + gentamicin + metronidazole, or piperacillin–tazobactam.",
+          "accept": [
+            "IV antibiotics",
+            "broad-spectrum antibiotics",
+            "pip-taz",
+            "Tazocin",
+            "amoxicillin, gentamicin and metronidazole"
+          ]
+        },
+        {
+          "short": "IV PPI",
+          "detail": "For example, IV pantoprazole 40 mg to reduce acid secretion.",
+          "accept": [
+            "IV pantoprazole",
+            "IV proton pump inhibitor",
+            "IV omeprazole",
+            "IV acid suppression"
+          ]
+        },
+        {
+          "short": "IV analgesia",
+          "detail": "Titrated IV opioid. Analgesia does not mask signs or delay diagnosis.",
+          "accept": [
+            "IV opioids",
+            "IV morphine",
+            "IV fentanyl",
+            "IV pain relief"
+          ]
+        },
+        {
+          "short": "IDC and fluid balance",
+          "detail": "Monitor urine output to guide resuscitation.",
+          "accept": [
+            "urinary catheter",
+            "catheterise and monitor urine output",
+            "IDC",
+            "strict fluid balance chart",
+            "indwelling catheter with hourly urine output"
+          ]
+        },
+        {
+          "short": "Urgent surgical referral",
+          "detail": "Book theatre early. Delay to surgery beyond 12–24 hours sharply increases mortality.",
+          "accept": [
+            "call the surgeons",
+            "urgent surgical review",
+            "book theatre early",
+            "early surgery",
+            "urgent surgical consult"
+          ]
+        }
+      ],
+      "explanation": "Resuscitate, decompress, cover with antibiotics and a PPI, and get the surgical team in early. Time to theatre is the key modifiable driver of mortality.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "perforated-peptic-ulcer--ppu-operative-management",
+      "group": "Surgery",
+      "cluster": "Perforated peptic ulcer",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the options for definitive management of a perforated peptic ulcer?",
+      "items": [
+        {
+          "short": "Omental patch repair",
+          "detail": "Graham patch, done laparoscopically or open. This is the standard for most duodenal and prepyloric perforations.",
+          "accept": [
+            "Graham patch",
+            "omental patch",
+            "laparoscopic patch repair",
+            "omentopexy"
+          ]
+        },
+        {
+          "short": "Peritoneal washout",
+          "detail": "Thorough lavage of the contaminated peritoneal cavity.",
+          "accept": [
+            "peritoneal lavage",
+            "abdominal washout",
+            "washout",
+            "lavage of the abdomen"
+          ]
+        },
+        {
+          "short": "Biopsy gastric ulcers",
+          "detail": "Gastric perforations may be malignant. Large or malignant ulcers may need resection rather than a patch.",
+          "accept": [
+            "biopsy the ulcer edge",
+            "biopsy to exclude malignancy",
+            "biopsy gastric perforations",
+            "biopsy to rule out cancer"
+          ]
+        },
+        {
+          "short": "Non-operative in select cases",
+          "detail": "Sealed perforation on contrast study in a stable patient: NGT, IV PPI, antibiotics and close observation.",
+          "accept": [
+            "conservative management if sealed",
+            "Taylor method",
+            "non-surgical management of a sealed perforation",
+            "conservative treatment in stable patients with a sealed perforation"
+          ]
+        }
+      ],
+      "explanation": "Most perforations are closed with an omental patch and washout. Acid-reducing surgery is now rarely needed because PPIs and H. pylori eradication prevent recurrence.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "perforated-peptic-ulcer--ppu-post-op-prevention",
+      "group": "Surgery",
+      "cluster": "Perforated peptic ulcer",
+      "kind": "condition",
+      "yield": "core",
+      "question": "After repair of a perforated peptic ulcer, what measures prevent recurrence?",
+      "items": [
+        {
+          "short": "Test and eradicate H. pylori",
+          "detail": "Triple therapy, then confirm eradication with a urea breath test at least 4 weeks after therapy.",
+          "accept": [
+            "H. pylori eradication",
+            "treat H. pylori",
+            "triple therapy",
+            "check and treat Helicobacter"
+          ]
+        },
+        {
+          "short": "Stop NSAIDs",
+          "detail": "Includes aspirin where possible. If NSAIDs are essential, continue PPI cover.",
+          "accept": [
+            "avoid NSAIDs",
+            "cease anti-inflammatories",
+            "stop aspirin and NSAIDs",
+            "no more NSAIDs"
+          ]
+        },
+        {
+          "short": "Ongoing PPI",
+          "detail": "Usually 8 weeks of a high-dose PPI to heal the ulcer.",
+          "accept": [
+            "continue PPI",
+            "8 weeks of PPI",
+            "high-dose PPI",
+            "ongoing proton pump inhibitor"
+          ]
+        },
+        {
+          "short": "Repeat gastroscopy for gastric ulcers",
+          "detail": "At 6–8 weeks to confirm healing and biopsy to exclude malignancy.",
+          "accept": [
+            "repeat endoscopy",
+            "relook OGD",
+            "follow-up gastroscopy at 6 to 8 weeks",
+            "rescope gastric ulcers"
+          ]
+        },
+        {
+          "short": "Smoking and alcohol cessation",
+          "detail": "Both impair ulcer healing and increase recurrence.",
+          "accept": [
+            "stop smoking and drinking",
+            "quit smoking and cut alcohol",
+            "stop smoking and reduce alcohol",
+            "lifestyle advice on smoking and alcohol"
+          ]
+        }
+      ],
+      "explanation": "Patching fixes the hole, not the cause. Addressing H. pylori and NSAIDs is what stops it happening again, and gastric ulcers always need follow-up endoscopy to exclude cancer.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "diverticulitis--diverticulitis-complicated-features",
+      "group": "Surgery",
+      "cluster": "Diverticulitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What features make acute diverticulitis 'complicated'?",
+      "items": [
+        {
+          "short": "Abscess",
+          "detail": "Pericolic or pelvic collection on CT (Hinchey I–II).",
+          "accept": [
+            "pericolic abscess",
+            "pelvic abscess",
+            "collection",
+            "Hinchey I or II"
+          ]
+        },
+        {
+          "short": "Perforation with peritonitis",
+          "detail": "Purulent (Hinchey III) or faecal (Hinchey IV) peritonitis; a surgical emergency.",
+          "accept": [
+            "perforation",
+            "perforated diverticulitis",
+            "purulent or faecal peritonitis",
+            "Hinchey III or IV"
+          ]
+        },
+        {
+          "short": "Fistula",
+          "detail": "Most commonly colovesical, causing pneumaturia, faecaluria and recurrent UTIs. Colovaginal fistula also occurs.",
+          "accept": [
+            "colovesical fistula",
+            "fistula into the bladder",
+            "colovaginal fistula",
+            "fistulation"
+          ]
+        },
+        {
+          "short": "Obstruction or stricture",
+          "detail": "From inflammatory oedema or fibrotic stricture after recurrent episodes.",
+          "accept": [
+            "bowel obstruction",
+            "large bowel obstruction",
+            "stricture",
+            "narrowing of the colon"
+          ]
+        }
+      ],
+      "explanation": "Uncomplicated means localised inflammation only. Complicated means abscess, perforation, fistula or obstruction, and is diagnosed with CT abdomen/pelvis with IV contrast, with severity graded by the Hinchey classification.",
+      "provenance": "generated",
+      "sources": [
+        "Diverticulitis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "diverticulitis--diverticulitis-uncomplicated-management",
+      "group": "Surgery",
+      "cluster": "Diverticulitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How do you manage mild uncomplicated diverticulitis in a well, immunocompetent patient?",
+      "items": [
+        {
+          "short": "Outpatient management",
+          "detail": "Suitable if the patient tolerates oral intake, has adequate analgesia, social supports and no systemic features.",
+          "accept": [
+            "manage at home",
+            "treat in the community",
+            "doesn't need admission",
+            "ambulatory management"
+          ]
+        },
+        {
+          "short": "No routine antibiotics",
+          "detail": "eTG: antibiotics don't hasten recovery or prevent complications in mild uncomplicated disease.",
+          "accept": [
+            "no antibiotics",
+            "antibiotics not needed",
+            "withhold antibiotics",
+            "avoid antibiotics"
+          ]
+        },
+        {
+          "short": "Simple analgesia",
+          "detail": "Paracetamol first line. Avoid NSAIDs and limit opioids, as both are linked to complications.",
+          "accept": [
+            "paracetamol",
+            "regular paracetamol",
+            "simple pain relief"
+          ]
+        },
+        {
+          "short": "Clear fluids, diet as tolerated",
+          "detail": "Advance the diet as symptoms settle.",
+          "accept": [
+            "clear liquid diet",
+            "clear fluids then advance diet",
+            "oral fluids and gradually reintroduce food",
+            "light diet as tolerated"
+          ]
+        },
+        {
+          "short": "Review and safety-net",
+          "detail": "Review within 2–3 days. Return if fever, worsening pain, vomiting or failure to improve.",
+          "accept": [
+            "safety netting",
+            "follow-up in 2 to 3 days",
+            "review in a few days and return if worse",
+            "GP review with safety-net advice"
+          ]
+        }
+      ],
+      "explanation": "Current eTG guidance has moved away from reflex antibiotics. A well patient with uncomplicated disease gets analgesia, fluids and close follow-up, with antibiotics reserved for specific indications.",
+      "provenance": "generated",
+      "sources": [
+        "Diverticulitis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "diverticulitis--diverticulitis-antibiotic-indications",
+      "group": "Surgery",
+      "cluster": "Diverticulitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the indications for antibiotics in acute diverticulitis?",
+      "items": [
+        {
+          "short": "Complicated diverticulitis",
+          "detail": "Abscess, perforation, fistula or obstruction. These need IV therapy, e.g. amoxicillin + gentamicin + metronidazole.",
+          "accept": [
+            "complicated disease",
+            "abscess, perforation, fistula or obstruction",
+            "complications of diverticulitis"
+          ]
+        },
+        {
+          "short": "Systemic features or sepsis",
+          "detail": "Fever, tachycardia, rigors or raised lactate.",
+          "accept": [
+            "septic",
+            "systemically unwell",
+            "SIRS",
+            "fever and tachycardia"
+          ]
+        },
+        {
+          "short": "Immunocompromise",
+          "detail": "For example chemotherapy, high-dose steroids, transplant recipients or poorly controlled diabetes.",
+          "accept": [
+            "immunocompromised",
+            "immunosuppressed",
+            "on chemotherapy or high-dose steroids",
+            "transplant recipient"
+          ]
+        },
+        {
+          "short": "Significant comorbidity or frailty",
+          "detail": "Includes elderly patients with reduced physiological reserve.",
+          "accept": [
+            "frailty",
+            "frail elderly",
+            "major comorbidities",
+            "multiple comorbidities"
+          ]
+        },
+        {
+          "short": "Failure to improve",
+          "detail": "Persistent or worsening symptoms despite symptomatic treatment.",
+          "accept": [
+            "not improving",
+            "persistent symptoms",
+            "worsening despite symptomatic treatment",
+            "failure of symptomatic management"
+          ]
+        },
+        {
+          "short": "Unable to tolerate oral intake",
+          "detail": "Requires admission and IV antibiotics.",
+          "accept": [
+            "can't tolerate oral intake",
+            "not tolerating orally",
+            "can't keep fluids down",
+            "unable to eat or drink"
+          ]
+        }
+      ],
+      "explanation": "If oral antibiotics are needed, eTG first line is amoxicillin–clavulanate. For penicillin allergy, use cefalexin or trimethoprim–sulfamethoxazole plus metronidazole.",
+      "provenance": "generated",
+      "sources": [
+        "Diverticulitis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "diverticulitis--diverticulitis-complicated-management",
+      "group": "Surgery",
+      "cluster": "Diverticulitis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "In complicated diverticulitis, what is the initial management on admission, how do you manage a small abscess, a large abscess and peritonitis, and what is considered later once inflammation settles?",
+      "items": [
+        {
+          "short": "Admit, IV antibiotics, fluids",
+          "detail": "Also nil by mouth or limited oral intake, analgesia and surgical team involvement.",
+          "accept": [
+            "admit for IV antibiotics and fluids",
+            "inpatient IV antibiotics and fluids",
+            "admission with IV antibiotics and IV fluids"
+          ]
+        },
+        {
+          "short": "Small abscess: antibiotics alone",
+          "detail": "Abscesses under about 3–4 cm usually resolve with IV antibiotics.",
+          "accept": [
+            "abscess under 3 to 4 cm treated with antibiotics",
+            "small collections managed with IV antibiotics only",
+            "antibiotics only for small abscesses"
+          ]
+        },
+        {
+          "short": "Large abscess: percutaneous drainage",
+          "detail": "CT- or ultrasound-guided drainage of abscesses over about 3–4 cm, plus antibiotics.",
+          "accept": [
+            "percutaneous drainage",
+            "CT-guided drainage",
+            "radiological drainage of large abscesses",
+            "IR drain for abscess over 3 to 4 cm"
+          ]
+        },
+        {
+          "short": "Peritonitis: emergency surgery",
+          "detail": "Hartmann's procedure, or resection with primary anastomosis with or without a defunctioning stoma in selected stable patients.",
+          "accept": [
+            "Hartmann's procedure",
+            "emergency laparotomy for peritonitis",
+            "urgent operation for peritonitis",
+            "emergency resection with or without stoma"
+          ]
+        },
+        {
+          "short": "Elective resection later",
+          "detail": "Considered for fistula, stricture or recurrent complicated disease once inflammation settles.",
+          "accept": [
+            "interval sigmoid colectomy",
+            "delayed elective resection",
+            "elective sigmoid resection",
+            "interval surgery"
+          ]
+        }
+      ],
+      "explanation": "Management escalates with Hinchey stage: antibiotics, then drainage, then emergency resection. Hartmann's (sigmoid resection with end colostomy) is the classic answer for faecal peritonitis or an unstable patient.",
+      "provenance": "generated",
+      "sources": [
+        "Diverticulitis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "diverticulitis--diverticulitis-colonoscopy-after",
+      "group": "Surgery",
+      "cluster": "Diverticulitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "After an episode of acute diverticulitis, why is colonoscopy done, when should it be timed, and which patients should be prioritised?",
+      "items": [
+        {
+          "short": "Exclude colorectal cancer",
+          "detail": "Perforated cancer can mimic diverticulitis on CT, so the colon must be visualised.",
+          "accept": [
+            "rule out malignancy",
+            "exclude cancer",
+            "check for bowel cancer",
+            "exclude an underlying tumour"
+          ]
+        },
+        {
+          "short": "Delay 6–8 weeks — avoid in acute phase",
+          "detail": "Includes: Delay 6–8 weeks (Wait until the inflammation has resolved.); Avoid in acute phase (Insufflation risks perforation, and the views are poor through inflamed bowel.)",
+          "accept": [
+            "Delay 6–8 weeks",
+            "do it at 6 to 8 weeks",
+            "wait six to eight weeks",
+            "6 to 8 weeks after the episode",
+            "Avoid in acute phase",
+            "not during the acute attack"
+          ]
+        },
+        {
+          "short": "Prioritise high-risk patients",
+          "detail": "Complicated disease, no recent colonoscopy, red flags, persistent symptoms or atypical CT appearances.",
+          "accept": [
+            "target high-risk patients",
+            "especially if complicated disease or red flags",
+            "selective colonoscopy for high-risk patients",
+            "particularly if no recent colonoscopy"
+          ]
+        }
+      ],
+      "explanation": "Colonoscopy comes after recovery, not during the attack. Its purpose is to make sure the diverticulitis wasn't a cancer, which matters most after complicated episodes or with no recent colonoscopy.",
+      "provenance": "generated",
+      "sources": [
+        "Diverticulitis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-pancreatitis--pancreatitis-causes",
+      "group": "Surgery",
+      "cluster": "Acute pancreatitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the causes of acute pancreatitis?",
+      "items": [
+        {
+          "short": "Gallstones",
+          "detail": "The most common cause (about 40%). Check the ultrasound for stones and LFTs for an obstructive pattern.",
+          "accept": [
+            "gallstone pancreatitis",
+            "biliary pancreatitis",
+            "cholelithiasis",
+            "choledocholithiasis",
+            "stones in the bile duct"
+          ]
+        },
+        {
+          "short": "Alcohol",
+          "detail": "About 30%; usually heavy, prolonged use.",
+          "accept": [
+            "alcohol excess",
+            "heavy drinking",
+            "ethanol",
+            "alcohol abuse"
+          ]
+        },
+        {
+          "short": "Hypertriglyceridaemia",
+          "detail": "Usually triglycerides over 11 mmol/L. Consider in pregnancy, poorly controlled diabetes and familial disorders.",
+          "accept": [
+            "high triglycerides",
+            "raised triglycerides",
+            "very high triglycerides",
+            "hypertriglyceridemia"
+          ]
+        },
+        {
+          "short": "Post-ERCP",
+          "detail": "Occurs in about 3–5% of procedures.",
+          "accept": [
+            "ERCP",
+            "after an ERCP",
+            "iatrogenic from ERCP"
+          ]
+        },
+        {
+          "short": "Drugs",
+          "detail": "For example azathioprine, valproate, thiazides, furosemide, estrogens and GLP-1 agonists.",
+          "accept": [
+            "medications",
+            "drug-induced",
+            "medication side effects"
+          ]
+        },
+        {
+          "short": "Hypercalcaemia",
+          "detail": "For example from hyperparathyroidism or malignancy.",
+          "accept": [
+            "high calcium",
+            "raised calcium",
+            "hypercalcemia"
+          ]
+        },
+        {
+          "short": "Trauma",
+          "detail": "Blunt abdominal trauma, e.g. handlebar injury.",
+          "accept": [
+            "abdominal trauma",
+            "blunt trauma",
+            "handlebar injury",
+            "abdominal injury"
+          ]
+        },
+        {
+          "short": "Infection, autoimmune, idiopathic",
+          "detail": "Mumps, other viruses, autoimmune pancreatitis, scorpion venom. Idiopathic needs work-up for occult microlithiasis or tumour.",
+          "accept": [
+            "viral infection like mumps, autoimmune and idiopathic",
+            "mumps, autoimmune pancreatitis and unknown cause",
+            "infections, autoimmune, and no cause found"
+          ]
+        }
+      ],
+      "explanation": "Gallstones and alcohol account for about 70%. The mnemonic I GET SMASHED covers the rest, and every patient needs an ultrasound, calcium and triglycerides to find the cause.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-pancreatitis--pancreatitis-diagnosis",
+      "group": "Surgery",
+      "cluster": "Acute pancreatitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the diagnostic criteria for acute pancreatitis?",
+      "items": [
+        {
+          "short": "Characteristic abdominal pain",
+          "detail": "Acute, severe, persistent epigastric pain, often radiating to the back.",
+          "accept": [
+            "epigastric pain radiating to the back",
+            "severe epigastric pain",
+            "typical abdominal pain",
+            "typical pancreatic pain"
+          ]
+        },
+        {
+          "short": "Lipase ≥3× upper limit",
+          "detail": "Lipase is preferred over amylase: more specific and stays raised longer. Its level doesn't correlate with severity.",
+          "accept": [
+            "lipase more than three times normal",
+            "lipase over three times the upper limit of normal",
+            "lipase three times ULN",
+            "lipase or amylase greater than three times the upper limit"
+          ]
+        },
+        {
+          "short": "Characteristic imaging findings",
+          "detail": "Pancreatic inflammation on CT, MRI or ultrasound.",
+          "accept": [
+            "imaging showing pancreatitis",
+            "pancreatic inflammation on CT",
+            "typical CT findings",
+            "typical imaging"
+          ]
+        },
+        {
+          "short": "Two of three required",
+          "detail": "Revised Atlanta criteria. Imaging isn't needed if pain and lipase are diagnostic.",
+          "accept": [
+            "two out of three",
+            "need two of the three criteria",
+            "any two of the three",
+            "two of three revised Atlanta criteria"
+          ]
+        }
+      ],
+      "explanation": "Diagnosis needs two of three: typical pain, lipase at least 3× normal, or imaging. Early CT is only for diagnostic doubt; contrast CT at 72 hours or more assesses necrosis, while ultrasound on admission looks for gallstones.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-pancreatitis--pancreatitis-severity-glasgow",
+      "group": "Surgery",
+      "cluster": "Acute pancreatitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the components of the modified Glasgow-Imrie score for predicting severe acute pancreatitis?",
+      "items": [
+        {
+          "short": "PaO2 low",
+          "detail": "PaO2 below 8 kPa (60 mmHg).",
+          "accept": [
+            "hypoxia",
+            "hypoxaemia",
+            "PaO2 under 8 kPa",
+            "PaO2 less than 60",
+            "low oxygen on the blood gas"
+          ]
+        },
+        {
+          "short": "Age >55",
+          "detail": "Age over 55 years.",
+          "accept": [
+            "age over 55",
+            "older than 55",
+            "age greater than 55"
+          ]
+        },
+        {
+          "short": "White cell count high",
+          "detail": "White cell count above 15 × 10⁹/L.",
+          "accept": [
+            "neutrophils high",
+            "raised white cell count",
+            "WCC over 15",
+            "leukocytosis",
+            "neutrophilia"
+          ]
+        },
+        {
+          "short": "Calcium low",
+          "detail": "Corrected calcium below 2 mmol/L.",
+          "accept": [
+            "hypocalcaemia",
+            "low calcium",
+            "calcium under 2",
+            "low corrected calcium"
+          ]
+        },
+        {
+          "short": "Urea high",
+          "detail": "Urea above 16 mmol/L.",
+          "accept": [
+            "renal: urea high",
+            "raised urea",
+            "urea over 16",
+            "uraemia"
+          ]
+        },
+        {
+          "short": "LDH or AST high",
+          "detail": "LDH above 600 IU/L or AST above 200 IU/L.",
+          "accept": [
+            "enzymes: LDH/AST high",
+            "raised LDH",
+            "raised AST",
+            "LDH over 600 or AST over 200",
+            "high liver enzymes LDH or AST"
+          ]
+        },
+        {
+          "short": "Albumin low",
+          "detail": "Albumin below 32 g/L.",
+          "accept": [
+            "hypoalbuminaemia",
+            "low albumin",
+            "albumin under 32"
+          ]
+        },
+        {
+          "short": "Sugar high",
+          "detail": "Glucose above 10 mmol/L.",
+          "accept": [
+            "hyperglycaemia",
+            "high glucose",
+            "high blood sugar",
+            "glucose over 10"
+          ]
+        }
+      ],
+      "explanation": "The mnemonic is PANCREAS, scored within 48 hours; a score of 3 or more predicts severe disease and warrants HDU/ICU referral. CRP above 150 mg/L at 48 hours also predicts severity, and revised Atlanta defines severe pancreatitis as persistent organ failure over 48 hours.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-pancreatitis--pancreatitis-initial-management",
+      "group": "Surgery",
+      "cluster": "Acute pancreatitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the initial supportive management of acute pancreatitis?",
+      "items": [
+        {
+          "short": "Goal-directed IV fluids",
+          "detail": "Hartmann's preferred. Moderate rate (about 1.5 mL/kg/h after any bolus), titrated to urine output; avoid over-aggressive fluids.",
+          "accept": [
+            "IV fluids titrated to urine output",
+            "Hartmann's guided by urine output",
+            "moderate IV fluid resuscitation, not overly aggressive",
+            "targeted fluid resuscitation"
+          ]
+        },
+        {
+          "short": "Adequate analgesia",
+          "detail": "IV opioids are appropriate and safe.",
+          "accept": [
+            "pain relief",
+            "analgesia",
+            "IV opioids",
+            "morphine",
+            "opioid analgesia"
+          ]
+        },
+        {
+          "short": "Early oral feeding",
+          "detail": "Start within 24 hours as tolerated; no need to rest the gut.",
+          "accept": [
+            "feed early",
+            "eat as tolerated",
+            "don't keep them nil by mouth",
+            "early oral diet within 24 hours"
+          ]
+        },
+        {
+          "short": "Enteral over parenteral nutrition",
+          "detail": "NG or NJ feeding if oral intake fails. Avoid TPN where possible.",
+          "accept": [
+            "NG or NJ feeding rather than TPN",
+            "enteral feeding",
+            "avoid TPN",
+            "tube feeding over TPN",
+            "enteral nutrition"
+          ]
+        },
+        {
+          "short": "No prophylactic antibiotics",
+          "detail": "Antibiotics only for confirmed infection, e.g. cholangitis or infected necrosis.",
+          "accept": [
+            "no routine antibiotics",
+            "antibiotics only if infection",
+            "avoid prophylactic antibiotics",
+            "don't give antibiotics unless infected"
+          ]
+        },
+        {
+          "short": "Monitor for organ failure",
+          "detail": "IDC, fluid balance, oxygen saturations, serial bloods. Escalate to HDU/ICU if predicted severe.",
+          "accept": [
+            "monitor for organ dysfunction",
+            "catheter and fluid balance chart",
+            "escalate to HDU or ICU if severe",
+            "monitor urine output, sats and serial bloods"
+          ]
+        }
+      ],
+      "explanation": "Treatment is supportive: careful fluids, analgesia, early feeding and monitoring for organ failure. Classic exam traps are prophylactic antibiotics and keeping patients nil by mouth, both of which are now wrong.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-pancreatitis--pancreatitis-gallstone-management",
+      "group": "Surgery",
+      "cluster": "Acute pancreatitis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "In gallstone pancreatitis, what specific management is needed if there is cholangitis, if the attack is mild, if it is severe, and if the patient is unfit for surgery?",
+      "items": [
+        {
+          "short": "Urgent ERCP if cholangitis",
+          "detail": "Within 24 hours for cholangitis; also for persistent biliary obstruction. ERCP isn't routine in uncomplicated cases.",
+          "accept": [
+            "ERCP within 24 hours for cholangitis",
+            "urgent ERCP for biliary obstruction",
+            "ERCP if cholangitis or obstructed bile duct"
+          ]
+        },
+        {
+          "short": "Same-admission cholecystectomy if mild",
+          "detail": "Laparoscopic cholecystectomy before discharge prevents recurrent attacks.",
+          "accept": [
+            "lap chole before discharge",
+            "index admission cholecystectomy",
+            "cholecystectomy during the same admission",
+            "remove gallbladder before discharge if mild"
+          ]
+        },
+        {
+          "short": "Delay cholecystectomy if severe",
+          "detail": "Wait until collections resolve or mature, usually about 6 weeks or more.",
+          "accept": [
+            "interval cholecystectomy if severe",
+            "delayed lap chole in severe pancreatitis",
+            "wait about 6 weeks before cholecystectomy if severe"
+          ]
+        },
+        {
+          "short": "ERCP sphincterotomy if unfit for surgery",
+          "detail": "Reduces recurrent pancreatitis in patients too unwell for cholecystectomy.",
+          "accept": [
+            "sphincterotomy if not fit for surgery",
+            "endoscopic sphincterotomy if unfit for cholecystectomy",
+            "ERCP and sphincterotomy instead of surgery in unfit patients"
+          ]
+        }
+      ],
+      "explanation": "Removing the gallbladder is what prevents recurrence: same admission for mild disease, delayed for severe. ERCP is reserved for cholangitis or ongoing obstruction.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pre-operative-medication-management--anticoagulant-cessation-timing",
+      "group": "Surgery",
+      "cluster": "Pre-operative medication management",
+      "kind": "medication",
+      "yield": "high",
+      "question": "How long before elective surgery should each of these be withheld: warfarin, apixaban/rivaroxaban, dabigatran, therapeutic enoxaparin and a heparin infusion?",
+      "items": [
+        {
+          "short": "Warfarin: 5 days",
+          "detail": "Check INR the day before; aim INR <1.5. Vitamin K if still elevated.",
+          "accept": [
+            "stop warfarin 5 days before",
+            "cease warfarin five days pre-op",
+            "withhold warfarin for 5 days"
+          ]
+        },
+        {
+          "short": "Apixaban/rivaroxaban: 1-2 days",
+          "detail": "About 24 h for low bleeding risk, 48 h for high risk; longer if neuraxial block.",
+          "accept": [
+            "apixaban and rivaroxaban 24 to 48 hours",
+            "stop apixaban 1 to 2 days before",
+            "factor Xa inhibitors 1 to 2 days",
+            "Xa inhibitors 24-48 hours"
+          ]
+        },
+        {
+          "short": "Dabigatran: 1-4+ days",
+          "detail": "Renally cleared, so timing depends on CrCl and bleeding risk. Lower CrCl means stopping earlier.",
+          "accept": [
+            "dabigatran 1 to 4 days depending on renal function",
+            "dabigatran depends on creatinine clearance",
+            "dabigatran stop earlier if poor kidney function"
+          ]
+        },
+        {
+          "short": "Therapeutic enoxaparin: 24 hours",
+          "detail": "Last dose at least 24 h pre-op. Used as the bridging agent for warfarin.",
+          "accept": [
+            "clexane 24 hours",
+            "treatment-dose LMWH 24 hours",
+            "last dose of low molecular weight heparin 24 hours before"
+          ]
+        },
+        {
+          "short": "Heparin infusion: 4-6 hours",
+          "detail": "Short half-life. Stop infusion 4-6 h pre-op and check APTT.",
+          "accept": [
+            "unfractionated heparin 4 to 6 hours",
+            "stop UFH infusion 4-6 hours before",
+            "heparin drip 4 to 6 hours"
+          ]
+        }
+      ],
+      "explanation": "Timing depends on drug half-life, renal function and procedural bleeding risk. DOACs are never bridged. Warfarin is bridged with LMWH only when thrombotic risk is high, e.g. mechanical mitral valve, VTE within 3 months or recent stroke in AF.",
+      "provenance": "generated",
+      "sources": [
+        "Anticoagulant"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pre-operative-medication-management--antiplatelet-preop-management",
+      "group": "Surgery",
+      "cluster": "Pre-operative medication management",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Before elective surgery, should each of aspirin, clopidogrel, ticagrelor and prasugrel be continued or stopped (and if stopped, how many days beforehand)? What should you do if the patient has a recent coronary stent?",
+      "items": [
+        {
+          "short": "Aspirin: usually continue",
+          "detail": "Especially for secondary prevention. Stop 7 days only if bleeding catastrophic, e.g. intracranial, spinal, posterior eye or TURP.",
+          "accept": [
+            "continue aspirin",
+            "don't stop aspirin",
+            "keep aspirin going in most cases"
+          ]
+        },
+        {
+          "short": "Clopidogrel: cease 5 days",
+          "detail": "Irreversible P2Y12 inhibitor. Platelet function recovers as new platelets are made.",
+          "accept": [
+            "stop clopidogrel 5 days before",
+            "Plavix 5 days",
+            "withhold clopidogrel five days"
+          ]
+        },
+        {
+          "short": "Ticagrelor: cease 5 days",
+          "detail": "Reversible but potent. Stop 3-5 days pre-op.",
+          "accept": [
+            "stop ticagrelor 3 to 5 days before",
+            "Brilinta 5 days",
+            "withhold ticagrelor five days"
+          ]
+        },
+        {
+          "short": "Prasugrel: cease 7 days",
+          "detail": "Most potent and longest-acting P2Y12 inhibitor.",
+          "accept": [
+            "stop prasugrel 7 days before",
+            "prasugrel a week before",
+            "Effient 7 days"
+          ]
+        },
+        {
+          "short": "Recent stent: defer surgery",
+          "detail": "Never stop DAPT without cardiology input. Ideally delay elective surgery 6 months after DES, 1 month after BMS.",
+          "accept": [
+            "delay elective surgery after a recent stent",
+            "postpone surgery after stenting",
+            "don't stop dual antiplatelets without cardiology",
+            "wait 6 months after drug-eluting stent, 1 month after bare-metal"
+          ]
+        }
+      ],
+      "explanation": "Weigh surgical bleeding risk against stent thrombosis or MI. Aspirin is almost always continued. Premature cessation of DAPT after a coronary stent carries a high risk of stent thrombosis.",
+      "provenance": "generated",
+      "sources": [
+        "Antiplatelet"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pre-operative-medication-management--sglt2i-periop-management",
+      "group": "Surgery",
+      "cluster": "Pre-operative medication management",
+      "kind": "medication",
+      "yield": "high",
+      "question": "For a patient on an SGLT2 inhibitor (e.g. empagliflozin, dapagliflozin), when should it be withheld before surgery needing an overnight stay or bowel prep, and before a day procedure? What should you check peri-operatively, and when should it be restarted?",
+      "items": [
+        {
+          "short": "Withhold 2 days pre-op",
+          "detail": "Plus day of surgery, for surgery needing at least one night in hospital or bowel preparation.",
+          "accept": [
+            "stop 2 days before surgery and on the day",
+            "cease for 3 days including the day of surgery",
+            "hold 2 days before plus day of surgery"
+          ]
+        },
+        {
+          "short": "Day procedures: withhold on day",
+          "detail": "For example a gastroscopy. Omit the dose on the day of the procedure only.",
+          "accept": [
+            "omit on the day for day surgery",
+            "skip the dose on the day of the procedure only",
+            "day case: withhold on the day only"
+          ]
+        },
+        {
+          "short": "Check blood ketones",
+          "detail": "Check pre- and post-op even if BGL normal. Ketones >1.0 mmol/L: check VBG and consider delaying surgery.",
+          "accept": [
+            "measure ketones",
+            "check ketones before and after surgery",
+            "screen for euglycaemic DKA with ketones",
+            "monitor blood ketones"
+          ]
+        },
+        {
+          "short": "Restart when eating normally",
+          "detail": "Usually 24-72 h post-op, once eating and drinking normally.",
+          "accept": [
+            "restart once eating and drinking",
+            "resume when back on a normal diet",
+            "restart when tolerating normal oral intake"
+          ]
+        }
+      ],
+      "explanation": "SGLT2 inhibitors cause euglycaemic DKA when combined with fasting and surgical stress. Ketoacidosis can occur with a normal glucose, so measure ketones rather than relying on BGL. This follows ADS/ANZCA guidance.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pre-operative-medication-management--insulin-preop-management",
+      "group": "Surgery",
+      "cluster": "Pre-operative medication management",
+      "kind": "medication",
+      "yield": "high",
+      "question": "For a fasting patient with diabetes before elective surgery, what do you do with basal, rapid-acting and premixed insulin? What rule applies in type 1 diabetes? What theatre scheduling, glucose monitoring and escalation measures do you use?",
+      "items": [
+        {
+          "short": "Continue basal insulin, reduced dose",
+          "detail": "Give about 80% of the usual long-acting dose the night before or morning of surgery.",
+          "accept": [
+            "give 80% of long-acting insulin",
+            "reduce basal insulin by 20%",
+            "continue long-acting insulin at a reduced dose"
+          ]
+        },
+        {
+          "short": "Withhold rapid-acting insulin",
+          "detail": "Omit prandial bolus doses while fasting.",
+          "accept": [
+            "stop short-acting insulin",
+            "omit prandial insulin",
+            "withhold bolus insulin",
+            "hold mealtime insulin"
+          ]
+        },
+        {
+          "short": "Halve premixed insulin",
+          "detail": "Give half the usual morning premixed dose on the day of surgery.",
+          "accept": [
+            "give half the premixed dose",
+            "50% of mixed insulin",
+            "halve the morning premix dose"
+          ]
+        },
+        {
+          "short": "Never omit insulin in T1DM",
+          "detail": "Absolute insulin deficiency means DKA within hours. Always keep basal insulin or an infusion running.",
+          "accept": [
+            "type 1 diabetics always need insulin",
+            "never stop insulin in type 1",
+            "type 1 must always have basal insulin or an infusion"
+          ]
+        },
+        {
+          "short": "First on morning list",
+          "detail": "Minimises fasting duration and hypoglycaemia risk.",
+          "accept": [
+            "first on the list",
+            "schedule first in the morning",
+            "put them first on the morning list"
+          ]
+        },
+        {
+          "short": "BGL monitoring 1-2 hourly",
+          "detail": "Target 5-10 mmol/L while fasting and peri-operatively.",
+          "accept": [
+            "check blood sugars every 1 to 2 hours",
+            "hourly to two-hourly BSLs",
+            "1-2 hourly glucose checks",
+            "blood glucose monitoring every one to two hours"
+          ]
+        },
+        {
+          "short": "Insulin-dextrose infusion if needed",
+          "detail": "For major surgery, prolonged fasting or poor control. Monitor potassium, as insulin drives hypokalaemia.",
+          "accept": [
+            "insulin infusion",
+            "insulin and dextrose infusion",
+            "glucose-insulin infusion",
+            "variable rate insulin infusion",
+            "sliding scale"
+          ]
+        }
+      ],
+      "explanation": "The goal is to avoid both hypoglycaemia and ketoacidosis. Basal insulin continues at a reduced dose, bolus insulin stops while fasting. Type 1 diabetics must always have insulin.",
+      "provenance": "generated",
+      "sources": [
+        "Insulin"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pre-operative-medication-management--preop-fasting-times",
+      "group": "Surgery",
+      "cluster": "Pre-operative medication management",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Before elective surgery, what are the standard fasting times for food, clear fluids in adults, clear fluids in children, and breast milk? What should happen with the patient's usual medications?",
+      "items": [
+        {
+          "short": "Food: 6 hours",
+          "detail": "Includes a light meal, milk and formula.",
+          "accept": [
+            "no food for 6 hours",
+            "six hours for solids",
+            "fasting from food 6 hours"
+          ]
+        },
+        {
+          "short": "Clear fluids: 2 hours (adults)",
+          "detail": "Water, black tea/coffee, clear carbohydrate drinks. Encourage fluids up to this point to avoid dehydration.",
+          "accept": [
+            "clear fluids up to 2 hours before",
+            "water until 2 hours before",
+            "two hours for clear fluids in adults"
+          ]
+        },
+        {
+          "short": "Children clear fluids: 1 hour",
+          "detail": "Shorter clear-fluid fast is now accepted for paediatric patients.",
+          "accept": [
+            "kids clear fluids 1 hour",
+            "paediatric clear fluids one hour",
+            "children can drink clear fluids until an hour before"
+          ]
+        },
+        {
+          "short": "Breast milk: 4 hours",
+          "detail": "Applies to infants.",
+          "accept": [
+            "breastfeeding 4 hours",
+            "breast milk four hours for infants"
+          ]
+        },
+        {
+          "short": "Usual medications with sips of water",
+          "detail": "Continue most regular medications unless specifically withheld, e.g. SGLT2i or anticoagulants.",
+          "accept": [
+            "take regular meds with a sip of water",
+            "continue usual medications with small sips",
+            "meds allowed with sips of water"
+          ]
+        }
+      ],
+      "explanation": "Fasting reduces aspiration risk, but over-fasting causes dehydration, hypoglycaemia and discomfort. Clear fluids should be encouraged until the cut-off.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "post-operative-fever--postop-fever-5ws",
+      "group": "Surgery",
+      "cluster": "Post-operative fever",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Using the 'Ws' mnemonic, what are the causes of post-operative fever and their typical timing?",
+      "items": [
+        {
+          "short": "Wind (day 1-2)",
+          "detail": "Atelectasis and aspiration. Pneumonia typically develops from day 3.",
+          "accept": [
+            "atelectasis day 1 to 2",
+            "lungs on day one or two",
+            "respiratory causes in the first 48 hours",
+            "wind in the first two days"
+          ]
+        },
+        {
+          "short": "Water (day 3-5)",
+          "detail": "UTI, especially catheter-associated.",
+          "accept": [
+            "UTI day 3 to 5",
+            "urinary infection day 3-5",
+            "catheter UTI around day 3 to 5"
+          ]
+        },
+        {
+          "short": "Wires/lines (day 3+)",
+          "detail": "Peripheral cannula thrombophlebitis and central line-associated bloodstream infection.",
+          "accept": [
+            "line infection from day 3",
+            "cannula infection day 3 onwards",
+            "IV lines from day 3",
+            "wires day 3 plus"
+          ]
+        },
+        {
+          "short": "Wound (day 5-7)",
+          "detail": "Surgical site infection. Also deep infection: anastomotic leak, abscess.",
+          "accept": [
+            "wound infection day 5 to 7",
+            "surgical site infection around day 5-7"
+          ]
+        },
+        {
+          "short": "Walking (day 5-10)",
+          "detail": "DVT and PE from immobility.",
+          "accept": [
+            "DVT and PE day 5 to 10",
+            "venous thromboembolism day 5-10",
+            "clots from day 5 to 10"
+          ]
+        },
+        {
+          "short": "Wonder drugs (any time)",
+          "detail": "Drug fever and transfusion reactions.",
+          "accept": [
+            "drugs at any time",
+            "drug fever any time",
+            "medications at any point",
+            "drug and transfusion reactions any time"
+          ]
+        }
+      ],
+      "explanation": "Timing narrows the differential. Early fever (<48 h) is usually a self-limiting inflammatory response. Fever from day 5 onward demands a search for wound infection, leak, collection or VTE.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "post-operative-fever--postop-fever-early-causes",
+      "group": "Surgery",
+      "cluster": "Post-operative fever",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the causes of fever in the first 48 hours after surgery?",
+      "items": [
+        {
+          "short": "Physiological inflammatory response",
+          "detail": "Cytokine release from tissue trauma. Most common cause, low-grade and self-limiting.",
+          "accept": [
+            "normal stress response to surgery",
+            "inflammatory response to tissue trauma",
+            "cytokine release",
+            "SIRS from surgery"
+          ]
+        },
+        {
+          "short": "Atelectasis",
+          "detail": "Classically taught, though a weak causal link. Reduced bibasal air entry and hypoxia.",
+          "accept": [
+            "lung collapse",
+            "basal collapse",
+            "collapsed alveoli"
+          ]
+        },
+        {
+          "short": "Aspiration pneumonitis",
+          "detail": "Peri-induction or post-op vomiting with reduced conscious state.",
+          "accept": [
+            "aspiration",
+            "chemical pneumonitis",
+            "aspiration of gastric contents"
+          ]
+        },
+        {
+          "short": "Transfusion reaction",
+          "detail": "Febrile non-haemolytic, or acute haemolytic if ABO incompatible. Stop the transfusion.",
+          "accept": [
+            "blood transfusion reaction",
+            "febrile non-haemolytic transfusion reaction",
+            "reaction to blood products"
+          ]
+        },
+        {
+          "short": "Malignant hyperthermia",
+          "detail": "Intra-op or within hours. Triggered by volatiles or suxamethonium. Treat with dantrolene.",
+          "accept": [
+            "MH",
+            "reaction to volatile anaesthetic or sux"
+          ]
+        },
+        {
+          "short": "Necrotising soft tissue infection",
+          "detail": "Group A strep or Clostridium. Pain out of proportion; needs urgent debridement.",
+          "accept": [
+            "necrotising fasciitis",
+            "nec fasc",
+            "gas gangrene",
+            "clostridial or group A strep wound infection"
+          ]
+        },
+        {
+          "short": "Pre-existing infection",
+          "detail": "For example the surgical indication itself: perforation, cholangitis, abscess.",
+          "accept": [
+            "infection present before surgery",
+            "the original infection they were operated for",
+            "underlying infection from the surgical indication"
+          ]
+        }
+      ],
+      "explanation": "Most early fever is benign inflammation. Never miss malignant hyperthermia, transfusion reaction or early necrotising infection, which are rare but lethal.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "post-operative-fever--postop-fever-late-causes",
+      "group": "Surgery",
+      "cluster": "Post-operative fever",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the important causes of post-operative fever from day 5 onwards?",
+      "items": [
+        {
+          "short": "Surgical site infection",
+          "detail": "Erythema, warmth, purulent discharge, wound breakdown. Most often staph or gram-negatives.",
+          "accept": [
+            "wound infection",
+            "SSI",
+            "infected wound"
+          ]
+        },
+        {
+          "short": "Anastomotic leak",
+          "detail": "Classically day 5-7. Tachycardia, peritonism, rising CRP, feculent drain output.",
+          "accept": [
+            "leak from the anastomosis",
+            "anastomotic breakdown",
+            "anastomotic dehiscence",
+            "leaking join"
+          ]
+        },
+        {
+          "short": "Intra-abdominal collection or abscess",
+          "detail": "Typically day 7-10. Swinging fevers; diagnose on CT.",
+          "accept": [
+            "abdominal abscess",
+            "intra-abdominal abscess",
+            "pelvic abscess",
+            "pelvic collection",
+            "intra-abdominal collection"
+          ]
+        },
+        {
+          "short": "DVT/PE",
+          "detail": "Calf swelling, pleuritic pain, tachycardia, hypoxia. Low-grade fever.",
+          "accept": [
+            "venous thromboembolism",
+            "VTE",
+            "deep vein thrombosis",
+            "pulmonary embolism",
+            "clot in the leg or lung"
+          ]
+        },
+        {
+          "short": "Hospital-acquired pneumonia",
+          "detail": "Productive cough, crepitations, consolidation on CXR.",
+          "accept": [
+            "HAP",
+            "nosocomial pneumonia",
+            "pneumonia",
+            "chest infection",
+            "hospital pneumonia"
+          ]
+        },
+        {
+          "short": "C. difficile colitis",
+          "detail": "Diarrhoea after antibiotics. Send stool toxin/PCR.",
+          "accept": [
+            "C diff",
+            "Clostridioides difficile infection",
+            "pseudomembranous colitis",
+            "CDI",
+            "C diff diarrhoea"
+          ]
+        },
+        {
+          "short": "Drug fever",
+          "detail": "Diagnosis of exclusion. Beta-lactams and anticonvulsants are common culprits.",
+          "accept": [
+            "drug-induced fever",
+            "medication-related fever",
+            "fever from medications"
+          ]
+        }
+      ],
+      "explanation": "Late fever usually signals a real complication. Think wound, leak/collection and VTE first, as these change management.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "post-operative-fever--postop-fever-workup",
+      "group": "Surgery",
+      "cluster": "Post-operative fever",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What is the initial work-up of a patient with fever on day 5 after a bowel resection?",
+      "items": [
+        {
+          "short": "Full examination",
+          "detail": "Vitals, wound, drains, abdomen, chest, calves, cannula sites, catheter, drug chart.",
+          "accept": [
+            "full clinical examination",
+            "examine the patient fully",
+            "head-to-toe examination",
+            "thorough examination"
+          ]
+        },
+        {
+          "short": "FBC and CRP",
+          "detail": "Rising WCC or CRP after day 3 suggests infection or leak.",
+          "accept": [
+            "full blood count and CRP",
+            "white cell count and CRP",
+            "WCC and CRP",
+            "FBC and inflammatory markers",
+            "blood count and inflammatory markers"
+          ]
+        },
+        {
+          "short": "Blood cultures",
+          "detail": "Two sets before antibiotics if febrile or septic.",
+          "accept": [
+            "BCs",
+            "blood culture sets",
+            "culture the blood",
+            "two sets of blood cultures"
+          ]
+        },
+        {
+          "short": "Urine MCS",
+          "detail": "Especially if catheterised.",
+          "accept": [
+            "urine culture",
+            "urine microscopy and culture",
+            "MSU",
+            "CSU",
+            "catheter specimen of urine"
+          ]
+        },
+        {
+          "short": "Chest X-ray",
+          "detail": "Consolidation, effusion or collapse.",
+          "accept": [
+            "CXR",
+            "chest film",
+            "chest radiograph"
+          ]
+        },
+        {
+          "short": "Wound swab",
+          "detail": "If discharge or wound breakdown present.",
+          "accept": [
+            "swab the wound",
+            "wound MCS",
+            "swab of the wound discharge"
+          ]
+        },
+        {
+          "short": "CT abdomen/pelvis with contrast",
+          "detail": "If anastomotic leak or collection suspected.",
+          "accept": [
+            "CT abdo pelvis",
+            "contrast CT of the abdomen",
+            "CT AP",
+            "CT scan of the abdomen and pelvis"
+          ]
+        }
+      ],
+      "explanation": "Examination directs investigation. After bowel surgery, day-5 fever with tachycardia is an anastomotic leak until proven otherwise, so have a low threshold for CT.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "post-operative-complications--postop-ileus-management",
+      "group": "Surgery",
+      "cluster": "Post-operative complications",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the management of post-operative ileus?",
+      "items": [
+        {
+          "short": "Nil by mouth",
+          "detail": "Rest the gut; reintroduce diet as flatus and bowel sounds return.",
+          "accept": [
+            "NBM",
+            "nothing by mouth",
+            "keep them nil by mouth",
+            "rest the gut"
+          ]
+        },
+        {
+          "short": "Nasogastric tube decompression",
+          "detail": "Free drainage if vomiting or significant distension.",
+          "accept": [
+            "NG tube",
+            "nasogastric tube",
+            "NG decompression",
+            "NG on free drainage"
+          ]
+        },
+        {
+          "short": "IV fluids",
+          "detail": "Replace losses including NG output. Avoid fluid overload, which worsens bowel oedema.",
+          "accept": [
+            "intravenous fluids",
+            "fluid replacement",
+            "maintenance fluids",
+            "IV fluid replacement"
+          ]
+        },
+        {
+          "short": "Correct electrolytes",
+          "detail": "Especially potassium, magnesium and phosphate.",
+          "accept": [
+            "replace electrolytes",
+            "electrolyte replacement",
+            "correct the potassium and magnesium",
+            "fix the electrolytes"
+          ]
+        },
+        {
+          "short": "Minimise opioids",
+          "detail": "Multimodal opioid-sparing analgesia; review anticholinergics.",
+          "accept": [
+            "reduce opioids",
+            "opioid-sparing analgesia",
+            "avoid opiates",
+            "cut down the morphine"
+          ]
+        },
+        {
+          "short": "Early mobilisation",
+          "detail": "Promotes return of gut motility.",
+          "accept": [
+            "mobilise early",
+            "early ambulation",
+            "get them up and walking"
+          ]
+        },
+        {
+          "short": "Exclude mechanical obstruction",
+          "detail": "CT if prolonged or atypical. Also consider leak or collection.",
+          "accept": [
+            "rule out mechanical obstruction",
+            "exclude a mechanical bowel obstruction",
+            "CT to rule out obstruction"
+          ]
+        },
+        {
+          "short": "Parenteral nutrition if prolonged",
+          "detail": "Consider if unable to feed enterally for about 7 days.",
+          "accept": [
+            "TPN",
+            "PN",
+            "total parenteral nutrition",
+            "IV nutrition",
+            "intravenous feeding"
+          ]
+        }
+      ],
+      "explanation": "Ileus is impaired motility without mechanical obstruction. Management is supportive and targets reversible drivers: opioids, electrolytes, immobility. Prolonged ileus should prompt a search for intra-abdominal sepsis or obstruction.",
+      "provenance": "generated",
+      "sources": [
+        "Ileus"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "post-operative-complications--anastomotic-leak-features",
+      "group": "Surgery",
+      "cluster": "Post-operative complications",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the clinical features of an anastomotic leak after bowel surgery?",
+      "items": [
+        {
+          "short": "Tachycardia",
+          "detail": "Often the earliest sign. Unexplained tachycardia after bowel surgery is a leak until proven otherwise.",
+          "accept": [
+            "fast heart rate",
+            "raised heart rate",
+            "high pulse",
+            "tachycardic"
+          ]
+        },
+        {
+          "short": "Fever",
+          "detail": "Classically days 5-7, though can be from day 3 to 10.",
+          "accept": [
+            "pyrexia",
+            "high temperature",
+            "febrile",
+            "temperature"
+          ]
+        },
+        {
+          "short": "Abdominal pain and peritonism",
+          "detail": "Pain out of keeping with expected recovery; guarding or rigidity.",
+          "accept": [
+            "peritonism",
+            "peritonitis",
+            "abdominal pain with guarding",
+            "rigid abdomen",
+            "peritoneal signs"
+          ]
+        },
+        {
+          "short": "Feculent or purulent drain output",
+          "detail": "Or increased drain volume.",
+          "accept": [
+            "faeces in the drain",
+            "pus in the drain",
+            "faecal drain contents",
+            "bowel contents in the drain",
+            "dirty drain output"
+          ]
+        },
+        {
+          "short": "Prolonged ileus",
+          "detail": "Failure to progress diet, distension, vomiting.",
+          "accept": [
+            "ileus",
+            "failure to tolerate diet",
+            "not tolerating oral intake",
+            "bowels not working"
+          ]
+        },
+        {
+          "short": "Rising CRP and WCC",
+          "detail": "CRP failing to fall or rising after day 3.",
+          "accept": [
+            "rising inflammatory markers",
+            "raised inflammatory markers",
+            "high CRP and white count",
+            "CRP not falling"
+          ]
+        },
+        {
+          "short": "New-onset AF or sepsis",
+          "detail": "Hypotension, oliguria, confusion, new arrhythmia.",
+          "accept": [
+            "new atrial fibrillation",
+            "new AF",
+            "new arrhythmia",
+            "sepsis",
+            "septic shock"
+          ]
+        }
+      ],
+      "explanation": "Leaks can be subtle, especially in elderly or immunosuppressed patients. A patient who 'isn't progressing' with tachycardia and rising CRP needs a contrast CT.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "post-operative-complications--anastomotic-leak-management",
+      "group": "Surgery",
+      "cluster": "Post-operative complications",
+      "kind": "condition",
+      "yield": "core",
+      "question": "For a suspected anastomotic leak, what are the immediate supportive measures, the investigation, the definitive intervention options (with when each is used), and the escalation?",
+      "items": [
+        {
+          "short": "Resuscitate (sepsis pathway)",
+          "detail": "ABC, large-bore IV access, fluids, lactate, cultures, catheter and fluid balance.",
+          "accept": [
+            "resuscitate",
+            "sepsis six",
+            "sepsis bundle",
+            "ABCDE resuscitation",
+            "fluid resuscitation"
+          ]
+        },
+        {
+          "short": "Nil by mouth",
+          "detail": "Insert NG tube if vomiting or distended.",
+          "accept": [
+            "NBM",
+            "nothing by mouth",
+            "keep fasted"
+          ]
+        },
+        {
+          "short": "IV broad-spectrum antibiotics",
+          "detail": "Cover gram-negatives and anaerobes per eTG, e.g. piperacillin-tazobactam.",
+          "accept": [
+            "IV antibiotics",
+            "broad-spectrum antibiotics",
+            "pip-taz",
+            "Tazocin",
+            "piperacillin-tazobactam"
+          ]
+        },
+        {
+          "short": "CT with contrast",
+          "detail": "Confirms leak and identifies collections.",
+          "accept": [
+            "contrast CT",
+            "CT abdomen and pelvis",
+            "CT scan",
+            "CT abdo"
+          ]
+        },
+        {
+          "short": "Percutaneous drainage",
+          "detail": "For small contained leak or abscess in a stable patient.",
+          "accept": [
+            "radiological drainage",
+            "IR drainage",
+            "CT-guided drain",
+            "drain the collection"
+          ]
+        },
+        {
+          "short": "Return to theatre",
+          "detail": "For generalised peritonitis or instability: washout, defunctioning stoma or Hartmann's.",
+          "accept": [
+            "back to theatre",
+            "re-operation",
+            "laparotomy",
+            "take back to the OR",
+            "surgery"
+          ]
+        },
+        {
+          "short": "Early senior surgical review",
+          "detail": "Escalate early; consider ICU if septic shock.",
+          "accept": [
+            "senior review",
+            "call the consultant",
+            "escalate to the registrar",
+            "escalate to seniors",
+            "inform the surgical team"
+          ]
+        }
+      ],
+      "explanation": "Management depends on physiology. A stable patient with a contained leak may be managed with antibiotics and drainage. A peritonitic or shocked patient needs resuscitation and urgent relaparotomy.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "post-operative-complications--wound-haemorrhage-management",
+      "group": "Surgery",
+      "cluster": "Post-operative complications",
+      "kind": "condition",
+      "yield": "high",
+      "question": "For significant post-operative wound haemorrhage, what are the immediate measures, investigations, medication management and definitive treatment? What specific action is needed for a neck haematoma after thyroidectomy with airway compromise?",
+      "items": [
+        {
+          "short": "ABC and resuscitate",
+          "detail": "Two large-bore cannulas, fluids or blood. Activate massive transfusion protocol if unstable.",
+          "accept": [
+            "ABCDE approach",
+            "resuscitate",
+            "two large-bore cannulas and fluids",
+            "transfuse"
+          ]
+        },
+        {
+          "short": "Direct pressure",
+          "detail": "Firm pressure over the wound to temporise.",
+          "accept": [
+            "apply pressure",
+            "press on the wound",
+            "compress the wound",
+            "pressure over the wound"
+          ]
+        },
+        {
+          "short": "FBC, coags, group and crossmatch",
+          "detail": "Assess Hb, platelets, INR/APTT and fibrinogen.",
+          "accept": [
+            "full blood count, clotting and crossmatch",
+            "FBC, coags and group and hold",
+            "bloods including coags and crossmatch",
+            "clotting screen and crossmatch"
+          ]
+        },
+        {
+          "short": "Withhold and reverse anticoagulants",
+          "detail": "For example prothrombin complex concentrate/vitamin K for warfarin, idarucizumab for dabigatran.",
+          "accept": [
+            "stop anticoagulation",
+            "reverse anticoagulation",
+            "stop blood thinners",
+            "reverse the warfarin",
+            "give reversal agents"
+          ]
+        },
+        {
+          "short": "Return to theatre",
+          "detail": "For ongoing bleeding or expanding haematoma, for exploration and haemostasis.",
+          "accept": [
+            "back to theatre",
+            "surgical exploration",
+            "re-operate",
+            "take to theatre for haemostasis"
+          ]
+        },
+        {
+          "short": "Neck haematoma: open at bedside",
+          "detail": "Post-thyroidectomy with airway compromise: cut sutures, evacuate clot, call anaesthetics.",
+          "accept": [
+            "open the neck wound at the bedside",
+            "cut the sutures",
+            "remove the clips and evacuate the clot",
+            "evacuate the haematoma at the bedside"
+          ]
+        }
+      ],
+      "explanation": "Primary haemorrhage occurs intra-operatively. Reactionary haemorrhage occurs within 24 hours as BP recovers, often from a slipped ligature. Secondary haemorrhage occurs at 7-10 days from infection, and a post-thyroidectomy haematoma is an airway emergency needing immediate decompression.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "post-operative-complications--atelectasis-management",
+      "group": "Surgery",
+      "cluster": "Post-operative complications",
+      "kind": "condition",
+      "yield": "high",
+      "question": "For post-operative atelectasis, what are the first-line supportive measures, and what escalation options are used for persistent hypoxia or lobar collapse?",
+      "items": [
+        {
+          "short": "Sit patient upright",
+          "detail": "Improves functional residual capacity and basal ventilation.",
+          "accept": [
+            "sit them up",
+            "upright positioning",
+            "sit up in bed",
+            "position upright"
+          ]
+        },
+        {
+          "short": "Adequate analgesia",
+          "detail": "Allows deep breathing and coughing. Consider epidural or regional block for thoracic or upper abdominal wounds.",
+          "accept": [
+            "good pain relief",
+            "pain control",
+            "optimise analgesia",
+            "adequate pain relief"
+          ]
+        },
+        {
+          "short": "Chest physiotherapy",
+          "detail": "Deep breathing exercises, incentive spirometry, supported coughing to clear secretions.",
+          "accept": [
+            "chest physio",
+            "physio",
+            "incentive spirometry",
+            "deep breathing exercises",
+            "breathing exercises"
+          ]
+        },
+        {
+          "short": "Early mobilisation",
+          "detail": "Improves lung expansion and secretion clearance.",
+          "accept": [
+            "mobilise early",
+            "early ambulation",
+            "get them up and walking",
+            "sit out of bed"
+          ]
+        },
+        {
+          "short": "Supplemental oxygen",
+          "detail": "Titrate to target SpO2; caution with CO2 retainers.",
+          "accept": [
+            "oxygen",
+            "O2",
+            "oxygen therapy",
+            "titrated oxygen"
+          ]
+        },
+        {
+          "short": "CPAP if severe",
+          "detail": "For persistent hypoxia despite above measures.",
+          "accept": [
+            "CPAP",
+            "continuous positive airway pressure",
+            "positive airway pressure"
+          ]
+        },
+        {
+          "short": "Bronchoscopy for mucus plugging",
+          "detail": "For lobar collapse not responding to physiotherapy.",
+          "accept": [
+            "bronchoscopy",
+            "bronch",
+            "therapeutic bronchoscopy",
+            "bronchoscopic suction"
+          ]
+        }
+      ],
+      "explanation": "Atelectasis typically appears within 24-48 h, especially after upper abdominal or thoracic surgery. It presents with reduced bibasal air entry, hypoxia and sometimes low-grade fever. Pain control and physiotherapy prevent progression to pneumonia.",
+      "provenance": "generated",
+      "sources": [
+        "Atelectasis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "valid-consent--elements-valid-consent",
+      "group": "Surgery",
+      "cluster": "Valid consent",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the elements of valid consent?",
+      "items": [
+        {
+          "short": "Capacity",
+          "detail": "Patient must have decision-making capacity for this specific decision at this time; capacity is presumed in adults.",
+          "accept": [
+            "competence",
+            "competent",
+            "has capacity",
+            "decision-making capacity"
+          ]
+        },
+        {
+          "short": "Voluntary",
+          "detail": "Freely given, without coercion or undue pressure from clinicians, family or others.",
+          "accept": [
+            "freely given",
+            "no coercion",
+            "without undue pressure",
+            "voluntariness"
+          ]
+        },
+        {
+          "short": "Informed",
+          "detail": "Adequate information given, including material risks, benefits and alternatives, in a way the patient understands.",
+          "accept": [
+            "adequately informed",
+            "fully informed",
+            "given adequate information"
+          ]
+        },
+        {
+          "short": "Specific",
+          "detail": "Covers the particular procedure to be performed, and who will perform it. Not a blanket authority.",
+          "accept": [
+            "specific to the procedure",
+            "covers the particular procedure",
+            "not blanket consent"
+          ]
+        }
+      ],
+      "explanation": "Consent is valid only with all four: capacity, voluntariness, adequate information and specificity. The signed form is evidence of consent, not consent itself. Consent can be withdrawn at any time.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "valid-consent--material-risk-definition",
+      "group": "Surgery",
+      "cluster": "Valid consent",
+      "kind": "condition",
+      "yield": "high",
+      "question": "According to Rogers v Whitaker, when is a risk 'material' and therefore must be disclosed?",
+      "items": [
+        {
+          "short": "Reasonable person test",
+          "detail": "A reasonable person in the patient's position would likely attach significance to the risk.",
+          "accept": [
+            "objective test",
+            "reasonable patient test",
+            "a reasonable person in the patient's position would attach significance",
+            "a reasonable patient would want to know"
+          ]
+        },
+        {
+          "short": "Particular patient test",
+          "detail": "The doctor knows or should reasonably know this particular patient would attach significance to it.",
+          "accept": [
+            "subjective test",
+            "this particular patient would want to know",
+            "the doctor knows this patient would attach significance",
+            "patient-specific test"
+          ]
+        }
+      ],
+      "explanation": "Rogers v Whitaker (1992) set the Australian standard. Disclosure is judged by what the patient would want to know, not by what a body of doctors would disclose. Rare but serious risks, like that patient's blindness from sympathetic ophthalmia, can be material.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "valid-consent--information-to-disclose",
+      "group": "Surgery",
+      "cluster": "Valid consent",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What information should you give a patient when obtaining informed consent for a procedure?",
+      "items": [
+        {
+          "short": "Nature of procedure",
+          "detail": "What is involved, in plain language, including the anaesthetic.",
+          "accept": [
+            "what the procedure involves",
+            "what's involved",
+            "description of the procedure",
+            "what we're going to do"
+          ]
+        },
+        {
+          "short": "Expected benefits",
+          "detail": "Why it is recommended and the likely outcome.",
+          "accept": [
+            "benefits",
+            "why it's being done",
+            "reasons for the procedure",
+            "likely outcome"
+          ]
+        },
+        {
+          "short": "Material risks",
+          "detail": "Common risks, and serious ones even if rare, such as death, stroke or nerve injury.",
+          "accept": [
+            "risks",
+            "complications",
+            "common and serious risks",
+            "side effects"
+          ]
+        },
+        {
+          "short": "Alternatives",
+          "detail": "Other treatment options, including doing nothing, and their risks.",
+          "accept": [
+            "other options",
+            "alternative treatments",
+            "option of doing nothing",
+            "other treatment options"
+          ]
+        },
+        {
+          "short": "Who performs it",
+          "detail": "Including involvement of trainees or supervised registrars.",
+          "accept": [
+            "who will do it",
+            "who is doing the procedure",
+            "the operator",
+            "whether a trainee is involved"
+          ]
+        },
+        {
+          "short": "Recovery and aftercare",
+          "detail": "Expected recovery time, length of stay, follow-up and restrictions such as driving or work.",
+          "accept": [
+            "recovery time",
+            "post-operative care",
+            "what to expect afterwards",
+            "length of stay and follow-up"
+          ]
+        },
+        {
+          "short": "Costs",
+          "detail": "Financial consent, especially in private practice, including out-of-pocket expenses.",
+          "accept": [
+            "financial consent",
+            "informed financial consent",
+            "out-of-pocket costs",
+            "fees",
+            "cost"
+          ]
+        }
+      ],
+      "explanation": "Give the information in a way the patient can understand, using an interpreter if needed. Check understanding with teach-back, allow time for questions, and document the discussion.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "valid-consent--capacity-components",
+      "group": "Surgery",
+      "cluster": "Valid consent",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What must a patient be able to do to have capacity to consent to a procedure?",
+      "items": [
+        {
+          "short": "Understand information",
+          "detail": "Comprehend the relevant information about the decision and its consequences.",
+          "accept": [
+            "understand",
+            "comprehend the information",
+            "understand the relevant information"
+          ]
+        },
+        {
+          "short": "Retain information",
+          "detail": "Hold it long enough to make the decision.",
+          "accept": [
+            "retain",
+            "remember the information",
+            "hold the information"
+          ]
+        },
+        {
+          "short": "Use and weigh it",
+          "detail": "Weigh risks and benefits to reach a decision; an unwise decision does not mean incapacity.",
+          "accept": [
+            "weigh up the information",
+            "weigh up",
+            "use the information to make a decision",
+            "balance risks and benefits"
+          ]
+        },
+        {
+          "short": "Communicate decision",
+          "detail": "By any means, such as speech, writing or gestures.",
+          "accept": [
+            "communicate",
+            "communicate their choice",
+            "express a choice",
+            "tell us their decision"
+          ]
+        }
+      ],
+      "explanation": "Capacity is decision-specific and time-specific. If it is lacking, follow the advance care directive, then the substitute decision-maker hierarchy under state law, such as a guardian, enduring guardian or 'person responsible'.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "valid-consent--consent-exceptions",
+      "group": "Surgery",
+      "cluster": "Valid consent",
+      "kind": "condition",
+      "yield": "core",
+      "question": "In what situations can treatment lawfully proceed without the patient's own consent?",
+      "items": [
+        {
+          "short": "Emergency (necessity)",
+          "detail": "Treatment needed to save life or prevent serious harm, the patient lacks capacity, and there is no known valid refusal.",
+          "accept": [
+            "emergency",
+            "doctrine of necessity",
+            "necessity",
+            "life-threatening emergency"
+          ]
+        },
+        {
+          "short": "Substitute decision-maker",
+          "detail": "Consent from a guardian or person responsible when the patient lacks capacity.",
+          "accept": [
+            "guardian",
+            "person responsible",
+            "SDM",
+            "enduring guardian",
+            "medical treatment decision maker"
+          ]
+        },
+        {
+          "short": "Statutory authority",
+          "detail": "For example Mental Health Act involuntary treatment, or a court or tribunal order.",
+          "accept": [
+            "Mental Health Act",
+            "court order",
+            "tribunal order",
+            "statutory provision",
+            "legislative authority"
+          ]
+        }
+      ],
+      "explanation": "In an emergency, treat only what is necessary. A valid advance care directive refusing treatment must be respected, even in an emergency.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "colonoscopy--colonoscopy-indications",
+      "group": "Surgery",
+      "cluster": "Colonoscopy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the indications for colonoscopy?",
+      "items": [
+        {
+          "short": "Positive iFOBT",
+          "detail": "From the National Bowel Cancer Screening Program (ages 45–74); colonoscopy should ideally occur within 30 days.",
+          "accept": [
+            "positive FOBT",
+            "positive faecal occult blood test",
+            "positive FIT",
+            "positive bowel screening test",
+            "positive immunochemical faecal occult blood test"
+          ]
+        },
+        {
+          "short": "Red flag symptoms",
+          "detail": "Rectal bleeding, change in bowel habit, iron deficiency anaemia, weight loss, or an abdominal or rectal mass.",
+          "accept": [
+            "red flags",
+            "alarm symptoms",
+            "symptoms concerning for bowel cancer",
+            "worrying bowel symptoms"
+          ]
+        },
+        {
+          "short": "Surveillance",
+          "detail": "After polypectomy or colorectal cancer resection, and long-standing colonic IBD.",
+          "accept": [
+            "surveillance colonoscopy",
+            "follow-up colonoscopy after polyps or cancer",
+            "surveillance after polypectomy or cancer resection",
+            "ongoing surveillance"
+          ]
+        },
+        {
+          "short": "High-risk family history",
+          "detail": "Strong family history, Lynch syndrome or FAP, per NHMRC surveillance guidelines.",
+          "accept": [
+            "strong family history",
+            "significant family history of bowel cancer",
+            "hereditary syndromes like Lynch or FAP",
+            "genetic predisposition to bowel cancer"
+          ]
+        },
+        {
+          "short": "IBD diagnosis",
+          "detail": "Chronic diarrhoea or suspected IBD, with biopsies and ileal intubation.",
+          "accept": [
+            "suspected IBD",
+            "diagnosing inflammatory bowel disease",
+            "investigating chronic diarrhoea",
+            "suspected Crohn's or ulcerative colitis"
+          ]
+        },
+        {
+          "short": "Therapeutic",
+          "detail": "Polypectomy, haemostasis of bleeding, stricture dilatation or stenting, volvulus decompression.",
+          "accept": [
+            "therapeutic colonoscopy",
+            "therapeutic indications",
+            "therapeutic procedures",
+            "interventional colonoscopy"
+          ]
+        }
+      ],
+      "explanation": "Colonoscopy is both diagnostic, allowing biopsy, and therapeutic. Any positive iFOBT needs colonoscopy, not a repeat FOBT.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "colonoscopy--colonoscopy-bowel-prep",
+      "group": "Surgery",
+      "cluster": "Colonoscopy",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What preparation instructions would you give a patient before colonoscopy?",
+      "items": [
+        {
+          "short": "Low-residue diet",
+          "detail": "For 1–2 days before, then clear fluids only the day before.",
+          "accept": [
+            "low-fibre diet",
+            "low residue diet",
+            "avoid high-fibre foods",
+            "low-fibre diet then clear fluids"
+          ]
+        },
+        {
+          "short": "Split-dose bowel prep",
+          "detail": "PEG-based preparation or sodium picosulfate, with the second dose on the morning of the procedure.",
+          "accept": [
+            "split bowel prep",
+            "bowel prep in two doses",
+            "split-dose laxative preparation",
+            "prep split between the night before and the morning of"
+          ]
+        },
+        {
+          "short": "Stop oral iron",
+          "detail": "About 5–7 days before, because it blackens stool and impairs views.",
+          "accept": [
+            "stop iron tablets",
+            "withhold iron supplements",
+            "cease iron",
+            "hold oral iron"
+          ]
+        },
+        {
+          "short": "Adjust diabetes medications",
+          "detail": "Withhold SGLT2 inhibitors for 2 days before and on the procedure day (ketoacidosis risk); reduce insulin and sulfonylureas.",
+          "accept": [
+            "diabetes medication adjustment",
+            "manage diabetic medications",
+            "hold or reduce diabetic meds",
+            "diabetic medication plan"
+          ]
+        },
+        {
+          "short": "Anticoagulant/antiplatelet plan",
+          "detail": "Individualise based on bleeding risk of a likely polypectomy versus thrombotic risk.",
+          "accept": [
+            "plan for blood thinners",
+            "anticoagulation management",
+            "manage anticoagulants and antiplatelets",
+            "decide whether to withhold blood thinners",
+            "antithrombotic plan"
+          ]
+        },
+        {
+          "short": "Hydration and escort",
+          "detail": "Drink plenty of clear fluids. Sedation means no driving for 24 hours and an adult escort.",
+          "accept": [
+            "stay hydrated and have an adult escort",
+            "drink plenty of fluids and no driving for 24 hours",
+            "need someone to take you home and stay hydrated",
+            "hydrate and arrange a driver"
+          ]
+        }
+      ],
+      "explanation": "Good bowel prep determines adenoma detection and avoids repeat procedures. Split dosing gives the best clean-out. Prep can cause dehydration and electrolyte disturbance, so take care in elderly patients and those with renal or cardiac impairment.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "colonoscopy--colonoscopy-risks",
+      "group": "Surgery",
+      "cluster": "Colonoscopy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the risks of colonoscopy you would discuss when consenting a patient?",
+      "items": [
+        {
+          "short": "Perforation",
+          "detail": "About 1 in 1000, higher with polypectomy or dilatation; may need surgery.",
+          "accept": [
+            "bowel perforation",
+            "tear in the bowel",
+            "hole in the bowel",
+            "puncture of the bowel"
+          ]
+        },
+        {
+          "short": "Bleeding",
+          "detail": "Mainly post-polypectomy, which can be delayed up to about 2 weeks.",
+          "accept": [
+            "haemorrhage",
+            "post-polypectomy bleeding",
+            "bleed",
+            "delayed bleeding"
+          ]
+        },
+        {
+          "short": "Sedation complications",
+          "detail": "Respiratory depression, hypotension, aspiration and reactions to medications.",
+          "accept": [
+            "sedation risks",
+            "risks of sedation",
+            "anaesthetic risks",
+            "reaction to sedation"
+          ]
+        },
+        {
+          "short": "Missed lesions",
+          "detail": "Some polyps or cancers may be missed, especially with poor prep.",
+          "accept": [
+            "missed polyps",
+            "missed cancer",
+            "miss rate",
+            "false negative result"
+          ]
+        },
+        {
+          "short": "Incomplete examination",
+          "detail": "Caecum not reached due to poor prep, looping or strictures; may need repeat or CT colonography.",
+          "accept": [
+            "incomplete colonoscopy",
+            "failure to reach the caecum",
+            "incomplete procedure",
+            "unable to complete the scope"
+          ]
+        },
+        {
+          "short": "Bowel prep effects",
+          "detail": "Dehydration, hyponatraemia, hypokalaemia; nausea and bloating.",
+          "accept": [
+            "bowel prep side effects",
+            "electrolyte disturbance from the prep",
+            "dehydration from bowel prep",
+            "prep-related complications"
+          ]
+        }
+      ],
+      "explanation": "Perforation and bleeding are the key material risks. Tell patients to present urgently with severe abdominal pain, fever or ongoing rectal bleeding after the procedure.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "colonoscopy--colonoscopy-contraindications",
+      "group": "Surgery",
+      "cluster": "Colonoscopy",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the contraindications to colonoscopy?",
+      "items": [
+        {
+          "short": "Suspected perforation",
+          "detail": "Peritonitis or free gas; insufflation worsens contamination.",
+          "accept": [
+            "perforation",
+            "known or suspected bowel perforation",
+            "perforated bowel",
+            "free air or peritonitis"
+          ]
+        },
+        {
+          "short": "Acute severe colitis",
+          "detail": "For example acute severe UC or toxic megacolon; do a gentle unprepped flexible sigmoidoscopy instead.",
+          "accept": [
+            "toxic megacolon",
+            "fulminant colitis",
+            "acute severe UC",
+            "severe flare of ulcerative colitis"
+          ]
+        },
+        {
+          "short": "Acute diverticulitis",
+          "detail": "Defer colonoscopy about 6–8 weeks after resolution to exclude malignancy.",
+          "accept": [
+            "active diverticulitis",
+            "diverticulitis flare",
+            "current diverticulitis"
+          ]
+        },
+        {
+          "short": "Haemodynamic instability",
+          "detail": "Includes recent MI and an unstable patient unfit for sedation.",
+          "accept": [
+            "haemodynamically unstable",
+            "unstable patient",
+            "shocked patient",
+            "unfit for sedation"
+          ]
+        }
+      ],
+      "explanation": "IBD itself is not a contraindication; colonoscopy is used for IBD diagnosis and surveillance. Only acute severe colitis carries a high perforation risk, where limited flexible sigmoidoscopy with biopsy is preferred.",
+      "provenance": "generated",
+      "sources": [
+        "Colonoscopy"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hernias--inguinal-vs-femoral",
+      "group": "Surgery",
+      "cluster": "Hernias",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How do you clinically distinguish an inguinal hernia from a femoral hernia?",
+      "items": [
+        {
+          "short": "Relation to pubic tubercle",
+          "detail": "Inguinal is above and medial; femoral is below and lateral.",
+          "accept": [
+            "position relative to the pubic tubercle",
+            "inguinal above and medial, femoral below and lateral to the pubic tubercle",
+            "pubic tubercle landmark"
+          ]
+        },
+        {
+          "short": "Relation to inguinal ligament",
+          "detail": "Inguinal is above the ligament; femoral is below it, through the femoral canal.",
+          "accept": [
+            "above or below the inguinal ligament",
+            "position relative to the inguinal ligament",
+            "femoral below the inguinal ligament through the femoral canal"
+          ]
+        },
+        {
+          "short": "Demographics",
+          "detail": "Femoral is more common in older women; inguinal is far more common in men.",
+          "accept": [
+            "patient age and sex",
+            "femoral more common in older women",
+            "inguinal more common in men",
+            "epidemiology"
+          ]
+        },
+        {
+          "short": "Reducibility",
+          "detail": "Femoral hernias are often irreducible and may lack a cough impulse.",
+          "accept": [
+            "femoral often irreducible",
+            "femoral hernias are hard to reduce",
+            "whether it reduces",
+            "femoral often irreducible without a cough impulse"
+          ]
+        }
+      ],
+      "explanation": "Locate the pubic tubercle first. Femoral hernias need prompt surgical repair even if asymptomatic because of their high strangulation risk. Inguinal hernias are still the commonest groin hernia in women.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hernias--direct-vs-indirect-inguinal",
+      "group": "Surgery",
+      "cluster": "Hernias",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the differences between a direct and an indirect inguinal hernia?",
+      "items": [
+        {
+          "short": "Indirect: through deep ring",
+          "detail": "Lateral to inferior epigastric vessels; follows the spermatic cord along the inguinal canal.",
+          "accept": [
+            "indirect goes through the deep inguinal ring",
+            "indirect passes through the internal ring",
+            "indirect is lateral to the inferior epigastric vessels",
+            "indirect travels along the inguinal canal with the cord"
+          ]
+        },
+        {
+          "short": "Direct: through posterior wall",
+          "detail": "Medial to inferior epigastric vessels, via Hesselbach's triangle; does not pass through the deep ring.",
+          "accept": [
+            "direct through Hesselbach's triangle",
+            "direct is medial to the inferior epigastric vessels",
+            "direct through a weakness in the posterior wall of the canal",
+            "direct pushes through the transversalis fascia"
+          ]
+        },
+        {
+          "short": "Indirect may enter scrotum",
+          "detail": "Direct hernias rarely descend into the scrotum.",
+          "accept": [
+            "indirect can descend into the scrotum",
+            "inguinoscrotal hernias are usually indirect",
+            "direct rarely goes into the scrotum"
+          ]
+        },
+        {
+          "short": "Different patient groups",
+          "detail": "Indirect is congenital (patent processus vaginalis) in young people; direct is acquired weakness in older men.",
+          "accept": [
+            "indirect congenital, direct acquired",
+            "indirect in younger patients, direct in older men",
+            "patent processus vaginalis versus acquired weakness",
+            "different age groups and causes"
+          ]
+        },
+        {
+          "short": "Deep ring occlusion",
+          "detail": "Pressure over the deep ring controls an indirect hernia but not a direct one; clinically unreliable.",
+          "accept": [
+            "deep ring occlusion test",
+            "ring occlusion test",
+            "pressure over the internal ring controls an indirect hernia",
+            "internal ring occlusion"
+          ]
+        }
+      ],
+      "explanation": "The inferior epigastric vessels are the landmark: indirect hernias are lateral, direct hernias medial. Indirect is the commonest hernia overall, and the distinction is usually confirmed at surgery.",
+      "provenance": "generated",
+      "sources": [
+        "Hernia"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hernias--hernia-strangulation-signs",
+      "group": "Surgery",
+      "cluster": "Hernias",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What clinical features suggest a hernia has strangulated?",
+      "items": [
+        {
+          "short": "Painful tender irreducible lump",
+          "detail": "Tense and exquisitely tender, previously reducible.",
+          "accept": [
+            "tender irreducible hernia",
+            "painful lump that won't go back in",
+            "tense tender hernia",
+            "irreducible and very tender"
+          ]
+        },
+        {
+          "short": "Overlying skin changes",
+          "detail": "Erythema, warmth or discolouration over the hernia.",
+          "accept": [
+            "red skin over the hernia",
+            "erythema over the lump",
+            "skin discolouration over the hernia",
+            "warm red overlying skin"
+          ]
+        },
+        {
+          "short": "No cough impulse",
+          "detail": "Loss of a previously present cough impulse.",
+          "accept": [
+            "loss of cough impulse",
+            "absent cough impulse",
+            "cough impulse lost"
+          ]
+        },
+        {
+          "short": "Bowel obstruction",
+          "detail": "Colicky pain, vomiting, distension, absolute constipation.",
+          "accept": [
+            "intestinal obstruction",
+            "obstructive symptoms",
+            "signs of bowel obstruction",
+            "small bowel obstruction"
+          ]
+        },
+        {
+          "short": "Systemic toxicity",
+          "detail": "Fever, tachycardia, hypotension, peritonism.",
+          "accept": [
+            "systemically unwell",
+            "signs of sepsis",
+            "systemic upset",
+            "septic"
+          ]
+        },
+        {
+          "short": "Raised lactate",
+          "detail": "Also raised WCC and CRP, suggesting ischaemic bowel.",
+          "accept": [
+            "high lactate",
+            "elevated lactate",
+            "lactic acidosis"
+          ]
+        }
+      ],
+      "explanation": "Strangulation means compromised blood supply to the hernia contents and is a surgical emergency. Incarceration (irreducible but viable) can progress to strangulation, so a painful irreducible hernia warrants urgent surgical review.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "hernias--strangulated-hernia-management",
+      "group": "Surgery",
+      "cluster": "Hernias",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What is the initial management of a suspected strangulated hernia?",
+      "items": [
+        {
+          "short": "Resuscitate",
+          "detail": "ABCDE, IV access, IV fluids, analgesia and antiemetic.",
+          "accept": [
+            "resuscitation",
+            "ABCDE approach",
+            "fluid resuscitation",
+            "IV access and fluids"
+          ]
+        },
+        {
+          "short": "Nil by mouth",
+          "detail": "Insert an NG tube if obstructed or vomiting.",
+          "accept": [
+            "NBM",
+            "keep fasted",
+            "NPO",
+            "fasting"
+          ]
+        },
+        {
+          "short": "Bloods",
+          "detail": "FBC, EUC, CRP, VBG with lactate, group and hold, coagulation profile.",
+          "accept": [
+            "blood tests",
+            "baseline bloods",
+            "pre-op bloods",
+            "routine bloods with lactate and group and hold"
+          ]
+        },
+        {
+          "short": "Urgent surgical review",
+          "detail": "For emergency hernia repair, with bowel resection if non-viable.",
+          "accept": [
+            "call the surgeons",
+            "urgent surgical referral",
+            "surgical consult",
+            "emergency surgery",
+            "emergency hernia repair"
+          ]
+        },
+        {
+          "short": "Avoid forceful reduction",
+          "detail": "May return ischaemic bowel to the abdomen, or cause reduction en masse with constriction persisting.",
+          "accept": [
+            "don't try to reduce it",
+            "don't force it back in",
+            "no manual reduction",
+            "avoid taxis"
+          ]
+        },
+        {
+          "short": "IV antibiotics",
+          "detail": "If ischaemia or perforation is suspected, per eTG intra-abdominal infection regimen.",
+          "accept": [
+            "intravenous antibiotics",
+            "antibiotics",
+            "broad-spectrum IV antibiotics"
+          ]
+        }
+      ],
+      "explanation": "Strangulation is time-critical: resuscitate, keep nil by mouth, and get the patient to theatre. Consent should include possible bowel resection and stoma.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    }
+  ]
+}

@@ -1,0 +1,3380 @@
+{
+  "group": "Neurology",
+  "cards": [
+    {
+      "id": "status-epilepticus--status-epilepticus-no-iv",
+      "group": "Neurology",
+      "cluster": "Status epilepticus",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Adult in convulsive status epilepticus, no IV access: first-line drug?",
+      "items": [
+        {
+          "short": "Midazolam",
+          "detail": "5–10 mg IM (0.1–0.2 mg/kg) or buccal/intranasal; repeat once if still seizing; lower dose if elderly.",
+          "accept": [
+            "IM midazolam",
+            "Buccal midazolam",
+            "Intranasal midazolam",
+            "Benzodiazepine (midazolam)"
+          ],
+          "dose": {
+            "text": "5–10 mg IM (0.1–0.2 mg/kg), or buccal/intranasal; repeat once if still seizing",
+            "quote": "5–10 mg IM (0.1–0.2 mg/kg) or buccal/intranasal; repeat once if still seizing",
+            "accept": [
+              "5 to 10 mg IM",
+              "0.1–0.2 mg/kg IM, repeat once",
+              "5–10 mg buccal or intranasal",
+              "5–10 mg IM or buccal, can repeat once"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If seizures continue after two benzodiazepine doses, give IV levetiracetam, phenytoin or valproate. Don't keep giving benzodiazepines because of respiratory depression.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/adult/seizures",
+          "title": "Seizures",
+          "quote": "No IV access Give: 16–65 years: midazolam 5 mg IM. If seizure continues, repeat once after 5 minutes. Maximum dose 10 mg"
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Midazolam.pdf?thn=0",
+          "title": "ADULT MEDICATION GUIDELINE Midazolam Scope (Staff): All WNHS Staff",
+          "quote": "Eclampsia / status epilepticus: IV/IM: 0.1 to 0.2 mg/kg (5 to 10 mg)."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "bacterial-meningitis--bacterial-meningitis-empirical",
+      "group": "Neurology",
+      "cluster": "Bacterial meningitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Young adult with suspected bacterial meningitis, immunocompetent, no Listeria risk factors: first-line empirical antibiotic?",
+      "items": [
+        {
+          "short": "Ceftriaxone",
+          "detail": "2 g IV 12-hourly; give immediately after blood cultures, don't wait for LP or CT.",
+          "accept": [
+            "IV ceftriaxone",
+            "Third-generation cephalosporin"
+          ],
+          "dose": {
+            "text": "2 g IV 12-hourly",
+            "quote": "2 g IV 12-hourly",
+            "accept": [
+              "2 g IV twice daily",
+              "2 grams IV every 12 hours",
+              "2 g IV BD"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Cefotaxime",
+              "accept": [
+                "Cefotaxime"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Classic trap: give dexamethasone 10 mg IV before or with the first antibiotic dose. Add benzylpenicillin if over 50, pregnant or immunocompromised (Listeria).",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0030/1446627/adult-sepsis-antimicrobial-prescribing-guideline.pdf",
+          "title": "Adult sepsis antimicrobial guidelines digital downtime form",
+          "quote": "Before or with the first dose of antibiotic: Dexamethasone 10 mg IV, 6 hourly PLUS Ceftriaxone 2 g IV, 12 hourly"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/adult/meningitis-or-encephalitis",
+          "title": "Meningitis or encephalitis (suspected)",
+          "quote": "Give dexamethasone 10 mg IV once only, just before giving the first dose of antibiotics and give ceftriaxone 2 g IV once only"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "bell-s-palsy--bells-palsy-acute",
+      "group": "Neurology",
+      "cluster": "Bell's palsy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Adult with Bell's palsy, onset within 72 hours: first-line drug?",
+      "items": [
+        {
+          "short": "Prednisolone",
+          "detail": "50 mg orally daily for 10 days; plus eye protection (lubricants, taping at night).",
+          "accept": [
+            "Oral prednisolone",
+            "Corticosteroid",
+            "Oral steroids"
+          ],
+          "dose": {
+            "text": "50 mg orally daily for 10 days",
+            "quote": "50 mg orally daily for 10 days",
+            "accept": [
+              "50 mg PO once daily for 10 days",
+              "50 mg a day orally for 10 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Antivirals alone don't help in Bell's palsy. If vesicles in the ear canal suggest Ramsay Hunt syndrome, add valaciclovir.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/afp/2016/november/a-general-practice-approach-to-bell-s-palsy",
+          "title": "RACGP - A general practice approach to Bell’s palsy",
+          "quote": "prednisolone 50 mg daily for 10 days ... Oral steroids should be initiated within 72 hours of symptom onset."
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/ed-factsheets/bells-palsy",
+          "title": "Bell’s palsy fact sheet",
+          "quote": "You should begin the course of steroids as soon as possible after symptoms start; ideally, within 72 hours."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "acute-stroke--acute-ischaemic-stroke-thrombolysis",
+      "group": "Neurology",
+      "cluster": "Acute stroke",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Acute ischaemic stroke, onset 2 hours ago, CT excludes haemorrhage, no contraindications: first-line treatment?",
+      "items": [
+        {
+          "short": "IV thrombolysis (tenecteplase)",
+          "detail": "Tenecteplase 0.25 mg/kg IV bolus (max 25 mg); BP must be below 185/110 first.",
+          "accept": [
+            "Tenecteplase",
+            "Thrombolysis",
+            "IV thrombolysis"
+          ],
+          "dose": {
+            "text": "0.25 mg/kg IV bolus, max 25 mg",
+            "quote": "Tenecteplase 0.25 mg/kg IV bolus (max 25 mg)",
+            "accept": [
+              "0.25 mg/kg IV bolus up to 25 mg",
+              "single IV bolus 0.25 mg/kg, maximum 25 mg"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Alteplase",
+              "accept": [
+                "Alteplase"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Get CT angiography at the same time. A large-vessel occlusion also needs endovascular clot retrieval, which can be done up to 24 hours with favourable imaging.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://informme.org.au/media/pt3edk0s/nursing-clinical-guidelines-summary_jun25.pdf",
+          "title": "Clinical Guidelines for Stroke Management",
+          "quote": "intravenous tenecteplase (0.25mg/kg, maximum 25mg) should be"
+        },
+        {
+          "url": "https://informme.org.au/media/rvroeucq/emergency-department-clinical-guidelines-summary_jun25.pdf",
+          "title": "Clinical Guidelines for Stroke Management",
+          "quote": "should have their blood pressure reduced to below 185/110 mmHg before treatment and in the first 24 hours after treatment."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "tia--high-risk-tia-dapt",
+      "group": "Neurology",
+      "cluster": "TIA",
+      "kind": "medication",
+      "yield": "high",
+      "question": "High-risk TIA, no AF, haemorrhage excluded: first-line antiplatelet therapy?",
+      "items": [
+        {
+          "short": "Aspirin",
+          "detail": "Start within 24 hours, together with clopidogrel, once imaging has excluded haemorrhage.",
+          "accept": [
+            "Aspirin loading dose"
+          ],
+          "dose": null,
+          "alternatives": []
+        },
+        {
+          "short": "Clopidogrel",
+          "detail": "Give dual therapy for the first three weeks only, then a single antiplatelet long term.",
+          "accept": [
+            "Clopidogrel loading dose"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "If AF is found, anticoagulate (a DOAC) instead of antiplatelets. Also start a high-intensity statin and arrange urgent carotid imaging.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://informme.org.au/media/rvroeucq/emergency-department-clinical-guidelines-summary_jun25.pdf",
+          "title": "Clinical Guidelines for Stroke Management",
+          "quote": "Aspirin plus clopidogrel should be commenced within 24 hours and used in the short term (first three weeks) in patients with minor ischaemic stroke or high-risk TIA"
+        },
+        {
+          "url": "https://informme.org.au/media/ghkh23cu/pharmacy-clinical-guidelines-summary_jun25.pdf",
+          "title": "Clinical Guidelines for Stroke Management",
+          "quote": "Routine use of anticoagulation in patients without cardioembolism (e.g. atrial fibrillation) following TIA/stroke is not recommended."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "idiopathic-intracranial-hypertension--iih-first-line-drug",
+      "group": "Neurology",
+      "cluster": "Idiopathic intracranial hypertension",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Idiopathic intracranial hypertension with papilloedema, vision preserved: first-line drug?",
+      "items": [
+        {
+          "short": "Acetazolamide",
+          "detail": "Oral; titrate to the maximum tolerated dose (up to 4 g/day), given alongside weight loss.",
+          "accept": [
+            "Oral acetazolamide",
+            "Carbonic anhydrase inhibitor"
+          ],
+          "dose": {
+            "text": "Oral, titrated to the maximum tolerated dose, up to 4 g/day",
+            "quote": "Oral; titrate to the maximum tolerated dose (up to 4 g/day)",
+            "accept": [
+              "orally, titrate up to 4 g a day",
+              "PO up to 4 g daily as tolerated",
+              "oral, max tolerated dose up to 4 g per day"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Weight loss is key. If vision deteriorates despite treatment, refer urgently for CSF shunting or optic nerve sheath fenestration.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/afp/2015/march/papilledema-a-case-of-bilateral-blurred-vision-cau",
+          "title": "Papilledema: a case of bilateral blurred vision caused by idiopathic intracranial hypertension",
+          "quote": "Current medical treatment includes oral acetozolamide, weight reduction programs and cessation of exacerbating medications."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "carpal-tunnel-syndrome--carpal-tunnel-first-line",
+      "group": "Neurology",
+      "cluster": "Carpal tunnel syndrome",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Mild-to-moderate carpal tunnel syndrome, no thenar wasting: first-line management?",
+      "items": [
+        {
+          "short": "Night wrist splint",
+          "detail": "Splint the wrist in neutral at night; modify aggravating activities.",
+          "accept": [
+            "Wrist splinting",
+            "Neutral wrist splint",
+            "Night splint"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "If splinting fails, give a corticosteroid injection. Thenar wasting or constant numbness means nerve conduction studies and surgical decompression.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.nslhd.health.nsw.gov.au/maternity/Documents/Physiotherapy%20advice%20for%20management%20of%20Carpal%20Tunnel%20Syndrome%20Handout.pdf",
+          "title": "Physiotherapy advice for management of Carpal Tunnel ...",
+          "quote": "Use of a wrist splint is the most effective management of carpal tunnel symptoms"
+        },
+        {
+          "url": "https://metronorth.health.qld.gov.au/specialist_service/refer-your-patient/neurosurgery/peripheral-nerve-compression",
+          "title": "Peripheral Nerve Compression (including carpal tunnel, ...",
+          "quote": "Rest, physiotherapy, splint - Consider anti-inflammatory medication/steroid injection"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "cauda-equina-syndrome--cauda-equina-first-line",
+      "group": "Neurology",
+      "cluster": "Cauda equina syndrome",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Back pain with saddle anaesthesia and new urinary hesitancy, suspected cauda equina: first-line management?",
+      "items": [
+        {
+          "short": "Urgent MRI lumbosacral spine",
+          "detail": "Emergency same-day MRI with urgent neurosurgical/spinal referral.",
+          "accept": [
+            "Emergency MRI",
+            "Urgent MRI spine",
+            "Same-day MRI"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Confirmed compression needs urgent surgical decompression. Don't wait for complete retention, because outcomes are worse once it occurs.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/orthopaedic-and-musculoskeletal/acute-low-back-pain",
+          "title": "Acute low back pain",
+          "quote": "Urgent MRI scan is the investigation of choice. Where this is unavailable a CT scan should be performed."
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/orthopaedic-and-musculoskeletal/acute-low-back-pain",
+          "title": "Acute low back pain",
+          "quote": "Signs and symptoms of cauda equina syndrome mandate urgent spinal surgery referral and MRI lumbosacral spine"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "bacterial-meningitis--meningitis-adjunct-dexamethasone",
+      "group": "Neurology",
+      "cluster": "Bacterial meningitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Adult with suspected bacterial meningitis about to receive empirical antibiotics: adjunctive drug given before or with the first dose?",
+      "items": [
+        {
+          "short": "Dexamethasone",
+          "detail": "10 mg IV 6-hourly for 4 days, started before or with the first antibiotic dose.",
+          "accept": [
+            "IV dexamethasone",
+            "Corticosteroid (dexamethasone)"
+          ],
+          "dose": {
+            "text": "10 mg IV 6-hourly for 4 days",
+            "quote": "10 mg IV 6-hourly for 4 days",
+            "accept": [
+              "10 mg IV every 6 hours for 4 days",
+              "10 mg IV QDS for 4 days",
+              "10 mg IV four times daily for 4 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Steroids cut hearing loss and death in pneumococcal meningitis, but the benefit is lost if started well after antibiotics, so never delay antibiotics to give it.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0030/1446627/adult-sepsis-antimicrobial-prescribing-guideline.pdf",
+          "title": "Page 1 of 10",
+          "quote": "Before or with the first dose of antibiotic: Dexamethasone 10 mg IV, 6 hourly"
+        },
+        {
+          "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0037/176878/Antibiocard.pdf",
+          "title": "Guideline Paediatric Antibiocard: Empirical Antibiotic Guidelines Document ID",
+          "quote": "Dexamethasone IV 0.15 mg/kg/dose (maximum 10 mg) every 6 hourly for 4 days. Start before or with first dose of antibiotics"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "meningococcal-disease--meningococcal-contact-prophylaxis",
+      "group": "Neurology",
+      "cluster": "Meningococcal disease",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Non-pregnant adult household contact of a patient with invasive meningococcal disease: first-line prophylactic antibiotic?",
+      "items": [
+        {
+          "short": "Ciprofloxacin",
+          "detail": "500 mg orally as a single dose.",
+          "accept": [
+            "Oral ciprofloxacin"
+          ],
+          "dose": {
+            "text": "500 mg orally, single dose",
+            "quote": "500 mg orally as a single dose",
+            "accept": [
+              "500 mg PO once",
+              "single 500 mg oral dose"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Rifampicin",
+              "accept": [
+                "Rifampicin"
+              ],
+              "dose": null
+            },
+            {
+              "name": "Ceftriaxone",
+              "accept": [
+                "Ceftriaxone"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "In pregnancy use a single IM dose of ceftriaxone rather than ciprofloxacin or rifampicin, and notify public health, who trace contacts.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.nsw.gov.au/Infectious/controlguideline/Pages/meningococcal-disease.aspx",
+          "title": "Control guidelines - Meningococcal disease control guidelines",
+          "quote": "Adult or child ≥12 years: 500 mg orally, as 1 dose"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Meningococcal_prophylaxis/",
+          "title": "Clinical Practice Guidelines : Contact prophylaxis for invasive meningococcal or Hib disease",
+          "quote": "Ciprofloxacin PO as a single dose <5 years: 30 mg/kg (max 125 mg) 5-12 years: 250 mg ≥12 years: 500 mg Ceftriaxone is preferred in pregnancy."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "status-epilepticus--status-epilepticus-second-line",
+      "group": "Neurology",
+      "cluster": "Status epilepticus",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Convulsive status epilepticus continuing after two doses of benzodiazepine: second-line drug?",
+      "items": [
+        {
+          "short": "Levetiracetam IV",
+          "detail": "IV loading dose, about 40–60 mg/kg (max 4.5 g), over about 10 minutes.",
+          "accept": [
+            "Levetiracetam"
+          ],
+          "dose": {
+            "text": "IV loading dose about 40–60 mg/kg (max 4.5 g) over about 10 minutes",
+            "quote": "IV loading dose, about 40–60 mg/kg (max 4.5 g), over about 10 minutes",
+            "accept": [
+              "40–60 mg/kg IV over 10 minutes, max 4.5 g",
+              "40 to 60 mg/kg IV load up to 4.5 g",
+              "IV load 40–60 mg/kg, maximum 4.5 g, over 10 min"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Phenytoin",
+              "accept": [
+                "Phenytoin"
+              ],
+              "dose": null
+            },
+            {
+              "name": "Sodium valproate",
+              "accept": [
+                "Sodium valproate",
+                "Valproate"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "If seizures continue after the second-line agent, this is refractory status: call ICU for anaesthetic induction (e.g. propofol or thiopental) and intubation.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Seizures_-_acute_management/",
+          "title": "Clinical Practice Guidelines : Seizures - acute management",
+          "quote": "Levetiracetam 40-60 mg/kg IV/IO (max 4.5 g)"
+        },
+        {
+          "url": "https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/status-epilepticus",
+          "title": "Status epilepticus",
+          "quote": "Commence second-line agents if seizures continue after two doses of first-line agent"
+        },
+        {
+          "url": "https://sahealth.sa.gov.au/wps/wcm/connect/160d86004eeddacab485b76a7ac0d6e4/Seizures+in+pregnancy_June2015.pdf?CACHEID=ROOTWORKSPACE-160d86004eeddacab485b76a7ac0d6e4-lNuWw3-&MOD=AJPERES&amp=",
+          "title": "South Australian Perinatal Practice Guideline Epilepsy and Seizures in",
+          "quote": "load with IV levetiracetam (60 mg/kg, up to a maximum dose"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "ramsay-hunt-syndrome--ramsay-hunt-treatment",
+      "group": "Neurology",
+      "cluster": "Ramsay Hunt syndrome",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Adult with Ramsay Hunt syndrome (facial palsy with ear vesicles), onset within 72 hours: first-line drug treatment?",
+      "items": [
+        {
+          "short": "Prednisolone",
+          "detail": "Oral, for example 50 mg daily for 10 days, started within 72 hours.",
+          "accept": [
+            "Oral prednisolone",
+            "Corticosteroid"
+          ],
+          "dose": {
+            "text": "50 mg orally daily for 10 days",
+            "quote": "Oral, for example 50 mg daily for 10 days",
+            "accept": [
+              "50 mg PO once daily for 10 days",
+              "oral 50 mg a day for 10 days"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Valaciclovir",
+          "detail": "1 g orally 8-hourly for 7 days.",
+          "accept": [
+            "Antiviral"
+          ],
+          "dose": {
+            "text": "1 g orally 8-hourly for 7 days",
+            "quote": "1 g orally 8-hourly for 7 days",
+            "accept": [
+              "1 g PO three times daily for 7 days",
+              "1 g TDS orally for a week",
+              "1 gram every 8 hours orally for 7 days"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Famciclovir",
+              "accept": [
+                "Famciclovir"
+              ],
+              "dose": null
+            },
+            {
+              "name": "Aciclovir",
+              "accept": [
+                "Aciclovir"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Unlike Bell's palsy, the antiviral is part of standard treatment here, and the eye still needs protection (lubricant drops, taping at night) if it won't close.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/afp/2016/november/a-general-practice-approach-to-bell-s-palsy",
+          "title": "RACGP - A general practice approach to Bell’s palsy",
+          "quote": "Management of Ramsay Hunt syndrome entails antiviral therapy, often given intravenously, in addition to corticosteroids."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/bc2a8d1f-1213-4837-8f58-6ee228b62504/Acute-unilateral-facial-nerve-palsy.aspx",
+          "title": "clinical Acute unilateral facial nerve palsy",
+          "quote": "valacyclovir 1 g three times per day"
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/7da0c804-c908-47de-b939-04850ec09a96/A-general-practice-approach-to-Bell-s-palsy.aspx",
+          "title": "A general practice approach to Bell's palsy",
+          "quote": "prednisolone 50 mg daily for 10 days"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "parkinson-s-disease--parkinsons-first-line",
+      "group": "Neurology",
+      "cluster": "Parkinson's disease",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Older adult with Parkinson's disease whose motor symptoms now impair function: first-line drug?",
+      "items": [
+        {
+          "short": "Levodopa with carbidopa",
+          "detail": "Start low, titrate slowly towards 300–1000 mg levodopa/day in 3–5 doses; never stop abruptly.",
+          "accept": [
+            "Levodopa",
+            "Levodopa-carbidopa",
+            "Levodopa with decarboxylase inhibitor"
+          ],
+          "dose": {
+            "text": "Start low, titrate slowly towards 300–1000 mg levodopa/day in 3–5 doses",
+            "quote": "Start low, titrate slowly towards 300–1000 mg levodopa/day in 3–5 doses",
+            "accept": [
+              "300–1000 mg levodopa a day in 3 to 5 divided doses",
+              "start low and titrate to 300–1000 mg/day divided 3–5 times"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Levodopa with benserazide",
+              "accept": [
+                "Levodopa-benserazide"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Abrupt withdrawal (e.g. nil by mouth in hospital) risks a neuroleptic malignant-like crisis. Avoid metoclopramide and typical antipsychotics; use domperidone for nausea.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2021/november/diagnosis-and-management-of-parkinsons",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "There is no rationale to delaying levodopa therapy if there is anything more than mild disability, especially in older patients."
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2021/november/diagnosis-and-management-of-parkinsons",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "Levodopa/carbidopa | 300–1000 mg levodopa per day, administered 3–5 times/day | Nausea Orthostatic dizziness Somnolence | First-line therapy in most patients"
+        },
+        {
+          "url": "https://www.health.nsw.gov.au/sabs/Documents/2023-sn-025.pdf",
+          "title": "FOR NSW HEALTH STAFF ONLY",
+          "quote": "Abrupt withdrawal from Parkinson medications or severe intercurrent illness can cause a rare but potentially fatal 'neuroleptic malignant-like syndrome'"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "guillain-barr-syndrome--gbs-non-ambulant-treatment",
+      "group": "Neurology",
+      "cluster": "Guillain-Barré syndrome",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Guillain-Barré syndrome, now unable to walk unaided, within 2 weeks of onset: first-line disease-modifying treatment?",
+      "items": [
+        {
+          "short": "IV immunoglobulin",
+          "detail": "2 g/kg IV total, usually 0.4 g/kg daily for 5 days (can be given over 2–5 days).",
+          "accept": [
+            "IVIg",
+            "Intravenous immunoglobulin"
+          ],
+          "dose": {
+            "text": "2 g/kg IV total, usually 0.4 g/kg daily for 5 days",
+            "quote": "2 g/kg IV total, usually 0.4 g/kg daily for 5 days",
+            "accept": [
+              "0.4 g/kg IV daily for 5 days",
+              "total 2 g/kg IV over 5 days"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Plasma exchange",
+              "accept": [
+                "Plasma exchange",
+                "Plasmapheresis"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Monitor FVC serially; falling FVC (below about 20 mL/kg) means ICU and intubation. Corticosteroids do not help GBS.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/getattachment/abb01d36-f6e5-4675-8f8b-218d744e324d/attachment.aspx",
+          "title": "Guillain Barre syndrome (GBS) is the most",
+          "quote": "Immunoglobulin infusion (IVIg) hastens recovery in GBS as much as plasmaphoresis."
+        },
+        {
+          "url": "https://www.rch.org.au/uploadedFiles/Main/Content/bloodtrans/Intragam_P_Product_Information.pdf",
+          "title": "Australia NAME OF THE MEDICINE",
+          "quote": "used was 0.4 g/kg/day for 5 days."
+        },
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2015-9069.pdf",
+          "title": "Guideline No: 2015-9069 v4.3",
+          "quote": "The dose can be given as a single infusion or divided over 2 to 5 days as determined by the ordering clinician"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "intracranial-haemorrhage--warfarin-ich-reversal",
+      "group": "Neurology",
+      "cluster": "Intracranial haemorrhage",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Patient on warfarin with an acute intracranial haemorrhage (e.g. subdural haematoma): first-line reversal?",
+      "items": [
+        {
+          "short": "Prothrombin complex concentrate",
+          "detail": "Beriplex 50 IU/kg IV (weight capped at 100 kg), given immediately.",
+          "accept": [
+            "PCC",
+            "Beriplex",
+            "Prothrombinex-VF",
+            "4-factor PCC"
+          ],
+          "dose": {
+            "text": "50 IU/kg IV (weight capped at 100 kg), given immediately",
+            "quote": "Beriplex 50 IU/kg IV (weight capped at 100 kg), given immediately",
+            "accept": [
+              "Beriplex 50 units/kg IV",
+              "50 IU per kg IV, max weight 100 kg"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Vitamin K",
+          "detail": "5–10 mg IV, given at the same time to sustain reversal.",
+          "accept": [
+            "Phytomenadione",
+            "IV vitamin K"
+          ],
+          "dose": {
+            "text": "5–10 mg IV",
+            "quote": "5–10 mg IV",
+            "accept": [
+              "5 to 10 mg IV",
+              "5–10 mg intravenously"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Vitamin K alone takes hours to work. Add fresh frozen plasma only if PCC is unavailable, and get a neurosurgical opinion urgently.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0025/443806/warfarin-guideline.pdf",
+          "title": "Guideline for Warfarin Management in the Community - Last minor update",
+          "quote": "Give phytomenadione (vitamin K#) 5 to 10 mg IV and Beriplex® 50 units/kg IV up to a maximum dose of 5,000 units"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/83fd8158-695c-453d-b976-52de0fc35c9b/BERIPLEX4-Factor-PCC-Quick-Reference-Guide-with-Dosing-Infusion-July-2024.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-83fd8158-695c-453d-b976-52de0fc35c9b-p6.WF3M",
+          "title": "Beriplex 4 Factor PCC Quick Reference Guide with Dosing ...",
+          "quote": "Indications, contraindications, precautions are consistent with Prothrombinex-VF."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "stroke-prevention--stroke-af-secondary-prevention",
+      "group": "Neurology",
+      "cluster": "Stroke prevention",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Ischaemic stroke or TIA with non-valvular atrial fibrillation: first-line long-term stroke prevention?",
+      "items": [
+        {
+          "short": "DOAC (e.g. apixaban)",
+          "detail": "Start within ~48 h of mild–moderate stroke, from day 6–7 after major stroke; promptly after TIA.",
+          "accept": [
+            "Apixaban",
+            "Direct oral anticoagulant",
+            "NOAC"
+          ],
+          "dose": null,
+          "alternatives": [
+            {
+              "name": "Rivaroxaban",
+              "accept": [
+                "Rivaroxaban"
+              ],
+              "dose": null
+            },
+            {
+              "name": "Dabigatran",
+              "accept": [
+                "Dabigatran"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Classic trap: aspirin alone is not adequate stroke prevention in AF. Use warfarin instead of a DOAC for mechanical valves or moderate–severe mitral stenosis.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://informme.org.au/media/grmfajgt/general-practitioners-clinical-guidelines-summary_jun25.pdf",
+          "title": "Clinical Guidelines for Stroke Management",
+          "quote": "For patients with ischaemic stroke or TIA, with atrial fibrillation (both paroxysmal and. permanent), oral anticoagulation is recommended for long-term secondary prevention."
+        },
+        {
+          "url": "https://www.ccm.health.qld.gov.au/appendices/safe-use-of-warfarin",
+          "title": "Safe use of warfarin",
+          "quote": "Non-vitamin K oral anticoagulants (NOACs; apixaban, dabigatran or rivaroxaban) are recommended in preference to warfarin"
+        },
+        {
+          "url": "https://informme.org.au/news-and-events/latest-news/2023/12/anticoagulation-safe-to-start-before-discharge",
+          "title": "Anticoagulation safe to start before…",
+          "quote": "direct oral anticoagulation was safe within 48 hours of mild to moderate stroke, and from day 6–7 after a major stroke."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "febrile-seizure--simple-febrile-seizure-recovered",
+      "group": "Neurology",
+      "cluster": "Febrile seizure",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Child after a simple febrile seizure, now fully recovered, fever source identified: first-line management?",
+      "items": [
+        {
+          "short": "Reassurance and education",
+          "detail": "Explain benign nature and recurrence risk; seizure first aid; call ambulance if seizure lasts over 5 minutes.",
+          "accept": [
+            "Reassure parents",
+            "Parental education and reassurance",
+            "Supportive care and reassurance"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Classic trap: regular antipyretics and prophylactic anticonvulsants do not prevent recurrence, so don't prescribe them for that purpose.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/",
+          "title": "Clinical Practice Guidelines : Febrile seizure",
+          "quote": "All families should receive education prior to discharge which includes: Seizure first aid. Febrile seizure handout."
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Febrile_seizure/",
+          "title": "Clinical Practice Guidelines : Febrile seizure",
+          "quote": "Antipyretics do not prevent febrile convulsions"
+        },
+        {
+          "url": "https://www.rch.org.au/kidsinfo/fact_sheets/febrile_convulsions/",
+          "title": "Kids Health Info : Febrile seizures",
+          "quote": "If your child's seizure lasts for five minutes, call an ambulance (000) immediately."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "giant-cell-arteritis--gca-no-visual-loss",
+      "group": "Neurology",
+      "cluster": "Giant cell arteritis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Older adult with suspected giant cell arteritis, no visual symptoms: first-line drug?",
+      "items": [
+        {
+          "short": "Oral prednisolone",
+          "detail": "Start immediately; do not wait for temporal artery biopsy or ultrasound. Typically 40-60 mg orally daily.",
+          "accept": [
+            "Prednisolone",
+            "High-dose oral corticosteroid",
+            "High-dose glucocorticoid"
+          ],
+          "dose": {
+            "text": "40-60 mg orally daily, started immediately",
+            "quote": "Typically 40-60 mg orally daily",
+            "accept": [
+              "40 to 60 mg PO once daily",
+              "40-60 mg a day orally"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "With visual symptoms or visual loss, give IV methylprednisolone urgently and refer to ophthalmology the same day.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/afp/2014/june/polymyalgia-rheumatica",
+          "title": "RACGP - Polymyalgia rheumatica: clinical update",
+          "quote": "GCA: Prednisolone 40–60mg (not <0.75 mg/kg) continued for 4 weeks"
+        },
+        {
+          "url": "https://metronorth.health.qld.gov.au/wp-content/uploads/2017/10/pmr-gca.pdf",
+          "title": "PMR & GCA Primary Care Day 2017 Paul Kubler",
+          "quote": "BSR regimen: Oral Pred 40-60 mg/day for 4 weeks"
+        },
+        {
+          "url": "https://arthritisaustralia.com.au/types-of-arthritis/giant-cell-arteritis/",
+          "title": "Giant Cell Arteritis: Signs, Symptoms and Treatment - Arthritis Australia",
+          "quote": "In order to reduce the risk of blindness, treatment should begin as soon as the condition is diagnosed or suspected"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "wernicke-encephalopathy--wernicke-encephalopathy",
+      "group": "Neurology",
+      "cluster": "Wernicke encephalopathy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Malnourished patient with alcohol dependence, confused and ataxic, suspected Wernicke encephalopathy: first-line drug?",
+      "items": [
+        {
+          "short": "IV thiamine",
+          "detail": "Thiamine 500 mg IV three times daily for 3-5 days; give before or with any glucose.",
+          "accept": [
+            "Thiamine",
+            "Parenteral thiamine",
+            "Vitamin B1"
+          ],
+          "dose": {
+            "text": "500 mg IV three times daily for 3-5 days",
+            "quote": "Thiamine 500 mg IV three times daily for 3-5 days",
+            "accept": [
+              "500 mg IV TDS for 3 to 5 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Classic trap: giving glucose before thiamine can precipitate or worsen Wernicke encephalopathy.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/7ded16804c937bcd84138c6fd538dbf3/Guideline+-+Management+of+Patients+at+Risk+of+Alcohol+Withdrawal+-+Apr2016.pdf?MOD=AJPERES",
+          "title": "OFFICIAL OFFICIAL SA Health Management of patients at risk of",
+          "quote": "give thiamine 500 mg TDS IV for 3-5 days."
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Thiamine---Vitamin-B1.pdf?thn=0",
+          "title": "ADULT MEDICATION GUIDELINE Thiamine (Vitamin B1) Scope (Staff): All WNHS Staff",
+          "quote": "administration of glucose without thiamine may precipitate Wernicke's encephalopathy."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "painful-diabetic-neuropathy--painful-diabetic-neuropathy",
+      "group": "Neurology",
+      "cluster": "Painful diabetic neuropathy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Adult with painful diabetic peripheral neuropathy despite optimised glycaemic control: first-line drug?",
+      "items": [
+        {
+          "short": "Amitriptyline",
+          "detail": "Start low, 5-10 mg orally at night, and titrate slowly. Watch for anticholinergic effects and falls.",
+          "accept": [],
+          "dose": {
+            "text": "5-10 mg orally at night, titrate slowly",
+            "quote": "5-10 mg orally at night, and titrate slowly",
+            "accept": [
+              "5 to 10 mg PO nocte",
+              "5-10 mg at night orally, titrated up"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Duloxetine",
+              "accept": [
+                "Duloxetine"
+              ],
+              "dose": null
+            },
+            {
+              "name": "Pregabalin",
+              "accept": [
+                "Pregabalin"
+              ],
+              "dose": null
+            },
+            {
+              "name": "Gabapentin",
+              "accept": [
+                "Gabapentin"
+              ],
+              "dose": null
+            },
+            {
+              "name": "Nortriptyline",
+              "accept": [
+                "Nortriptyline"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "If one first-line agent fails or is not tolerated, switch to or add another class; avoid opioids for neuropathic pain.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.nps.org.au/assets/07f7c27169bb23c8-1d249d6217dd-NPS1992_MW_News_NP_v2.pdf",
+          "title": "MEDICINEWISE NEWS MEDICINEWISE NEWS  March 2018 1 March 2018",
+          "quote": "first-line medicines for the treatment of neuropathic pain: amitriptyline, duloxetine, gabapentin and pregabalin."
+        },
+        {
+          "url": "https://www.nps.org.au/australian-prescriber/podcast/episode-29-neuropathic-pain",
+          "title": "Episode 29",
+          "quote": "it's generally started at a much lower dose of around 5–10 mg"
+        },
+        {
+          "url": "https://www.nps.org.au/australian-prescriber/articles/neuropathic-pain-current-definition-and-review-of-drug-treatment",
+          "title": "Neuropathic pain: current definition and review of drug treatment - Australian Prescriber",
+          "quote": "opioids have been relegated to third-line therapy"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "migraine--acute-migraine-mild-moderate",
+      "group": "Neurology",
+      "cluster": "Migraine",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Adult with an acute mild-to-moderate migraine attack, no contraindications: first-line drug?",
+      "items": [
+        {
+          "short": "Aspirin or NSAID",
+          "detail": "Soluble aspirin 900 mg or ibuprofen 400-600 mg orally early in attack, with metoclopramide if nauseated.",
+          "accept": [
+            "Aspirin",
+            "NSAID"
+          ],
+          "dose": {
+            "text": "Soluble aspirin 900 mg or ibuprofen 400-600 mg orally, early in the attack",
+            "quote": "Soluble aspirin 900 mg or ibuprofen 400-600 mg orally early in attack",
+            "accept": [
+              "aspirin 900 mg orally",
+              "ibuprofen 400 to 600 mg PO",
+              "900 mg soluble aspirin or 400-600 mg ibuprofen early"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Ibuprofen",
+              "accept": [
+                "Ibuprofen"
+              ],
+              "dose": {
+                "text": "400 to 600 mg orally",
+                "quote": "ibuprofen 400-600 mg orally early in attack",
+                "accept": []
+              }
+            },
+            {
+              "name": "Naproxen",
+              "accept": [
+                "Naproxen"
+              ],
+              "dose": {
+                "text": "500 to 1000 mg",
+                "quote": "Naproxen (500–1000 mg or as required)",
+                "accept": []
+              }
+            },
+            {
+              "name": "Paracetamol",
+              "accept": [
+                "Paracetamol"
+              ],
+              "dose": {
+                "text": "1000 mg",
+                "quote": "Paracetamol (1000 mg or as required)",
+                "accept": []
+              }
+            }
+          ]
+        }
+      ],
+      "explanation": "If simple analgesia fails, use a triptan; avoid opioids and limit analgesic days to prevent medication-overuse headache.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2021/december/the-state-of-migrain",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "these authors recommend NSAIDs as first-line treatment (aspirin 900 mg or ibuprofen 600 mg), with the addition of triptans in patients who are non-responders"
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/b4bcd838-fe8c-44b0-88cd-887de3c40e39/attachment.aspx",
+          "title": "Reprinted from Australian Family Physician Vol. 34, No. 8, August 2005 4 627",
+          "quote": "Aspirin (900 mg)  Paracetamol (1000 mg or as required)  Naproxen (500–1000 mg or as required)  Ibuprofen ( 400–800 mg)"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "epilepsy-in-women-of-childbearing-potential--epilepsy-childbearing-age",
+      "group": "Neurology",
+      "cluster": "Epilepsy in women of childbearing potential",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Woman of childbearing potential with newly diagnosed generalised epilepsy: first-line antiepileptic?",
+      "items": [
+        {
+          "short": "Levetiracetam",
+          "detail": "Start low and titrate, e.g. 250-500 mg orally twice daily; advise preconception folic acid.",
+          "accept": [],
+          "dose": {
+            "text": "250-500 mg orally twice daily, start low and titrate",
+            "quote": "e.g. 250-500 mg orally twice daily",
+            "accept": [
+              "250 to 500 mg PO BD"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Lamotrigine",
+              "accept": [
+                "Lamotrigine"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Classic trap: avoid valproate given its high teratogenicity and neurodevelopmental risk unless no alternative works.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://extapps2.sahealth.sa.gov.au/PracticeGuidelines/Home/DownloadPDF?FileID=1056&Filename=Epilepsy+and+Seizures+in+Pregnancy_v5_0.pdf&FileType=2&DocumentName=Epilepsy+and+Seizures+in+Pregnancy&target=_blank",
+          "title": "South Australian Perinatal Practice Guideline Epilepsy and Seizures in",
+          "quote": "Sodium valproate should be avoided in PWECP if feasible and agents such as levetiracetam, lamotrigine and oxcarbazepine should be used when appropriate."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/levi",
+          "title": "Levi",
+          "quote": "The recommended starting dose is 250 mg twice daily which should be increased to an initial therapeutic dose of 500 mg twice daily after two weeks."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "bell-s-palsy--bells-palsy-eye-care",
+      "group": "Neurology",
+      "cluster": "Bell's palsy",
+      "kind": "condition",
+      "yield": "core",
+      "question": "Bell's palsy with incomplete eye closure: first-line management to protect the eye?",
+      "items": [
+        {
+          "short": "Lubricants and eye taping",
+          "detail": "Lubricating drops by day and ointment at night, with the eyelid taped closed for sleep.",
+          "accept": [
+            "Eye protection",
+            "Artificial tears and lid taping",
+            "Lubricating eye drops and ointment"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Eye pain, redness or visual change suggests exposure keratitis and needs urgent ophthalmology review.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://australianprescriber.tg.org.au/articles/management-of-bells-palsy.html",
+          "title": "Management of Bell’s palsy - Australian Prescriber",
+          "quote": "Eye drops, such as hypromellose drops, should be applied for lubrication during the day and ointment at night."
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/ed-factsheets/bells-palsy",
+          "title": "Bell’s palsy fact sheet",
+          "quote": "eye drops to lubricate your eye during the day - eye ointment to lubricate your eye overnight - an option of taping your upper and lower lid together"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "trigeminal-neuralgia--trigeminal-neuralgia",
+      "group": "Neurology",
+      "cluster": "Trigeminal neuralgia",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Adult with classic trigeminal neuralgia: first-line drug?",
+      "items": [
+        {
+          "short": "Carbamazepine",
+          "detail": "Start 50-100 mg orally twice daily and titrate. Monitor FBC, sodium and LFTs.",
+          "accept": [
+            "Oral carbamazepine"
+          ],
+          "dose": {
+            "text": "50-100 mg orally twice daily, then titrate",
+            "quote": "Start 50-100 mg orally twice daily and titrate",
+            "accept": [
+              "50 to 100 mg PO BD"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Screen for HLA-B*1502 before starting in people of Han Chinese or South-East Asian ancestry (SJS/TEN risk), and image young or atypical patients for MS or a mass lesion.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/afp/2013/march/neuropathic-pain-update",
+          "title": "RACGP - Neuropathic pain",
+          "quote": "first line management is with carbamazepine."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "acute-stroke--stroke-no-reperfusion-aspirin",
+      "group": "Neurology",
+      "cluster": "Acute stroke",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Acute ischaemic stroke (NIHSS >3), CT excludes haemorrhage, not eligible for thrombolysis or clot retrieval: first-line drug?",
+      "items": [
+        {
+          "short": "Aspirin",
+          "detail": "300 mg as soon as CT excludes haemorrhage (within 48 h): oral if swallow screen passed, else via NG tube.",
+          "accept": [
+            "Aspirin 300 mg",
+            "Acetylsalicylic acid",
+            "Antiplatelet (aspirin)"
+          ],
+          "dose": {
+            "text": "300 mg orally (or via NG tube if swallow screen failed), as soon as CT excludes haemorrhage",
+            "quote": "300 mg as soon as CT excludes haemorrhage (within 48 h): oral if swallow screen passed, else via NG tube",
+            "accept": [
+              "300 mg PO",
+              "300 mg orally or via NG",
+              "300 mg within 48 hours, oral or NG"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Traps: minor stroke (NIHSS ≤3) or high-risk TIA gets aspirin plus clopidogrel within 24 h; after thrombolysis, delay aspirin 24 hours until repeat imaging excludes haemorrhage.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://informme.org.au/media/ghkh23cu/pharmacy-clinical-guidelines-summary_jun25.pdf",
+          "title": "Clinical Guidelines for Stroke Management",
+          "quote": "Patients with ischaemic stroke who are not receiving reperfusion therapy should receive antiplatelet therapy as soon as brain imaging has excluded haemorrhage."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/26354d20-2943-4cdc-9df4-84ead9e55d4a/attachment.aspx",
+          "title": "Acute stroke patients",
+          "quote": "Aspirin 160–300 mg/day should be commenced within 48 hours of onset of acute ischaemic stroke."
+        },
+        {
+          "url": "https://informme.org.au/resources/acute-antithrombotic-therapy",
+          "title": "Acute antithrombotic therapy",
+          "quote": "The most commonly used antiplatelet agent in Australia is aspirin (acetylsalicylic acid)."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "aciclovir--reverse",
+      "group": "Neurology",
+      "cluster": "Aciclovir",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Aciclovir: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "HSV encephalitis",
+          "detail": "High-dose IV aciclovir, started empirically as soon as suspected, without waiting for PCR.",
+          "accept": [
+            "Herpes simplex encephalitis",
+            "Viral encephalitis"
+          ]
+        },
+        {
+          "short": "Genital herpes",
+          "detail": "Oral treatment for a first episode or recurrences, and as suppressive therapy for frequent recurrences.",
+          "accept": [
+            "Genital HSV",
+            "Herpes simplex genital infection"
+          ]
+        },
+        {
+          "short": "Shingles, including Ramsay Hunt",
+          "detail": "Best started within 72 hours of rash onset. Ramsay Hunt is treated with prednisolone as well.",
+          "accept": [
+            "Herpes zoster",
+            "Zoster",
+            "Herpes zoster ophthalmicus"
+          ]
+        },
+        {
+          "short": "Chickenpox in high-risk patients",
+          "detail": "For immunocompromised patients, adults, pregnancy or complicated varicella. IV if severe.",
+          "accept": [
+            "Varicella",
+            "VZV infection",
+            "Severe chickenpox"
+          ]
+        },
+        {
+          "short": "Neonatal HSV",
+          "detail": "IV aciclovir for suspected or confirmed neonatal herpes simplex infection.",
+          "accept": [
+            "Neonatal herpes",
+            "Herpes in newborn"
+          ]
+        },
+        {
+          "short": "HSV keratitis",
+          "detail": "Topical aciclovir eye ointment for herpes simplex dendritic ulcer, under ophthalmology guidance.",
+          "accept": [
+            "Herpetic keratitis",
+            "Dendritic ulcer",
+            "Ocular herpes"
+          ]
+        }
+      ],
+      "explanation": "Aciclovir treats HSV and VZV, and is given IV immediately whenever HSV encephalitis is suspected; maintain hydration to avoid crystal nephropathy.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.nps.org.au/medicine-finder/aciclovir-apotex",
+          "title": "ARX-Aciclovir (was Aciclovir APOTEX) - NPS MedicineWise",
+          "quote": "If taken within 72 hours of first getting the rash, aciclovir makes an outbreak of shingles shorter and less severe"
+        },
+        {
+          "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0013/411250/gdl-60818.pdf",
+          "title": "Guideline Infectious encephalitis: investigation & initial management",
+          "quote": "Administration of antibiotics and aciclovir should be commenced within 60 minutes of presentation and should not be delayed if LP is contraindicated."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/xorox-aciclovir-30-mgg-eye-ointment-tube",
+          "title": "Xorox (Aciclovir) 30 mg/g Eye Ointment Tube",
+          "quote": "Xorox eye ointment is indicated for the treatment of herpes simplex keratitis."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Aciclovir",
+      "source_checked": true
+    },
+    {
+      "id": "alteplase--reverse",
+      "group": "Neurology",
+      "cluster": "Alteplase",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Alteplase: what is it used for?",
+      "items": [
+        {
+          "short": "Acute ischaemic stroke",
+          "detail": "Thrombolysis within 4.5 h of onset after CT excludes haemorrhage; 0.9 mg/kg (max 90 mg).",
+          "accept": [
+            "Stroke thrombolysis",
+            "Ischaemic CVA within 4.5 hours",
+            "tPA for stroke"
+          ]
+        },
+        {
+          "short": "Massive pulmonary embolism",
+          "detail": "High-risk PE with haemodynamic instability (hypotension or shock).",
+          "accept": [
+            "PE with shock",
+            "Haemodynamically unstable PE",
+            "High-risk PE"
+          ]
+        },
+        {
+          "short": "STEMI when PCI unavailable",
+          "detail": "Fibrinolysis if primary PCI cannot be done within 120 min; tenecteplase is usually preferred in Australia.",
+          "accept": [
+            "Fibrinolysis for STEMI",
+            "Thrombolysis for STEMI",
+            "Acute MI thrombolysis"
+          ]
+        },
+        {
+          "short": "Occluded central venous catheter",
+          "detail": "Low-dose instillation to clear thrombotic occlusion of a CVC.",
+          "accept": [
+            "Blocked central line",
+            "Catheter occlusion",
+            "Line clearance"
+          ]
+        }
+      ],
+      "explanation": "Alteplase is a tissue plasminogen activator. Its key OSCE use is ischaemic stroke within 4.5 hours once haemorrhage is excluded on CT.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/actilyse",
+          "title": "Actilyse",
+          "quote": "not suitable for use in acute myocardial infarction, acute massive pulmonary embolism or acute ischaemic stroke (due to risk of massive under dosing)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/actilyse",
+          "title": "Actilyse",
+          "quote": "The recommended total dose is 0.9 mg alteplase/kg bodyweight (maximum of 90 mg)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/actilyse-cathflo",
+          "title": "Actilyse Cathflo",
+          "quote": "For the thrombolytic treatment of occluded central venous access devices including those used for haemodialysis"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Alteplase",
+      "source_checked": true
+    },
+    {
+      "id": "amitriptyline--reverse",
+      "group": "Neurology",
+      "cluster": "Amitriptyline",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Amitriptyline: what is it used for?",
+      "items": [
+        {
+          "short": "Neuropathic pain",
+          "detail": "First-line for painful diabetic neuropathy and postherpetic neuralgia; low dose (5-10 mg) at night, titrated.",
+          "accept": [
+            "Painful diabetic neuropathy",
+            "Postherpetic neuralgia",
+            "Nerve pain"
+          ]
+        },
+        {
+          "short": "Migraine prophylaxis",
+          "detail": "Low-dose nightly preventive for frequent migraine.",
+          "accept": [
+            "Migraine prevention",
+            "Preventing migraine"
+          ]
+        },
+        {
+          "short": "Chronic tension-type headache prophylaxis",
+          "detail": "Preventive treatment for frequent or chronic tension-type headache.",
+          "accept": [
+            "Tension headache prevention",
+            "Chronic tension-type headache"
+          ]
+        },
+        {
+          "short": "Fibromyalgia",
+          "detail": "Low dose at night may improve pain and sleep.",
+          "accept": [
+            "Chronic widespread pain"
+          ]
+        },
+        {
+          "short": "Irritable bowel syndrome pain",
+          "detail": "Low-dose TCA for refractory abdominal pain, mainly diarrhoea-predominant IBS.",
+          "accept": [
+            "IBS",
+            "IBS-D",
+            "Functional abdominal pain"
+          ]
+        },
+        {
+          "short": "Depression",
+          "detail": "Licensed but no longer first-line because of toxicity in overdose and anticholinergic effects.",
+          "accept": [
+            "Major depression",
+            "Major depressive disorder"
+          ]
+        }
+      ],
+      "explanation": "Amitriptyline is now used mainly at low dose for neuropathic pain and headache prevention. It is dangerous in overdose.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.nps.org.au/assets/07f7c27169bb23c8-1d249d6217dd-NPS1992_MW_News_NP_v2.pdf",
+          "title": "Neuropathic pain: diagnosis and treatment today",
+          "quote": "Low-dose amitriptyline remains a first-line contender in the treatment of neuropathic pain."
+        },
+        {
+          "url": "https://gplearning.racgp.org.au/Content/check/2014/PDF/Aug.pdf",
+          "title": "www.racgp.org.au/check Independent learning program for GPs Head pain",
+          "quote": "amitriptyline, pizotifen and propranolol are recommended as first-line prophylaxis"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/endep",
+          "title": "Endep",
+          "quote": "ENDEP is used to treat depression."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Amitriptyline",
+      "source_checked": true
+    },
+    {
+      "id": "carbamazepine--reverse",
+      "group": "Neurology",
+      "cluster": "Carbamazepine",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Carbamazepine: what is it used for?",
+      "items": [
+        {
+          "short": "Trigeminal neuralgia",
+          "detail": "First-line drug for classic trigeminal neuralgia. Start low and titrate to pain control.",
+          "accept": [
+            "Tic douloureux",
+            "Facial neuralgia"
+          ]
+        },
+        {
+          "short": "Focal epilepsy",
+          "detail": "Focal seizures with or without bilateral tonic-clonic spread. Can worsen absence and myoclonic seizures.",
+          "accept": [
+            "Partial seizures",
+            "Focal seizures",
+            "Epilepsy"
+          ]
+        },
+        {
+          "short": "Bipolar disorder",
+          "detail": "Acute mania and maintenance, usually second-line after lithium or valproate.",
+          "accept": [
+            "Mania",
+            "Bipolar affective disorder",
+            "Mood stabiliser"
+          ]
+        }
+      ],
+      "explanation": "Carbamazepine is first-line for trigeminal neuralgia. Screen for HLA-B*1502 in people of Han Chinese or Southeast Asian ancestry because of the SJS/TEN risk.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/tegretol-cr-tablets",
+          "title": "Tegretol",
+          "quote": "Treatment of mania and maintenance treatment of bipolar affective disorders to prevent or attenuate recurrence."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/tegretol-cr-tablets",
+          "title": "Tegretol",
+          "quote": "For relief of pain in idiopathic trigeminal neuralgia and trigeminal neuralgia due to multiple sclerosis"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Carbamazepine",
+      "source_checked": true
+    },
+    {
+      "id": "dexamethasone--reverse",
+      "group": "Neurology",
+      "cluster": "Dexamethasone",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Dexamethasone: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Adjunct in bacterial meningitis",
+          "detail": "Give IV before or with the first antibiotic dose. Reduces hearing loss and neurological sequelae, especially pneumococcal.",
+          "accept": [
+            "Bacterial meningitis",
+            "Meningitis adjunct"
+          ]
+        },
+        {
+          "short": "Croup",
+          "detail": "Single oral dose 0.15 mg/kg for mild–moderate croup. Higher doses are used in severe croup.",
+          "accept": [
+            "Laryngotracheobronchitis",
+            "Childhood croup"
+          ]
+        },
+        {
+          "short": "Cerebral oedema from brain tumour",
+          "detail": "Reduces peritumoural oedema and raised intracranial pressure symptoms.",
+          "accept": [
+            "Raised ICP from tumour",
+            "Brain tumour oedema",
+            "Vasogenic cerebral oedema"
+          ]
+        },
+        {
+          "short": "Malignant spinal cord compression",
+          "detail": "High-dose dexamethasone given urgently while arranging MRI and radiotherapy/surgery.",
+          "accept": [
+            "MSCC",
+            "Metastatic cord compression"
+          ]
+        },
+        {
+          "short": "Chemotherapy-induced nausea and vomiting",
+          "detail": "Combined with 5-HT3 antagonists ± NK1 antagonists for emetogenic chemotherapy.",
+          "accept": [
+            "CINV",
+            "Chemo nausea prevention"
+          ]
+        },
+        {
+          "short": "COVID-19 requiring oxygen",
+          "detail": "6 mg daily for up to 10 days reduces mortality in hospitalised patients needing oxygen.",
+          "accept": [
+            "Severe COVID-19",
+            "Hypoxic COVID"
+          ]
+        }
+      ],
+      "explanation": "Dexamethasone is a potent, long-acting corticosteroid with negligible mineralocorticoid effect, used where strong anti-inflammatory action is needed (meningitis, croup, cerebral oedema, cord compression).",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/croup_laryngotracheobronchitis/",
+          "title": "Clinical Practice Guidelines : Croup (Laryngotracheobronchitis)",
+          "quote": "Oral steroids: dexamethasone 0.15 mg/kg oral or prednisolone 1 mg/kg oral"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Antibiotics/",
+          "title": "Clinical Practice Guidelines : Antimicrobial guidelines",
+          "quote": "Consider addition of Dexamethasone 0.15 mg/kg (max 10 mg) IV 6H for 4 days"
+        },
+        {
+          "url": "https://acem.org.au/Content-Sources/Advancing-Emergency-Medicine/COVID-19/Resources/Clinical-Guidelines/Treatment",
+          "title": "ACEM - Treatment of Adults with COVID-19",
+          "quote": "Dexamethasone 6 mg daily intravenously or orally for up to 10 days in adults with COVID-19 who are receiving oxygen"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Dexamethasone",
+      "source_checked": true
+    },
+    {
+      "id": "cefotaxime--reverse",
+      "group": "Neurology",
+      "cluster": "Cefotaxime",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Cefotaxime: what is it used for?",
+      "items": [
+        {
+          "short": "Bacterial meningitis (empirical)",
+          "detail": "Covers pneumococcus, meningococcus and H. influenzae; add benzylpenicillin/amoxicillin if Listeria risk.",
+          "accept": [
+            "Suspected meningitis",
+            "Empirical meningitis therapy"
+          ]
+        },
+        {
+          "short": "Neonatal sepsis or meningitis",
+          "detail": "Preferred over ceftriaxone in neonates: ceftriaxone displaces bilirubin and precipitates with calcium.",
+          "accept": [
+            "Neonatal meningitis",
+            "Sepsis in newborns"
+          ]
+        },
+        {
+          "short": "Invasive meningococcal disease",
+          "detail": "IV treatment of meningococcal sepsis or meningitis.",
+          "accept": [
+            "Meningococcal sepsis",
+            "Meningococcaemia"
+          ]
+        },
+        {
+          "short": "Sepsis of unknown source",
+          "detail": "Empirical broad cover, often with other agents depending on likely source.",
+          "accept": [
+            "Severe sepsis",
+            "Septic shock empirical"
+          ]
+        },
+        {
+          "short": "Severe community-acquired pneumonia",
+          "detail": "Used with azithromycin for atypical cover in severe CAP.",
+          "accept": [
+            "Severe CAP",
+            "Severe pneumonia"
+          ]
+        },
+        {
+          "short": "Acute epiglottitis",
+          "detail": "IV cover for H. influenzae type b and other causes.",
+          "accept": [
+            "Epiglottitis",
+            "Supraglottitis"
+          ]
+        }
+      ],
+      "explanation": "Cefotaxime is essentially interchangeable with ceftriaxone, but is preferred in neonates.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Neonatal_antimicrobial_guidelines/",
+          "title": "Clinical Practice Guidelines : Neonatal antimicrobial guidelines",
+          "quote": "Where possible, ceftriaxone should be avoided in neonates <41 weeks gestation, particularly if jaundiced or receiving calcium containing solutions"
+        },
+        {
+          "url": "https://www.safercare.vic.gov.au/best-practice-improvement/clinical-guidance/neonatal/sepsis-in-neonates",
+          "title": "Sepsis in neonates",
+          "quote": "Meningitis use amoxicillin and cefotaxime."
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/acute_meningococcal_disease/",
+          "title": "Clinical Practice Guidelines : Acute meningococcal disease",
+          "quote": "Give ceftriaxone/cefotaxime as soon as meningococcal disease is suspected, within 15 min. If unavailable, give benzylpenicillin"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Cefotaxime",
+      "source_checked": true
+    },
+    {
+      "id": "ceftriaxone--reverse",
+      "group": "Neurology",
+      "cluster": "Ceftriaxone",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Ceftriaxone: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Bacterial meningitis (empirical)",
+          "detail": "IV high dose; add amoxicillin/benzylpenicillin for Listeria risk, vancomycin per local resistance guidance.",
+          "accept": [
+            "Suspected meningitis",
+            "Empirical meningitis therapy"
+          ]
+        },
+        {
+          "short": "Suspected meningococcal sepsis",
+          "detail": "Give immediately (IV/IM) before transfer if non-blanching rash; benzylpenicillin is an alternative.",
+          "accept": [
+            "Meningococcaemia",
+            "Purpuric rash with fever",
+            "Invasive meningococcal disease"
+          ]
+        },
+        {
+          "short": "Gonorrhoea",
+          "detail": "500 mg IM single dose with oral azithromycin 1 g for uncomplicated urogenital/anorectal infection.",
+          "accept": [
+            "Uncomplicated gonorrhoea",
+            "Gonococcal infection",
+            "Neisseria gonorrhoeae"
+          ]
+        },
+        {
+          "short": "Pelvic inflammatory disease",
+          "detail": "Single IM dose with doxycycline and metronidazole for 14 days in outpatient mild-moderate PID.",
+          "accept": [
+            "PID",
+            "Salpingitis"
+          ]
+        },
+        {
+          "short": "Meningococcal contact prophylaxis",
+          "detail": "Single IM dose for close contacts; preferred option in pregnancy.",
+          "accept": [
+            "Meningococcal prophylaxis",
+            "Close contact of meningococcal disease"
+          ]
+        },
+        {
+          "short": "Moderate-severe pneumonia or sepsis",
+          "detail": "IV for severe CAP (with azithromycin), pyelonephritis and sepsis of unknown source.",
+          "accept": [
+            "Severe CAP",
+            "Pyelonephritis",
+            "Sepsis"
+          ]
+        }
+      ],
+      "explanation": "Ceftriaxone is the workhorse third-generation cephalosporin: meningitis, meningococcal disease, gonorrhoea and PID.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.wa.gov.au/WA-STI-and-BBV-guidelines/Infections/Gonorrhoea",
+          "title": "Gonorrhoea",
+          "quote": "Ceftriaxone 500mg in 2ml 1% lignocaine IMI stat PLUS Azithromycin 1 g orally"
+        },
+        {
+          "url": "https://sti.guidelines.org.au/syndromes/pelvic-inflammatory-diseases-pid/",
+          "title": "Pelvic inflammatory diseases (PID)",
+          "quote": "Ceftriaxone 500 mg in 2 mL of 1% lignocaine IMI, or 500 mg IV, stat PLUS Metronidazole 400 mg PO, BD for 14 days PLUS Doxycycline 100 mg PO, BD for 14 days"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Meningococcal_prophylaxis/",
+          "title": "Clinical Practice Guidelines : Contact prophylaxis for invasive meningococcal or Hib disease",
+          "quote": "Ceftriaxone is preferred in pregnancy."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Ceftriaxone",
+      "source_checked": true
+    },
+    {
+      "id": "ciprofloxacin--reverse",
+      "group": "Neurology",
+      "cluster": "Ciprofloxacin",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Ciprofloxacin: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Meningococcal contact prophylaxis",
+          "detail": "Single oral 500 mg dose for adults and children 12 years and over; ceftriaxone preferred in pregnancy.",
+          "accept": [
+            "Meningococcal prophylaxis",
+            "Close contact of meningococcal disease",
+            "Meningococcal clearance antibiotic"
+          ]
+        },
+        {
+          "short": "Complicated UTI or pyelonephritis",
+          "detail": "Reserved for resistant organisms or when first-line options are unsuitable.",
+          "accept": [
+            "Pyelonephritis",
+            "Resistant UTI",
+            "Kidney infection"
+          ]
+        },
+        {
+          "short": "Pseudomonas infections",
+          "detail": "Only reliable oral anti-pseudomonal agent, e.g. bronchiectasis or cystic fibrosis exacerbations.",
+          "accept": [
+            "Pseudomonas aeruginosa",
+            "Anti-pseudomonal cover"
+          ]
+        },
+        {
+          "short": "Chronic suppurative otitis media",
+          "detail": "Topical 0.3% ear drops twice daily after aural toilet (dry mopping).",
+          "accept": [
+            "CSOM",
+            "Chronic discharging ear"
+          ]
+        },
+        {
+          "short": "Bacterial keratitis",
+          "detail": "Topical 0.3% eye drops, frequent dosing; needs urgent ophthalmology review.",
+          "accept": [
+            "Corneal ulcer",
+            "Infected corneal ulcer"
+          ]
+        },
+        {
+          "short": "Severe bacterial gastroenteritis",
+          "detail": "E.g. Shigella or Salmonella when treatment indicated, guided by susceptibility.",
+          "accept": [
+            "Shigellosis",
+            "Salmonella gastroenteritis",
+            "Bacterial diarrhoea"
+          ]
+        }
+      ],
+      "explanation": "Ciprofloxacin is reserved (resistance, tendon and other adverse effects) but is first-line for meningococcal contact prophylaxis and the go-to oral anti-pseudomonal.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Meningococcal_prophylaxis/",
+          "title": "Clinical Practice Guidelines : Contact prophylaxis for invasive meningococcal or Hib disease",
+          "quote": "Ciprofloxacin PO as a single dose ... ≥12 years: 500 mg ... Ceftriaxone is preferred in pregnancy."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/ciloxan-ear-drops",
+          "title": "Ciloxan 0.3% Ear Drops",
+          "quote": "Ciloxan Ear Drops are used to treat chronic suppurative otitis media (CSOM) in adults and children 1 month old or above."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/ciloxan-eye-drops",
+          "title": "Ciloxan Eye Drops 0.3%",
+          "quote": "used to treat certain types of eye infections such as bacterial keratitis (infected ulcer of cornea)"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Ciprofloxacin",
+      "source_checked": true
+    },
+    {
+      "id": "ibuprofen--reverse",
+      "group": "Neurology",
+      "cluster": "Ibuprofen",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Ibuprofen: what is it used for (high-yield indications)?",
+      "items": [
+        {
+          "short": "Acute migraine",
+          "detail": "First-line for mild–moderate attacks, taken early, 400 mg; can combine with an antiemetic.",
+          "accept": [
+            "Migraine attack",
+            "Migraine headache"
+          ]
+        },
+        {
+          "short": "Mild-to-moderate acute pain",
+          "detail": "Musculoskeletal injury, dental and postoperative pain; often combined with paracetamol.",
+          "accept": [
+            "Musculoskeletal pain",
+            "Sprains and strains",
+            "Dental pain",
+            "Postoperative pain"
+          ]
+        },
+        {
+          "short": "Fever",
+          "detail": "Antipyretic in adults and children (over 3 months), mainly for comfort.",
+          "accept": [
+            "Pyrexia",
+            "High temperature",
+            "Antipyretic"
+          ]
+        },
+        {
+          "short": "Primary dysmenorrhoea",
+          "detail": "First-line; start at onset of pain or bleeding for best effect.",
+          "accept": [
+            "Period pain",
+            "Menstrual cramps"
+          ]
+        },
+        {
+          "short": "Arthritis (OA and RA)",
+          "detail": "Short-term relief of joint pain and inflammation in osteoarthritis and rheumatoid arthritis flares.",
+          "accept": [
+            "Osteoarthritis",
+            "Rheumatoid arthritis",
+            "Joint pain and inflammation",
+            "Arthritis pain"
+          ]
+        },
+        {
+          "short": "Acute pericarditis",
+          "detail": "High-dose ibuprofen with colchicine and gastroprotection.",
+          "accept": [
+            "Pericarditis"
+          ]
+        }
+      ],
+      "explanation": "Ibuprofen is a first-line analgesic, anti-inflammatory and antipyretic (acute migraine, dysmenorrhoea, musculoskeletal pain); avoid in renal impairment, active peptic ulcer and late pregnancy.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.healthdirect.gov.au/ibuprofen",
+          "title": "Ibuprofen",
+          "quote": "headache (including migraine or tension headache) - toothache and pain after dental procedures"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2017/november/pericarditis",
+          "title": "RACGP - Pericarditis",
+          "quote": "prescribed ibuprofen 400 mg three times a day with food for one week and colchicine 0.5 mg twice a day"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/adult/headache",
+          "title": "Headache",
+          "quote": "paracetamol 1000 mg orally once only - **and/or** ibuprofen 400 mg orally once only."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Ibuprofen",
+      "source_checked": true
+    },
+    {
+      "id": "immunoglobulin--reverse",
+      "group": "Neurology",
+      "cluster": "Immunoglobulin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Immunoglobulin: what is it used for (high-yield indications)?",
+      "items": [
+        {
+          "short": "Kawasaki disease",
+          "detail": "IVIg 2 g/kg plus aspirin, ideally within 10 days of fever onset, reduces coronary aneurysms.",
+          "accept": [
+            "Kawasaki",
+            "Mucocutaneous lymph node syndrome"
+          ]
+        },
+        {
+          "short": "Guillain-Barré syndrome",
+          "detail": "IVIg (or plasma exchange) for significant disability, e.g. unable to walk unaided; start early.",
+          "accept": [
+            "GBS",
+            "Acute inflammatory demyelinating polyneuropathy",
+            "AIDP"
+          ]
+        },
+        {
+          "short": "Primary antibody deficiency",
+          "detail": "Lifelong replacement IVIg or subcutaneous Ig, e.g. CVID, X-linked agammaglobulinaemia.",
+          "accept": [
+            "Primary immunodeficiency",
+            "Hypogammaglobulinaemia",
+            "CVID"
+          ]
+        },
+        {
+          "short": "Immune thrombocytopenia",
+          "detail": "Severe bleeding or rapid platelet rise needed, e.g. before surgery.",
+          "accept": [
+            "ITP",
+            "Immune thrombocytopenic purpura"
+          ]
+        },
+        {
+          "short": "Myasthenic crisis",
+          "detail": "IVIg or plasma exchange for crisis or severe exacerbation.",
+          "accept": [
+            "Myasthenia gravis exacerbation",
+            "Myasthenia crisis"
+          ]
+        },
+        {
+          "short": "Post-exposure prophylaxis",
+          "detail": "Normal Ig (hepatitis A, measles) or specific Ig (HBIG, rabies, tetanus, varicella-zoster).",
+          "accept": [
+            "Passive immunisation",
+            "Hepatitis B immunoglobulin",
+            "Rabies immunoglobulin",
+            "Tetanus immunoglobulin"
+          ]
+        }
+      ],
+      "explanation": "IVIg is a blood product used for Kawasaki disease and Guillain-Barré, replacement in antibody deficiency, ITP, and as passive immunisation after exposure; its use is governed by national criteria.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/uploadedFiles/Main/Content/bloodtrans/Criteria_for_the_Clinical_Use_of_IVIg_in_Australia.pdf",
+          "title": "Criteria for the clinical use of intravenous immunoglobulin in Australia",
+          "quote": "Kawasaki disease · 79 Lambert–Eaton myasthenic syndrome · 83 Multifocal motor neuropathy · 87 Myasthenia gravis"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Kawasaki_disease/",
+          "title": "Clinical Practice Guidelines : Kawasaki disease",
+          "quote": "Intravenous immunoglobulin (IVIg):** 2 g/kg as a single infusion"
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/contents/vaccine-preventable-diseases/hepatitis-a",
+          "title": "Hepatitis A",
+          "quote": "Post-exposure prophylaxis using hepatitis A vaccine or normal human immunoglobulin (NHIG) can prevent secondary cases"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Immunoglobulin",
+      "source_checked": true
+    },
+    {
+      "id": "levetiracetam--reverse",
+      "group": "Neurology",
+      "cluster": "Levetiracetam",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Levetiracetam: what is it used for?",
+      "items": [
+        {
+          "short": "Focal epilepsy",
+          "detail": "Monotherapy or add-on for focal (partial onset) seizures, with or without secondary generalisation.",
+          "accept": [
+            "Partial seizures",
+            "Focal seizures",
+            "Partial onset seizures"
+          ]
+        },
+        {
+          "short": "Generalised epilepsy",
+          "detail": "Add-on for primary generalised tonic-clonic seizures. Good option in women of childbearing potential (low teratogenic risk).",
+          "accept": [
+            "Generalised seizures",
+            "Epilepsy in women of childbearing age",
+            "Tonic-clonic seizures"
+          ]
+        },
+        {
+          "short": "Myoclonic seizures",
+          "detail": "Add-on in juvenile myoclonic epilepsy, where it is a valproate alternative.",
+          "accept": [
+            "Juvenile myoclonic epilepsy",
+            "JME"
+          ]
+        },
+        {
+          "short": "Status epilepticus (second-line)",
+          "detail": "IV 40 mg/kg (max 3 g) or 60 mg/kg (max 4.5 g) if seizures continue after two benzodiazepine doses.",
+          "accept": [
+            "Benzodiazepine-refractory status",
+            "Convulsive status epilepticus",
+            "Established status epilepticus"
+          ]
+        }
+      ],
+      "explanation": "Levetiracetam is a broad-spectrum, interaction-light antiepileptic that can be given IV for status and has low teratogenic risk, but watch for mood and behavioural effects.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.healthdirect.gov.au/medicines/brand/snomed/3677011000036106/keppra",
+          "title": "Keppra",
+          "quote": "Add on therapy in the treatment of myoclonic seizures in adults and adolescents from 12 years of age with Juvenile Myoclonic Epilepsy (JME)"
+        },
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2014-9103.pdf",
+          "title": "Seizures and Status Epilepticus Acute Management",
+          "quote": "Levetiracetam 40 mg/kg IV or Intraosseous (max 3 g)"
+        },
+        {
+          "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0021/174180/status-epilepticus-flowchart-and-medications.pdf",
+          "title": "Status epilepticus",
+          "quote": "60 mg/kg (maximum 4.5g) infused over five minutes."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Levetiracetam",
+      "source_checked": true
+    },
+    {
+      "id": "naproxen--reverse",
+      "group": "Neurology",
+      "cluster": "Naproxen",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Naproxen: what is it used for?",
+      "items": [
+        {
+          "short": "Acute musculoskeletal pain",
+          "detail": "For example sprains, strains, back pain and soft tissue injury; use the shortest effective course.",
+          "accept": [
+            "Sprains and strains",
+            "Soft tissue injury",
+            "Acute back pain"
+          ]
+        },
+        {
+          "short": "Osteoarthritis",
+          "detail": "For painful flares alongside exercise and weight loss; lowest dose, shortest time; consider GI, renal and CV risk.",
+          "accept": [
+            "OA pain",
+            "Degenerative arthritis"
+          ]
+        },
+        {
+          "short": "Inflammatory arthritis",
+          "detail": "Symptom relief in rheumatoid arthritis and ankylosing spondylitis.",
+          "accept": [
+            "Rheumatoid arthritis",
+            "Ankylosing spondylitis",
+            "Axial spondyloarthritis"
+          ]
+        },
+        {
+          "short": "Primary dysmenorrhoea",
+          "detail": "Start at onset of menses or pain; first-line because it reduces prostaglandins.",
+          "accept": [
+            "Period pain",
+            "Menstrual cramps"
+          ]
+        },
+        {
+          "short": "Acute gout",
+          "detail": "High-dose NSAID started early in the flare if there is no renal impairment.",
+          "accept": [
+            "Gout flare",
+            "Acute gouty arthritis"
+          ]
+        },
+        {
+          "short": "Acute migraine",
+          "detail": "For mild-to-moderate attacks, taken early in the attack; can be combined with a triptan.",
+          "accept": [
+            "Migraine attack",
+            "Migraine headache"
+          ]
+        }
+      ],
+      "explanation": "Naproxen is a long-acting NSAID that can be taken twice daily, but it carries the usual GI bleeding, renal and cardiovascular risks; take it with food.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/naprosyn",
+          "title": "Naprosyn",
+          "quote": "Naprosyn is indicated for the treatment of rheumatoid arthritis, osteoarthritis, ankylosing spondylitis, for the symptomatic treatment of primary dysmenorrhoea"
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/medicines/brand/amt,3504011000036101/inza",
+          "title": "Inza",
+          "quote": "relief of acute and/or chronic pain states in which there is an inflammatory component, and as an analgesic in acute migraine attack"
+        },
+        {
+          "url": "https://tga.gov.au/book-page/22-naproxen",
+          "title": "2.2 Naproxen",
+          "quote": "It is also used in dysmenorrhoea, headache including migraine, postoperative pain, soft-tissue disorders, acute gout"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Naproxen",
+      "source_checked": true
+    },
+    {
+      "id": "nsaids--reverse",
+      "group": "Neurology",
+      "cluster": "NSAIDs",
+      "kind": "medication",
+      "yield": "high",
+      "question": "NSAIDs: what are they used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Acute migraine",
+          "detail": "First-line for mild-to-moderate attacks, e.g. aspirin 900 mg or ibuprofen taken early, with or without an antiemetic.",
+          "accept": [
+            "Migraine attack",
+            "Migraine headache"
+          ]
+        },
+        {
+          "short": "Primary dysmenorrhoea",
+          "detail": "First-line; regular dosing started 1-2 days before or at onset of menses. Reduces prostaglandin-driven cramping.",
+          "accept": [
+            "Period pain",
+            "Menstrual cramps"
+          ]
+        },
+        {
+          "short": "Acute gout flare",
+          "detail": "First-line with colchicine; corticosteroids if these are unsuitable. Start early at full dose.",
+          "accept": [
+            "Gout",
+            "Acute gouty arthritis"
+          ]
+        },
+        {
+          "short": "Renal colic",
+          "detail": "Most effective analgesia, preferred over opioids, e.g. PR diclofenac or indomethacin, or oral ibuprofen.",
+          "accept": [
+            "Kidney stone pain",
+            "Ureteric colic",
+            "Nephrolithiasis pain"
+          ]
+        },
+        {
+          "short": "Musculoskeletal pain / osteoarthritis",
+          "detail": "Sprains, strains and OA flares, ideally lowest dose for shortest time. Topical forms for knees and hands.",
+          "accept": [
+            "Soft tissue injury",
+            "Osteoarthritis",
+            "Sprains and strains"
+          ]
+        },
+        {
+          "short": "Axial spondyloarthritis",
+          "detail": "First-line drug treatment for inflammatory back pain, alongside exercise.",
+          "accept": [
+            "Ankylosing spondylitis",
+            "Inflammatory back pain",
+            "AS"
+          ]
+        }
+      ],
+      "explanation": "NSAIDs are first-line analgesia for prostaglandin-driven pain (migraine, dysmenorrhoea, renal colic, gout), but check renal function, GI bleed risk, asthma and pregnancy before using them.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2024/january-february/dysmenorrhea",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "They are considered the first-line therapy for primary dysmenorrhoea."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/2ffc356b-7d75-4efe-80ae-f685906e3f02/Urolithiasis.aspx",
+          "title": "Urolithiasis",
+          "quote": "most effective available pain relief in renal colic"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2016/may/the-management-of-gout-much-has-changed",
+          "title": "RACGP - The management of gout: Much has changed",
+          "quote": "Non-steroidal anti-inflammatory drugs (NSAIDs) or colchicine are considered first-line agents"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "NSAIDs",
+      "source_checked": true
+    },
+    {
+      "id": "nortriptyline--reverse",
+      "group": "Neurology",
+      "cluster": "Nortriptyline",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Nortriptyline: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Painful diabetic neuropathy",
+          "detail": "First-line neuropathic agent alongside pregabalin/gabapentin/duloxetine; start low (10 mg nocte) and titrate.",
+          "accept": [
+            "Diabetic peripheral neuropathic pain",
+            "Painful peripheral neuropathy",
+            "DPN pain"
+          ]
+        },
+        {
+          "short": "Postherpetic neuralgia",
+          "detail": "TCAs are first-line options for neuropathic pain after shingles.",
+          "accept": [
+            "PHN",
+            "Post-shingles nerve pain"
+          ]
+        },
+        {
+          "short": "Migraine prophylaxis",
+          "detail": "Low-dose TCA option to reduce attack frequency, often when insomnia or comorbid pain.",
+          "accept": [
+            "Migraine prevention",
+            "Preventing migraines"
+          ]
+        },
+        {
+          "short": "Chronic tension-type headache prevention",
+          "detail": "Low-dose TCA prophylaxis for frequent or chronic tension-type headache.",
+          "accept": [
+            "Tension headache prophylaxis",
+            "Tension-type headache prevention"
+          ]
+        },
+        {
+          "short": "Depression",
+          "detail": "TGA-approved indication but rarely first-line; overdose toxicity (arrhythmias) limits use.",
+          "accept": [
+            "Major depressive disorder",
+            "Major depression"
+          ]
+        },
+        {
+          "short": "Smoking cessation",
+          "detail": "Second-line option when varenicline, bupropion or NRT unsuitable or failed.",
+          "accept": [
+            "Quitting smoking",
+            "Nicotine dependence"
+          ]
+        }
+      ],
+      "explanation": "Nortriptyline is a low-dose TCA mainly used for neuropathic pain and headache prevention; it is less anticholinergic than amitriptyline but still dangerous in overdose.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/documents/9742098b-6be7-4543-a6a0-a7c401359c01?cmiFormat=pdf",
+          "title": "NortriTABS Consumer Medicine Information (CMI) summary",
+          "quote": "NortriTABS is used to treat depression."
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/supporting-smoking-cessation/pharmacotherapy-for-smoking-cessation",
+          "title": "RACGP - Pharmacotherapy for smoking cessation",
+          "quote": "Nortriptyline should be considered as a second-line pharmacotherapy agent because of its adverse effects profile."
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2021/december/the-state-of-migrain",
+          "title": "RACGP - AJGP The state of migraine",
+          "quote": "Nortriptyline. 10 mg (increase ≥1 weekly by 10 mg to 25–75 mg nocte)."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Nortriptyline",
+      "source_checked": true
+    },
+    {
+      "id": "paracetamol--reverse",
+      "group": "Neurology",
+      "cluster": "Paracetamol",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Paracetamol: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Mild to moderate pain",
+          "detail": "First step of analgesic ladder; max 4 g/day in adults, lower if low weight or liver risk.",
+          "accept": [
+            "Analgesia",
+            "Pain relief",
+            "Simple analgesic"
+          ]
+        },
+        {
+          "short": "Fever",
+          "detail": "Antipyretic for comfort in adults and children; dose by weight in children.",
+          "accept": [
+            "Pyrexia",
+            "High temperature",
+            "Antipyretic"
+          ]
+        },
+        {
+          "short": "Acute migraine",
+          "detail": "First-line for mild-moderate attacks, taken early, often with an antiemetic.",
+          "accept": [
+            "Migraine attack",
+            "Migraine headache"
+          ]
+        },
+        {
+          "short": "Tension-type headache",
+          "detail": "First-line simple analgesic for episodic tension headache; limit days to avoid medication-overuse headache.",
+          "accept": [
+            "Tension headache"
+          ]
+        },
+        {
+          "short": "Multimodal postoperative analgesia",
+          "detail": "Regular dosing reduces opioid requirement after surgery or injury.",
+          "accept": [
+            "Opioid-sparing analgesia",
+            "Post-op pain",
+            "Regular background analgesia"
+          ]
+        },
+        {
+          "short": "Osteoarthritis pain",
+          "detail": "Short trial only in hip/knee OA (RACGP: no recommendation for or against); stop if ineffective.",
+          "accept": [
+            "OA pain",
+            "Arthritis pain"
+          ]
+        }
+      ],
+      "explanation": "Paracetamol is the first-line analgesic and antipyretic for mild-moderate pain, fever and migraine, with hepatotoxicity in overdose the key safety issue.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.healthdirect.gov.au/paracetamol",
+          "title": "Paracetamol - uses, side effects and how to take it",
+          "quote": "Paracetamol is a medicine used to help ease mild to moderate pain and to lower a fever (high temperature)."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/panadol",
+          "title": "Panadol",
+          "quote": "Migraine headache - Colds and flu symptoms - Tension headache"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/knee-and-hip-osteoarthritis/summary-plain-language",
+          "title": "RACGP - Summary: Plain language",
+          "quote": "it may be reasonable to trial paracetamol for a short period in some people with knee and/or hip OA"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Paracetamol",
+      "source_checked": true
+    },
+    {
+      "id": "thiamine--reverse",
+      "group": "Neurology",
+      "cluster": "Thiamine",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Thiamine: what is it used for?",
+      "items": [
+        {
+          "short": "Wernicke encephalopathy",
+          "detail": "High-dose IV thiamine for confusion, ataxia or ophthalmoplegia in at-risk patients; treat on suspicion.",
+          "accept": [
+            "Wernicke's",
+            "Wernicke-Korsakoff",
+            "Suspected Wernicke encephalopathy"
+          ]
+        },
+        {
+          "short": "Prophylaxis in alcohol dependence",
+          "detail": "Give routinely in alcohol withdrawal or heavy drinking, parenterally if malnourished or high risk.",
+          "accept": [
+            "Alcohol withdrawal",
+            "Alcohol use disorder",
+            "Prevent Wernicke in alcoholics"
+          ]
+        },
+        {
+          "short": "Refeeding syndrome prevention",
+          "detail": "Give before and during refeeding in malnourished patients, e.g. anorexia nervosa or prolonged starvation.",
+          "accept": [
+            "Refeeding risk",
+            "Malnutrition before feeding",
+            "Starvation"
+          ]
+        },
+        {
+          "short": "Hyperemesis gravidarum",
+          "detail": "Prolonged vomiting depletes thiamine; give to prevent Wernicke encephalopathy.",
+          "accept": [
+            "Severe vomiting in pregnancy",
+            "Hyperemesis"
+          ]
+        },
+        {
+          "short": "Thiamine deficiency",
+          "detail": "Includes beriberi and deficiency from malabsorption or after bariatric surgery.",
+          "accept": [
+            "Beriberi",
+            "Vitamin B1 deficiency"
+          ]
+        }
+      ],
+      "explanation": "Give thiamine early and generously to anyone at risk of Wernicke encephalopathy. Give it before glucose and before refeeding.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Thiamine---Vitamin-B1.pdf?thn=0",
+          "title": "ADULT MEDICATION GUIDELINE Thiamine (Vitamin B1) Scope (Staff): All WNHS Staff",
+          "quote": "Hyperemesis Gravidarum: Prevention of Wernicke's encephalopathy ... Alcoholism: Prevention and Treatment of Wernicke's encephalopathy"
+        },
+        {
+          "url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Adult-Refeeding-Syndrome-Clinical-Guideline.pdf?thn=0",
+          "title": "WACHS Adult Refeeding Syndrome Clinical Guideline",
+          "quote": "Medical Officer to prescribe thiamine prior to commencing any nutrition support"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Thiamine",
+      "source_checked": true
+    },
+    {
+      "id": "phenytoin--reverse",
+      "group": "Neurology",
+      "cluster": "Phenytoin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Phenytoin: what is it used for?",
+      "items": [
+        {
+          "short": "Status epilepticus, benzodiazepine-refractory",
+          "detail": "Second-line after two benzodiazepine doses; IV load 20 mg/kg, max 50 mg/min with cardiac monitoring.",
+          "accept": [
+            "Established status epilepticus",
+            "Second-line for status epilepticus",
+            "Seizures not stopped by benzodiazepines"
+          ]
+        },
+        {
+          "short": "Focal seizures (maintenance)",
+          "detail": "Long-term prevention of focal seizures, including focal to bilateral tonic-clonic; narrow therapeutic range, so monitor levels.",
+          "accept": [
+            "Partial seizures",
+            "Focal epilepsy"
+          ]
+        },
+        {
+          "short": "Generalised tonic-clonic seizures (maintenance)",
+          "detail": "Prevents tonic-clonic seizures, but can worsen absence and myoclonic seizures, so avoid in those.",
+          "accept": [
+            "Tonic-clonic epilepsy",
+            "Grand mal seizures",
+            "GTCS prevention"
+          ]
+        },
+        {
+          "short": "Seizure prophylaxis after neurosurgery/TBI",
+          "detail": "Short-term prevention of early seizures after craniotomy or severe traumatic brain injury.",
+          "accept": [
+            "Post-craniotomy seizure prophylaxis",
+            "Early post-traumatic seizure prevention",
+            "Neurosurgical seizure prophylaxis"
+          ]
+        }
+      ],
+      "explanation": "Phenytoin is a second-line IV option for status epilepticus once two benzodiazepine doses have failed (alongside levetiracetam or valproate) and a maintenance drug for focal and tonic-clonic seizures, but it can worsen absence and myoclonic seizures.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/status-epilepticus",
+          "title": "Status epilepticus",
+          "quote": "Commence second-line agents if seizures continue after two doses of first-line agent"
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/medicines/brand/amt,2331000168104/dilantin",
+          "title": "Dilantin",
+          "quote": "DILANTIN is indicated for the control of grand mal and psychomotor seizures."
+        },
+        {
+          "url": "https://www.schn.health.nsw.gov.au/epilepsy-clinician-handbook/medications/phenytoin",
+          "title": "Phenytoin",
+          "quote": "In intravenous form, phenytoin is used in status epilepsy, with efficacy similar to levetiracetam and sodium valproate."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Phenytoin",
+      "source_checked": true
+    },
+    {
+      "id": "rifampicin--reverse",
+      "group": "Neurology",
+      "cluster": "Rifampicin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Rifampicin: what is it used for?",
+      "items": [
+        {
+          "short": "Active tuberculosis",
+          "detail": "Core drug in combination (with isoniazid, pyrazinamide, ethambutol); never monotherapy.",
+          "accept": [
+            "TB treatment",
+            "Pulmonary tuberculosis",
+            "RIPE/HRZE therapy"
+          ]
+        },
+        {
+          "short": "Latent TB infection",
+          "detail": "4 months daily rifampicin is an option for latent TB.",
+          "accept": [
+            "LTBI",
+            "Latent tuberculosis"
+          ]
+        },
+        {
+          "short": "Meningococcal contact prophylaxis",
+          "detail": "Close contacts, 2 days twice daily; avoid in pregnancy (use ceftriaxone).",
+          "accept": [
+            "Meningococcal disease prophylaxis",
+            "Neisseria meningitidis contacts"
+          ]
+        },
+        {
+          "short": "Hib contact prophylaxis",
+          "detail": "Close contacts of invasive Haemophilus influenzae type b disease.",
+          "accept": [
+            "Haemophilus influenzae type b prophylaxis",
+            "H. influenzae prophylaxis"
+          ]
+        },
+        {
+          "short": "Adjunct for staph prosthetic/bone infections",
+          "detail": "Added to another antistaphylococcal agent for biofilm/device infections; resistance develops rapidly alone.",
+          "accept": [
+            "Prosthetic joint infection",
+            "Staphylococcal device infection",
+            "Osteomyelitis adjunct"
+          ]
+        }
+      ],
+      "explanation": "Rifampicin is a cornerstone of TB therapy and contact prophylaxis but is a potent enzyme inducer (reduces OCP, warfarin, many drugs) and turns secretions orange-red.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/rifadin-powder-for-infusion",
+          "title": "Rifadin Injection",
+          "quote": "Rifadin is an antibiotic taken with other medicines to treat tuberculosis ... It is also taken to prevent meningococcal disease and infections caused by Haemophilus"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Meningococcal_prophylaxis/",
+          "title": "Clinical Practice Guidelines : Contact prophylaxis for invasive meningococcal or Hib disease",
+          "quote": "Ceftriaxone is preferred in pregnancy. Rifampicin is preferred in neonates ... Rifampicin PO BD for 2 days"
+        },
+        {
+          "url": "https://www.health.nsw.gov.au/Infectious/tuberculosis/Pages/rifampicin-preventive-therapy.aspx",
+          "title": "Rifampicin preventive therapy - NSW Health",
+          "quote": "Rifampicin TPT needs to be taken every day for 4 months"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Rifampicin",
+      "source_checked": true
+    },
+    {
+      "id": "tenecteplase--reverse",
+      "group": "Neurology",
+      "cluster": "Tenecteplase",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Tenecteplase: what is it used for?",
+      "items": [
+        {
+          "short": "Acute ischaemic stroke",
+          "detail": "Within 4.5 h after CT excludes haemorrhage, or selected cases up to 9 h on imaging; single bolus 0.25 mg/kg, max 25 mg.",
+          "accept": [
+            "Stroke thrombolysis",
+            "Ischaemic stroke"
+          ]
+        },
+        {
+          "short": "STEMI when PCI unavailable",
+          "detail": "When primary PCI cannot occur within 120 minutes, e.g. rural or prehospital; give within 12 h of onset.",
+          "accept": [
+            "STEMI thrombolysis",
+            "ST-elevation MI",
+            "Fibrinolysis for STEMI"
+          ]
+        }
+      ],
+      "explanation": "Tenecteplase is a single-bolus fibrinolytic for acute ischaemic stroke and for STEMI without timely PCI, and the key safety step is excluding haemorrhage and other contraindications first.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/metalyse-25-mg",
+          "title": "Metalyse (25 mg)",
+          "quote": "Metalyse is used in adults to treat stroke caused by a blood clot in an artery of the brain (acute ischaemic stroke)."
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0009/1032669/ACI-Stroke-thrombolysis-clinical-practice-guide.pdf",
+          "title": "Intravenous thrombolysis for adult patients with acute ischaemic stroke",
+          "quote": "Dosage is 0.25 mg/kg with maximum dose of 25 mg"
+        },
+        {
+          "url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Specialised-Medication---Tenecteplase-for-Cardiac-Thrombolysis-Guideline.pdf?thn=0",
+          "title": "Tenecteplase for Cardiac Thrombolysis Guideline",
+          "quote": "Tenecteplase is used when timely access to PCI is not available. It must be given within 12 hours of the onset of chest pain."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Tenecteplase",
+      "source_checked": true
+    },
+    {
+      "id": "acetazolamide--reverse",
+      "group": "Neurology",
+      "cluster": "Acetazolamide",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Acetazolamide: what is it used for?",
+      "items": [
+        {
+          "short": "Idiopathic intracranial hypertension",
+          "detail": "First-line drug. It reduces CSF production, alongside weight loss.",
+          "accept": [
+            "IIH",
+            "Benign intracranial hypertension",
+            "Pseudotumour cerebri"
+          ]
+        },
+        {
+          "short": "Glaucoma / raised IOP",
+          "detail": "Includes: Acute angle-closure glaucoma; Raised IOP / chronic glaucoma (short-term)",
+          "accept": [
+            "Acute angle-closure glaucoma",
+            "AACG",
+            "Acute glaucoma",
+            "Angle-closure glaucoma",
+            "Raised IOP / chronic glaucoma (short-term)",
+            "Open-angle glaucoma"
+          ]
+        },
+        {
+          "short": "Altitude sickness prevention",
+          "detail": "Prophylaxis for acute mountain sickness during rapid ascent. Started before ascent.",
+          "accept": [
+            "Acute mountain sickness",
+            "AMS prophylaxis",
+            "High-altitude sickness"
+          ]
+        }
+      ],
+      "explanation": "Acetazolamide is a carbonic anhydrase inhibitor that reduces CSF and aqueous humour production, hence its use in IIH and acute angle-closure glaucoma.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.healthdirect.gov.au/medicines/brand/snomed/3590011000036108/diamox",
+          "title": "Diamox",
+          "quote": "chronic simple (open angle) glaucoma, secondary glaucoma and preoperatively in acute angle closure glaucoma"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2017/june/travelling-safely-to-places-at-high-altitude-under",
+          "title": "RACGP - Travelling safely to places at high altitude",
+          "quote": "Acetazolamide, commonly prescribed off-label in Australia to prevent AMS, is the only drug currently shown to facilitate acclimatisation."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/6bee72de-2902-48e8-a596-ea6b10695fe1/Papilledema-a-case-of-bilateral-blurred-vision-cau.aspx",
+          "title": "Papilledema: a case of bilateral blurred vision caused by idiopathic intracranial hypertension (AFP 2015)",
+          "quote": "oral acetazolamide  • weight reduction"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Acetazolamide",
+      "source_checked": true
+    },
+    {
+      "id": "gabapentin--reverse",
+      "group": "Neurology",
+      "cluster": "Gabapentin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Gabapentin: what is it used for?",
+      "items": [
+        {
+          "short": "Neuropathic pain",
+          "detail": "Includes: Painful diabetic peripheral neuropathy; Postherpetic neuralgia; Other neuropathic pain",
+          "accept": [
+            "Painful diabetic peripheral neuropathy",
+            "Diabetic neuropathic pain",
+            "Painful diabetic neuropathy",
+            "DPN pain",
+            "Postherpetic neuralgia",
+            "PHN"
+          ]
+        },
+        {
+          "short": "Focal seizures (adjunct)",
+          "detail": "Add-on therapy for partial-onset seizures with or without secondary generalisation.",
+          "accept": [
+            "Partial seizures",
+            "Epilepsy add-on",
+            "Focal epilepsy"
+          ]
+        }
+      ],
+      "explanation": "Gabapentin is mainly a neuropathic pain drug; reduce the dose in renal impairment and warn about sedation, dizziness and misuse potential.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.healthdirect.gov.au/medicines/brand/amt,1169311000168109/gabapentin-generic-health",
+          "title": "Gabapentin (Generic Health)",
+          "quote": "Gabapentin is indicated for the treatment of neuropathic pain."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/gabapentin-sandoz-capsules",
+          "title": "Gabapentin Sandoz",
+          "quote": "Gabapentin Sandoz is indicated for the treatment of partial seizures, including secondarily generalised tonic-clonic seizures, initially as add-on therapy"
+        },
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0006/896694/NSW-Medicines-Formulary-Gabapentinoids.pdf",
+          "title": "NSW Medicines Formulary Information 02/25",
+          "quote": "were conducted in diabetic neuropathy or postherpetic neuralgia"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Gabapentin",
+      "source_checked": true
+    },
+    {
+      "id": "dabigatran--reverse",
+      "group": "Neurology",
+      "cluster": "Dabigatran",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Dabigatran: what is it used for?",
+      "items": [
+        {
+          "short": "Stroke prevention in non-valvular AF",
+          "detail": "Long-term anticoagulation after ischaemic stroke/TIA or if CHA2DS2-VA indicates. Not for mechanical valves or moderate–severe mitral stenosis.",
+          "accept": [
+            "Non-valvular atrial fibrillation",
+            "AF anticoagulation",
+            "Stroke prevention in AF"
+          ]
+        },
+        {
+          "short": "Treatment of DVT/PE",
+          "detail": "Includes: Treatment of DVT/PE; Prevention of recurrent VTE",
+          "accept": [
+            "Venous thromboembolism treatment",
+            "DVT",
+            "Pulmonary embolism",
+            "VTE",
+            "Prevention of recurrent VTE",
+            "Secondary VTE prevention"
+          ]
+        },
+        {
+          "short": "VTE prophylaxis after hip/knee replacement",
+          "detail": "Short-term thromboprophylaxis after elective total hip or knee arthroplasty.",
+          "accept": [
+            "Post-arthroplasty prophylaxis",
+            "Orthopaedic VTE prophylaxis",
+            "Joint replacement thromboprophylaxis"
+          ]
+        }
+      ],
+      "explanation": "Dabigatran is a renally cleared direct thrombin inhibitor (reversed by idarucizumab) used for non-valvular AF and VTE, and is avoided if CrCl is below 30.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/pradaxa",
+          "title": "Pradaxa",
+          "quote": "prevent the formation of blood clots in the veins after knee or hip replacement surgery in adults"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/pradaxa",
+          "title": "Pradaxa",
+          "quote": "following treatment with a parenteral anticoagulant for at least 5 days"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/documents/82a0c0f4-89da-4a23-bfe0-a53300ff3cb1?cmiFormat=pdf",
+          "title": "PRADAXA Consumer Medicine Information (CMI) summary",
+          "quote": "reduce the risk of brain (stroke) and/or other body vessel obstruction by blood clot formation in adults with an abnormal heart beat rhythm"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Dabigatran",
+      "source_checked": true
+    },
+    {
+      "id": "levodopa--reverse",
+      "group": "Neurology",
+      "cluster": "Levodopa",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Levodopa: what is it used for?",
+      "items": [
+        {
+          "short": "Parkinson's disease",
+          "detail": "Includes: Parkinson's disease; Advanced PD with motor fluctuations",
+          "accept": [
+            "Parkinson's motor symptoms",
+            "PD",
+            "Idiopathic Parkinson's disease",
+            "Advanced PD with motor fluctuations",
+            "Wearing off",
+            "On-off fluctuations"
+          ]
+        },
+        {
+          "short": "Restless legs syndrome (intermittent)",
+          "detail": "For occasional symptoms only (less than once or twice a week). Daily use risks augmentation.",
+          "accept": [
+            "RLS",
+            "Willis-Ekbom disease"
+          ]
+        },
+        {
+          "short": "Parkinsonism (Parkinson's syndrome)",
+          "detail": "Licensed for Parkinson's syndrome. Atypical parkinsonism usually responds poorly, and a good response supports idiopathic PD.",
+          "accept": [
+            "Parkinson's syndrome",
+            "Secondary parkinsonism"
+          ]
+        }
+      ],
+      "explanation": "Levodopa is the most effective symptomatic treatment for Parkinson's and is combined with a peripheral decarboxylase inhibitor to cut nausea and raise CNS delivery.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/apo-levodopa-carbidopa",
+          "title": "APO-Levodopa/Carbidopa",
+          "quote": "carbidopa, an aromatic amino acid decarboxylase inhibitor, for the treatment of Parkinson's disease and syndrome"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2023/september/restless-legs-syndrome",
+          "title": "RACGP - AJGP Restless legs syndrome",
+          "quote": "is a reasonable option to treat intermittent RLS symptoms (ie symptoms occurring less than once or twice a week)"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Levodopa",
+      "source_checked": true
+    },
+    {
+      "id": "duloxetine--reverse",
+      "group": "Neurology",
+      "cluster": "Duloxetine",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Duloxetine: what is it used for?",
+      "items": [
+        {
+          "short": "Neuropathic pain",
+          "detail": "Includes: Painful diabetic peripheral neuropathy; Other neuropathic pain",
+          "accept": [
+            "Painful diabetic peripheral neuropathy",
+            "Diabetic neuropathic pain",
+            "Painful diabetic neuropathy",
+            "DPNP",
+            "Other neuropathic pain",
+            "Nerve pain"
+          ]
+        },
+        {
+          "short": "Major depressive disorder",
+          "detail": "SNRI antidepressant; useful when depression coexists with chronic pain.",
+          "accept": [
+            "Depression",
+            "MDD",
+            "Major depression"
+          ]
+        },
+        {
+          "short": "Generalised anxiety disorder",
+          "detail": "SNRI option alongside SSRIs, usually combined with CBT.",
+          "accept": [
+            "GAD",
+            "Anxiety disorder"
+          ]
+        },
+        {
+          "short": "Chronic musculoskeletal pain",
+          "detail": "Off-label; RACGP: consider for knee/hip osteoarthritis when other pain relief is inadequate.",
+          "accept": [
+            "Osteoarthritis pain",
+            "Chronic low back pain",
+            "Chronic MSK pain"
+          ]
+        }
+      ],
+      "explanation": "Duloxetine is an SNRI that treats both mood (depression, GAD) and pain (TGA-approved for painful diabetic neuropathy), so it suits patients who have both.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://nps.org.au/medical-info/medicine-finder/cymbalta-capsules",
+          "title": "Cymbalta - NPS MedicineWise",
+          "quote": "Cymbalta is indicated for the treatment of diabetic peripheral neuropathic pain (DPNP). Cymbalta is indicated for the treatment of generalised anxiety disorder (GAD)."
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/knee-and-hip-osteoarthritis/summary-plain-language",
+          "title": "RACGP - Summary: Plain language",
+          "quote": "Duloxetine could be considered for some people with knee and/or hip OA when other forms of pain relief are inadequate."
+        },
+        {
+          "url": "https://www.tga.gov.au/sites/default/files/auspar-duloxetine-120906.pdf",
+          "title": "Australian Public Assessment Report for Duloxetine",
+          "quote": "No antidepressant has an indication for treatment of somatic pain in Australia."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Duloxetine",
+      "source_checked": true
+    },
+    {
+      "id": "lamotrigine--reverse",
+      "group": "Neurology",
+      "cluster": "Lamotrigine",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Lamotrigine: what is it used for?",
+      "items": [
+        {
+          "short": "Epilepsy",
+          "detail": "Includes: Generalised epilepsy; Focal epilepsy",
+          "accept": [
+            "Generalised epilepsy",
+            "Generalised seizures",
+            "Epilepsy in women of childbearing age",
+            "Tonic-clonic seizures",
+            "Focal epilepsy",
+            "Partial seizures"
+          ]
+        },
+        {
+          "short": "Bipolar disorder maintenance",
+          "detail": "Mainly prevents depressive relapse. Not effective for acute mania.",
+          "accept": [
+            "Bipolar depression prevention",
+            "Bipolar maintenance",
+            "Mood stabiliser"
+          ]
+        },
+        {
+          "short": "Lennox-Gastaut syndrome",
+          "detail": "Used as adjunctive therapy in this childhood epilepsy syndrome.",
+          "accept": [
+            "LGS",
+            "Adjunct in Lennox-Gastaut"
+          ]
+        }
+      ],
+      "explanation": "Lamotrigine is a valproate-sparing choice for epilepsy in women who could become pregnant, but it must be titrated slowly to reduce the risk of SJS/TEN.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/lamictal",
+          "title": "Lamictal",
+          "quote": "for the treatment of epilepsy including partial or generalised seizures and Lennox-Gastaut syndrome."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/lamictal",
+          "title": "Lamictal",
+          "quote": "Lamictal is also used to help prevent depression in adults over 18 years of age with bipolar disorder."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Lamotrigine",
+      "source_checked": true
+    },
+    {
+      "id": "famciclovir--reverse",
+      "group": "Neurology",
+      "cluster": "Famciclovir",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Famciclovir: what is it used for?",
+      "items": [
+        {
+          "short": "Herpes zoster (shingles)",
+          "detail": "Start within 72 hours of rash onset (best within 48 h); reduces acute pain and complications.",
+          "accept": [
+            "Shingles",
+            "Zoster",
+            "HZ"
+          ]
+        },
+        {
+          "short": "Ramsay Hunt syndrome",
+          "detail": "Facial palsy with ear vesicles; start within 72 hours, usually with prednisolone.",
+          "accept": [
+            "Herpes zoster oticus",
+            "Zoster facial palsy"
+          ]
+        },
+        {
+          "short": "Herpes zoster ophthalmicus",
+          "detail": "Treat regardless of time since onset; arrange urgent ophthalmology review if the eye is involved.",
+          "accept": [
+            "Ophthalmic shingles",
+            "HZO"
+          ]
+        },
+        {
+          "short": "Genital herpes",
+          "detail": "Includes: Genital herpes episodes; Genital herpes suppression",
+          "accept": [
+            "Genital herpes episodes",
+            "Genital HSV",
+            "Recurrent genital herpes",
+            "Genital herpes suppression",
+            "Suppressive therapy for HSV",
+            "Herpes prophylaxis"
+          ]
+        },
+        {
+          "short": "Cold sores",
+          "detail": "Single 1500 mg dose for recurrent herpes labialis, taken at first tingle.",
+          "accept": [
+            "Herpes labialis",
+            "Oral herpes"
+          ]
+        }
+      ],
+      "explanation": "Famciclovir is an oral antiviral for HSV and VZV; for shingles and Ramsay Hunt it works best started within 72 hours.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.healthdirect.gov.au/medicines/brand/amt,14551000168109/famvir",
+          "title": "Famvir",
+          "quote": "Famvir is also indicated for suppression of recurrent genital herpes."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/apo-famciclovir-tablets",
+          "title": "APO-Famciclovir for Shingles",
+          "quote": "Treatment of herpes zoster infection in adult patients who commence therapy within 72 hours of the onset of rash."
+        },
+        {
+          "url": "https://www.nps.org.au/medicine-finder/famciclovir-mylan-cold-sore-relief",
+          "title": "Famciclovir Mylan Cold Sore Relief - NPS MedicineWise",
+          "quote": "The recommended dosage is 1500 mg as a single dose. Initiate therapy at the earliest sign or symptom of a cold sore"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Famciclovir",
+      "source_checked": true
+    },
+    {
+      "id": "valaciclovir--reverse",
+      "group": "Neurology",
+      "cluster": "Valaciclovir",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Valaciclovir: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Herpes zoster (shingles)",
+          "detail": "Start within 72 h of rash, or later if new lesions; always treat herpes zoster ophthalmicus.",
+          "accept": [
+            "Shingles",
+            "Zoster",
+            "HZO"
+          ]
+        },
+        {
+          "short": "Ramsay Hunt syndrome",
+          "detail": "Facial palsy with ear vesicles; treat within 72 h, usually with prednisolone.",
+          "accept": [
+            "Herpes zoster oticus",
+            "Zoster facial palsy"
+          ]
+        },
+        {
+          "short": "Genital herpes",
+          "detail": "Includes: First-episode genital herpes; Recurrent genital herpes",
+          "accept": [
+            "First-episode genital herpes",
+            "Primary genital herpes",
+            "Genital HSV first episode",
+            "Recurrent genital herpes",
+            "Suppressive therapy for genital herpes",
+            "Recurrent genital HSV"
+          ]
+        },
+        {
+          "short": "Herpes labialis",
+          "detail": "Cold sores; short high-dose course started at prodrome.",
+          "accept": [
+            "Cold sores",
+            "Oral herpes",
+            "HSV-1 lip lesions"
+          ]
+        },
+        {
+          "short": "CMV prophylaxis post-transplant",
+          "detail": "Used for CMV prevention in selected solid organ (e.g. renal) transplant recipients.",
+          "accept": [
+            "Cytomegalovirus prophylaxis",
+            "CMV prevention in transplant"
+          ]
+        }
+      ],
+      "explanation": "Valaciclovir is the oral prodrug of aciclovir for HSV and VZV infections. It is dosed less often than aciclovir and works best started early.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.nps.org.au/medicine-finder/valaciclovir-pfizer-tablets",
+          "title": "Valaciclovir Pfizer Tablets - Medicine",
+          "quote": "used for the treatment of genital herpes infection, shingles (infection zoster), ophthalmic zosters (shingles affecting the eye region), cold sores (herpes labialis)"
+        },
+        {
+          "url": "https://www.nps.org.au/australian-prescriber/articles/herpes-zoster-epidemiology-clinical-features-treatment-and-prevention",
+          "title": "Herpes zoster: epidemiology, clinical features, treatment and prevention - Australian Prescriber",
+          "quote": "They reduce the severity and duration of the illness if started within 72 hours of onset of the rash."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Valaciclovir",
+      "source_checked": true
+    },
+    {
+      "id": "pregabalin--reverse",
+      "group": "Neurology",
+      "cluster": "Pregabalin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Pregabalin: what is it used for?",
+      "items": [
+        {
+          "short": "Neuropathic pain",
+          "detail": "Includes: Painful diabetic neuropathy; Postherpetic neuralgia; Other neuropathic pain",
+          "accept": [
+            "Painful diabetic neuropathy",
+            "Diabetic peripheral neuropathic pain",
+            "Painful diabetic peripheral neuropathy",
+            "Postherpetic neuralgia",
+            "Post-shingles pain",
+            "PHN"
+          ]
+        },
+        {
+          "short": "Adjunct for focal seizures",
+          "detail": "Add-on therapy for focal seizures with or without secondary generalisation.",
+          "accept": [
+            "Partial seizures add-on",
+            "Adjunctive epilepsy treatment"
+          ]
+        }
+      ],
+      "explanation": "Pregabalin is a first-line neuropathic pain drug (diabetic neuropathy, postherpetic neuralgia) dosed according to renal function, with sedation and misuse risk.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://nps.org.au/medical-info/medicine-finder/lyrica-capsules",
+          "title": "Lyrica - NPS MedicineWise",
+          "quote": "Lyrica (pregabalin) is indicated as adjunctive therapy in adults with partial seizures with or without secondary generalisation."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/lyrica",
+          "title": "Lyrica",
+          "quote": "LYRICA is used to treat neuropathic pain, which is pain caused by an abnormality of, or damage to, the nerves."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Pregabalin",
+      "source_checked": true
+    },
+    {
+      "id": "sodium-valproate--reverse",
+      "group": "Neurology",
+      "cluster": "Sodium valproate",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Sodium valproate: what is it used for?",
+      "items": [
+        {
+          "short": "Epilepsy",
+          "detail": "Includes: Generalised epilepsy; Focal epilepsy",
+          "accept": [
+            "Generalised epilepsy",
+            "Idiopathic generalised epilepsy",
+            "Juvenile myoclonic epilepsy",
+            "Absence seizures",
+            "Focal epilepsy",
+            "Partial seizures"
+          ]
+        },
+        {
+          "short": "Benzodiazepine-refractory status epilepticus",
+          "detail": "IV second-line agent after two benzodiazepine doses, alongside levetiracetam or phenytoin.",
+          "accept": [
+            "Established status epilepticus",
+            "Second-line status epilepticus"
+          ]
+        },
+        {
+          "short": "Acute mania",
+          "detail": "Includes: Acute mania; Bipolar maintenance",
+          "accept": [
+            "Bipolar mania",
+            "Manic episode",
+            "Bipolar maintenance",
+            "Bipolar disorder prophylaxis",
+            "Mood stabiliser maintenance"
+          ]
+        },
+        {
+          "short": "Migraine prophylaxis",
+          "detail": "Second-line preventive option; avoid in women who could become pregnant.",
+          "accept": [
+            "Migraine prevention"
+          ]
+        }
+      ],
+      "explanation": "Valproate is a broad-spectrum antiseizure drug and mood stabiliser, but it is highly teratogenic, so avoid it in girls and women of childbearing potential unless there is no alternative and effective contraception is used.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.tga.gov.au/sites/default/files/2024-11/FOI%205351.pdf",
+          "title": "Advisory Committee on Medicines Minutes Item 3.01",
+          "quote": "Sole or adjuvant therapy in partial (focal) epilepsy"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/sodium-valproate-sandoz",
+          "title": "Sodium Valproate Sandoz",
+          "quote": "Sodium Valproate Sandoz is used to treat epilepsy in adults and children and mania in adults."
+        },
+        {
+          "url": "https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/status-epilepticus",
+          "title": "Status epilepticus",
+          "quote": "Commonly used second-line agents include Levetiracetam, Phenytoin, Phenobarbitone and Sodium Valproate"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Sodium valproate",
+      "source_checked": true
+    }
+  ]
+}

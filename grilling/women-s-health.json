@@ -1,0 +1,4574 @@
+{
+  "group": "Women's health",
+  "cards": [
+    {
+      "id": "breast-cancer-risk--family-history-high-risk-red-flags",
+      "group": "Women's health",
+      "cluster": "Breast cancer risk",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What features of a family history suggest a woman is at potentially high risk of hereditary breast cancer?",
+      "items": [
+        {
+          "short": "Known BRCA/high-risk mutation",
+          "detail": "Any relative with a confirmed pathogenic variant (BRCA1, BRCA2, TP53, PALB2) means cascade testing is offered.",
+          "accept": [
+            "relative with a BRCA mutation",
+            "known pathogenic variant in the family",
+            "family member carries BRCA1 or BRCA2",
+            "known gene mutation in a relative",
+            "TP53 or PALB2 mutation in the family"
+          ]
+        },
+        {
+          "short": "Early-onset breast cancer",
+          "detail": "Relative diagnosed young, especially before 40 (eviQ high-risk feature).",
+          "accept": [
+            "breast cancer at a young age",
+            "relative diagnosed before 40",
+            "young age at diagnosis",
+            "early-age breast cancer"
+          ]
+        },
+        {
+          "short": "Multiple relatives, same side",
+          "detail": "Three or more first- or second-degree relatives on one side with breast/ovarian cancer, or two plus another high-risk feature.",
+          "accept": [
+            "several affected relatives on the same side",
+            "three or more relatives with breast or ovarian cancer",
+            "multiple affected relatives on one side of the family",
+            "lots of family members with breast cancer on one side"
+          ]
+        },
+        {
+          "short": "Ovarian cancer in family",
+          "detail": "Any epithelial ovarian, fallopian tube or peritoneal cancer, or breast and ovarian cancer in the same woman.",
+          "accept": [
+            "relative with ovarian cancer",
+            "family history of ovarian cancer",
+            "fallopian tube or peritoneal cancer in a relative",
+            "breast and ovarian cancer in the same woman"
+          ]
+        },
+        {
+          "short": "Bilateral breast cancer",
+          "detail": "Bilateral disease in a relative suggests germline predisposition.",
+          "accept": [
+            "breast cancer in both breasts",
+            "relative with bilateral disease",
+            "cancer in both breasts"
+          ]
+        },
+        {
+          "short": "Male breast cancer",
+          "detail": "Strongly associated with BRCA2.",
+          "accept": [
+            "breast cancer in a male relative",
+            "a man in the family with breast cancer",
+            "breast cancer in men"
+          ]
+        },
+        {
+          "short": "Ashkenazi Jewish ancestry",
+          "detail": "About 1 in 40 carry one of three founder BRCA mutations.",
+          "accept": [
+            "Ashkenazi Jewish background",
+            "Ashkenazi heritage",
+            "Ashkenazi descent"
+          ]
+        },
+        {
+          "short": "Associated cancers (e.g. sarcoma)",
+          "detail": "Breast cancer at 45 or younger plus sarcoma, brain or adrenal tumours suggests Li-Fraumeni (TP53).",
+          "accept": [
+            "sarcoma, brain or adrenal tumours in the family",
+            "Li-Fraumeni-type cancers",
+            "other associated cancers like sarcoma",
+            "TP53-associated cancers",
+            "Li-Fraumeni syndrome features"
+          ]
+        }
+      ],
+      "explanation": "Think young, multiple, bilateral, ovarian, male and Jewish. These features place a woman in Cancer Australia/eviQ Category 3 (under 1% of women) and warrant familial cancer clinic referral for genetic counselling ± testing.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "breast-cancer-risk--brca-associated-cancers",
+      "group": "Women's health",
+      "cluster": "Breast cancer risk",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Which cancers are BRCA1 and BRCA2 mutation carriers at increased risk of?",
+      "items": [
+        {
+          "short": "Breast cancer",
+          "detail": "Lifetime risk about 60–70%. BRCA1 tumours are often triple-negative and occur young.",
+          "accept": [
+            "breast",
+            "female breast cancer"
+          ]
+        },
+        {
+          "short": "Ovarian cancer",
+          "detail": "Lifetime risk about 40–45% for BRCA1 and 15–20% for BRCA2. Usually high-grade serous.",
+          "accept": [
+            "Ovarian/tubal/peritoneal cancer",
+            "ovarian, tubal or peritoneal cancer",
+            "fallopian tube cancer",
+            "primary peritoneal cancer",
+            "high-grade serous ovarian cancer"
+          ]
+        },
+        {
+          "short": "Male breast cancer",
+          "detail": "Mainly BRCA2, with lifetime risk of about 5–9%.",
+          "accept": [
+            "breast cancer in men",
+            "breast cancer in males"
+          ]
+        },
+        {
+          "short": "Prostate cancer",
+          "detail": "Especially BRCA2, which causes earlier and more aggressive disease.",
+          "accept": [
+            "prostate",
+            "cancer of the prostate"
+          ]
+        },
+        {
+          "short": "Pancreatic cancer",
+          "detail": "Increased mainly with BRCA2.",
+          "accept": [
+            "pancreas",
+            "pancreatic adenocarcinoma",
+            "cancer of the pancreas"
+          ]
+        },
+        {
+          "short": "Melanoma",
+          "detail": "Modest increase with BRCA2.",
+          "accept": [
+            "malignant melanoma",
+            "skin melanoma"
+          ]
+        }
+      ],
+      "explanation": "BRCA1 mainly means breast plus high ovarian risk. BRCA2 spreads more widely: breast, ovarian, male breast, prostate and pancreas. Autosomal dominant inheritance means each child has a 50% chance, and men can carry and transmit it.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "breast-cancer-risk--brca-carrier-management",
+      "group": "Women's health",
+      "cluster": "Breast cancer risk",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 30-year-old woman is found to carry a BRCA1 pathogenic variant. Outline her management: referral, breast surveillance, risk-reducing surgical options, the role of ovarian screening and of hormonal risk reduction, and what to offer her relatives.",
+      "items": [
+        {
+          "short": "Familial cancer clinic referral",
+          "detail": "Specialist genetic counselling and a multidisciplinary plan, including psychological support.",
+          "accept": [
+            "refer to genetics",
+            "genetic counselling",
+            "refer to a familial cancer service",
+            "clinical genetics referral"
+          ]
+        },
+        {
+          "short": "Annual breast MRI",
+          "detail": "From about age 25–30 to 50, plus annual mammography from about 30–35. Mammography ± ultrasound continues after 50.",
+          "accept": [
+            "yearly MRI",
+            "MRI surveillance every year",
+            "annual MRI screening",
+            "yearly breast MRI"
+          ]
+        },
+        {
+          "short": "Risk-reducing salpingo-oophorectomy",
+          "detail": "Bilateral, by 35–40 for BRCA1 (40–45 for BRCA2) once childbearing is complete. Reduces ovarian cancer risk by about 80–95%.",
+          "accept": [
+            "remove tubes and ovaries",
+            "BSO",
+            "RRSO",
+            "prophylactic bilateral salpingo-oophorectomy",
+            "removal of ovaries and fallopian tubes"
+          ]
+        },
+        {
+          "short": "Risk-reducing mastectomy option",
+          "detail": "Bilateral, reduces breast cancer risk by about 90–95%. Discuss reconstruction.",
+          "accept": [
+            "prophylactic mastectomy",
+            "bilateral mastectomy",
+            "offer double mastectomy",
+            "risk-reducing mastectomy"
+          ]
+        },
+        {
+          "short": "No ovarian screening",
+          "detail": "CA-125 and transvaginal ultrasound do not reduce ovarian cancer mortality and are not recommended.",
+          "accept": [
+            "CA-125 and ultrasound screening not recommended",
+            "ovarian cancer screening doesn't work",
+            "don't screen for ovarian cancer",
+            "no CA-125 or transvaginal ultrasound screening"
+          ]
+        },
+        {
+          "short": "Consider combined OCP",
+          "detail": "Lowers ovarian cancer risk until risk-reducing salpingo-oophorectomy.",
+          "accept": [
+            "combined oral contraceptive",
+            "COC",
+            "combined pill",
+            "the pill reduces ovarian cancer risk"
+          ]
+        },
+        {
+          "short": "Cascade testing of relatives",
+          "detail": "Offer predictive testing to first-degree relatives of both sexes. 50% inheritance risk.",
+          "accept": [
+            "test family members",
+            "predictive testing for relatives",
+            "offer testing to first-degree relatives",
+            "cascade screening"
+          ]
+        }
+      ],
+      "explanation": "The plan is intensive MRI-based breast surveillance, risk-reducing surgery once childbearing is complete (BSO is the priority because ovarian cancer cannot be screened), and family cascade testing. Chemoprevention (tamoxifen) may be discussed, but evidence in BRCA1 carriers is weaker.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "breast-cancer-risk--breastscreen-australia-program",
+      "group": "Women's health",
+      "cluster": "Breast cancer risk",
+      "kind": "condition",
+      "yield": "high",
+      "question": "For the BreastScreen Australia program, state the screening test and interval, which women are actively invited, which other age groups may attend, and which women it is suitable for.",
+      "items": [
+        {
+          "short": "2-yearly screening mammogram",
+          "detail": "Free and requires no GP referral.",
+          "accept": [
+            "mammogram every two years",
+            "biennial mammography",
+            "free mammogram every 2 years",
+            "two-yearly mammogram"
+          ]
+        },
+        {
+          "short": "Women 50–74 actively invited",
+          "detail": "Target age group, where mortality benefit is greatest.",
+          "accept": [
+            "invites women aged 50 to 74",
+            "target age 50 to 74",
+            "women 50 to 74 are invited"
+          ]
+        },
+        {
+          "short": "Eligible 40–49 and 75+",
+          "detail": "Can attend but are not invited. Benefit is less certain, so discuss.",
+          "accept": [
+            "women 40 to 49 and over 75 can attend",
+            "eligible from 40 but not invited",
+            "over 75s can still attend but aren't invited"
+          ]
+        },
+        {
+          "short": "Asymptomatic women only",
+          "detail": "A breast lump or other symptoms need diagnostic triple assessment, not screening.",
+          "accept": [
+            "only for women without symptoms",
+            "not for women with a lump",
+            "symptomatic women need diagnostic assessment",
+            "no symptoms"
+          ]
+        }
+      ],
+      "explanation": "Screening is free 2-yearly mammography targeting women 50–74. Symptomatic women bypass screening and go straight to triple assessment: clinical examination, imaging (mammogram ± ultrasound) and biopsy.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "breast-cancer-risk--screening-by-familial-risk-category",
+      "group": "Women's health",
+      "cluster": "Breast cancer risk",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What breast screening is advised for a woman in familial risk category 1 (average or slightly above average risk), category 2 (moderately increased risk) and category 3 (potentially high risk)?",
+      "items": [
+        {
+          "short": "Category 1: BreastScreen",
+          "detail": "Average or slightly above average risk (over 95% of women). 2-yearly mammography from 50–74.",
+          "accept": [
+            "average risk: routine BreastScreen",
+            "category 1: two-yearly mammogram from 50",
+            "average-risk women use the normal screening program"
+          ]
+        },
+        {
+          "short": "Category 2: earlier mammography",
+          "detail": "Moderately increased risk, e.g. one first-degree relative under 50. Mammogram every 1–2 years from 40, then BreastScreen.",
+          "accept": [
+            "moderate risk: mammogram from 40",
+            "category 2: annual or two-yearly mammograms from age 40",
+            "moderate risk start screening at 40"
+          ]
+        },
+        {
+          "short": "Category 3: specialist referral",
+          "detail": "Potentially high risk. Familial cancer clinic, genetic testing, and annual MRI-based surveillance from a young age.",
+          "accept": [
+            "high risk: refer to familial cancer clinic",
+            "category 3: genetics referral",
+            "high risk: specialist referral for genetic testing and MRI"
+          ]
+        }
+      ],
+      "explanation": "Cancer Australia/eviQ triage family history into three categories that set screening intensity. Use the eviQ/iPrevent tools to estimate risk, and remember that most women with a single older relative remain in Category 1.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "combined-oral-contraceptive--coc-absolute-contraindications",
+      "group": "Women's health",
+      "cluster": "Combined oral contraceptive",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the absolute contraindications (MEC category 4) to the combined oral contraceptive pill?",
+      "items": [
+        {
+          "short": "Migraine with aura",
+          "detail": "Oestrogen plus aura greatly increases ischaemic stroke risk; any history of aura counts.",
+          "accept": [
+            "focal migraine",
+            "migraine with neurological aura",
+            "classical migraine"
+          ]
+        },
+        {
+          "short": "Current or past VTE",
+          "detail": "Includes DVT/PE history; oestrogen is prothrombotic.",
+          "accept": [
+            "history of DVT or PE",
+            "previous clot",
+            "history of venous thromboembolism",
+            "previous blood clot in the legs or lungs"
+          ]
+        },
+        {
+          "short": "Known thrombogenic mutation",
+          "detail": "E.g. factor V Leiden, prothrombin mutation, protein C/S or antithrombin deficiency, antiphospholipid antibodies.",
+          "accept": [
+            "known thrombophilia",
+            "factor V Leiden",
+            "inherited clotting disorder",
+            "antiphospholipid syndrome"
+          ]
+        },
+        {
+          "short": "Heavy smoker over 35",
+          "detail": "Arterial risk: MI and stroke rise sharply with age and smoking.",
+          "accept": [
+            "Smoker aged ≥35 (≥15/day)",
+            "smoker aged 35 or over smoking 15 or more a day",
+            "over 35 and smoking 15 cigarettes a day",
+            "smoking 15 or more a day over age 35"
+          ]
+        },
+        {
+          "short": "BP ≥160/100",
+          "detail": "Severe hypertension, or hypertension with vascular disease.",
+          "accept": [
+            "severe hypertension",
+            "blood pressure 160 over 100 or more",
+            "systolic 160 or diastolic 100 or higher"
+          ]
+        },
+        {
+          "short": "IHD, stroke or vascular disease",
+          "detail": "Current or past arterial disease, including peripheral vascular disease.",
+          "accept": [
+            "ischaemic heart disease or stroke",
+            "history of MI or stroke",
+            "arterial disease",
+            "cardiovascular disease"
+          ]
+        },
+        {
+          "short": "Current breast cancer",
+          "detail": "Hormone-sensitive tumour; MEC 4 while current.",
+          "accept": [
+            "active breast cancer",
+            "breast cancer now"
+          ]
+        },
+        {
+          "short": "Breastfeeding <6 weeks postpartum",
+          "detail": "UKMEC 4. Non-breastfeeding <21 days postpartum is UKMEC 3 (WHO MEC 4) because of VTE risk.",
+          "accept": [
+            "less than six weeks postpartum and breastfeeding",
+            "breastfeeding in the first six weeks after birth",
+            "breastfeeding under 6 weeks post delivery"
+          ]
+        }
+      ],
+      "explanation": "Think of contraindications as thrombosis (VTE/thrombophilia/early postpartum), arterial disease (aura, smoking ≥35, severe HTN, IHD/stroke), and hormone-sensitive cancer. Others include major surgery with prolonged immobilisation, decompensated cirrhosis/liver tumours and complicated valvular heart disease.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "combined-oral-contraceptive--coc-missed-pill-rule",
+      "group": "Women's health",
+      "cluster": "Combined oral contraceptive",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A woman is more than 24 hours late taking an active COC pill. What do you advise?",
+      "items": [
+        {
+          "short": "Take the missed pill now",
+          "detail": "Take the most recent missed pill ASAP, even if two pills in one day; discard any others missed.",
+          "accept": [
+            "take the last missed pill as soon as possible",
+            "take it straight away even if two in one day",
+            "take the most recent missed pill"
+          ]
+        },
+        {
+          "short": "Continue the rest of the pack",
+          "detail": "Keep taking remaining active pills at the usual time.",
+          "accept": [
+            "keep taking pills at the usual time",
+            "carry on with the pack",
+            "continue remaining active pills"
+          ]
+        },
+        {
+          "short": "Condoms or abstain 7 days",
+          "detail": "The 7-day rule: 7 consecutive active pills are needed to suppress ovulation reliably.",
+          "accept": [
+            "use backup contraception for 7 days",
+            "7-day rule",
+            "extra precautions for seven days",
+            "barrier contraception for a week"
+          ]
+        },
+        {
+          "short": "Skip inactive pills if in last week",
+          "detail": "If fewer than 7 active pills remain, go straight to active pills of the next pack.",
+          "accept": [
+            "skip the sugar pills",
+            "skip the placebo pills",
+            "go straight to the next pack",
+            "omit the hormone-free interval",
+            "start the next pack without a break"
+          ]
+        },
+        {
+          "short": "Consider emergency contraception if first week",
+          "detail": "If missed in week 1 and unprotected sex in the preceding 7 days, including the hormone-free interval.",
+          "accept": [
+            "emergency contraception if unprotected sex in the previous week",
+            "morning-after pill if missed in week one",
+            "consider EC",
+            "consider the emergency pill"
+          ]
+        }
+      ],
+      "explanation": "A pill is 'missed' when more than 24 hours late (more than 48 hours since the last pill). Most risk comes from lengthening the hormone-free interval. That is why week 1 misses may need emergency contraception and week 3 misses mean skipping the inactive pills.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "combined-oral-contraceptive--coc-vte-risk",
+      "group": "Women's health",
+      "cluster": "Combined oral contraceptive",
+      "kind": "medication",
+      "yield": "high",
+      "question": "When counselling about VTE risk on the COC, give the approximate annual risk per 10,000 women for non-users, for levonorgestrel/norethisterone COC users and for users of COCs with other progestogens. How does this compare with pregnancy and postpartum, and when on the COC is the risk highest?",
+      "items": [
+        {
+          "short": "Non-users ~2 per 10,000/year",
+          "detail": "Baseline background risk in non-pregnant women not using hormones.",
+          "accept": [
+            "baseline about 2 in 10,000 a year",
+            "background risk 2 per 10,000 women per year",
+            "non-pill users 2 in 10,000"
+          ]
+        },
+        {
+          "short": "Levonorgestrel/norethisterone COC ~5–7 per 10,000",
+          "detail": "Lowest-risk COCs; preferred first-line formulations.",
+          "accept": [
+            "levonorgestrel pill about 5 to 7 in 10,000",
+            "norethisterone pill 5 to 7 per 10,000",
+            "second-generation pills 5 to 7 per 10,000",
+            "lowest-risk pills about 5 to 7 per 10,000"
+          ]
+        },
+        {
+          "short": "Drospirenone/desogestrel/gestodene/cyproterone ~9–12 per 10,000",
+          "detail": "Roughly double the risk of levonorgestrel-containing pills.",
+          "accept": [
+            "newer progestogen pills 9 to 12 per 10,000",
+            "third and fourth generation pills 9 to 12 in 10,000",
+            "drospirenone pills about 9 to 12 per 10,000",
+            "about double the levonorgestrel pill risk"
+          ]
+        },
+        {
+          "short": "Pregnancy and postpartum much higher",
+          "detail": "Pregnancy ~29 per 10,000; postpartum risk is higher still. COC risk stays below pregnancy.",
+          "accept": [
+            "pregnancy about 29 per 10,000",
+            "risk is higher in pregnancy than on the pill",
+            "pill risk is lower than pregnancy"
+          ]
+        },
+        {
+          "short": "Highest in first year",
+          "detail": "Risk is greatest in the first months of starting or restarting after a ≥4-week break.",
+          "accept": [
+            "risk greatest when starting",
+            "highest in the first few months",
+            "highest risk when restarting after a break",
+            "risk highest early on"
+          ]
+        }
+      ],
+      "explanation": "The COC roughly doubles to quadruples VTE risk, but the absolute risk is small and lower than pregnancy. Levonorgestrel-containing pills carry the lowest risk. Risk is compounded by obesity, age, smoking, immobility and thrombophilia.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "combined-oral-contraceptive--coc-drug-interactions",
+      "group": "Women's health",
+      "cluster": "Combined oral contraceptive",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are the important drug interactions of the combined oral contraceptive?",
+      "items": [
+        {
+          "short": "Enzyme-inducing antiepileptics",
+          "detail": "Carbamazepine, phenytoin, phenobarbital, oxcarbazepine, topiramate ≥200 mg reduce contraceptive efficacy.",
+          "accept": [
+            "enzyme-inducing anticonvulsants",
+            "carbamazepine and phenytoin",
+            "liver enzyme-inducing epilepsy drugs",
+            "antiepileptics like carbamazepine"
+          ]
+        },
+        {
+          "short": "Rifampicin and rifabutin",
+          "detail": "Potent CYP3A4 inducers; efficacy reduced for up to 28 days after stopping.",
+          "accept": [
+            "rifamycins",
+            "rifampicin",
+            "TB antibiotics like rifampicin"
+          ]
+        },
+        {
+          "short": "St John's wort",
+          "detail": "Over-the-counter enzyme inducer; often missed in history.",
+          "accept": [
+            "SJW",
+            "Hypericum",
+            "herbal St John's wort"
+          ]
+        },
+        {
+          "short": "Some antiretrovirals",
+          "detail": "E.g. efavirenz and ritonavir-boosted regimens alter hormone levels.",
+          "accept": [
+            "HIV medications",
+            "efavirenz",
+            "ritonavir-boosted protease inhibitors",
+            "antiretroviral therapy"
+          ]
+        },
+        {
+          "short": "Lamotrigine",
+          "detail": "Oestrogen lowers lamotrigine levels, risking seizures; levels rise in the hormone-free week.",
+          "accept": [
+            "oestrogen lowers lamotrigine levels",
+            "lamotrigine levels drop on the pill"
+          ]
+        },
+        {
+          "short": "Ulipristal",
+          "detail": "Progestogen and ulipristal antagonise each other; delay restarting COC 5 days after ulipristal.",
+          "accept": [
+            "ellaOne",
+            "ulipristal acetate",
+            "UPA emergency contraception"
+          ]
+        }
+      ],
+      "explanation": "With enzyme inducers, advise an IUD or DMPA, which are unaffected. Non-enzyme-inducing antibiotics such as amoxicillin are no longer thought to reduce COC efficacy, so no extra precautions are needed.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "long-acting-reversible-contraception--larc-duration",
+      "group": "Women's health",
+      "cluster": "Long-acting reversible contraception",
+      "kind": "medication",
+      "yield": "high",
+      "question": "In Australia, for how long is each of these effective: the etonogestrel implant, the 52 mg LNG-IUD, the 19.5 mg LNG-IUD, the copper IUD and DMPA injection?",
+      "items": [
+        {
+          "short": "Etonogestrel implant: 3 years",
+          "detail": "Implanon NXT, subdermal in the inner upper arm.",
+          "accept": [
+            "Implanon lasts 3 years",
+            "the rod is good for three years",
+            "implant three years"
+          ]
+        },
+        {
+          "short": "LNG-IUD 52 mg: 8 years",
+          "detail": "Mirena, for contraception. Replace at 5 years if used for heavy menstrual bleeding or HRT endometrial protection.",
+          "accept": [
+            "Mirena 8 years",
+            "Mirena lasts eight years",
+            "52 mg levonorgestrel IUD eight years"
+          ]
+        },
+        {
+          "short": "LNG-IUD 19.5 mg: 5 years",
+          "detail": "Kyleena; smaller device with lower hormone dose.",
+          "accept": [
+            "Kyleena 5 years",
+            "Kyleena five years",
+            "19.5 mg levonorgestrel IUD five years"
+          ]
+        },
+        {
+          "short": "Copper IUD: 5–10 years",
+          "detail": "5 years for Load 375; 10 years for TT380. If inserted at age ≥40, can stay until menopause.",
+          "accept": [
+            "copper coil 5 to 10 years",
+            "non-hormonal IUD 5 to 10 years",
+            "Load 375 five years, TT380 ten years"
+          ]
+        },
+        {
+          "short": "DMPA: every 12 weeks",
+          "detail": "Depot medroxyprogesterone 150 mg IM; strictly not a LARC by some definitions, as it needs repeat visits.",
+          "accept": [
+            "Depo-Provera every 3 months",
+            "depot injection every 12 weeks",
+            "Depo every three months",
+            "medroxyprogesterone injection 12-weekly"
+          ]
+        }
+      ],
+      "explanation": "LARC durations are a favourite grilling point. Remember 3 years for the implant, up to 8 years for Mirena contraception (5 years for HMB/HRT), and 5–10 years for copper. DMPA requires 12-weekly injections.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "long-acting-reversible-contraception--larc-efficacy",
+      "group": "Women's health",
+      "cluster": "Long-acting reversible contraception",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are the approximate typical-use failure rates of the implant, LNG-IUD, copper IUD, DMPA, COC/POP and male condom?",
+      "items": [
+        {
+          "short": "Implant ~0.05%",
+          "detail": "Most effective reversible method; no user-dependent failure.",
+          "accept": [
+            "implant 0.05 percent",
+            "implant about 1 in 2000",
+            "implant failure about 5 in 10,000"
+          ]
+        },
+        {
+          "short": "LNG-IUD ~0.2%",
+          "detail": "Fit-and-forget; comparable to sterilisation.",
+          "accept": [
+            "Mirena 0.2 percent",
+            "hormonal IUD 2 in 1000",
+            "LNG-IUD 1 in 500"
+          ]
+        },
+        {
+          "short": "Copper IUD ~0.8%",
+          "detail": "Highly effective, hormone-free option.",
+          "accept": [
+            "copper coil 0.8 percent",
+            "copper IUD about 8 in 1000"
+          ]
+        },
+        {
+          "short": "DMPA ~4%",
+          "detail": "Typical-use failure from late injections; perfect use ~0.2%.",
+          "accept": [
+            "Depo 4 percent",
+            "injection about 4 percent",
+            "depot about 4 in 100"
+          ]
+        },
+        {
+          "short": "COC/POP ~7%",
+          "detail": "User-dependent; missed pills, vomiting and interactions.",
+          "accept": [
+            "the pill 7 percent",
+            "oral contraceptives 7 in 100",
+            "pill about 7 percent typical use"
+          ]
+        },
+        {
+          "short": "Male condom ~13%",
+          "detail": "Least effective of these, but the only one protecting against STIs.",
+          "accept": [
+            "condoms 13 percent",
+            "condom about 13 in 100",
+            "condoms roughly 1 in 8"
+          ]
+        }
+      ],
+      "explanation": "LARCs (implant and IUDs) have failure rates under 1% regardless of user behaviour. That is why they are recommended first-line for most women, including adolescents and nulliparous women.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "long-acting-reversible-contraception--implant-adverse-effects",
+      "group": "Women's health",
+      "cluster": "Long-acting reversible contraception",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the adverse effects of the etonogestrel implant?",
+      "items": [
+        {
+          "short": "Unpredictable bleeding",
+          "detail": "Commonest reason for removal; about 1 in 5 have frequent or prolonged bleeding.",
+          "accept": [
+            "irregular bleeding",
+            "erratic bleeding",
+            "frequent or prolonged bleeding",
+            "breakthrough bleeding"
+          ]
+        },
+        {
+          "short": "Amenorrhoea",
+          "detail": "About 1 in 5 women; reassure that it is not harmful.",
+          "accept": [
+            "no periods",
+            "periods stop",
+            "absent periods"
+          ]
+        },
+        {
+          "short": "Acne",
+          "detail": "May worsen or improve.",
+          "accept": [
+            "pimples",
+            "acne changes",
+            "worsening acne"
+          ]
+        },
+        {
+          "short": "Mood change and headache",
+          "detail": "Progestogenic effects; reported but causation unclear.",
+          "accept": [
+            "mood swings and headaches",
+            "low mood and headaches",
+            "mood changes, headaches"
+          ]
+        },
+        {
+          "short": "Insertion/removal complications",
+          "detail": "Bruising, infection, deep insertion, migration, nerve injury; difficult removal if impalpable.",
+          "accept": [
+            "complications of insertion or removal",
+            "procedure-related complications",
+            "difficult removal or impalpable implant",
+            "bruising or infection at the insertion site",
+            "implant migration or nerve injury"
+          ]
+        }
+      ],
+      "explanation": "Bleeding pattern change is the key counselling point and the main cause of early removal. Return to fertility is rapid after removal, and bone density is not affected.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "long-acting-reversible-contraception--iud-risks",
+      "group": "Women's health",
+      "cluster": "Long-acting reversible contraception",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What risks do you counsel about when consenting a patient for an intrauterine device?",
+      "items": [
+        {
+          "short": "Uterine perforation",
+          "detail": "About 1 in 1000; higher if breastfeeding or within 36 weeks postpartum.",
+          "accept": [
+            "perforation",
+            "perforating the uterus",
+            "perforated uterus",
+            "uterine perf"
+          ]
+        },
+        {
+          "short": "Expulsion",
+          "detail": "About 1 in 20, mostly in the first year; teach a thread check.",
+          "accept": [
+            "IUD falling out",
+            "device coming out",
+            "coil being expelled",
+            "IUD expelled"
+          ]
+        },
+        {
+          "short": "Pelvic infection",
+          "detail": "Small increased risk only in the first 20 days after insertion; screen for chlamydia/gonorrhoea.",
+          "accept": [
+            "PID",
+            "pelvic inflammatory disease",
+            "infection after insertion",
+            "pelvic infection risk"
+          ]
+        },
+        {
+          "short": "Ectopic pregnancy if it fails",
+          "detail": "Absolute ectopic risk is lower than no contraception, but any pregnancy must be excluded as ectopic.",
+          "accept": [
+            "ectopic",
+            "ectopic risk if pregnant",
+            "any pregnancy with an IUD could be ectopic",
+            "higher proportion of ectopics if it fails"
+          ]
+        },
+        {
+          "short": "Bleeding changes",
+          "detail": "Copper: heavier, more painful periods. LNG-IUD: initial spotting, then often light periods or amenorrhoea.",
+          "accept": [
+            "changes to periods",
+            "menstrual changes",
+            "heavier periods with copper",
+            "irregular bleeding or spotting",
+            "altered bleeding pattern"
+          ]
+        },
+        {
+          "short": "Insertion pain or vasovagal",
+          "detail": "Cramping during insertion; vasovagal reaction possible, especially with cervical instrumentation.",
+          "accept": [
+            "pain on insertion",
+            "cramping during insertion",
+            "fainting during insertion",
+            "vasovagal reaction",
+            "painful procedure"
+          ]
+        }
+      ],
+      "explanation": "IUD consent centres on perforation (1/1000), expulsion (1/20) and infection (first 3 weeks only). The LNG-IUD often lightens periods and treats heavy menstrual bleeding, whereas copper can worsen them.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "long-acting-reversible-contraception--dmpa-adverse-effects",
+      "group": "Women's health",
+      "cluster": "Long-acting reversible contraception",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the adverse effects of depot medroxyprogesterone acetate (DMPA)?",
+      "items": [
+        {
+          "short": "Delayed return of fertility",
+          "detail": "Can take up to 12–18 months after the last injection; avoid if pregnancy desired soon.",
+          "accept": [
+            "slow return to fertility",
+            "delayed fertility",
+            "takes a while to get pregnant after stopping",
+            "fertility can take up to 18 months to return"
+          ]
+        },
+        {
+          "short": "Reduced bone mineral density",
+          "detail": "Largely reversible after stopping; caution in under-18s and women with osteoporosis risk factors.",
+          "accept": [
+            "bone loss",
+            "reduced bone density",
+            "decreased BMD",
+            "osteoporosis risk",
+            "osteopenia"
+          ]
+        },
+        {
+          "short": "Weight gain",
+          "detail": "Most notable of the progestogen methods, particularly in adolescents with obesity.",
+          "accept": [
+            "gaining weight",
+            "increased weight",
+            "putting on weight"
+          ]
+        },
+        {
+          "short": "Irregular bleeding then amenorrhoea",
+          "detail": "Around half are amenorrhoeic by one year.",
+          "accept": [
+            "irregular bleeding then periods stop",
+            "spotting then no periods",
+            "erratic bleeding then amenorrhea",
+            "unpredictable bleeding and then no periods"
+          ]
+        },
+        {
+          "short": "Mood change, acne, headache",
+          "detail": "Progestogenic side effects; reduced libido also reported.",
+          "accept": [
+            "progestogenic side effects",
+            "hormonal side effects like acne and mood swings",
+            "mood swings",
+            "low mood, acne and headaches"
+          ]
+        }
+      ],
+      "explanation": "DMPA is the only progestogen method with delayed fertility return and bone density loss, so it suits poorly those under 18 or planning pregnancy soon. It is unaffected by enzyme inducers, which is an advantage.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "emergency-contraception--ec-options-time-windows",
+      "group": "Women's health",
+      "cluster": "Emergency contraception",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the emergency contraception options and their time windows after unprotected intercourse?",
+      "items": [
+        {
+          "short": "Copper IUD: up to 5 days",
+          "detail": "Within 120 hours of UPSI, or up to 5 days after earliest estimated ovulation.",
+          "accept": [
+            "copper coil within 120 hours",
+            "Cu-IUD up to 5 days",
+            "copper IUD within 5 days of ovulation",
+            "copper intrauterine device within 5 days"
+          ]
+        },
+        {
+          "short": "Ulipristal 30 mg: up to 120 hours",
+          "detail": "Single oral dose; available from pharmacists without prescription.",
+          "accept": [
+            "ulipristal up to 5 days",
+            "ellaOne within 120 hours",
+            "UPA within 5 days",
+            "ulipristal acetate within 120 hours"
+          ]
+        },
+        {
+          "short": "Levonorgestrel 1.5 mg: up to 72 hours",
+          "detail": "Single oral dose; less effective up to 96 hours (off-label) and declines with time.",
+          "accept": [
+            "levonorgestrel within 3 days",
+            "LNG up to 72 hours",
+            "Postinor within 72 hours",
+            "Levonelle within 3 days",
+            "morning-after pill levonorgestrel within 72 hours"
+          ]
+        }
+      ],
+      "explanation": "The copper IUD is the most effective option and also provides ongoing contraception. Oral options become less effective the longer the delay, so offer the copper IUD to everyone and give oral EC immediately if an IUD can't be arranged promptly.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "emergency-contraception--ec-most-effective",
+      "group": "Women's health",
+      "cluster": "Emergency contraception",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What is the most effective method of emergency contraception?",
+      "items": [
+        {
+          "short": "Copper IUD",
+          "detail": "Failure under 0.1%; works after ovulation, is unaffected by weight or drugs, and provides 5–10 years of contraception.",
+          "accept": [
+            "copper coil",
+            "Cu-IUD",
+            "copper IUCD",
+            "copper intrauterine device",
+            "non-hormonal coil"
+          ]
+        }
+      ],
+      "explanation": "Oral EC mainly delays ovulation, so it fails if ovulation has already occurred. The copper IUD prevents implantation and remains effective. Ulipristal is the most effective oral option.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "emergency-contraception--ec-ulipristal-preferred",
+      "group": "Women's health",
+      "cluster": "Emergency contraception",
+      "kind": "medication",
+      "yield": "core",
+      "question": "When should ulipristal be chosen over levonorgestrel for oral emergency contraception?",
+      "items": [
+        {
+          "short": "UPSI 72–120 hours ago",
+          "detail": "Levonorgestrel is not licensed and has poor efficacy beyond 72 hours.",
+          "accept": [
+            "more than 72 hours since unprotected sex",
+            "between 3 and 5 days after sex",
+            "beyond 72 hours",
+            "after 72 hours up to 120 hours"
+          ]
+        },
+        {
+          "short": "Close to ovulation",
+          "detail": "Ulipristal delays ovulation even after the LH surge has begun; levonorgestrel does not.",
+          "accept": [
+            "around ovulation",
+            "mid-cycle",
+            "near the LH surge",
+            "periovulatory",
+            "after the LH surge has started"
+          ]
+        },
+        {
+          "short": "Higher weight/BMI",
+          "detail": "Weight over 70 kg or BMI over 26 reduces levonorgestrel efficacy; ulipristal is preferred.",
+          "accept": [
+            "high BMI",
+            "weight over 70 kg",
+            "BMI over 26",
+            "overweight or obese"
+          ]
+        },
+        {
+          "short": "Generally more effective",
+          "detail": "Ulipristal is the more effective oral option at any time point within 120 hours.",
+          "accept": [
+            "more effective overall",
+            "ulipristal works better",
+            "better efficacy at any time",
+            "more effective oral option"
+          ]
+        }
+      ],
+      "explanation": "Choose levonorgestrel instead if the woman has taken a progestogen in the previous 7 days or wants to quick-start hormonal contraception immediately. With enzyme inducers, use a copper IUD or double-dose levonorgestrel (3 mg), not ulipristal.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "emergency-contraception--ec-counselling-after-oral",
+      "group": "Women's health",
+      "cluster": "Emergency contraception",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What follow-up advice do you give after oral emergency contraception?",
+      "items": [
+        {
+          "short": "Repeat dose if vomiting",
+          "detail": "If vomiting occurs within 3 hours of the dose.",
+          "accept": [
+            "take another dose if she vomits within 3 hours",
+            "redose if vomiting",
+            "repeat if sick within 3 hours",
+            "re-dose after vomiting"
+          ]
+        },
+        {
+          "short": "Start ongoing contraception",
+          "detail": "Quick-start immediately after levonorgestrel; wait 5 days after ulipristal before hormonal methods.",
+          "accept": [
+            "quick-start contraception",
+            "begin regular contraception",
+            "start a long-term method",
+            "start ongoing hormonal contraception"
+          ]
+        },
+        {
+          "short": "Condoms meanwhile",
+          "detail": "Use until the new method is effective, e.g. 7 days for COC/implant, 2 days for POP.",
+          "accept": [
+            "use condoms until the new method works",
+            "barrier contraception in the meantime",
+            "condoms for 7 days",
+            "use condoms until covered"
+          ]
+        },
+        {
+          "short": "Pregnancy test in 3–4 weeks",
+          "detail": "Test if the period is more than 7 days late, unusually light, or absent.",
+          "accept": [
+            "pregnancy test in 3 weeks",
+            "do a pregnancy test if the period is late",
+            "urine hCG in 3 to 4 weeks",
+            "check for pregnancy if period is late or light"
+          ]
+        },
+        {
+          "short": "STI screening",
+          "detail": "Offer chlamydia/gonorrhoea testing and discuss HIV PEP if indicated.",
+          "accept": [
+            "STI check",
+            "STI testing",
+            "sexual health screen",
+            "chlamydia and gonorrhoea testing",
+            "sexually transmitted infection screen"
+          ]
+        }
+      ],
+      "explanation": "Oral EC does not protect against later intercourse in the same cycle, so bridging contraception and a plan for ongoing LARC are key. Always follow up with a pregnancy test and STI screen.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cervical-screening--ncsp-eligibility-interval",
+      "group": "Women's health",
+      "cluster": "Cervical screening",
+      "kind": "condition",
+      "yield": "high",
+      "question": "For routine National Cervical Screening Program screening, state who should be screened, the age range, the primary screening test, the interval if HPV is not detected, when and how people exit the program, and the interval for immunocompromised people.",
+      "items": [
+        {
+          "short": "Anyone with a cervix",
+          "detail": "Ever sexually active, including HPV-vaccinated people, same-sex attracted people and trans men with a cervix.",
+          "accept": [
+            "all people with a cervix",
+            "everyone with a cervix who's ever been sexually active",
+            "women and trans men with a cervix",
+            "anyone with a cervix regardless of vaccination"
+          ]
+        },
+        {
+          "short": "Ages 25 to 74",
+          "detail": "Starts at 25 even if sexually active earlier; transient HPV is common in under-25s.",
+          "accept": [
+            "from 25 to 74",
+            "25–74 years",
+            "start at 25 and continue to 74",
+            "between 25 and 74"
+          ]
+        },
+        {
+          "short": "HPV test (primary screen)",
+          "detail": "Clinician- or self-collected; LBC reflexed only if HPV detected on a clinician-collected sample.",
+          "accept": [
+            "cervical screening test",
+            "CST",
+            "HPV testing",
+            "primary HPV screening",
+            "HPV test with reflex cytology"
+          ]
+        },
+        {
+          "short": "Every 5 years",
+          "detail": "If HPV not detected; replaced 2-yearly Pap smears in December 2017.",
+          "accept": [
+            "5-yearly",
+            "five-yearly",
+            "every five years if HPV negative",
+            "5-year interval"
+          ]
+        },
+        {
+          "short": "Exit test 70–74",
+          "detail": "Leave program if HPV not detected; over-74s never/rarely screened can request a test.",
+          "accept": [
+            "exit test between 70 and 74",
+            "final test at 70 to 74",
+            "stop screening after a negative test at 70–74",
+            "exit HPV test"
+          ]
+        },
+        {
+          "short": "Immunocompromised: every 3 years",
+          "detail": "E.g. HIV, solid organ transplant recipients, immunosuppressive therapy.",
+          "accept": [
+            "3-yearly if immunosuppressed",
+            "immunocompromised screened every three years",
+            "HIV or transplant patients every 3 years",
+            "immunosuppressed: 3-yearly screening"
+          ]
+        }
+      ],
+      "explanation": "Australia uses 5-yearly primary HPV screening from 25 to 74, with an exit test at 70–74. HPV vaccination does not change eligibility or interval. Immunocompromised people are screened every 3 years.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cervical-screening--self-collection-unsuitable",
+      "group": "Women's health",
+      "cluster": "Cervical screening",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In which situations is a self-collected cervical screening sample NOT appropriate, so a clinician-collected sample is needed?",
+      "items": [
+        {
+          "short": "Symptomatic patients",
+          "detail": "Abnormal bleeding, postcoital bleeding or unexplained discharge need a clinician co-test and speculum exam.",
+          "accept": [
+            "symptomatic",
+            "abnormal or postcoital bleeding",
+            "abnormal vaginal bleeding or discharge",
+            "anyone with symptoms",
+            "patients with symptoms like bleeding after sex"
+          ]
+        },
+        {
+          "short": "Test of cure after HSIL",
+          "detail": "Requires a clinician-collected co-test (HPV plus LBC) at 12 months, then annually until two consecutive negatives.",
+          "accept": [
+            "after treatment for HSIL",
+            "post-treatment test of cure",
+            "after CIN2/3 treatment",
+            "follow-up after high-grade lesion treatment"
+          ]
+        },
+        {
+          "short": "Glandular abnormality follow-up",
+          "detail": "Previous adenocarcinoma in situ (AIS) or atypical glandular cells need clinician-collected co-testing.",
+          "accept": [
+            "previous AIS",
+            "adenocarcinoma in situ follow-up",
+            "atypical glandular cells",
+            "history of glandular abnormality"
+          ]
+        },
+        {
+          "short": "In-utero DES exposure",
+          "detail": "Needs an annual clinician-collected co-test and vaginal vault cytology.",
+          "accept": [
+            "diethylstilbestrol exposure in utero",
+            "DES daughters",
+            "mother took DES in pregnancy",
+            "DES exposure"
+          ]
+        }
+      ],
+      "explanation": "Since July 2022, self-collection (a vaginal swab for HPV only) is offered to all eligible asymptomatic people as a choice. It cannot provide cytology, so it is unsuitable whenever LBC is needed upfront. If non-16/18 HPV is found on a self-collected sample, the person returns for a clinician-collected LBC.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "cervical-screening--hpv-result-management",
+      "group": "Women's health",
+      "cluster": "Cervical screening",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In an asymptomatic person, what is the next step for each cervical screening result: HPV not detected; HPV 16/18; other HPV types with low-grade or negative cytology; other HPV types with high-grade cytology; and other HPV types with low-grade or negative cytology in higher-risk groups?",
+      "items": [
+        {
+          "short": "Not detected: routine 5-yearly",
+          "detail": "Return to routine 5-yearly screening.",
+          "accept": [
+            "HPV negative: repeat in 5 years",
+            "back to routine screening in 5 years",
+            "no HPV: 5-yearly screening",
+            "HPV not detected: rescreen in five years"
+          ]
+        },
+        {
+          "short": "HPV 16/18: colposcopy",
+          "detail": "Refer regardless of cytology; if self-collected, LBC is taken at colposcopy.",
+          "accept": [
+            "HPV 16 or 18 straight to colposcopy",
+            "refer for colposcopy if 16/18",
+            "16/18 positive: colposcopy regardless of cytology",
+            "colposcopy for HPV 16 or 18"
+          ]
+        },
+        {
+          "short": "Other types, low-grade: repeat 12 months",
+          "detail": "Negative, pLSIL or LSIL cytology. Most clear; HPV persisting at 12-month repeat → colposcopy.",
+          "accept": [
+            "non-16/18 with negative or low-grade cytology: repeat in 12 months",
+            "other HPV with LSIL: retest in a year",
+            "oncogenic HPV not 16/18, low-grade: repeat HPV test in 12 months"
+          ]
+        },
+        {
+          "short": "Other types, high-grade: colposcopy",
+          "detail": "pHSIL, HSIL, any glandular abnormality or suspected cancer.",
+          "accept": [
+            "non-16/18 with HSIL: colposcopy",
+            "other HPV with high-grade cytology: refer to colposcopy",
+            "not 16/18 but high-grade or glandular cytology: colposcopy"
+          ]
+        },
+        {
+          "short": "Higher-risk groups: direct colposcopy",
+          "detail": "Other types with low-grade/negative LBC: immunocompromised, Aboriginal and Torres Strait Islander, or ≥50 and ≥2 years overdue.",
+          "accept": [
+            "immunocompromised or Aboriginal and Torres Strait Islander: straight to colposcopy",
+            "high-risk groups referred directly to colposcopy",
+            "overdue over-50s go straight to colposcopy"
+          ]
+        }
+      ],
+      "explanation": "Risk stratification depends on HPV type: 16/18 always goes to colposcopy. Other oncogenic types depend on the reflex cytology result and patient risk group. Negative results return to 5-yearly screening.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "postpartum-haemorrhage--pph-four-ts",
+      "group": "Women's health",
+      "cluster": "Postpartum haemorrhage",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the causes of primary postpartum haemorrhage (the 4 Ts)?",
+      "items": [
+        {
+          "short": "Tone",
+          "detail": "Uterine atony, about 70% of cases. Linked to prolonged labour, overdistension (twins, polyhydramnios, macrosomia) and chorioamnionitis.",
+          "accept": [
+            "uterine atony",
+            "atonic uterus",
+            "poorly contracted uterus",
+            "boggy uterus"
+          ]
+        },
+        {
+          "short": "Trauma",
+          "detail": "Perineal, vaginal or cervical tears, uterine rupture, uterine inversion, haematoma.",
+          "accept": [
+            "genital tract trauma",
+            "tears",
+            "lacerations",
+            "perineal or cervical tears"
+          ]
+        },
+        {
+          "short": "Tissue",
+          "detail": "Retained placenta or membranes, or placenta accreta spectrum.",
+          "accept": [
+            "retained placenta",
+            "retained products",
+            "retained tissue",
+            "retained membranes"
+          ]
+        },
+        {
+          "short": "Thrombin",
+          "detail": "Coagulopathy, for example DIC from abruption, amniotic fluid embolism, pre-eclampsia/HELLP, or anticoagulants.",
+          "accept": [
+            "coagulopathy",
+            "clotting problem",
+            "clotting disorder",
+            "DIC"
+          ]
+        }
+      ],
+      "explanation": "Primary PPH is blood loss ≥500 mL within 24 hours of birth, and severe PPH is ≥1000 mL. Atony is by far the commonest cause, so rub up a contraction and give a uterotonic first. Then check the placenta is complete and look for trauma.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "postpartum-haemorrhage--pph-uterotonics",
+      "group": "Women's health",
+      "cluster": "Postpartum haemorrhage",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Which drugs are used to treat postpartum haemorrhage due to uterine atony, in order?",
+      "items": [
+        {
+          "short": "Oxytocin",
+          "detail": "First line. 5 IU slow IV or 10 IU IM, then an infusion (e.g. 40 IU in 1 L over 4 hours).",
+          "accept": [
+            "Syntocinon",
+            "oxytocin infusion",
+            "oxytocin bolus"
+          ]
+        },
+        {
+          "short": "Ergometrine",
+          "detail": "250 micrograms IM or slow IV. Alternatively use the combined oxytocin–ergometrine (Syntometrine) IM.",
+          "accept": [
+            "ergonovine",
+            "Syntometrine",
+            "ergot"
+          ]
+        },
+        {
+          "short": "Tranexamic acid",
+          "detail": "1 g IV within 3 hours of birth (WOMAN trial). Repeat 1 g if bleeding continues after 30 minutes.",
+          "accept": [
+            "TXA",
+            "tranexamic",
+            "Cyklokapron"
+          ]
+        },
+        {
+          "short": "Carboprost",
+          "detail": "250 micrograms IM (or intramyometrial) every 15 minutes, maximum 8 doses.",
+          "accept": [
+            "Hemabate",
+            "15-methyl prostaglandin F2 alpha",
+            "PGF2 alpha analogue"
+          ]
+        },
+        {
+          "short": "Misoprostol",
+          "detail": "800–1000 micrograms PR or SL. Useful when other agents are unavailable or contraindicated.",
+          "accept": [
+            "Cytotec",
+            "miso",
+            "prostaglandin E1 analogue",
+            "rectal misoprostol"
+          ]
+        }
+      ],
+      "explanation": "Oxytocin is first line, then ergometrine if no contraindication, with early tranexamic acid alongside uterotonics. Carboprost and misoprostol are next. If drugs fail, escalate to balloon tamponade and surgery (B-Lynch suture, embolisation, hysterectomy).",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "postpartum-haemorrhage--pph-uterotonic-contraindications",
+      "group": "Women's health",
+      "cluster": "Postpartum haemorrhage",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the key contraindications to ergometrine and carboprost in postpartum haemorrhage?",
+      "items": [
+        {
+          "short": "Ergometrine: hypertension",
+          "detail": "Includes pre-eclampsia. It causes vasoconstriction and can trigger hypertensive crisis, stroke or eclampsia.",
+          "accept": [
+            "no ergometrine in high blood pressure",
+            "ergometrine contraindicated in pre-eclampsia",
+            "avoid ergometrine if hypertensive",
+            "ergot contraindicated in hypertension"
+          ]
+        },
+        {
+          "short": "Ergometrine: cardiac disease",
+          "detail": "Ischaemic heart disease or significant cardiac disease, because of coronary vasospasm.",
+          "accept": [
+            "no ergometrine with heart disease",
+            "ergometrine contraindicated in ischaemic heart disease",
+            "avoid ergometrine in cardiac disease"
+          ]
+        },
+        {
+          "short": "Carboprost: asthma",
+          "detail": "It is a prostaglandin F2α analogue and causes bronchospasm.",
+          "accept": [
+            "no carboprost in asthmatics",
+            "avoid Hemabate in asthma",
+            "carboprost causes bronchospasm in asthma"
+          ]
+        },
+        {
+          "short": "Carboprost: cardiorespiratory disease",
+          "detail": "Use with caution because of pulmonary hypertension and bronchoconstriction risk.",
+          "accept": [
+            "caution with carboprost in heart or lung disease",
+            "carboprost in cardiac or respiratory disease",
+            "Hemabate caution in cardiopulmonary disease"
+          ]
+        }
+      ],
+      "explanation": "Always check blood pressure and pre-eclampsia status before giving ergometrine or Syntometrine. Check for asthma before giving carboprost.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "postpartum-haemorrhage--pph-initial-management",
+      "group": "Women's health",
+      "cluster": "Postpartum haemorrhage",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the immediate resuscitative and mechanical steps in managing a major postpartum haemorrhage?",
+      "items": [
+        {
+          "short": "Call for help",
+          "detail": "Senior obstetrician, anaesthetist, midwives. Activate the massive transfusion protocol if needed.",
+          "accept": [
+            "call for senior help",
+            "escalate to the senior obstetrician and anaesthetist",
+            "obstetric emergency call",
+            "press the emergency bell",
+            "get help"
+          ]
+        },
+        {
+          "short": "ABC and oxygen",
+          "detail": "Lie flat, high-flow oxygen, monitor observations, quantify blood loss by weighing.",
+          "accept": [
+            "airway, breathing, circulation and oxygen",
+            "ABCDE assessment with oxygen",
+            "DRSABCD with high-flow oxygen",
+            "A to E with high-flow O2"
+          ]
+        },
+        {
+          "short": "Two large-bore IV cannulae",
+          "detail": "Send FBC, coagulation studies, fibrinogen, group and crossmatch, venous blood gas/lactate.",
+          "accept": [
+            "two large-bore IV lines",
+            "two wide-bore cannulas",
+            "two big IV cannulas",
+            "bilateral large-bore access",
+            "two 14 or 16 gauge cannulas"
+          ]
+        },
+        {
+          "short": "Fluids and blood products",
+          "detail": "Warmed crystalloid, then early red cells, FFP and cryoprecipitate. Keep fibrinogen >2 g/L.",
+          "accept": [
+            "fluid resuscitation and transfusion",
+            "crystalloid then blood",
+            "transfuse red cells, FFP and cryo",
+            "give fluids and blood"
+          ]
+        },
+        {
+          "short": "Fundal massage",
+          "detail": "Rub up a contraction, then bimanual compression if bleeding continues.",
+          "accept": [
+            "uterine massage",
+            "rub up a contraction",
+            "massage the uterus",
+            "fundal rub",
+            "uterine massage and bimanual compression"
+          ]
+        },
+        {
+          "short": "Empty bladder",
+          "detail": "Indwelling catheter. A full bladder impairs contraction, and it allows urine output monitoring.",
+          "accept": [
+            "insert a urinary catheter",
+            "IDC",
+            "indwelling catheter",
+            "catheterise",
+            "empty the bladder with a catheter"
+          ]
+        },
+        {
+          "short": "Check placenta and genital tract",
+          "detail": "Confirm the placenta is complete and examine for tears. Repair trauma or remove retained tissue in theatre.",
+          "accept": [
+            "check the placenta is complete and look for tears",
+            "look for retained tissue and genital tract trauma",
+            "examine for retained products and lacerations",
+            "exclude tissue and trauma"
+          ]
+        }
+      ],
+      "explanation": "Resuscitate and find the cause at the same time. Treat the 4 Ts in parallel with uterotonics, monitoring fibrinogen closely because it falls early in obstetric haemorrhage.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "polycystic-ovary-syndrome--pcos-rotterdam",
+      "group": "Women's health",
+      "cluster": "Polycystic ovary syndrome",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the Rotterdam diagnostic criteria for polycystic ovary syndrome in adults, and how many are required for diagnosis?",
+      "items": [
+        {
+          "short": "Ovulatory dysfunction",
+          "detail": "Cycles <21 or >35 days, or fewer than 8 cycles per year.",
+          "accept": [
+            "oligo-ovulation or anovulation",
+            "irregular periods",
+            "oligomenorrhoea or amenorrhoea",
+            "anovulation",
+            "infrequent periods"
+          ]
+        },
+        {
+          "short": "Hyperandrogenism",
+          "detail": "Clinical (hirsutism, acne, androgenic alopecia) or biochemical (raised free testosterone or free androgen index).",
+          "accept": [
+            "clinical or biochemical hyperandrogenism",
+            "androgen excess",
+            "excess androgens",
+            "high testosterone or hirsutism"
+          ]
+        },
+        {
+          "short": "Polycystic ovarian morphology",
+          "detail": "On transvaginal ultrasound (≥20 follicles per ovary) or raised AMH, in adults only.",
+          "accept": [
+            "polycystic ovaries on ultrasound",
+            "PCOM",
+            "polycystic ovaries",
+            "polycystic ovaries on scan or raised AMH"
+          ]
+        },
+        {
+          "short": "Two of three criteria",
+          "detail": "Required after excluding other causes.",
+          "accept": [
+            "two out of three",
+            "need two of the three",
+            "at least two criteria",
+            "two of three after excluding other causes"
+          ]
+        }
+      ],
+      "explanation": "The 2023 International PCOS Guideline (Monash-led) keeps Rotterdam 2-of-3 and adds AMH as an alternative to ultrasound in adults. In adolescents, both ovulatory dysfunction and hyperandrogenism are required. Ultrasound and AMH are not used within 8 years of menarche.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "polycystic-ovary-syndrome--pcos-exclusion-tests",
+      "group": "Women's health",
+      "cluster": "Polycystic ovary syndrome",
+      "kind": "condition",
+      "yield": "core",
+      "question": "Which conditions must be excluded before diagnosing PCOS, and which investigation is used to exclude each?",
+      "items": [
+        {
+          "short": "Pregnancy",
+          "detail": "β-hCG in anyone with amenorrhoea.",
+          "accept": [
+            "pregnancy test",
+            "beta-hCG",
+            "exclude pregnancy with hCG",
+            "serum or urine hCG"
+          ]
+        },
+        {
+          "short": "Thyroid disease",
+          "detail": "TSH.",
+          "accept": [
+            "thyroid function tests",
+            "TFTs",
+            "TSH",
+            "hypothyroidism",
+            "thyroid dysfunction"
+          ]
+        },
+        {
+          "short": "Hyperprolactinaemia",
+          "detail": "Serum prolactin.",
+          "accept": [
+            "raised prolactin",
+            "high prolactin",
+            "serum prolactin",
+            "prolactin level"
+          ]
+        },
+        {
+          "short": "Non-classic CAH",
+          "detail": "Early follicular 17-hydroxyprogesterone.",
+          "accept": [
+            "non-classical congenital adrenal hyperplasia",
+            "late-onset CAH",
+            "late-onset congenital adrenal hyperplasia",
+            "17-hydroxyprogesterone",
+            "17-OHP"
+          ]
+        },
+        {
+          "short": "Hypothalamic amenorrhoea or POI",
+          "detail": "FSH, LH and oestradiol. Both are low in hypothalamic causes; FSH is high in premature ovarian insufficiency.",
+          "accept": [
+            "hypothalamic amenorrhoea or premature ovarian insufficiency",
+            "hypothalamic amenorrhoea or premature ovarian failure",
+            "FSH, LH and oestradiol",
+            "gonadotrophins and oestradiol"
+          ]
+        },
+        {
+          "short": "Androgen-secreting tumour or Cushing's",
+          "detail": "Suspect with rapid virilisation or very high testosterone. Do DHEAS, imaging, or Cushing's screening if features present.",
+          "accept": [
+            "androgen-secreting tumour or Cushing syndrome",
+            "virilising tumour or Cushing's",
+            "adrenal or ovarian tumour or Cushing's",
+            "DHEAS and Cushing's screen"
+          ]
+        }
+      ],
+      "explanation": "PCOS is a diagnosis of exclusion. Rapid-onset virilisation (clitoromegaly, deep voice) or markedly raised testosterone points to a tumour rather than PCOS.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "polycystic-ovary-syndrome--pcos-management-not-conceiving",
+      "group": "Women's health",
+      "cluster": "Polycystic ovary syndrome",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the management of PCOS in a woman who is not trying to conceive?",
+      "items": [
+        {
+          "short": "Lifestyle modification",
+          "detail": "Diet and exercise. 5–10% weight loss improves cycles, androgens and metabolic risk.",
+          "accept": [
+            "diet and exercise",
+            "weight loss",
+            "lifestyle changes",
+            "lifestyle measures"
+          ]
+        },
+        {
+          "short": "Combined oral contraceptive pill",
+          "detail": "First line for irregular cycles and hirsutism or acne. Provides endometrial protection.",
+          "accept": [
+            "COCP",
+            "the pill",
+            "combined pill",
+            "OCP",
+            "oral contraceptive pill"
+          ]
+        },
+        {
+          "short": "Metformin",
+          "detail": "Added for metabolic features (insulin resistance, weight, IGT), alongside lifestyle or with the COCP.",
+          "accept": [
+            "metformin for insulin resistance",
+            "add metformin"
+          ]
+        },
+        {
+          "short": "Anti-androgen (spironolactone)",
+          "detail": "Add if hirsutism persists after ≥6 months of COCP. Needs reliable contraception because of teratogenicity.",
+          "accept": [
+            "spironolactone",
+            "anti-androgen",
+            "antiandrogen therapy"
+          ]
+        },
+        {
+          "short": "Cosmetic hair removal",
+          "detail": "Laser, electrolysis or topical eflornithine for hirsutism.",
+          "accept": [
+            "laser hair removal",
+            "electrolysis",
+            "eflornithine cream",
+            "mechanical hair removal",
+            "hair removal"
+          ]
+        },
+        {
+          "short": "Endometrial protection if not on COCP",
+          "detail": "Cyclical progestogen or LNG-IUD to induce withdrawal bleeds, preventing hyperplasia.",
+          "accept": [
+            "cyclical progestogen",
+            "Mirena",
+            "LNG-IUD",
+            "progestogen to induce withdrawal bleeds",
+            "hormonal IUD for endometrial protection"
+          ]
+        }
+      ],
+      "explanation": "Treat according to her goals: lifestyle for everyone, the COCP for cycles and androgenic symptoms, and metformin for metabolic risk. Never leave chronic anovulation untreated, because unopposed oestrogen risks endometrial hyperplasia and cancer.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "polycystic-ovary-syndrome--pcos-ovulation-induction",
+      "group": "Women's health",
+      "cluster": "Polycystic ovary syndrome",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the first-line pharmacological treatment for ovulation induction in PCOS?",
+      "items": [
+        {
+          "short": "Letrozole",
+          "detail": "Aromatase inhibitor, first line (off-label in Australia). Higher live birth rates than clomifene.",
+          "accept": [
+            "Femara",
+            "the aromatase inhibitor letrozole"
+          ]
+        }
+      ],
+      "explanation": "The 2023 International PCOS Guideline recommends letrozole over clomifene as first-line ovulation induction. Clomifene (± metformin), gonadotrophins, laparoscopic ovarian drilling and IVF are alternatives or later options. Preconception lifestyle optimisation and folic acid should accompany treatment.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "polycystic-ovary-syndrome--pcos-long-term-risks",
+      "group": "Women's health",
+      "cluster": "Polycystic ovary syndrome",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the long-term complications of PCOS that need screening or counselling?",
+      "items": [
+        {
+          "short": "Type 2 diabetes",
+          "detail": "Also impaired glucose tolerance. OGTT (or HbA1c/fasting glucose) at diagnosis, then every 1–3 years.",
+          "accept": [
+            "diabetes",
+            "T2DM",
+            "type 2 diabetes or impaired glucose tolerance",
+            "impaired glucose tolerance"
+          ]
+        },
+        {
+          "short": "Cardiovascular risk",
+          "detail": "Dyslipidaemia, hypertension and obesity. Check lipids, annual BP and weight.",
+          "accept": [
+            "cardiovascular disease",
+            "CVD risk",
+            "heart disease",
+            "dyslipidaemia and hypertension",
+            "high cholesterol and blood pressure"
+          ]
+        },
+        {
+          "short": "Endometrial hyperplasia/cancer",
+          "detail": "From chronic anovulation and unopposed oestrogen.",
+          "accept": [
+            "endometrial hyperplasia or cancer",
+            "endometrial cancer",
+            "endometrial hyperplasia",
+            "uterine cancer",
+            "endometrial carcinoma"
+          ]
+        },
+        {
+          "short": "Depression and anxiety",
+          "detail": "Screen routinely. Also consider eating disorders and poor body image.",
+          "accept": [
+            "depression",
+            "anxiety",
+            "mood and anxiety disorders",
+            "mental health problems like depression"
+          ]
+        },
+        {
+          "short": "Obstructive sleep apnoea",
+          "detail": "Especially with obesity. Ask about snoring and daytime somnolence.",
+          "accept": [
+            "OSA",
+            "sleep apnoea"
+          ]
+        },
+        {
+          "short": "Pregnancy complications",
+          "detail": "Gestational diabetes, hypertensive disorders and preterm birth. Do early GDM screening in pregnancy.",
+          "accept": [
+            "gestational diabetes",
+            "GDM",
+            "pre-eclampsia",
+            "obstetric complications",
+            "adverse pregnancy outcomes"
+          ]
+        }
+      ],
+      "explanation": "PCOS is a lifelong metabolic and reproductive condition, not just a fertility problem. Regular glycaemic, cardiovascular and mental health screening is key.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pelvic-inflammatory-disease--pid-exam-findings",
+      "group": "Women's health",
+      "cluster": "Pelvic inflammatory disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In a sexually active woman with lower abdominal pain, which examination findings support a clinical diagnosis of PID?",
+      "items": [
+        {
+          "short": "Cervical motion tenderness",
+          "detail": "Pain on moving the cervix during bimanual examination. This is the classic sign.",
+          "accept": [
+            "cervical excitation",
+            "CMT",
+            "pain on moving the cervix",
+            "chandelier sign"
+          ]
+        },
+        {
+          "short": "Adnexal tenderness",
+          "detail": "Often bilateral. A palpable adnexal mass raises concern for tubo-ovarian abscess.",
+          "accept": [
+            "tender adnexae",
+            "bilateral adnexal tenderness",
+            "forniceal tenderness",
+            "tenderness over the tubes and ovaries"
+          ]
+        },
+        {
+          "short": "Uterine tenderness",
+          "detail": "Elicited on bimanual palpation of the uterine body.",
+          "accept": [
+            "tender uterus",
+            "uterine body tenderness",
+            "tenderness of the uterus"
+          ]
+        },
+        {
+          "short": "Mucopurulent cervical discharge",
+          "detail": "Seen on speculum examination. Increases specificity, but its absence does not exclude PID.",
+          "accept": [
+            "purulent cervical discharge",
+            "mucopus from the cervix",
+            "pus at the cervical os",
+            "mucopurulent discharge"
+          ]
+        },
+        {
+          "short": "Fever >38°C",
+          "detail": "Supports the diagnosis and suggests more severe disease.",
+          "accept": [
+            "fever",
+            "pyrexia",
+            "febrile",
+            "temperature over 38"
+          ]
+        }
+      ],
+      "explanation": "PID is a clinical diagnosis. Pelvic pain plus cervical motion, uterine or adnexal tenderness, with no other cause, warrants empirical treatment. A negative NAAT does not exclude PID, and delaying treatment increases the risk of infertility.",
+      "provenance": "generated",
+      "sources": [
+        "Pelvic Inflammatory Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pelvic-inflammatory-disease--pid-investigations",
+      "group": "Women's health",
+      "cluster": "Pelvic inflammatory disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What investigations would you order for a woman with suspected PID?",
+      "items": [
+        {
+          "short": "Pregnancy test (β-hCG)",
+          "detail": "Exclude ectopic pregnancy first. Pregnancy also changes antibiotic choice and lowers the threshold for admission.",
+          "accept": [
+            "beta-hCG",
+            "pregnancy test",
+            "urine or serum hCG",
+            "UPT"
+          ]
+        },
+        {
+          "short": "NAAT for chlamydia, gonorrhoea, M. genitalium",
+          "detail": "Endocervical or vaginal swab. A positive result guides treatment and contact tracing.",
+          "accept": [
+            "PCR for chlamydia, gonorrhoea and Mycoplasma genitalium",
+            "CT, NG and MG PCR",
+            "swabs for chlamydia, gonorrhoea and mycoplasma PCR",
+            "NAAT swabs for chlamydia, gonorrhoea and M gen"
+          ]
+        },
+        {
+          "short": "Gonococcal culture",
+          "detail": "Endocervical swab before antibiotics, to obtain sensitivities given rising ceftriaxone resistance.",
+          "accept": [
+            "gonorrhoea culture and sensitivities",
+            "endocervical swab for culture",
+            "gonococcal MCS",
+            "culture for antibiotic sensitivities"
+          ]
+        },
+        {
+          "short": "HIV and syphilis serology",
+          "detail": "Routine screening for other STIs. Add hepatitis B serology if not immune.",
+          "accept": [
+            "HIV and syphilis bloods",
+            "blood-borne virus and syphilis screen",
+            "HIV, syphilis and hepatitis B serology",
+            "STI serology"
+          ]
+        },
+        {
+          "short": "FBC and CRP",
+          "detail": "Raised markers support the diagnosis but are nonspecific. Normal results do not exclude PID.",
+          "accept": [
+            "full blood count and CRP",
+            "inflammatory markers",
+            "white cell count and CRP",
+            "WCC and CRP"
+          ]
+        },
+        {
+          "short": "Pelvic ultrasound",
+          "detail": "Transvaginal ultrasound if severe illness, adnexal mass or no response to treatment, looking for tubo-ovarian abscess.",
+          "accept": [
+            "transvaginal ultrasound",
+            "TVUS",
+            "ultrasound to look for tubo-ovarian abscess",
+            "pelvic scan"
+          ]
+        }
+      ],
+      "explanation": "Investigations should never delay empirical antibiotics. The key steps are to exclude pregnancy, take swabs (including culture) before antibiotics, and image if an abscess is suspected.",
+      "provenance": "generated",
+      "sources": [
+        "Pelvic Inflammatory Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pelvic-inflammatory-disease--pid-etg-regimen",
+      "group": "Women's health",
+      "cluster": "Pelvic inflammatory disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the eTG outpatient antibiotic regimen for mild-to-moderate sexually acquired PID?",
+      "items": [
+        {
+          "short": "Ceftriaxone, Doxycycline, Metronidazole",
+          "detail": "Includes: Ceftriaxone (500 mg IM (in 1% lidocaine) as a single dose. Covers gonorrhoea.); Doxycycline (100 mg orally 12-hourly for 14 days. Covers chlamydia.); Metronidazole (400 mg orally 12-hourly for 14 days. Covers anaerobes and BV-associated organisms.)",
+          "accept": [
+            "Ceftriaxone",
+            "IM ceftriaxone",
+            "ceftriaxone 500 mg IM stat",
+            "Rocephin",
+            "Doxycycline",
+            "doxy"
+          ]
+        }
+      ],
+      "explanation": "Remember the triple therapy: stat ceftriaxone, then 14 days of doxycycline plus metronidazole. Review within 72 hours and admit if not improving. In pregnancy, azithromycin replaces doxycycline. If M. genitalium is detected, moxifloxacin is used.",
+      "provenance": "generated",
+      "sources": [
+        "Pelvic Inflammatory Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pelvic-inflammatory-disease--pid-partner-management",
+      "group": "Women's health",
+      "cluster": "Pelvic inflammatory disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What steps would you take for the sexual partners of a woman with PID, covering notification, testing, treatment options and advice about sex?",
+      "items": [
+        {
+          "short": "Contact tracing",
+          "detail": "Notify all partners from the 6 months before symptom onset. Use tools such as Let Them Know or sexual health services.",
+          "accept": [
+            "partner notification",
+            "notify partners",
+            "tell partners from the last 6 months",
+            "Let Them Know"
+          ]
+        },
+        {
+          "short": "Empirical treatment",
+          "detail": "Treat regardless of test results: cover chlamydia (doxycycline 7 days), plus gonorrhoea if detected in the index patient.",
+          "accept": [
+            "treat partners empirically",
+            "epidemiological treatment",
+            "treat partners regardless of results",
+            "presumptive treatment of partners"
+          ]
+        },
+        {
+          "short": "Test partners for STIs",
+          "detail": "Take NAAT for chlamydia and gonorrhoea, plus HIV and syphilis serology. Testing should not delay treatment.",
+          "accept": [
+            "STI screen for partners",
+            "partner STI testing",
+            "full STI screen of partners",
+            "test partners"
+          ]
+        },
+        {
+          "short": "Abstain from sex",
+          "detail": "No sex until both partners have finished treatment and 7 days have passed, to prevent reinfection.",
+          "accept": [
+            "abstinence",
+            "no sex until both are treated",
+            "avoid intercourse until 7 days after treatment",
+            "sexual abstinence"
+          ]
+        },
+        {
+          "short": "Patient-delivered partner therapy",
+          "detail": "An option for chlamydia where permitted by state legislation, if the partner is unlikely to attend.",
+          "accept": [
+            "PDPT",
+            "partner-delivered therapy",
+            "give the patient treatment for her partner",
+            "expedited partner therapy"
+          ]
+        }
+      ],
+      "explanation": "Untreated partners are the main cause of reinfection, and recurrent PID multiplies the risk of tubal infertility. Treat partners empirically and retest the index patient at 3 months.",
+      "provenance": "generated",
+      "sources": [
+        "Pelvic Inflammatory Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pelvic-inflammatory-disease--pid-complications",
+      "group": "Women's health",
+      "cluster": "Pelvic inflammatory disease",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the complications of pelvic inflammatory disease?",
+      "items": [
+        {
+          "short": "Tubal factor infertility",
+          "detail": "Risk rises with each episode and with delayed treatment.",
+          "accept": [
+            "infertility",
+            "subfertility",
+            "tubal infertility",
+            "tubal damage causing infertility"
+          ]
+        },
+        {
+          "short": "Ectopic pregnancy",
+          "detail": "Tubal scarring impairs ovum transport. Risk increases several-fold after PID.",
+          "accept": [
+            "ectopic",
+            "tubal pregnancy",
+            "increased ectopic risk"
+          ]
+        },
+        {
+          "short": "Chronic pelvic pain",
+          "detail": "Occurs in up to a third of women, often with dyspareunia, from adhesions.",
+          "accept": [
+            "CPP",
+            "persistent pelvic pain",
+            "ongoing pelvic pain"
+          ]
+        },
+        {
+          "short": "Tubo-ovarian abscess",
+          "detail": "Requires admission, IV antibiotics and sometimes drainage. Rupture is a surgical emergency.",
+          "accept": [
+            "TOA",
+            "abscess of the tube and ovary"
+          ]
+        },
+        {
+          "short": "Fitz-Hugh–Curtis syndrome",
+          "detail": "Perihepatitis causing right upper quadrant pain, with 'violin-string' adhesions to the liver capsule.",
+          "accept": [
+            "perihepatitis",
+            "Fitz-Hugh-Curtis",
+            "inflammation of the liver capsule",
+            "violin-string adhesions to the liver"
+          ]
+        },
+        {
+          "short": "Recurrent PID",
+          "detail": "Usually from reinfection by an untreated partner. Further increases infertility risk.",
+          "accept": [
+            "reinfection",
+            "recurrence",
+            "repeated episodes of PID",
+            "recurrent infection"
+          ]
+        }
+      ],
+      "explanation": "Most of the long-term harm comes from tubal damage. This is why the threshold for empirical treatment is low and partner treatment is essential.",
+      "provenance": "generated",
+      "sources": [
+        "Pelvic Inflammatory Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "ectopic-pregnancy--ectopic-risk-factors",
+      "group": "Women's health",
+      "cluster": "Ectopic pregnancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the risk factors for ectopic pregnancy?",
+      "items": [
+        {
+          "short": "Previous ectopic pregnancy",
+          "detail": "The strongest risk factor. Recurrence risk is about 10–15%.",
+          "accept": [
+            "history of ectopic",
+            "prior ectopic",
+            "previous ectopic"
+          ]
+        },
+        {
+          "short": "Previous PID or chlamydia",
+          "detail": "Tubal scarring and damaged cilia impair transport of the embryo.",
+          "accept": [
+            "history of PID",
+            "past chlamydia infection",
+            "previous pelvic infection",
+            "previous salpingitis",
+            "history of PID or STI"
+          ]
+        },
+        {
+          "short": "Tubal surgery or sterilisation",
+          "detail": "Includes tubal ligation, salpingostomy and reversal of sterilisation.",
+          "accept": [
+            "previous tubal surgery",
+            "tubal ligation",
+            "sterilisation reversal",
+            "salpingostomy"
+          ]
+        },
+        {
+          "short": "Pregnancy with IUD in situ",
+          "detail": "IUDs prevent pregnancy overall, but a pregnancy that occurs is more likely to be ectopic.",
+          "accept": [
+            "IUD",
+            "IUCD",
+            "pregnancy with a coil in",
+            "intrauterine device",
+            "copper IUD or Mirena"
+          ]
+        },
+        {
+          "short": "Assisted reproduction (IVF)",
+          "detail": "Higher ectopic rates, including heterotopic pregnancy.",
+          "accept": [
+            "IVF",
+            "assisted reproductive technology",
+            "ART",
+            "fertility treatment"
+          ]
+        },
+        {
+          "short": "Smoking",
+          "detail": "Dose-dependent effect on tubal motility.",
+          "accept": [
+            "cigarette smoking",
+            "smoker",
+            "tobacco use"
+          ]
+        },
+        {
+          "short": "Age over 35",
+          "detail": "Risk increases with maternal age.",
+          "accept": [
+            "advanced maternal age",
+            "older maternal age",
+            "age >35",
+            "older mother"
+          ]
+        }
+      ],
+      "explanation": "Anything that damages or alters the fallopian tube raises ectopic risk. However, about half of women with an ectopic have no identifiable risk factor, so always check β-hCG in a woman of reproductive age with pain or bleeding.",
+      "provenance": "generated",
+      "sources": [
+        "Ectopic Pregnancy"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "ectopic-pregnancy--ectopic-hcg-interpretation",
+      "group": "Women's health",
+      "cluster": "Ectopic pregnancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "When transvaginal ultrasound shows a pregnancy of unknown location, when would you repeat serum β-hCG, and what does each of these suggest: an adequate rise, a suboptimal rise or plateau, a falling hCG, and hCG above the discriminatory zone with an empty uterus?",
+      "items": [
+        {
+          "short": "Repeat β-hCG at 48 hours",
+          "detail": "A single value cannot determine location. The 48-hour trend is what matters.",
+          "accept": [
+            "serial hCG 48 hours apart",
+            "repeat beta hCG in two days",
+            "repeat hCG in 48 hours",
+            "look at the 48-hour hCG trend"
+          ]
+        },
+        {
+          "short": "Adequate rise suggests intrauterine pregnancy",
+          "detail": "A rise of ≥63% (minimum ~35%) over 48 hours suggests viable IUP. Rescan once above the discriminatory zone.",
+          "accept": [
+            "rise of 63% or more suggests IUP",
+            "appropriate rise suggests viable intrauterine pregnancy",
+            "normal rise means likely intrauterine pregnancy",
+            "hCG doubling suggests intrauterine pregnancy"
+          ]
+        },
+        {
+          "short": "Suboptimal rise or plateau suggests ectopic",
+          "detail": "Highly suspicious of ectopic (or failing IUP). Needs urgent gynaecology review.",
+          "accept": [
+            "inadequate rise suggests ectopic",
+            "plateauing hCG suggests ectopic",
+            "slow rise points to ectopic",
+            "static hCG suggests ectopic"
+          ]
+        },
+        {
+          "short": "Falling hCG suggests failing pregnancy",
+          "detail": "A fall of more than 50% suggests miscarriage or resolving PUL. Follow until negative, as an ectopic can still rupture.",
+          "accept": [
+            "fall of more than 50% suggests miscarriage",
+            "falling hCG suggests miscarriage",
+            "declining hCG suggests resolving pregnancy of unknown location",
+            "dropping hCG means a failing pregnancy"
+          ]
+        },
+        {
+          "short": "Above discriminatory zone, empty uterus",
+          "detail": "hCG above ~1500–2000 IU/L with no IUP on TVUS is presumed ectopic until proven otherwise.",
+          "accept": [
+            "hCG above 1500 with no intrauterine pregnancy on scan",
+            "hCG over the discriminatory zone with an empty uterus",
+            "no IUP seen above the discriminatory threshold",
+            "empty uterus with hCG above 1500 to 2000"
+          ]
+        }
+      ],
+      "explanation": "Ultrasound and serial hCG are used together: the discriminatory zone tells you when an intrauterine pregnancy should be visible, and the 48-hour trend separates viable, failing and ectopic pregnancies. An unstable patient goes to theatre regardless of the numbers.",
+      "provenance": "generated",
+      "sources": [
+        "Ectopic Pregnancy"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "ectopic-pregnancy--ectopic-methotrexate-criteria",
+      "group": "Women's health",
+      "cluster": "Ectopic pregnancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What criteria must be met before offering methotrexate for an ectopic pregnancy?",
+      "items": [
+        {
+          "short": "Haemodynamically stable",
+          "detail": "No signs of rupture or haemoperitoneum, and minimal pain.",
+          "accept": [
+            "haemodynamically normal",
+            "stable vital signs",
+            "not shocked",
+            "normal blood pressure and pulse"
+          ]
+        },
+        {
+          "short": "Low β-hCG",
+          "detail": "Ideally below 3000 IU/L, generally below 5000 IU/L. Success falls as hCG rises.",
+          "accept": [
+            "hCG below 3000",
+            "hCG under 5000",
+            "low beta hCG level",
+            "low serum hCG"
+          ]
+        },
+        {
+          "short": "Small unruptured mass",
+          "detail": "Adnexal mass smaller than about 3.5–4 cm on ultrasound.",
+          "accept": [
+            "mass under 3.5 cm",
+            "adnexal mass less than 4 cm",
+            "small ectopic under 3.5 centimetres",
+            "unruptured ectopic smaller than 4 cm"
+          ]
+        },
+        {
+          "short": "No fetal cardiac activity",
+          "detail": "A visible heartbeat predicts methotrexate failure.",
+          "accept": [
+            "no fetal heartbeat",
+            "no heartbeat on ultrasound",
+            "no fetal heart seen",
+            "no cardiac activity"
+          ]
+        },
+        {
+          "short": "Reliable follow-up",
+          "detail": "Must attend serial hCG checks (days 4 and 7, then weekly) and have access to emergency care.",
+          "accept": [
+            "able to attend follow-up",
+            "compliant with serial hCG monitoring",
+            "can come back for repeat hCG levels",
+            "good follow-up"
+          ]
+        },
+        {
+          "short": "No contraindications",
+          "detail": "No breastfeeding, renal or hepatic impairment, blood dyscrasia, active peptic ulcer, or coexisting intrauterine pregnancy.",
+          "accept": [
+            "no contraindications to methotrexate",
+            "no medical contraindications to methotrexate",
+            "no methotrexate contraindications such as breastfeeding or renal or liver disease"
+          ]
+        }
+      ],
+      "explanation": "Methotrexate suits a stable woman with a small, low-hCG, inactive ectopic who will reliably attend follow-up. Expect at least a 15% fall in hCG between days 4 and 7. She should avoid pregnancy for 3 months afterwards.",
+      "provenance": "generated",
+      "sources": [
+        "Ectopic Pregnancy"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "ectopic-pregnancy--ectopic-surgical-management",
+      "group": "Women's health",
+      "cluster": "Ectopic pregnancy",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the indications for surgical management of an ectopic pregnancy?",
+      "items": [
+        {
+          "short": "Haemodynamic instability or rupture",
+          "detail": "Resuscitate and take to theatre urgently. Laparotomy if laparoscopy is not feasible.",
+          "accept": [
+            "haemodynamically unstable",
+            "ruptured ectopic",
+            "shocked patient",
+            "signs of rupture or haemoperitoneum"
+          ]
+        },
+        {
+          "short": "High β-hCG",
+          "detail": "Generally above 5000 IU/L, where medical treatment is less likely to succeed.",
+          "accept": [
+            "hCG above 5000",
+            "hCG over 5000",
+            "high beta hCG level",
+            "high serum hCG"
+          ]
+        },
+        {
+          "short": "Fetal cardiac activity present",
+          "detail": "Predicts failure of medical or expectant management.",
+          "accept": [
+            "fetal heartbeat present",
+            "visible fetal heart",
+            "heartbeat seen on ultrasound",
+            "cardiac activity on scan"
+          ]
+        },
+        {
+          "short": "Large adnexal mass",
+          "detail": "Larger than about 3.5–4 cm on ultrasound.",
+          "accept": [
+            "mass over 3.5 cm",
+            "adnexal mass larger than 4 cm",
+            "large ectopic mass"
+          ]
+        },
+        {
+          "short": "Methotrexate failed or contraindicated",
+          "detail": "Includes an inadequate fall in hCG, worsening pain, or inability to attend follow-up.",
+          "accept": [
+            "failed medical management",
+            "methotrexate didn't work or isn't suitable",
+            "contraindication to or failure of methotrexate",
+            "medical treatment unsuccessful or not appropriate"
+          ]
+        }
+      ],
+      "explanation": "Laparoscopic salpingectomy is preferred if the other tube is healthy. Salpingotomy is considered if the contralateral tube is damaged, but needs hCG follow-up for persistent trophoblast. Give anti-D to Rh-negative women.",
+      "provenance": "generated",
+      "sources": [
+        "Ectopic Pregnancy"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "heavy-menstrual-bleeding--hmb-initial-investigations",
+      "group": "Women's health",
+      "cluster": "Heavy menstrual bleeding",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What initial investigations would you perform for a woman presenting with heavy menstrual bleeding?",
+      "items": [
+        {
+          "short": "Full blood count",
+          "detail": "Check for anaemia in every woman with HMB.",
+          "accept": [
+            "FBC",
+            "haemoglobin",
+            "check for anaemia",
+            "blood count"
+          ]
+        },
+        {
+          "short": "Serum ferritin",
+          "detail": "Iron deficiency is common even without anaemia and should be treated.",
+          "accept": [
+            "ferritin",
+            "iron studies",
+            "iron levels"
+          ]
+        },
+        {
+          "short": "Pregnancy test",
+          "detail": "Exclude pregnancy-related bleeding such as miscarriage or ectopic.",
+          "accept": [
+            "beta hCG",
+            "urine hCG",
+            "serum hCG",
+            "exclude pregnancy"
+          ]
+        },
+        {
+          "short": "Pelvic ultrasound",
+          "detail": "Transvaginal, ideally early in the cycle. Indicated if structural cause suspected, abnormal exam or failed treatment.",
+          "accept": [
+            "transvaginal ultrasound",
+            "TVUS",
+            "pelvic ultrasound scan",
+            "ultrasound of the uterus"
+          ]
+        },
+        {
+          "short": "Cervical screening up to date",
+          "detail": "Check the cervical screening test is current. Swab for STIs if risk factors.",
+          "accept": [
+            "Pap smear",
+            "cervical screening test",
+            "CST",
+            "check cervical screening is current"
+          ]
+        },
+        {
+          "short": "Coagulation screen / von Willebrand",
+          "detail": "If HMB since menarche or personal or family history of bleeding.",
+          "accept": [
+            "clotting studies",
+            "coagulation studies",
+            "von Willebrand screen",
+            "screen for a bleeding disorder"
+          ]
+        }
+      ],
+      "explanation": "Every woman needs a history of impact on quality of life, a pelvic examination, FBC and ferritin. Imaging and coagulation studies are targeted. TFTs are only needed if there are clinical features of thyroid disease.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "heavy-menstrual-bleeding--hmb-endometrial-sampling",
+      "group": "Women's health",
+      "cluster": "Heavy menstrual bleeding",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In a woman with heavy menstrual bleeding, when is hysteroscopy with endometrial biopsy indicated?",
+      "items": [
+        {
+          "short": "Age 45 or older",
+          "detail": "Especially with persistent bleeding or failed medical treatment. Endometrial cancer risk rises with age.",
+          "accept": [
+            "over 45",
+            "aged 45 and above",
+            "45 years or older"
+          ]
+        },
+        {
+          "short": "Persistent intermenstrual bleeding",
+          "detail": "Suggests endometrial or cervical pathology needing direct assessment.",
+          "accept": [
+            "intermenstrual bleeding",
+            "ongoing bleeding between periods",
+            "persistent IMB"
+          ]
+        },
+        {
+          "short": "Obesity or PCOS",
+          "detail": "Chronic unopposed oestrogen predisposes to endometrial hyperplasia.",
+          "accept": [
+            "obese or polycystic ovary syndrome",
+            "high BMI or PCOS",
+            "obesity or polycystic ovaries"
+          ]
+        },
+        {
+          "short": "Unopposed oestrogen or tamoxifen use",
+          "detail": "Both stimulate the endometrium and increase hyperplasia and cancer risk.",
+          "accept": [
+            "oestrogen-only HRT or tamoxifen",
+            "tamoxifen or oestrogen without progestogen",
+            "on tamoxifen or unopposed estrogen"
+          ]
+        },
+        {
+          "short": "Failed medical treatment",
+          "detail": "Persistent HMB despite adequate treatment warrants endometrial assessment.",
+          "accept": [
+            "treatment failure",
+            "no response to medical treatment",
+            "ongoing heavy bleeding despite treatment"
+          ]
+        },
+        {
+          "short": "Abnormal ultrasound",
+          "detail": "Thickened or irregular endometrium, or a suspected polyp or submucosal fibroid.",
+          "accept": [
+            "thickened endometrium on ultrasound",
+            "abnormal scan",
+            "suspected polyp or submucosal fibroid on scan",
+            "irregular endometrium on TVUS"
+          ]
+        }
+      ],
+      "explanation": "Hysteroscopy with directed biopsy is preferred over blind sampling because it detects focal lesions. The trigger is risk of hyperplasia or cancer, not the volume of bleeding.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "heavy-menstrual-bleeding--hmb-medical-options",
+      "group": "Women's health",
+      "cluster": "Heavy menstrual bleeding",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the medical treatment options for heavy menstrual bleeding?",
+      "items": [
+        {
+          "short": "Levonorgestrel IUD",
+          "detail": "Mirena is first line under the Australian Clinical Care Standard. It is the most effective medical option and provides contraception.",
+          "accept": [
+            "Mirena",
+            "LNG-IUS",
+            "hormonal IUD",
+            "levonorgestrel intrauterine system",
+            "progestogen IUD"
+          ]
+        },
+        {
+          "short": "Tranexamic acid",
+          "detail": "Antifibrinolytic taken only during menses. Reduces loss by about 50%. Avoid if history of VTE.",
+          "accept": [
+            "TXA",
+            "Cyklokapron",
+            "antifibrinolytic"
+          ]
+        },
+        {
+          "short": "NSAIDs",
+          "detail": "Mefenamic acid during menses. Reduces bleeding by about 30% and relieves dysmenorrhoea.",
+          "accept": [
+            "mefenamic acid",
+            "Ponstan",
+            "anti-inflammatories",
+            "non-steroidal anti-inflammatories"
+          ]
+        },
+        {
+          "short": "Combined oral contraceptive",
+          "detail": "Can be taken continuously or extended-cycle. Check for oestrogen contraindications such as migraine with aura or VTE.",
+          "accept": [
+            "the pill",
+            "COCP",
+            "combined pill",
+            "OCP"
+          ]
+        },
+        {
+          "short": "Oral progestogens",
+          "detail": "Norethisterone or medroxyprogesterone, cyclical or continuous. A depot progestogen is an alternative.",
+          "accept": [
+            "norethisterone",
+            "medroxyprogesterone",
+            "Provera",
+            "progesterone tablets",
+            "oral progestins"
+          ]
+        },
+        {
+          "short": "Iron replacement",
+          "detail": "Treat iron deficiency alongside reducing blood loss. Use IV iron if severe or oral iron not tolerated.",
+          "accept": [
+            "iron supplements",
+            "oral iron",
+            "IV iron",
+            "iron infusion",
+            "treat iron deficiency"
+          ]
+        }
+      ],
+      "explanation": "The LNG-IUD is the most effective first-line option. Tranexamic acid and NSAIDs are non-hormonal choices suitable for women trying to conceive. Always correct iron deficiency.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "heavy-menstrual-bleeding--hmb-surgical-options",
+      "group": "Women's health",
+      "cluster": "Heavy menstrual bleeding",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the surgical and procedural options for heavy menstrual bleeding?",
+      "items": [
+        {
+          "short": "Endometrial ablation",
+          "detail": "Family complete, normal cavity. Not contraceptive: pregnancy afterwards is high-risk, so contraception still needed.",
+          "accept": [
+            "ablation",
+            "NovaSure",
+            "destroying the endometrial lining"
+          ]
+        },
+        {
+          "short": "Hysteroscopic polypectomy or myomectomy",
+          "detail": "Removes endometrial polyps or submucosal fibroids causing bleeding. Preserves fertility.",
+          "accept": [
+            "hysteroscopic removal of polyps or fibroids",
+            "hysteroscopic resection of a polyp or submucosal fibroid",
+            "TCRF",
+            "hysteroscopic resection"
+          ]
+        },
+        {
+          "short": "Laparoscopic or open myomectomy",
+          "detail": "Removes intramural or subserosal fibroids in women wanting to preserve fertility.",
+          "accept": [
+            "laparoscopic myomectomy",
+            "open myomectomy",
+            "abdominal myomectomy",
+            "surgical removal of intramural fibroids"
+          ]
+        },
+        {
+          "short": "Uterine artery embolisation",
+          "detail": "Interventional radiology option for symptomatic fibroids in women wishing to avoid hysterectomy.",
+          "accept": [
+            "UAE",
+            "fibroid embolisation",
+            "embolisation of the uterine arteries"
+          ]
+        },
+        {
+          "short": "Hysterectomy",
+          "detail": "Definitive cure for women who have completed their family and failed or declined other options.",
+          "accept": [
+            "removal of the uterus",
+            "taking out the womb",
+            "TLH"
+          ]
+        }
+      ],
+      "explanation": "The choice depends on the underlying cause and whether she wants future pregnancy. Ablation and hysterectomy are only for women who have completed their family. GnRH analogues can shrink fibroids before surgery.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "medications-in-pregnancy--folic-acid-standard-dose",
+      "group": "Women's health",
+      "cluster": "Medications in pregnancy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "For a low-risk woman planning pregnancy, what daily dose of folic acid is recommended, when should she start it, and until when should she continue it?",
+      "items": [
+        {
+          "short": "0.4–0.5 mg daily",
+          "detail": "Standard dose for women without additional neural tube defect risk factors.",
+          "accept": [
+            "400 micrograms daily",
+            "500 micrograms a day",
+            "0.5 mg a day",
+            "400 to 500 mcg daily"
+          ]
+        },
+        {
+          "short": "Start preconception",
+          "detail": "At least 1 month, ideally 3 months, before conception. The neural tube closes by about day 28.",
+          "accept": [
+            "start before conception",
+            "start 1 to 3 months before trying to conceive",
+            "begin before pregnancy",
+            "start when planning pregnancy"
+          ]
+        },
+        {
+          "short": "Continue to 12 weeks",
+          "detail": "Continue through the first trimester.",
+          "accept": [
+            "through the first trimester",
+            "until 12 weeks gestation",
+            "for the first 3 months of pregnancy"
+          ]
+        }
+      ],
+      "explanation": "About half of pregnancies are unplanned, so any woman who might conceive should take folic acid. Most pregnancy multivitamins contain 0.4–0.5 mg.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "medications-in-pregnancy--folic-acid-high-dose-indications",
+      "group": "Women's health",
+      "cluster": "Medications in pregnancy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which women should take high-dose (5 mg) folic acid before and during early pregnancy?",
+      "items": [
+        {
+          "short": "Previous NTD pregnancy",
+          "detail": "Prior pregnancy affected by spina bifida, anencephaly or another neural tube defect.",
+          "accept": [
+            "previous baby with spina bifida",
+            "prior neural tube defect pregnancy",
+            "previous pregnancy affected by a neural tube defect"
+          ]
+        },
+        {
+          "short": "Family history of NTD",
+          "detail": "Woman or partner has a neural tube defect, or one in a first-degree relative.",
+          "accept": [
+            "family history of neural tube defect",
+            "woman or partner with a neural tube defect",
+            "first-degree relative with spina bifida"
+          ]
+        },
+        {
+          "short": "Antiepileptic drugs",
+          "detail": "Especially valproate, carbamazepine and phenytoin, which impair folate metabolism.",
+          "accept": [
+            "antiepileptics",
+            "anticonvulsants",
+            "on valproate or carbamazepine",
+            "epilepsy medication"
+          ]
+        },
+        {
+          "short": "Pre-existing diabetes",
+          "detail": "Type 1 or type 2 diabetes increases NTD risk.",
+          "accept": [
+            "type 1 or type 2 diabetes",
+            "pregestational diabetes",
+            "diabetic"
+          ]
+        },
+        {
+          "short": "Obesity (BMI ≥30)",
+          "detail": "Higher NTD risk and lower serum folate.",
+          "accept": [
+            "BMI over 30",
+            "BMI 30 or more",
+            "obese"
+          ]
+        },
+        {
+          "short": "Malabsorption",
+          "detail": "Coeliac disease, IBD or previous bariatric surgery.",
+          "accept": [
+            "coeliac, IBD or bariatric surgery",
+            "malabsorption syndromes",
+            "gut malabsorption"
+          ]
+        },
+        {
+          "short": "Haemoglobinopathies",
+          "detail": "Sickle cell disease and thalassaemia, because of increased folate turnover.",
+          "accept": [
+            "sickle cell or thalassaemia",
+            "sickle cell disease",
+            "thalassaemia"
+          ]
+        }
+      ],
+      "explanation": "High-dose folic acid is 5 mg daily, started at least 1 month preconception and continued through the first trimester. Some guidelines continue it longer in diabetes or with antiepileptic drugs.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "medications-in-pregnancy--iodine-supplementation",
+      "group": "Women's health",
+      "cluster": "Medications in pregnancy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "For women in Australia who are planning pregnancy, pregnant or breastfeeding, what daily dose of iodine is recommended, when should it start, how long should it continue, and which women should seek advice before starting it?",
+      "items": [
+        {
+          "short": "150 micrograms daily",
+          "detail": "NHMRC recommendation for women planning pregnancy, pregnant or breastfeeding.",
+          "accept": [
+            "150 mcg daily",
+            "150 micrograms of iodine a day",
+            "iodine 150 mcg"
+          ]
+        },
+        {
+          "short": "Start when planning pregnancy",
+          "detail": "Ideally begin preconception so stores are adequate in early fetal development.",
+          "accept": [
+            "start preconception",
+            "begin before conception",
+            "start before pregnancy"
+          ]
+        },
+        {
+          "short": "Continue while breastfeeding",
+          "detail": "The infant relies on iodine in breast milk.",
+          "accept": [
+            "continue during lactation",
+            "keep taking while breastfeeding",
+            "throughout breastfeeding"
+          ]
+        },
+        {
+          "short": "Check first if thyroid disease",
+          "detail": "Women with pre-existing thyroid disease, especially hyperthyroidism, should seek advice before supplementing.",
+          "accept": [
+            "seek advice first if thyroid disease",
+            "check with doctor if pre-existing thyroid condition",
+            "discuss with doctor first if hyperthyroid"
+          ]
+        }
+      ],
+      "explanation": "Mild iodine deficiency persists in Australia despite iodised salt in bread. Deficiency impairs fetal neurodevelopment, and most pregnancy multivitamins contain 150 micrograms.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "medications-in-pregnancy--teratogens-to-avoid",
+      "group": "Women's health",
+      "cluster": "Medications in pregnancy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Name the important teratogenic drugs to avoid in pregnancy and their key fetal effects.",
+      "items": [
+        {
+          "short": "Sodium valproate",
+          "detail": "Causes neural tube defects and neurodevelopmental impairment (lower IQ, autism). Avoid in women of childbearing potential.",
+          "accept": [
+            "valproate",
+            "Epilim",
+            "valproic acid"
+          ]
+        },
+        {
+          "short": "Isotretinoin",
+          "detail": "Causes craniofacial, cardiac and CNS malformations. Requires contraception and stopping at least 1 month before conception.",
+          "accept": [
+            "Roaccutane",
+            "Accutane",
+            "oral isotretinoin"
+          ]
+        },
+        {
+          "short": "Warfarin",
+          "detail": "Causes embryopathy (nasal hypoplasia, stippled epiphyses), especially at 6–12 weeks. Switch to LMWH.",
+          "accept": [
+            "Coumadin",
+            "warfarin embryopathy",
+            "fetal warfarin syndrome"
+          ]
+        },
+        {
+          "short": "ACE inhibitors/ARBs",
+          "detail": "Cause fetal renal failure, oligohydramnios and skull hypoplasia, mainly in the 2nd–3rd trimester. Switch before conception.",
+          "accept": [
+            "ACE inhibitors",
+            "ARBs",
+            "angiotensin receptor blockers",
+            "ACE-I",
+            "ramipril or candesartan"
+          ]
+        },
+        {
+          "short": "Methotrexate",
+          "detail": "Abortifacient that also causes craniofacial and limb defects. Stop before conception, traditionally 3 months.",
+          "accept": [
+            "MTX"
+          ]
+        },
+        {
+          "short": "Lithium",
+          "detail": "Associated with Ebstein anomaly (small absolute risk) and neonatal toxicity. Needs specialist review and close level monitoring.",
+          "accept": [
+            "lithium carbonate",
+            "Lithicarb"
+          ]
+        },
+        {
+          "short": "Tetracyclines",
+          "detail": "Cause tooth discolouration and affect bone growth from the second trimester. Avoid in pregnancy.",
+          "accept": [
+            "doxycycline",
+            "tetracycline antibiotics",
+            "doxy"
+          ]
+        }
+      ],
+      "explanation": "Review medications before conception and switch to safer alternatives early. Examples are LMWH for warfarin, labetalol or nifedipine for ACE inhibitors, and lamotrigine or levetiracetam for valproate.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "medications-in-pregnancy--nsaids-in-pregnancy",
+      "group": "Women's health",
+      "cluster": "Medications in pregnancy",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Why should NSAIDs be avoided in the second half of pregnancy?",
+      "items": [
+        {
+          "short": "Oligohydramnios",
+          "detail": "Reduced fetal renal function from about 20 weeks onwards.",
+          "accept": [
+            "reduced amniotic fluid",
+            "low amniotic fluid",
+            "low liquor volume"
+          ]
+        },
+        {
+          "short": "Premature ductus closure",
+          "detail": "Constriction of the ductus arteriosus, mainly in the third trimester.",
+          "accept": [
+            "premature closure of the ductus arteriosus",
+            "ductal constriction",
+            "early closure of the ductus",
+            "closure of the duct in utero"
+          ]
+        },
+        {
+          "short": "Neonatal pulmonary hypertension",
+          "detail": "Persistent pulmonary hypertension of the newborn can follow ductal constriction.",
+          "accept": [
+            "PPHN",
+            "persistent pulmonary hypertension of the newborn"
+          ]
+        },
+        {
+          "short": "Delayed or prolonged labour",
+          "detail": "Prostaglandin inhibition affects uterine contractility. Also increases bleeding risk at delivery.",
+          "accept": [
+            "prolonged labour",
+            "delayed onset of labour",
+            "reduced uterine contractility"
+          ]
+        }
+      ],
+      "explanation": "Paracetamol is the analgesic of choice in pregnancy. Avoid NSAIDs from 20 weeks unless specialist-directed, for example short-term indometacin as a tocolytic.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pre-eclampsia--pre-eclampsia-diagnosis",
+      "group": "Women's health",
+      "cluster": "Pre-eclampsia",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What blood pressure criterion defines pre-eclampsia, and which features of organ or uteroplacental dysfunction can accompany it to make the diagnosis?",
+      "items": [
+        {
+          "short": "New BP ≥140/90 after 20 weeks",
+          "detail": "Systolic ≥140 and/or diastolic ≥90, plus at least one feature of organ or uteroplacental dysfunction.",
+          "accept": [
+            "new-onset hypertension after 20 weeks",
+            "new high blood pressure after 20 weeks",
+            "blood pressure over 140/90 after 20 weeks",
+            "systolic 140 or diastolic 90 or more after 20 weeks"
+          ]
+        },
+        {
+          "short": "Proteinuria",
+          "detail": "Urine protein:creatinine ratio ≥30 mg/mmol.",
+          "accept": [
+            "protein in the urine",
+            "urine protein creatinine ratio over 30",
+            "raised UPCR",
+            "raised PCR"
+          ]
+        },
+        {
+          "short": "Renal involvement",
+          "detail": "Creatinine ≥90 micromol/L or oliguria.",
+          "accept": [
+            "kidney involvement",
+            "renal impairment",
+            "raised creatinine",
+            "oliguria",
+            "acute kidney injury"
+          ]
+        },
+        {
+          "short": "Liver involvement",
+          "detail": "Raised transaminases and/or severe epigastric or RUQ pain.",
+          "accept": [
+            "hepatic involvement",
+            "raised liver enzymes",
+            "raised transaminases",
+            "deranged LFTs",
+            "epigastric or right upper quadrant pain"
+          ]
+        },
+        {
+          "short": "Neurological features",
+          "detail": "Severe headache, visual disturbance, hyperreflexia with clonus, eclampsia or stroke.",
+          "accept": [
+            "neurological involvement",
+            "severe headache or visual disturbance",
+            "hyperreflexia and clonus",
+            "eclampsia",
+            "cerebral involvement"
+          ]
+        },
+        {
+          "short": "Haematological involvement",
+          "detail": "Thrombocytopenia, haemolysis or DIC.",
+          "accept": [
+            "low platelets",
+            "thrombocytopenia",
+            "haemolysis",
+            "DIC",
+            "haematological dysfunction"
+          ]
+        },
+        {
+          "short": "Pulmonary oedema",
+          "detail": "Reflects endothelial dysfunction and capillary leak.",
+          "accept": [
+            "fluid on the lungs",
+            "pulmonary edema",
+            "APO"
+          ]
+        },
+        {
+          "short": "Fetal growth restriction",
+          "detail": "Evidence of uteroplacental dysfunction, including abnormal Dopplers or stillbirth.",
+          "accept": [
+            "FGR",
+            "IUGR",
+            "growth-restricted baby",
+            "uteroplacental dysfunction",
+            "abnormal umbilical artery Dopplers"
+          ]
+        }
+      ],
+      "explanation": "Proteinuria is not required for diagnosis: new hypertension after 20 weeks plus any one organ or fetal feature is enough. This follows SOMANZ guidance.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pre-eclampsia--pre-eclampsia-severe-features",
+      "group": "Women's health",
+      "cluster": "Pre-eclampsia",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What features indicate severe pre-eclampsia requiring urgent admission and consideration of delivery?",
+      "items": [
+        {
+          "short": "BP ≥160/110",
+          "detail": "Severe hypertension carries a risk of stroke. Treat within an hour.",
+          "accept": [
+            "severe hypertension",
+            "blood pressure over 160/110",
+            "systolic 160 or diastolic 110 or more"
+          ]
+        },
+        {
+          "short": "Persistent headache or visual disturbance",
+          "detail": "Signals cerebral involvement and impending eclampsia.",
+          "accept": [
+            "severe headache",
+            "visual changes",
+            "blurred vision or scotomata",
+            "cerebral symptoms"
+          ]
+        },
+        {
+          "short": "Epigastric/RUQ pain",
+          "detail": "From liver capsule distension. Consider HELLP or hepatic haematoma.",
+          "accept": [
+            "epigastric pain",
+            "right upper quadrant pain",
+            "RUQ pain",
+            "liver capsule pain"
+          ]
+        },
+        {
+          "short": "Eclampsia",
+          "detail": "Generalised tonic-clonic seizure. Give magnesium sulfate immediately.",
+          "accept": [
+            "seizures",
+            "fitting",
+            "convulsions",
+            "tonic-clonic seizure"
+          ]
+        },
+        {
+          "short": "HELLP syndrome",
+          "detail": "Haemolysis, elevated liver enzymes and low platelets.",
+          "accept": [
+            "HELLP",
+            "haemolysis, elevated liver enzymes and low platelets"
+          ]
+        },
+        {
+          "short": "Pulmonary oedema",
+          "detail": "Dyspnoea, hypoxia and crackles. Restrict fluids.",
+          "accept": [
+            "fluid on the lungs",
+            "pulmonary edema",
+            "APO"
+          ]
+        },
+        {
+          "short": "Worsening renal function",
+          "detail": "Rising creatinine or oliguria.",
+          "accept": [
+            "rising creatinine",
+            "oliguria",
+            "low urine output",
+            "acute kidney injury",
+            "deteriorating renal function"
+          ]
+        },
+        {
+          "short": "Fetal compromise or abruption",
+          "detail": "Abnormal CTG, absent or reversed end-diastolic flow, or placental abruption.",
+          "accept": [
+            "fetal distress",
+            "abnormal CTG",
+            "placental abruption",
+            "absent or reversed end-diastolic flow",
+            "non-reassuring fetal status"
+          ]
+        }
+      ],
+      "explanation": "The only cure for pre-eclampsia is delivery of the placenta. Severe features prompt stabilisation (BP control, magnesium) and delivery planning, with antenatal steroids if under 34 weeks.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pre-eclampsia--pre-eclampsia-acute-antihypertensives",
+      "group": "Women's health",
+      "cluster": "Pre-eclampsia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which drugs are used to urgently lower severe hypertension (≥160/110) in pregnancy?",
+      "items": [
+        {
+          "short": "Oral nifedipine",
+          "detail": "Immediate-release 10–20 mg orally, repeated after 30–45 minutes if needed.",
+          "accept": [
+            "nifedipine",
+            "immediate-release nifedipine",
+            "nifedipine tablets"
+          ]
+        },
+        {
+          "short": "IV labetalol",
+          "detail": "20 mg IV bolus, repeated or escalated (20–80 mg). Avoid in asthma.",
+          "accept": [
+            "labetalol",
+            "intravenous labetalol",
+            "labetalol bolus"
+          ]
+        },
+        {
+          "short": "IV hydralazine",
+          "detail": "5–10 mg IV bolus. Watch for maternal hypotension and fetal distress.",
+          "accept": [
+            "hydralazine",
+            "intravenous hydralazine",
+            "hydralazine bolus"
+          ]
+        },
+        {
+          "short": "Diazoxide",
+          "detail": "Small IV boluses for refractory severe hypertension.",
+          "accept": [
+            "IV diazoxide",
+            "diazoxide boluses"
+          ]
+        }
+      ],
+      "explanation": "Lower BP gradually, aiming for about 140–150/90 initially, then continue oral labetalol, methyldopa or modified-release nifedipine for ongoing control. ACE inhibitors and ARBs are contraindicated antenatally.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pre-eclampsia--magnesium-sulfate-monitoring",
+      "group": "Women's health",
+      "cluster": "Pre-eclampsia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What do you monitor in a woman receiving magnesium sulfate for pre-eclampsia?",
+      "items": [
+        {
+          "short": "Patellar reflexes",
+          "detail": "Loss of reflexes is the earliest sign of toxicity. Withhold the infusion if absent.",
+          "accept": [
+            "deep tendon reflexes",
+            "knee jerks",
+            "tendon reflexes",
+            "reflexes"
+          ]
+        },
+        {
+          "short": "Respiratory rate",
+          "detail": "Respiratory depression occurs at higher levels. Stop if RR is under 12.",
+          "accept": [
+            "RR",
+            "breathing rate",
+            "respirations",
+            "respiratory depression"
+          ]
+        },
+        {
+          "short": "Urine output",
+          "detail": "Magnesium is renally excreted, so oliguria leads to accumulation.",
+          "accept": [
+            "hourly urine output",
+            "catheter output",
+            "UO",
+            "watch for oliguria"
+          ]
+        },
+        {
+          "short": "Oxygen saturation",
+          "detail": "Detects hypoventilation early.",
+          "accept": [
+            "sats",
+            "SpO2",
+            "pulse oximetry",
+            "oxygen sats"
+          ]
+        },
+        {
+          "short": "Conscious state",
+          "detail": "Drowsiness and slurred speech suggest toxicity.",
+          "accept": [
+            "level of consciousness",
+            "GCS",
+            "drowsiness",
+            "sedation level",
+            "mental status"
+          ]
+        },
+        {
+          "short": "Serum magnesium if renal impairment",
+          "detail": "Measure levels if oliguric, creatinine is raised or toxicity is suspected.",
+          "accept": [
+            "magnesium levels",
+            "serum Mg level",
+            "check magnesium level if oliguric",
+            "magnesium levels if toxicity suspected"
+          ]
+        }
+      ],
+      "explanation": "Regimen: 4 g IV over 10–15 minutes, then 1 g/hour for 24 hours after delivery or the last seizure. It treats and prevents eclampsia. The antidote for toxicity is calcium gluconate 10% 10 mL IV over 10 minutes.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pre-eclampsia--aspirin-prophylaxis-indications",
+      "group": "Women's health",
+      "cluster": "Pre-eclampsia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which women should be offered low-dose aspirin to prevent pre-eclampsia?",
+      "items": [
+        {
+          "short": "Previous pre-eclampsia",
+          "detail": "Especially early-onset or severe disease.",
+          "accept": [
+            "history of pre-eclampsia",
+            "pre-eclampsia in a previous pregnancy",
+            "prior pre-eclampsia"
+          ]
+        },
+        {
+          "short": "Chronic hypertension",
+          "detail": "Pre-existing or essential hypertension diagnosed before 20 weeks.",
+          "accept": [
+            "pre-existing hypertension",
+            "essential hypertension",
+            "high blood pressure before pregnancy"
+          ]
+        },
+        {
+          "short": "Pre-existing diabetes",
+          "detail": "Type 1 or type 2.",
+          "accept": [
+            "type 1 or type 2 diabetes",
+            "pregestational diabetes",
+            "diabetes before pregnancy"
+          ]
+        },
+        {
+          "short": "Chronic kidney disease",
+          "detail": "Any pre-existing renal disease.",
+          "accept": [
+            "CKD",
+            "kidney disease",
+            "renal disease",
+            "pre-existing renal disease"
+          ]
+        },
+        {
+          "short": "Autoimmune disease",
+          "detail": "SLE or antiphospholipid syndrome.",
+          "accept": [
+            "SLE",
+            "lupus",
+            "antiphospholipid syndrome",
+            "APS"
+          ]
+        },
+        {
+          "short": "Multiple pregnancy",
+          "detail": "Twins or higher-order multiples.",
+          "accept": [
+            "twins",
+            "twin pregnancy",
+            "multiple gestation"
+          ]
+        },
+        {
+          "short": "High risk on first-trimester screening",
+          "detail": "Combined algorithm (MAP, uterine artery Doppler, PlGF) result of 1 in 100 or higher at 11–14 weeks.",
+          "accept": [
+            "screen-positive for pre-eclampsia",
+            "high risk on combined first-trimester screen",
+            "risk of 1 in 100 or higher",
+            "high-risk result on PlGF and uterine artery Doppler screening"
+          ]
+        }
+      ],
+      "explanation": "Give aspirin 150 mg nightly, started at 12–16 weeks (before 16 weeks) and stopped at 36 weeks. Two or more moderate risk factors also qualify: nulliparity, age ≥40, BMI >35, family history or IVF. Add calcium if dietary intake is low.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "antenatal-care--antenatal-booking-bloods",
+      "group": "Women's health",
+      "cluster": "Antenatal care",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What investigations are routinely ordered at the first antenatal (booking) visit?",
+      "items": [
+        {
+          "short": "FBC",
+          "detail": "Screens for anaemia and thrombocytopenia. Abnormal red cell indices prompt a haemoglobinopathy screen.",
+          "accept": [
+            "full blood count",
+            "complete blood count",
+            "CBC",
+            "blood count"
+          ]
+        },
+        {
+          "short": "Blood group and antibody screen",
+          "detail": "Identifies RhD-negative women needing anti-D and existing red cell alloantibodies.",
+          "accept": [
+            "group and screen",
+            "G and S",
+            "blood group and Rh status with antibodies",
+            "ABO, Rh and antibody screen"
+          ]
+        },
+        {
+          "short": "Rubella IgG",
+          "detail": "Non-immune women are vaccinated postpartum, as MMR is live.",
+          "accept": [
+            "rubella immunity",
+            "rubella serology",
+            "rubella antibodies"
+          ]
+        },
+        {
+          "short": "Syphilis serology",
+          "detail": "Treatable cause of congenital infection. Repeat later in outbreak regions.",
+          "accept": [
+            "syphilis screen",
+            "syphilis test",
+            "RPR",
+            "TPHA"
+          ]
+        },
+        {
+          "short": "Hepatitis B surface antigen",
+          "detail": "Positive mothers need infant HBIG plus vaccine within 12 hours of birth.",
+          "accept": [
+            "HBsAg",
+            "hepatitis B serology",
+            "hep B surface antigen",
+            "hep B screen"
+          ]
+        },
+        {
+          "short": "HIV serology",
+          "detail": "Antiretrovirals reduce vertical transmission to under 1%.",
+          "accept": [
+            "HIV test",
+            "HIV antibody",
+            "HIV screen"
+          ]
+        },
+        {
+          "short": "Hepatitis C antibody",
+          "detail": "Now universally recommended. Allows postpartum treatment and infant follow-up.",
+          "accept": [
+            "hep C serology",
+            "HCV antibody",
+            "hepatitis C screen"
+          ]
+        },
+        {
+          "short": "Midstream urine culture",
+          "detail": "Asymptomatic bacteriuria increases pyelonephritis and preterm birth risk.",
+          "accept": [
+            "MSU",
+            "urine culture",
+            "urine MCS",
+            "screen for asymptomatic bacteriuria"
+          ]
+        }
+      ],
+      "explanation": "Testing is opt-out, with consent. Consider extras by risk: ferritin, vitamin D, varicella serology, thalassaemia screen, early glucose testing and cervical screening if due.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "antenatal-care--antenatal-screening-schedule",
+      "group": "Women's health",
+      "cluster": "Antenatal care",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Outline the routine antenatal screening tests and their timing after booking.",
+      "items": [
+        {
+          "short": "Aneuploidy screening 10–14 weeks",
+          "detail": "cfDNA/NIPT from 10 weeks, or combined first-trimester screen (NT, PAPP-A, βhCG) at 11–13+6 weeks.",
+          "accept": [
+            "NIPT from 10 weeks",
+            "cfDNA from 10 weeks",
+            "combined first-trimester screen at 11–13 weeks",
+            "first-trimester Down syndrome screening",
+            "nuchal translucency scan at 12 weeks"
+          ]
+        },
+        {
+          "short": "Morphology scan 18–20 weeks",
+          "detail": "Assesses fetal anatomy and placental location.",
+          "accept": [
+            "20-week scan",
+            "anatomy scan at 18–20 weeks",
+            "morph scan at 18–20 weeks",
+            "mid-trimester anomaly scan"
+          ]
+        },
+        {
+          "short": "OGTT 24–28 weeks",
+          "detail": "Universal 75 g glucose tolerance test for gestational diabetes.",
+          "accept": [
+            "glucose tolerance test at 24–28 weeks",
+            "gestational diabetes screening at 24–28 weeks",
+            "GTT at 24–28 weeks"
+          ]
+        },
+        {
+          "short": "28-week bloods",
+          "detail": "FBC and red cell antibody screen, with repeat syphilis where outbreak protocols apply.",
+          "accept": [
+            "repeat FBC and antibody screen at 28 weeks",
+            "28-week FBC and antibodies",
+            "bloods at 28 weeks"
+          ]
+        },
+        {
+          "short": "GBS swab 35–37 weeks",
+          "detail": "Low vaginal-rectal swab. Positive women get intrapartum IV benzylpenicillin. Some units use risk-based screening.",
+          "accept": [
+            "group B strep swab at 36 weeks",
+            "GBS screening at 35–37 weeks",
+            "vaginal-rectal swab for group B strep at 35–37 weeks"
+          ]
+        }
+      ],
+      "explanation": "First trimester checks aneuploidy, mid-pregnancy checks anatomy, late second trimester checks glucose, anaemia and antibodies, and late pregnancy checks GBS. Separately, RhD-negative women receive routine anti-D prophylaxis at 28 and 34 weeks, and diagnostic CVS or amniocentesis is offered after a high-risk screen.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "antenatal-care--gdm-ogtt-timing",
+      "group": "Women's health",
+      "cluster": "Antenatal care",
+      "kind": "condition",
+      "yield": "high",
+      "question": "When should a pregnant woman be tested for gestational diabetes, both routinely and if she is high risk?",
+      "items": [
+        {
+          "short": "24–28 weeks for all",
+          "detail": "Universal 75 g OGTT for women without known diabetes.",
+          "accept": [
+            "universal OGTT at 24–28 weeks",
+            "everyone gets a glucose tolerance test at 24 to 28 weeks",
+            "routine OGTT at 24–28 weeks"
+          ]
+        },
+        {
+          "short": "Early testing if high risk, repeat at 24–28 weeks",
+          "detail": "Includes: Early testing if high risk; Repeat at 24–28 weeks (If early testing was normal, high-risk women still need the routine OGTT.)",
+          "accept": [
+            "Early testing if high risk",
+            "test at booking if high risk",
+            "first-trimester HbA1c or OGTT for high-risk women",
+            "early OGTT if risk factors",
+            "early screening in high-risk women",
+            "Repeat at 24–28 weeks"
+          ]
+        }
+      ],
+      "explanation": "High-risk factors include previous GDM, previous macrosomia, BMI >30, high-risk ethnicity (including Aboriginal and Torres Strait Islander, South Asian, Pacific Islander), age ≥40, first-degree family history, PCOS, and corticosteroid or antipsychotic use. After GDM, repeat the OGTT 6–12 weeks postpartum.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "antenatal-care--gdm-ogtt-thresholds",
+      "group": "Women's health",
+      "cluster": "Antenatal care",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the fasting, 1-hour and 2-hour diagnostic thresholds on the 75 g OGTT for gestational diabetes, and how many abnormal values are needed to diagnose it?",
+      "items": [
+        {
+          "short": "Fasting ≥5.1 mmol/L",
+          "detail": "Fasting venous plasma glucose.",
+          "accept": [
+            "fasting glucose 5.1 or above",
+            "fasting 5.1 or more",
+            "fasting plasma glucose at least 5.1"
+          ]
+        },
+        {
+          "short": "1-hour ≥10.0 mmol/L",
+          "detail": "One hour after the 75 g glucose load.",
+          "accept": [
+            "one-hour 10 or above",
+            "1-hour glucose of 10 or more",
+            "one hour level at least 10"
+          ]
+        },
+        {
+          "short": "2-hour ≥8.5 mmol/L",
+          "detail": "Two hours after the 75 g glucose load.",
+          "accept": [
+            "two-hour 8.5 or above",
+            "2-hour glucose of 8.5 or more",
+            "two hour level at least 8.5"
+          ]
+        },
+        {
+          "short": "Any one value diagnostic",
+          "detail": "A single abnormal value is enough to diagnose GDM.",
+          "accept": [
+            "a single abnormal value is diagnostic",
+            "only one value needs to be raised",
+            "one abnormal reading is enough"
+          ]
+        }
+      ],
+      "explanation": "These are the ADIPS/WHO 2013 criteria, remembered as 5.1/10/8.5. A fasting level ≥7.0 or 2-hour ≥11.1 suggests overt diabetes in pregnancy rather than GDM.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "antenatal-care--antenatal-vaccines",
+      "group": "Women's health",
+      "cluster": "Antenatal care",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Which vaccines are recommended during pregnancy in Australia?",
+      "items": [
+        {
+          "short": "Influenza",
+          "detail": "Any trimester, every pregnancy or season. Pregnancy increases the risk of severe influenza.",
+          "accept": [
+            "flu vaccine",
+            "flu shot",
+            "influenza vaccine"
+          ]
+        },
+        {
+          "short": "Pertussis (dTpa)",
+          "detail": "Every pregnancy, ideally at 20–32 weeks. Maternal antibodies protect the newborn.",
+          "accept": [
+            "whooping cough vaccine",
+            "dTpa",
+            "Boostrix",
+            "pertussis vaccine"
+          ]
+        },
+        {
+          "short": "RSV (Abrysvo)",
+          "detail": "Single dose at 28–36 weeks, funded on the NIP, to protect the infant.",
+          "accept": [
+            "RSV vaccine",
+            "Abrysvo",
+            "respiratory syncytial virus vaccine",
+            "maternal RSV vaccine"
+          ]
+        },
+        {
+          "short": "COVID-19",
+          "detail": "Recommended if not up to date. Pregnancy increases the risk of severe disease.",
+          "accept": [
+            "COVID vaccine",
+            "coronavirus vaccine",
+            "SARS-CoV-2 vaccine"
+          ]
+        }
+      ],
+      "explanation": "Inactivated vaccines are safe in pregnancy. Live vaccines (MMR, varicella) are contraindicated, so non-immune women are vaccinated postpartum. If RSV vaccine wasn't given, the infant can receive nirsevimab.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "menopausal-hormone-therapy--mht-indications-benefits",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the indications and benefits of menopausal hormone therapy?",
+      "items": [
+        {
+          "short": "Vasomotor symptoms",
+          "detail": "Most effective treatment for hot flushes and night sweats; improves within 4 weeks, maximal by about 3 months.",
+          "accept": [
+            "hot flushes",
+            "hot flashes",
+            "night sweats",
+            "flushes and sweats"
+          ]
+        },
+        {
+          "short": "Genitourinary syndrome of menopause",
+          "detail": "Relieves vaginal dryness, dyspareunia and urinary symptoms; vaginal oestrogen alone suffices if symptoms are only local.",
+          "accept": [
+            "GSM",
+            "vaginal dryness",
+            "vaginal atrophy",
+            "atrophic vaginitis",
+            "urogenital symptoms"
+          ]
+        },
+        {
+          "short": "Osteoporosis and fracture prevention",
+          "detail": "Preserves bone density and reduces vertebral and hip fractures while taken.",
+          "accept": [
+            "bone protection",
+            "prevents osteoporosis",
+            "reduces fracture risk",
+            "maintains bone density"
+          ]
+        },
+        {
+          "short": "Premature or early menopause",
+          "detail": "Recommended until about age 51 for bone, cardiovascular and symptom protection, even if asymptomatic.",
+          "accept": [
+            "premature ovarian insufficiency",
+            "POI",
+            "early menopause",
+            "premature ovarian failure"
+          ]
+        },
+        {
+          "short": "Sleep, mood and joint aches",
+          "detail": "Often improve as vasomotor symptoms settle; not a treatment for depression itself.",
+          "accept": [
+            "improves sleep and mood",
+            "insomnia, low mood and arthralgia",
+            "sleep, mood and aches improve"
+          ]
+        }
+      ],
+      "explanation": "MHT replaces oestrogen, with progestogen added only to protect the endometrium. Its main indication is symptom relief. It is not prescribed to prevent cardiovascular disease or dementia.",
+      "provenance": "vault",
+      "sources": [
+        "Hormone Replacement Therapy"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "menopausal-hormone-therapy--mht-formulations",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What formulations and routes of menopausal hormone therapy are available?",
+      "items": [
+        {
+          "short": "Oral tablets",
+          "detail": "Oestradiol alone or combined with a progestogen; carries more VTE and stroke risk than transdermal.",
+          "accept": [
+            "oral oestradiol",
+            "oral MHT",
+            "tablets",
+            "oral estrogen"
+          ]
+        },
+        {
+          "short": "Transdermal patch or gel",
+          "detail": "Avoids first-pass liver metabolism; preferred if VTE risk, obesity, migraine, hypertriglyceridaemia or liver concerns.",
+          "accept": [
+            "patches",
+            "transdermal oestradiol",
+            "oestrogen gel",
+            "transdermal estrogen"
+          ]
+        },
+        {
+          "short": "Vaginal oestrogen",
+          "detail": "Cream, pessary or tablet for local genitourinary symptoms; minimal systemic absorption, no progestogen needed.",
+          "accept": [
+            "local vaginal oestrogen",
+            "vaginal cream or pessaries",
+            "topical vaginal estrogen",
+            "Vagifem"
+          ]
+        },
+        {
+          "short": "Levonorgestrel IUD (Mirena)",
+          "detail": "Gives endometrial protection with systemic oestrogen and also provides contraception in perimenopause.",
+          "accept": [
+            "Mirena",
+            "hormonal IUD",
+            "LNG-IUS",
+            "levonorgestrel IUS"
+          ]
+        },
+        {
+          "short": "Oral progestogens",
+          "detail": "Micronised progesterone or dydrogesterone are options, possibly with lower breast cancer and VTE risk.",
+          "accept": [
+            "micronised progesterone",
+            "Prometrium",
+            "dydrogesterone",
+            "oral progesterone"
+          ]
+        },
+        {
+          "short": "Tibolone or oestrogen–bazedoxifene",
+          "detail": "Alternatives for postmenopausal women with a uterus; no separate progestogen required.",
+          "accept": [
+            "tibolone",
+            "Livial",
+            "conjugated oestrogen with bazedoxifene",
+            "Duavive",
+            "TSEC"
+          ]
+        }
+      ],
+      "explanation": "The oestrogen route should suit the patient's risk profile. Transdermal is safest for VTE. Any woman with a uterus on systemic oestrogen needs a progestogen in some form.",
+      "provenance": "vault",
+      "sources": [
+        "Hormone Replacement Therapy"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "menopausal-hormone-therapy--mht-regimen-choice",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which menopausal hormone therapy regimen is appropriate for a woman with a uterus, a woman without a uterus, a perimenopausal woman, and a postmenopausal woman?",
+      "items": [
+        {
+          "short": "Uterus present: add progestogen",
+          "detail": "Unopposed oestrogen causes endometrial hyperplasia and cancer. Combined therapy is mandatory.",
+          "accept": [
+            "if she has a uterus she needs combined HRT",
+            "add progesterone if she has a womb",
+            "intact uterus needs oestrogen plus progestogen",
+            "progestogen for endometrial protection"
+          ]
+        },
+        {
+          "short": "No uterus: oestrogen only",
+          "detail": "After hysterectomy, progestogen is unnecessary and adds breast cancer risk.",
+          "accept": [
+            "oestrogen-only HRT after hysterectomy",
+            "oestrogen alone if she's had a hysterectomy",
+            "no progestogen needed without a uterus",
+            "unopposed oestrogen if no womb"
+          ]
+        },
+        {
+          "short": "Perimenopausal: cyclic combined",
+          "detail": "Under 12 months since last period: daily oestrogen plus progestogen 12–14 days monthly, giving a withdrawal bleed.",
+          "accept": [
+            "sequential combined HRT if still having periods",
+            "cyclical HRT with a monthly withdrawal bleed",
+            "sequential regimen if less than a year since last period",
+            "cyclic combined if perimenopausal"
+          ]
+        },
+        {
+          "short": "Postmenopausal: continuous combined",
+          "detail": "Over 12 months amenorrhoea. Daily oestrogen and progestogen without breaks, aiming for no bleeding.",
+          "accept": [
+            "continuous combined HRT if more than a year since last period",
+            "daily oestrogen and progestogen with no break",
+            "no-bleed continuous regimen once postmenopausal",
+            "period-free combined HRT"
+          ]
+        }
+      ],
+      "explanation": "Two questions decide the regimen: does she have a uterus, and is she peri- or postmenopausal? Starting continuous combined therapy too early causes erratic bleeding.",
+      "provenance": "vault",
+      "sources": [
+        "Hormone Replacement Therapy"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "menopausal-hormone-therapy--mht-duration",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "core",
+      "question": "How long should menopausal hormone therapy be continued, how often should it be reviewed, until what age should women with early menopause continue, and what may happen on stopping?",
+      "items": [
+        {
+          "short": "No arbitrary time limit",
+          "detail": "Continue while benefits outweigh risks; individualised decision, not a fixed 5-year cut-off.",
+          "accept": [
+            "no fixed duration",
+            "no maximum time limit",
+            "continue as long as benefits outweigh risks",
+            "no five-year cut-off"
+          ]
+        },
+        {
+          "short": "Review at least annually",
+          "detail": "Reassess symptoms, ongoing need, risk factors, dose and route; use the lowest effective dose.",
+          "accept": [
+            "yearly review",
+            "annual reassessment",
+            "review every year",
+            "review at least once a year"
+          ]
+        },
+        {
+          "short": "Early menopause: until about 51",
+          "detail": "Women with premature ovarian insufficiency or early menopause should continue at least until average menopause age.",
+          "accept": [
+            "POI: continue until the average age of menopause",
+            "premature ovarian insufficiency until around 51",
+            "early menopause should continue until natural menopause age",
+            "continue to at least age 51 if early menopause"
+          ]
+        },
+        {
+          "short": "Symptoms may recur on stopping",
+          "detail": "Recurrence happens whether stopping is gradual or abrupt; tapering may suit some women.",
+          "accept": [
+            "symptoms can come back when stopped",
+            "menopausal symptoms return after stopping",
+            "recurrence of symptoms on cessation",
+            "flushes may return when you stop"
+          ]
+        }
+      ],
+      "explanation": "Benefits clearly outweigh risks for symptomatic women under 60 or within 10 years of menopause. Beyond that, continuation is a shared annual decision.",
+      "provenance": "vault",
+      "sources": [
+        "Hormone Replacement Therapy"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "menopausal-hormone-therapy--mht-adverse-effects",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the common adverse effects of menopausal hormone therapy?",
+      "items": [
+        {
+          "short": "Unscheduled bleeding or spotting",
+          "detail": "Common in the first 3–6 months of continuous combined therapy; persisting beyond 6 months needs investigation.",
+          "accept": [
+            "breakthrough bleeding",
+            "irregular bleeding",
+            "spotting",
+            "irregular vaginal bleeding"
+          ]
+        },
+        {
+          "short": "Breast tenderness",
+          "detail": "Oestrogenic effect, usually settles within a few months; may respond to a dose reduction.",
+          "accept": [
+            "mastalgia",
+            "breast pain",
+            "sore breasts"
+          ]
+        },
+        {
+          "short": "Nausea and bloating",
+          "detail": "Oestrogen-related, usually transient; taking tablets with food may help.",
+          "accept": [
+            "feeling sick and bloated",
+            "nausea and abdominal bloating",
+            "nausea and a bloated tummy"
+          ]
+        },
+        {
+          "short": "Headache",
+          "detail": "Transdermal route may suit women with migraine better.",
+          "accept": [
+            "headaches",
+            "head pain"
+          ]
+        },
+        {
+          "short": "Leg cramps",
+          "detail": "Oestrogenic effect, usually transient; consider dose or route change if persistent.",
+          "accept": [
+            "muscle cramps in the legs",
+            "calf cramps",
+            "cramping in the legs"
+          ]
+        },
+        {
+          "short": "Progestogenic mood and PMS-like symptoms",
+          "detail": "Low mood, irritability, backache, pelvic pain; consider changing progestogen type or using the levonorgestrel IUD.",
+          "accept": [
+            "PMS-like symptoms from the progestogen",
+            "progestogenic side effects like low mood and irritability",
+            "premenstrual-type symptoms",
+            "mood swings from the progesterone"
+          ]
+        }
+      ],
+      "explanation": "Most adverse effects are mild and settle within about 3 months, so encourage persistence before switching. Bleeding beyond 6 months of continuous therapy must be investigated to exclude endometrial pathology.",
+      "provenance": "vault",
+      "sources": [
+        "Hormone Replacement Therapy"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "menopausal-hormone-therapy--mht-assessment-monitoring",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What assessment and monitoring are needed for a woman on menopausal hormone therapy?",
+      "items": [
+        {
+          "short": "Blood pressure",
+          "detail": "Check at baseline and each review; untreated hypertension must be controlled before starting.",
+          "accept": [
+            "BP",
+            "check blood pressure",
+            "monitor for hypertension"
+          ]
+        },
+        {
+          "short": "BMI and VTE/CVD risk",
+          "detail": "Obesity, smoking, prior VTE or high cardiovascular risk favour transdermal oestrogen or non-hormonal options.",
+          "accept": [
+            "weight, clotting and cardiovascular risk",
+            "BMI, thrombosis and heart disease risk",
+            "assess obesity, smoking, previous clots and cardiovascular risk",
+            "BMI and clot and cardiovascular risk"
+          ]
+        },
+        {
+          "short": "Breast screening up to date",
+          "detail": "BreastScreen mammography every 2 years from age 50–74; check breast cancer history and family history.",
+          "accept": [
+            "mammograms up to date",
+            "BreastScreen",
+            "two-yearly mammography",
+            "up-to-date mammogram"
+          ]
+        },
+        {
+          "short": "Cervical screening up to date",
+          "detail": "Continue the National Cervical Screening Program as usual.",
+          "accept": [
+            "cervical screening test",
+            "Pap smear up to date",
+            "CST up to date",
+            "continue cervical screening"
+          ]
+        },
+        {
+          "short": "Bleeding pattern",
+          "detail": "Unscheduled or postmenopausal bleeding needs transvaginal ultrasound and endometrial assessment.",
+          "accept": [
+            "monitor for abnormal bleeding",
+            "ask about unscheduled bleeding",
+            "investigate postmenopausal bleeding",
+            "check her bleeding pattern"
+          ]
+        },
+        {
+          "short": "Review at 3 months then annually",
+          "detail": "Assess symptom response, adverse effects, ongoing need and risk–benefit balance.",
+          "accept": [
+            "follow-up at 3 months then yearly",
+            "review after three months and then every year",
+            "3-month review then annual review"
+          ]
+        }
+      ],
+      "explanation": "Routine blood tests are not needed, and FSH is unnecessary to diagnose menopause over 45. Monitoring focuses on BP, screening, bleeding and annual reassessment of risk versus benefit.",
+      "provenance": "vault",
+      "sources": [
+        "Hormone Replacement Therapy"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "menopausal-hormone-therapy--mht-interactions",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are the important drug interactions of menopausal hormone therapy?",
+      "items": [
+        {
+          "short": "Enzyme inducers",
+          "detail": "Carbamazepine, phenytoin, rifampicin and St John's wort reduce oral oestrogen effect; transdermal route is preferred.",
+          "accept": [
+            "liver enzyme inducers",
+            "cytochrome P450 inducers",
+            "CYP3A4 inducers",
+            "carbamazepine, phenytoin, rifampicin and St John's wort"
+          ]
+        },
+        {
+          "short": "Levothyroxine",
+          "detail": "Oral oestrogen raises thyroid-binding globulin and may increase thyroxine requirement; recheck TSH after starting.",
+          "accept": [
+            "thyroxine",
+            "thyroid hormone replacement",
+            "T4 replacement"
+          ]
+        },
+        {
+          "short": "Lamotrigine",
+          "detail": "Oestrogen lowers lamotrigine levels, risking loss of seizure control; monitor and adjust the dose.",
+          "accept": [
+            "Lamictal",
+            "lowers lamotrigine levels"
+          ]
+        },
+        {
+          "short": "Warfarin",
+          "detail": "Anticoagulant effect may be altered; monitor INR when starting or stopping.",
+          "accept": [
+            "Coumadin",
+            "altered INR on warfarin",
+            "monitor INR on warfarin"
+          ]
+        }
+      ],
+      "explanation": "Most interactions come from hepatic metabolism and protein binding of oral oestrogen. The transdermal route avoids many of these problems.",
+      "provenance": "vault",
+      "sources": [
+        "Hormone Replacement Therapy"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "menopausal-hormone-therapy--mht-contraindications",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the contraindications to systemic menopausal hormone therapy?",
+      "items": [
+        {
+          "short": "Breast or oestrogen-dependent cancer",
+          "detail": "Current, past or suspected breast cancer, or other oestrogen-sensitive malignancy.",
+          "accept": [
+            "history of breast cancer",
+            "hormone-sensitive cancer",
+            "oestrogen-sensitive malignancy",
+            "oestrogen receptor-positive cancer"
+          ]
+        },
+        {
+          "short": "Undiagnosed vaginal bleeding",
+          "detail": "Must exclude endometrial cancer before starting.",
+          "accept": [
+            "unexplained vaginal bleeding",
+            "uninvestigated PV bleeding",
+            "abnormal vaginal bleeding not yet investigated",
+            "undiagnosed PV bleed"
+          ]
+        },
+        {
+          "short": "Untreated endometrial hyperplasia",
+          "detail": "Oestrogen stimulates the endometrium and may worsen hyperplasia.",
+          "accept": [
+            "endometrial hyperplasia that hasn't been treated",
+            "untreated hyperplasia of the womb lining",
+            "untreated hyperplasia of the endometrium"
+          ]
+        },
+        {
+          "short": "Current or previous VTE",
+          "detail": "Specialist advice needed; transdermal oestrogen may be considered if anticoagulated or after specialist review.",
+          "accept": [
+            "history of DVT or PE",
+            "previous blood clots",
+            "venous thromboembolism",
+            "past or current thrombosis"
+          ]
+        },
+        {
+          "short": "Active arterial disease",
+          "detail": "Recent MI, stroke or angina.",
+          "accept": [
+            "recent heart attack, stroke or angina",
+            "active cardiovascular disease",
+            "arterial thromboembolic disease",
+            "recent MI or stroke"
+          ]
+        },
+        {
+          "short": "Uncontrolled hypertension",
+          "detail": "Control BP before starting MHT.",
+          "accept": [
+            "uncontrolled high blood pressure",
+            "untreated hypertension",
+            "uncontrolled BP"
+          ]
+        },
+        {
+          "short": "Active liver disease",
+          "detail": "Acute liver disease with abnormal LFTs; transdermal may be considered in stable chronic disease.",
+          "accept": [
+            "acute liver disease",
+            "liver disease with abnormal LFTs",
+            "active hepatic disease"
+          ]
+        },
+        {
+          "short": "Pregnancy",
+          "detail": "Exclude pregnancy in perimenopausal women before starting.",
+          "accept": [
+            "being pregnant",
+            "possible pregnancy",
+            "pregnant"
+          ]
+        }
+      ],
+      "explanation": "The key contraindications are hormone-sensitive cancer, unexplained bleeding, and thrombotic or arterial disease. Vaginal oestrogen alone may still be considered in some cases with specialist input.",
+      "provenance": "vault",
+      "sources": [
+        "Hormone Replacement Therapy"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "menopausal-hormone-therapy--mht-serious-risks",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the serious risks of menopausal hormone therapy?",
+      "items": [
+        {
+          "short": "Venous thromboembolism",
+          "detail": "Oral oestrogen roughly doubles to triples risk; transdermal oestrogen at standard doses does not appear to increase it.",
+          "accept": [
+            "VTE",
+            "DVT and PE",
+            "blood clots",
+            "venous thrombosis"
+          ]
+        },
+        {
+          "short": "Breast cancer",
+          "detail": "Small increase with combined therapy, related to duration; falls after stopping. Little or no increase with oestrogen alone.",
+          "accept": [
+            "increased breast cancer risk",
+            "breast carcinoma"
+          ]
+        },
+        {
+          "short": "Endometrial cancer",
+          "detail": "Occurs with unopposed oestrogen in women with a uterus; prevented by adequate progestogen.",
+          "accept": [
+            "uterine cancer",
+            "cancer of the womb lining",
+            "endometrial carcinoma"
+          ]
+        },
+        {
+          "short": "Ischaemic stroke",
+          "detail": "Small increase with oral oestrogen, mainly in women over 60; not seen with low-dose transdermal.",
+          "accept": [
+            "stroke",
+            "CVA",
+            "cerebrovascular accident"
+          ]
+        },
+        {
+          "short": "Coronary heart disease if started late",
+          "detail": "Increased risk when started over age 60 or more than 10 years after menopause.",
+          "accept": [
+            "heart attack risk if started over 60",
+            "coronary artery disease if started more than 10 years after menopause",
+            "ischaemic heart disease when started late",
+            "increased cardiovascular risk outside the window of opportunity"
+          ]
+        },
+        {
+          "short": "Gallbladder disease",
+          "detail": "Increased with oral oestrogen.",
+          "accept": [
+            "gallstones",
+            "cholelithiasis",
+            "gallbladder problems",
+            "biliary disease"
+          ]
+        }
+      ],
+      "explanation": "For healthy women under 60 or within 10 years of menopause, the absolute risks are small and usually outweighed by benefits; starting late raises cardiovascular risk. Choosing transdermal oestrogen and adequate progestogen minimises the main risks.",
+      "provenance": "vault",
+      "sources": [
+        "Hormone Replacement Therapy"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "menopausal-hormone-therapy--mht-counselling-advice",
+      "group": "Women's health",
+      "cluster": "Menopausal hormone therapy",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What supplementary advice should be given to a woman starting menopausal hormone therapy?",
+      "items": [
+        {
+          "short": "Missed dose",
+          "detail": "Take the tablet when remembered unless near the next dose, or apply a new patch. Missed doses may cause spotting.",
+          "accept": [
+            "what to do if a dose is missed",
+            "forgotten tablet or patch advice",
+            "missed pill advice"
+          ]
+        },
+        {
+          "short": "Report red flags",
+          "detail": "Calf swelling, chest pain, breathlessness, breast lump, or bleeding persisting beyond 6 months.",
+          "accept": [
+            "warning symptoms to report",
+            "seek help for clot symptoms, breast lump or persistent bleeding",
+            "when to seek medical advice",
+            "safety-netting"
+          ]
+        },
+        {
+          "short": "Not a contraceptive",
+          "detail": "Perimenopausal women need contraception until 12 months amenorrhoea over age 50, or 2 years if under 50.",
+          "accept": [
+            "still needs contraception",
+            "HRT doesn't prevent pregnancy",
+            "doesn't work as contraception",
+            "HRT is not contraception"
+          ]
+        },
+        {
+          "short": "Patch and gel technique",
+          "detail": "Rotate patch sites on clean, dry skin below the waist; let gel dry and avoid skin contact with others.",
+          "accept": [
+            "how to apply patches and gel",
+            "rotate patch sites",
+            "transdermal application advice",
+            "how to use the patch and gel"
+          ]
+        },
+        {
+          "short": "Lifestyle and bone health",
+          "detail": "Stop smoking, limit alcohol, do weight-bearing exercise, and maintain adequate calcium and vitamin D.",
+          "accept": [
+            "healthy lifestyle plus calcium and vitamin D",
+            "smoking cessation, exercise, calcium and vitamin D",
+            "lifestyle advice and bone protection"
+          ]
+        },
+        {
+          "short": "Continue screening and review",
+          "detail": "Keep up breast and cervical screening and attend reviews at 3 months then annually.",
+          "accept": [
+            "keep up mammograms and cervical screening",
+            "attend follow-up and screening",
+            "stay up to date with screening and reviews"
+          ]
+        }
+      ],
+      "explanation": "MHT is the patient's informed choice, so provide written information and time to decide. Safe use depends on recognising red flags, remembering it is not contraception, and staying engaged with screening.",
+      "provenance": "vault",
+      "sources": [
+        "Hormone Replacement Therapy"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    }
+  ]
+}

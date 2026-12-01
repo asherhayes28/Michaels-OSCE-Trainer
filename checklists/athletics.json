@@ -1,0 +1,47 @@
+{
+  "id": "athletics",
+  "name": "ATHLETICS — drug counselling",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "drug counselling",
+    "medication counselling"
+  ],
+  "items": [
+    {
+      "letter": "A",
+      "label": "Action — what the medicine is for and how it works, in plain language"
+    },
+    {
+      "letter": "T",
+      "label": "Timing — when to take it (time of day, with or without food, same time daily)"
+    },
+    {
+      "letter": "H",
+      "label": "How to take it — route and technique (swallow whole, with water, inhaler/injection technique)"
+    },
+    {
+      "letter": "L",
+      "label": "Length — how long treatment lasts, when it starts working, and not stopping suddenly"
+    },
+    {
+      "letter": "E",
+      "label": "Effects — expected benefits plus common side effects and what to do about them"
+    },
+    {
+      "letter": "T",
+      "label": "Tests — monitoring needed (blood tests, levels, BP, weight) and how often"
+    },
+    {
+      "letter": "I",
+      "label": "Interactions — other medicines, over-the-counter and herbal products, alcohol, food"
+    },
+    {
+      "letter": "C",
+      "label": "Complications and contraindications — serious adverse effects and red flags needing urgent review"
+    },
+    {
+      "letter": "S",
+      "label": "Supplementary advice — missed doses, sick days, pregnancy, written info and follow-up"
+    }
+  ]
+}

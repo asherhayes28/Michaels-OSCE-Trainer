@@ -1,0 +1,79 @@
+{
+  "id": "physicalexam_pelvic_cervix_screening",
+  "name": "Physical Examination — Pelvic and Vaginal Examination (Cervix Screening Test)",
+  "type": "structured",
+  "trigger_keywords": [
+    "cervix screening test",
+    "pap smear",
+    "pelvic examination",
+    "vaginal examination",
+    "speculum examination",
+    "bimanual examination",
+    "gynaecological exam",
+    "cervical smear",
+    "women's health"
+  ],
+  "items": [
+    {
+      "label": "Preparation / Communication",
+      "items": [
+        "Use positive language and affirm that client has presented for a Cervix Screening Test",
+        "Stress that examination should not be painful and that you will stop if client reports pain",
+        "Inform client about the procedure, explaining the 2 or 3 parts of the examination",
+        "Gain consent — ask if there are any further questions, then ask for consent/permission to perform the procedure",
+        "Give specific directions to prepare: ask client to empty her bladder",
+        "Ask client to undress from the waist down in the examination space and place clothes on a chair",
+        "Ask client to get onto examination bench and cover herself with the sheet provided",
+        "Ask client to let you know when she is ready"
+      ]
+    },
+    {
+      "label": "1. Abdominal Palpation",
+      "items": [
+        "Check for tenderness or swelling",
+        "Gauge how relaxed the client is",
+        "Provide non-genital touch and eye contact to further relax the client"
+      ]
+    },
+    {
+      "label": "2. Speculum Examination",
+      "items": [
+        "Prepare equipment",
+        "Wash hands",
+        "Don gloves",
+        "Warm and lubricate the speculum if necessary",
+        "Part the labia with the pads of the index and second fingers",
+        "Locate the fourchette",
+        "Rest the speculum at or just above the fourchette (as it may be fragile) and insert",
+        "Once fully inserted, open the bills and adjust the position of the speculum as necessary to locate the cervix",
+        "Pretend to collect endocervical cells with the cervix broom (cervix not actually touched in teaching session)",
+        "Carefully remove the speculum"
+      ]
+    },
+    {
+      "label": "3. Bi-manual Examination",
+      "items": [
+        "Part the labia in the same way as previously",
+        "Insert two gloved fingers to locate the cervix",
+        "Feel for the fundus using a firm scooping motion with the side of the external hand on the abdomen, scooping from the navel down to the pubic line",
+        "Feel for a gentle rocking motion of the cervix on the internal fingers",
+        "Assess mobility of the uterus",
+        "Check health of the ovaries and fallopian tubes by moving the internal fingers up and to the side of the cervix",
+        "Gently feel between the external and internal fingers, checking for absence of pain",
+        "Repeat on the other side",
+        "Check for absence of pain or swelling around the ovaries and fallopian tubes"
+      ]
+    },
+    {
+      "label": "Post-examination",
+      "items": [
+        "Remove fingers and de-glove",
+        "Wash hands",
+        "Show client where she may find tissues and allow her privacy to dress",
+        "Discuss any abnormalities once woman is dressed and sitting back at the desk",
+        "Inform her about obtaining her results",
+        "Ask if she would like to be reminded when her next test is due"
+      ]
+    }
+  ]
+}

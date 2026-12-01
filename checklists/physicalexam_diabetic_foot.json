@@ -1,0 +1,79 @@
+{
+  "id": "physicalexam_diabetic_foot",
+  "name": "Physical Examination — Diabetic Foot",
+  "type": "structured",
+  "trigger_keywords": [
+    "diabetic foot exam",
+    "diabetic foot screening",
+    "foot ulcer",
+    "peripheral neuropathy",
+    "monofilament testing",
+    "diabetes",
+    "peripheral vascular exam",
+    "foot pulses",
+    "diabetic foot risk assessment"
+  ],
+  "items": [
+    {
+      "label": "Introduction",
+      "items": [
+        "Introduce yourself to the patient including your name and role",
+        "Confirm the patient's name and date of birth",
+        "Briefly explain what the examination will involve using patient-friendly language",
+        "Gain consent to proceed with the examination",
+        "Wash your hands",
+        "Adequately expose the patient's lower limbs",
+        "Position the patient on the bed, with the head of the bed at 45°",
+        "Ask the patient if they have any pain before proceeding with the clinical examination",
+        "Gather equipment"
+      ]
+    },
+    {
+      "label": "Inspection",
+      "items": [
+        "Inspect the lower limbs for relevant pathology, making sure to look at the posterior aspect of each leg and between each of the toes for hidden ulcers"
+      ]
+    },
+    {
+      "label": "Palpation",
+      "items": [
+        "Place the dorsal aspect of your hand onto the patient's lower limbs to assess and compare temperature",
+        "Palpate the posterior tibial pulse",
+        "Palpate the dorsalis pedis pulse"
+      ]
+    },
+    {
+      "label": "Sensation",
+      "items": [
+        "Provide an example of the monofilament sensation on the patient's arm or sternum",
+        "With the patient's eyes closed, apply the monofilament to the relevant locations",
+        "Palpate the popliteal pulse"
+      ]
+    },
+    {
+      "label": "Gait",
+      "items": [
+        "Ask the patient to walk to the end of the examination room and then turn and walk back whilst you observe their gait",
+        "Inspect the patient's footwear"
+      ]
+    },
+    {
+      "label": "Other assessments to consider",
+      "items": [
+        "Assess vibration sensation",
+        "Assess proprioception",
+        "Assess the ankle-jerk reflex"
+      ]
+    },
+    {
+      "label": "To complete the examination",
+      "items": [
+        "Explain to the patient that the examination is now finished",
+        "Thank the patient for their time",
+        "Wash your hands",
+        "Summarise your findings",
+        "Suggest further assessments and investigations (e.g. bedside capillary blood glucose, serum HbA1c, lower limb neurological examination, peripheral arterial examination, foot care advice, diabetic foot risk assessment)"
+      ]
+    }
+  ]
+}

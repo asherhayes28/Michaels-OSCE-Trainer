@@ -1,0 +1,3257 @@
+{
+  "group": "Primary care & prevention",
+  "cards": [
+    {
+      "id": "chlamydia--chlamydia-uncomplicated-adult",
+      "group": "Primary care & prevention",
+      "cluster": "Chlamydia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Uncomplicated genital chlamydia in a non-pregnant adult: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Doxycycline",
+          "detail": "100 mg orally twice daily for 7 days; no sex for 7 days, and contact tracing.",
+          "accept": [
+            "Doxycycline 7 days",
+            "Oral doxycycline"
+          ],
+          "dose": {
+            "text": "100 mg orally twice daily for 7 days",
+            "quote": "100 mg orally twice daily for 7 days",
+            "accept": [
+              "100 mg PO BD for 7 days",
+              "100 mg oral bd for a week",
+              "100 mg twice a day orally for 7 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Classic trap: single-dose azithromycin is no longer first-line (reserved for pregnancy or adherence concerns); retest for reinfection at 3 months.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/chlamydia/",
+          "title": "Chlamydia",
+          "quote": "Uncomplicated genital or pharyngeal infection | Doxycycline 100 mg PO, BD 7 days"
+        },
+        {
+          "url": "https://health.wa.gov.au/Silver-book/Notifiable-infections/Chlamydia",
+          "title": "Chlamydia",
+          "quote": "Doxycycline 100 mg orally, 12-hourly for 7 days This is the preferred treatment"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "chlamydia--chlamydia-pregnancy",
+      "group": "Primary care & prevention",
+      "cluster": "Chlamydia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Genital chlamydia in a pregnant woman: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Azithromycin",
+          "detail": "1 g orally as a single dose; test of cure about 4 weeks after treatment in pregnancy.",
+          "accept": [
+            "Azithromycin 1 g stat",
+            "Single-dose azithromycin"
+          ],
+          "dose": {
+            "text": "1 g orally, single dose",
+            "quote": "1 g orally as a single dose",
+            "accept": [
+              "1 g PO stat",
+              "1 gram oral single dose"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Doxycycline is contraindicated in pregnancy (tooth discolouration, bone effects), so azithromycin is used instead.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/chlamydia/",
+          "title": "Chlamydia",
+          "quote": "Pregnant people  | Azithromycin 1 g PO, stat."
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2021/january-february/chlamydia-associated-reproductive-complications-in",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "A test of cure four weeks after treatment is recommended in pregnant women."
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Sexually-Transmitted-Infections-Chlamydia-in-Pregnancy.pdf?thn=0",
+          "title": "Sexually Transmitted Infections: Chlamydia in Pregnancy",
+          "quote": "Treatment with azithromycin is standard"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "gonorrhoea--gonorrhoea-uncomplicated",
+      "group": "Primary care & prevention",
+      "cluster": "Gonorrhoea",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Uncomplicated anogenital gonorrhoea in an adult: first-line antibiotic regimen?",
+      "items": [
+        {
+          "short": "Ceftriaxone IM",
+          "detail": "500 mg IM single dose, reconstituted in 1% lidocaine.",
+          "accept": [
+            "Ceftriaxone",
+            "IM ceftriaxone"
+          ],
+          "dose": {
+            "text": "500 mg IM, single dose",
+            "quote": "500 mg IM single dose",
+            "accept": [
+              "500 mg intramuscular stat",
+              "500 mg IM once"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Azithromycin",
+          "detail": "1 g orally single dose, given together with ceftriaxone.",
+          "accept": [
+            "Azithromycin 1 g",
+            "Oral azithromycin"
+          ],
+          "dose": {
+            "text": "1 g orally, single dose",
+            "quote": "1 g orally single dose",
+            "accept": [
+              "1 g PO stat",
+              "1 gram oral single dose"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Dual therapy guards against resistance. Always take a culture before treating, and do test of cure plus contact tracing.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/gonorrhoea/",
+          "title": "Gonorrhoea",
+          "quote": "Ceftriaxone 500 mg IMI, stat. in 2 mL 1% lignocaine PLUS Azithromycin 1 g PO, stat."
+        },
+        {
+          "url": "https://www.health.wa.gov.au/WA-STI-and-BBV-guidelines/Infections/Gonorrhoea",
+          "title": "Gonorrhoea",
+          "quote": "Ceftriaxone 500mg in 2ml 1% lignocaine IMI stat PLUS Azithromycin 1 g orally"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "pertussis-prevention--pertussis-pregnancy",
+      "group": "Primary care & prevention",
+      "cluster": "Pertussis prevention",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Pregnant woman at antenatal visit, protecting her newborn from whooping cough: first-line intervention?",
+      "items": [
+        {
+          "short": "dTpa vaccine",
+          "detail": "Single dose IM in every pregnancy, ideally 20–32 weeks gestation.",
+          "accept": [
+            "Pertussis vaccine",
+            "dTpa",
+            "Diphtheria-tetanus-acellular pertussis vaccine",
+            "Whooping cough vaccine"
+          ],
+          "dose": {
+            "text": "Single IM dose in every pregnancy, ideally at 20–32 weeks",
+            "quote": "Single dose IM in every pregnancy, ideally 20–32 weeks gestation",
+            "accept": [
+              "one IM dose each pregnancy at 20–32 weeks",
+              "single intramuscular dose every pregnancy, 20 to 32 weeks"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Trap: give it in EVERY pregnancy, even if she was vaccinated recently. If missed, give as soon as possible up to delivery.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://immunisationhandbook.health.gov.au/contents/vaccine-preventable-diseases/pertussis-whooping-cough",
+          "title": "Pertussis (whooping cough)",
+          "quote": "they should receive pertussis-containing vaccine as soon as possible and at any time up to delivery"
+        },
+        {
+          "url": "https://www.health.nsw.gov.au/immunisation/Pages/wc-newborns.aspx",
+          "title": "Immunisation programs - Pregnant women: Protect your newborn from whooping cough",
+          "quote": "Women should receive a pertussis vaccine with every pregnancy, even if pregnancies are closely spaced."
+        },
+        {
+          "url": "https://www.health.nsw.gov.au/immunisation/Documents/antenatal-clinic-guidelines.pdf",
+          "title": "0 Antenatal Pertussis Vaccination NSW Public Hospital Antenatal Clinic",
+          "quote": "pregnant women are offered diphtheria, tetanus  and pertussis (dTpa) vaccine between 20-32 weeks gestation"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "smoking-cessation--smoking-cessation-pharmacotherapy",
+      "group": "Primary care & prevention",
+      "cluster": "Smoking cessation",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Nicotine-dependent adult smoker motivated to quit, no contraindications: most effective single first-line drug?",
+      "items": [
+        {
+          "short": "Varenicline",
+          "detail": "Titrate 0.5 mg daily to 1 mg twice daily over a week; 12 weeks; quit date 1–2 weeks in.",
+          "accept": [
+            "Nicotinic receptor partial agonist",
+            "Oral varenicline"
+          ],
+          "dose": {
+            "text": "Titrate from 0.5 mg daily to 1 mg twice daily over a week; 12 weeks",
+            "quote": "Titrate 0.5 mg daily to 1 mg twice daily over a week; 12 weeks",
+            "accept": [
+              "0.5 mg daily up to 1 mg BD over a week, for 12 weeks",
+              "1 mg twice daily after a week's titration from 0.5 mg, 12-week course"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Combination NRT (patch plus short-acting form) is the comparable alternative. Warn about nausea and vivid dreams, and monitor mood.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/supporting-smoking-cessation/pharmacotherapy-for-smoking-cessation",
+          "title": "RACGP - Pharmacotherapy for smoking cessation",
+          "quote": "Varenicline is the most effective single-form pharmacotherapy for smoking cessation."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/varenicline-sandoz",
+          "title": "Varenicline Sandoz",
+          "quote": "The recommended dose of Varenicline Sandoz is 1 mg twice daily following a 1-week titration"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "otitis-externa--otitis-externa-acute",
+      "group": "Primary care & prevention",
+      "cluster": "Otitis externa",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Uncomplicated acute otitis externa in an adult with an intact tympanic membrane, after aural toilet: first-line treatment?",
+      "items": [
+        {
+          "short": "Antibiotic-steroid ear drops",
+          "detail": "Dexamethasone + framycetin + gramicidin, 3 drops three times daily for 7 days; wick if the canal is swollen.",
+          "accept": [
+            "Topical antibiotic-corticosteroid drops",
+            "Dexamethasone/framycetin/gramicidin drops",
+            "Corticosteroid-antibiotic ear drops"
+          ],
+          "dose": {
+            "text": "3 drops three times daily for 7 days",
+            "quote": "3 drops three times daily for 7 days",
+            "accept": [
+              "3 drops TDS for 7 days",
+              "three drops tds for a week"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Oral antibiotics are a trap; refer urgently if there is severe pain in an elderly or diabetic patient (malignant otitis externa).",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0034/176884/gdl-00720.pdf",
+          "title": "CHQ-GDL-00720",
+          "quote": "Administer combination corticosteroid and antibiotic ear drops."
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2024/december/approach-to-otitis-externa-in-australian-general-p",
+          "title": "Approach to otitis externa in Australian general practice",
+          "quote": "Framycetin 0.5% + gramicidin 0.005% + dexamethasone 0.05% (Sofradex"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "obstructive-sleep-apnoea--osa-moderate-severe",
+      "group": "Primary care & prevention",
+      "cluster": "Obstructive sleep apnoea",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Symptomatic adult with moderate–severe OSA confirmed on polysomnography: first-line treatment?",
+      "items": [
+        {
+          "short": "CPAP",
+          "detail": "Nightly continuous positive airway pressure, alongside weight loss and avoiding alcohol and sedatives.",
+          "accept": [
+            "Continuous positive airway pressure",
+            "CPAP machine",
+            "Nasal CPAP"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "If CPAP is not tolerated, consider a mandibular advancement splint or surgical referral. Address driving fitness in sleepy drivers.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/april/current-management-of-adult-osa",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "First-line therapy in adult OSA is continuous positive airway pressure"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2024/june/management-of-obstructive-sleep-apnoea-in-primary",
+          "title": "Management of obstructive sleep apnoea in primary care",
+          "quote": "Most patients with symptomatic moderate-to-severe OSA will require treatment with CPAP therapy."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "eczema-in-children--eczema-child-flare",
+      "group": "Primary care & prevention",
+      "cluster": "Eczema in children",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Child with an atopic eczema flare on the trunk and limbs despite regular emollients: first-line treatment?",
+      "items": [
+        {
+          "short": "Topical corticosteroid",
+          "detail": "Moderate potency (e.g. methylprednisolone aceponate 0.1%) once daily to inflamed skin until clear; dose by fingertip units.",
+          "accept": [
+            "Topical steroid",
+            "Methylprednisolone aceponate",
+            "Moderate-potency topical steroid"
+          ],
+          "dose": {
+            "text": "Moderate potency (e.g. methylprednisolone aceponate 0.1%) once daily to inflamed skin until clear",
+            "quote": "Moderate potency (e.g. methylprednisolone aceponate 0.1%) once daily to inflamed skin until clear",
+            "accept": [
+              "methylprednisolone aceponate 0.1% once daily until clear",
+              "moderate-potency steroid daily to inflamed skin until clear"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Steroid phobia causes undertreatment, so continue until clear. Weeping or crusted lesions suggest secondary infection needing review.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/eczema/",
+          "title": "Clinical Practice Guidelines : Eczema",
+          "quote": "Mild to moderate flare: Use moderate potency steroid eg Methylprednisolone aceponate 0.1% fatty ointment, ointment or cream"
+        },
+        {
+          "url": "https://pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/PRGs/Eczema-Algorithm_PCH_0422.pdf",
+          "title": "Managing eczema in children: a guide for clinicians",
+          "quote": "Apply topical steroid liberally to cover all eczema affected areas (not just to the worst areas) until the skin feels normal."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "cardiovascular-risk--high-cvd-risk-statin",
+      "group": "Primary care & prevention",
+      "cluster": "Cardiovascular risk",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Adult at high (≥10% 5-year) risk on the Australian CVD risk calculator, lifestyle advice given: first-line lipid-lowering drug?",
+      "items": [
+        {
+          "short": "Statin",
+          "detail": "Moderate–high intensity, e.g. atorvastatin 20–40 mg or rosuvastatin 10–20 mg orally daily; check lipids, LFTs.",
+          "accept": [
+            "HMG-CoA reductase inhibitor",
+            "Atorvastatin",
+            "Rosuvastatin"
+          ],
+          "dose": {
+            "text": "Atorvastatin 20–40 mg or rosuvastatin 10–20 mg orally daily",
+            "quote": "atorvastatin 20–40 mg or rosuvastatin 10–20 mg orally daily",
+            "accept": [
+              "atorvastatin 20 to 40 mg PO daily",
+              "rosuvastatin 10 to 20 mg PO daily"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "High-risk patients also warrant BP-lowering therapy, and lifestyle change should never delay drug treatment; add ezetimibe if LDL targets are not met.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/national-guide/cardiovascular-disease",
+          "title": "RACGP - Chapter 16",
+          "quote": "People with high CVD risk (greater than or equal to 10%). Prescribe blood pressure-lowering and lipid-modifying medication"
+        },
+        {
+          "url": "https://www.heartfoundation.org.au/getmedia/a2a60a53-a70c-4637-b060-89a9a5440902/RiskReduction_A4_V2a-",
+          "title": "Practical guide to pharmacological lipid management FOR HEALTH PROFESSIONALS",
+          "quote": "If LDL-C targets not achieved with maximum tolerated dose of statin, consider adding"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2024/supplement-december/risk-treatment-thresholds-for-initiating-cardiovas",
+          "title": "Risk treatment thresholds for initiating cardiovascular disease pharmacotherapy",
+          "quote": "recommends blood pressure- and lipid-lowering pharmacotherapy for people at high five-year risk (≥10% based on the new risk calculator)"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "bacterial-conjunctivitis--bacterial-conjunctivitis-adult",
+      "group": "Primary care & prevention",
+      "cluster": "Bacterial conjunctivitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Adult with acute bacterial conjunctivitis needing treatment, not a contact lens wearer, no red flags: first-line topical antibiotic?",
+      "items": [
+        {
+          "short": "Chloramphenicol",
+          "detail": "0.5% eye drops 1–2 drops 2-hourly for 24 h, then 6-hourly until discharge resolves, up to 7 days.",
+          "accept": [
+            "Chloramphenicol eye drops",
+            "Chloramphenicol 0.5%",
+            "Chloramphenicol ointment"
+          ],
+          "dose": {
+            "text": "0.5% drops, 1–2 drops 2-hourly for 24 h, then 6-hourly until discharge resolves, up to 7 days",
+            "quote": "0.5% eye drops 1–2 drops 2-hourly for 24 h, then 6-hourly until discharge resolves, up to 7 days",
+            "accept": [
+              "1–2 drops of 0.5% every 2 hours for a day, then every 6 hours up to 7 days",
+              "0.5% drops 2-hourly for 24 h then 6-hourly, max 7 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Most cases are self-limiting; contact lens wearers need cover for Pseudomonas, and pain, photophobia or reduced vision suggest keratitis, uveitis or glaucoma needing same-day ophthalmology review.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.nps.org.au/assets/d1e1894daab433a1-9ed1066742d1-p67-Watson-et-al-v3.pdf",
+          "title": "Common eye infections",
+          "quote": "chloramphenicol 0.5% eye drops, one to two drops every two hours for the first 24 hours, decreasing to six-hourly until the discharge resolves, for up to seven days"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "acute-angle-closure-glaucoma--acute-angle-closure-acetazolamide",
+      "group": "Primary care & prevention",
+      "cluster": "Acute angle-closure glaucoma",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Acute angle-closure glaucoma, urgent ophthalmology review being arranged: first-line systemic drug to lower intraocular pressure?",
+      "items": [
+        {
+          "short": "Acetazolamide",
+          "detail": "500 mg IV (or orally), given with topical timolol and pilocarpine; lie patient supine.",
+          "accept": [
+            "IV acetazolamide",
+            "Carbonic anhydrase inhibitor"
+          ],
+          "dose": {
+            "text": "500 mg IV (or orally)",
+            "quote": "500 mg IV (or orally)",
+            "accept": [
+              "500 mg IV",
+              "500 mg orally"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Definitive treatment is laser peripheral iridotomy; the classic trap is giving mydriatic drops, which worsen the angle closure.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/getattachment/cdf8aa92-d1d6-4d38-b4d7-c6cad30a42cd/Glaucoma-in-general-practice.aspx",
+          "title": "Glaucoma in general practice: An updated framework for ...",
+          "quote": "(eg Timolol) and oral acetazolamide might be. administered while arranging transfer."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "adult-vaccinations--shingles-vaccine-65",
+      "group": "Primary care & prevention",
+      "cluster": "Adult vaccinations",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Immunocompetent 67-year-old, never vaccinated against herpes zoster: recommended vaccine?",
+      "items": [
+        {
+          "short": "Recombinant zoster vaccine",
+          "detail": "Shingrix: 2 doses IM, 2–6 months apart; NIP-funded from age 65 (First Nations ≥50, some immunocompromised ≥18).",
+          "accept": [
+            "Shingrix",
+            "Recombinant herpes zoster vaccine",
+            "RZV"
+          ],
+          "dose": {
+            "text": "2 doses IM, 2–6 months apart",
+            "quote": "2 doses IM, 2–6 months apart",
+            "accept": [
+              "two intramuscular doses 2 to 6 months apart",
+              "2 IM doses separated by 2–6 months"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "It replaced the live vaccine (Zostavax), which is contraindicated in immunocompromised people, and can be given even after a previous shingles episode or live vaccine.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://immunisationhandbook.health.gov.au/contents/vaccine-preventable-diseases/zoster-herpes-zoster",
+          "title": "Zoster (herpes zoster)",
+          "quote": "Shingrix consists of 2 doses of 0.5 mL given 2–6 months apart in immunocompetent people"
+        },
+        {
+          "url": "https://www.health.gov.au/topics/immunisation/vaccines/shingles-herpes-zoster-immunisation-service",
+          "title": "Shingles (herpes zoster) vaccine",
+          "quote": "A 2-dose course of Shingrix® is available for free for: - people aged 65 years and over"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "bowel-cancer-screening--bowel-screening-average-risk",
+      "group": "Primary care & prevention",
+      "cluster": "Bowel cancer screening",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Asymptomatic 55-year-old at average risk of bowel cancer: recommended screening test?",
+      "items": [
+        {
+          "short": "iFOBT",
+          "detail": "Immunochemical faecal occult blood test every 2 years, ages 45–74, via the National Bowel Cancer Screening Program.",
+          "accept": [
+            "Immunochemical faecal occult blood test",
+            "FIT",
+            "Faecal immunochemical test"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "A positive iFOBT requires colonoscopy, and symptomatic patients (rectal bleeding, change in bowel habit, iron deficiency) need investigation, not screening.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/preventive-activities-in-general-practice/cancer/colorectal-cancer",
+          "title": "RACGP - Colorectal cancer",
+          "quote": "Immunochemical faecal occult blood testing (iFOBT) every 2 years is recommended starting at age 45 years"
+        },
+        {
+          "url": "https://www.health.gov.au/our-work/national-bowel-cancer-screening-program",
+          "title": "National Bowel Cancer Screening Program",
+          "quote": "Eligible Australians aged 45 to 74 can do a free test at home every 2 years."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "smoking-cessation--combination-nrt",
+      "group": "Primary care & prevention",
+      "cluster": "Smoking cessation",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Nicotine-dependent smoker choosing nicotine replacement therapy to quit: first-line NRT regimen?",
+      "items": [
+        {
+          "short": "Combination NRT",
+          "detail": "Nicotine patch plus a fast-acting form (gum, lozenge, inhalator, mouth spray) for breakthrough cravings; at least 8–12 weeks.",
+          "accept": [
+            "Patch plus short-acting NRT",
+            "Nicotine patch plus oral NRT",
+            "Dual NRT"
+          ],
+          "dose": {
+            "text": "Nicotine patch plus a fast-acting form for breakthrough cravings, at least 8–12 weeks",
+            "quote": "Nicotine patch plus a fast-acting form (gum, lozenge, inhalator, mouth spray) for breakthrough cravings; at least 8–12 weeks",
+            "accept": [
+              "patch plus gum or lozenge for cravings for 8–12 weeks",
+              "patch with fast-acting NRT, minimum 8 to 12 weeks"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Combination NRT beats a single form and under-dosing is why NRT commonly fails; it is safe in stable cardiovascular disease (caution only after recent acute events).",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/supporting-smoking-cessation/pharmacotherapy-for-smoking-cessation",
+          "title": "RACGP - Pharmacotherapy for smoking cessation",
+          "quote": "Combination nicotine replacement therapy (NRT) (ie patch and oral form) accompanied by behavioural support is more effective than NRT monotherapy"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2014/june/helping-smokers-quit",
+          "title": "RACGP - Tobacco smoking: options for helping smokers to quit",
+          "quote": "NRT should also be taken for a sufficient length of time, generally at least 8–12 weeks."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "carpal-tunnel-syndrome--carpal-tunnel-mild",
+      "group": "Primary care & prevention",
+      "cluster": "Carpal tunnel syndrome",
+      "kind": "condition",
+      "yield": "core",
+      "question": "Mild–moderate carpal tunnel syndrome, no thenar wasting or constant numbness: first-line management?",
+      "items": [
+        {
+          "short": "Night wrist splint",
+          "detail": "Neutral-position (straight) wrist splint worn overnight; modify aggravating activities.",
+          "accept": [
+            "Wrist splinting",
+            "Neutral wrist splint",
+            "Nocturnal splinting"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "If splinting fails, try a corticosteroid injection; thenar wasting, weakness or constant sensory loss warrants nerve conduction studies and surgical decompression referral.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/ed-factsheets/carpal-tunnel-syndrome",
+          "title": "Carpal tunnel syndrome fact sheet",
+          "quote": "The splint is one of the most effective ways to relieve symptoms, especially when worn overnight."
+        },
+        {
+          "url": "https://www.health.vic.gov.au/statewide-referral-criteria/carpal-tunnel-and-other-nerve-compression-syndromes",
+          "title": "Carpal tunnel and other nerve compression syndromes",
+          "quote": "Patients presenting with mild carpal tunnel syndrome should be offered conservative management"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "acute-low-back-pain--acute-low-back-pain",
+      "group": "Primary care & prevention",
+      "cluster": "Acute low back pain",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Acute non-specific low back pain, no red flags: first-line management?",
+      "items": [
+        {
+          "short": "Reassurance and stay active",
+          "detail": "Explain the good prognosis, avoid bed rest, continue normal activities; heat and short-term NSAID if needed.",
+          "accept": [
+            "Stay active",
+            "Remain active",
+            "Education and activity",
+            "Advice to keep moving"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "The trap is ordering imaging or prescribing opioids; red flags (saddle anaesthesia, urinary retention, fever, cancer history) mandate urgent assessment for cauda equina syndrome, infection or malignancy.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/clinical-care-standards/low-back-pain",
+          "title": "Low Back Pain Clinical Care Standard",
+          "quote": "A patient with low back pain is encouraged to stay active and continue, or return to, usual activity"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/handi/conditions/musculoskeletal/advice-to-stay-active-for-people-with-back-pain",
+          "title": "RACGP - Advice to stay active for people with acute low back pain",
+          "quote": "Staying active, instead of resting in bed, is recommended for a low back pain episode of less than six weeks."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "type-2-diabetes--t2dm-first-line-drug",
+      "group": "Primary care & prevention",
+      "cluster": "Type 2 diabetes",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Newly diagnosed type 2 diabetes, HbA1c above target despite lifestyle changes, normal renal function: first-line drug?",
+      "items": [
+        {
+          "short": "Metformin",
+          "detail": "500 mg orally once or twice daily with meals; titrate slowly to limit GI upset. Avoid if eGFR <30.",
+          "accept": [
+            "Metformin XR",
+            "Extended-release metformin",
+            "Biguanide"
+          ],
+          "dose": {
+            "text": "500 mg orally once or twice daily with meals",
+            "quote": "500 mg orally once or twice daily with meals",
+            "accept": [
+              "500 mg PO daily or BD with food",
+              "500 mg oral once or twice a day with meals"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If HbA1c is still above target after about 3 months, add a second agent such as an SGLT2 inhibitor or DPP-4 inhibitor; withhold metformin in acute illness or before iodinated contrast.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/getattachment/df4380d5-c2f6-40cd-93db-f638b3f32ec3/Australian-type-2-diabetes-management-algorithm-June-2024.pdf.aspx",
+          "title": "AUSTRALIAN TYPE 2 DIABETES GLYCAEMIC MANAGEMENT ALGORITHM",
+          "quote": "Conditional recommendation for metformin as first-line monotherapy in adults with type 2 diabetes."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/2fcbb528-b65c-4f6b-9354-52773ec8b1a3/attachment.aspx",
+          "title": "Type 2 diabetes",
+          "quote": "Metformin is the first line hypoglycaemic agent when diet and exercise fail to achieve optimal glycaemia."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/apo-metformin-tablets",
+          "title": "APO Metformin",
+          "quote": "Initially 500 mg should be taken once or twice a day"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "hip-osteoarthritis--hip-oa-first-line",
+      "group": "Primary care & prevention",
+      "cluster": "Hip osteoarthritis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Overweight adult with symptomatic hip osteoarthritis, no red flags: first-line management?",
+      "items": [
+        {
+          "short": "Exercise therapy",
+          "detail": "Structured strengthening and aerobic exercise, for example with a physiotherapist or exercise physiologist.",
+          "accept": [
+            "Exercise",
+            "Physiotherapy-led exercise",
+            "Strengthening exercise"
+          ],
+          "dose": null,
+          "alternatives": []
+        },
+        {
+          "short": "Weight loss",
+          "detail": "If BMI ≥25, aim to lose at least 5–7.5% of body weight.",
+          "accept": [
+            "Weight reduction",
+            "Weight management"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Analgesia such as NSAIDs is only an adjunct to these, arthroscopy has no role, and joint replacement is reserved for failure of conservative care.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/FSDEDEV/media/documents/Clinical%20Resources/Guidelines/Joint%20replacement/Guideline-for-the-management-of-knee-and-hip-OA-2nd-edition.pdf",
+          "title": "Guideline for the management of knee and hip osteoarthritis",
+          "quote": "We strongly recommend offering land-based exercise for all people with hip OA to improve pain and function"
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/f0d0e272-e831-4913-b7c3-a71b453024d5/Public-consultation-summary.pdf.aspx",
+          "title": "Public consultation summary",
+          "quote": "Amended to reflect consistency with a minimum weight loss target of 5 to 7.5% body weight."
+        },
+        {
+          "url": "https://www1.racgp.org.au/getattachment/c2a23d12-04aa-4b94-846b-bbd06df1d3e8/National-Osteoarthritis-Strategy-brief-report.aspx",
+          "title": "National Osteoarthritis Strategy brief report",
+          "quote": "recommends self-management, exercise. and weight control (lifestyle interventions)"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "painful-diabetic-neuropathy--painful-diabetic-neuropathy-drug",
+      "group": "Primary care & prevention",
+      "cluster": "Painful diabetic neuropathy",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Adult with painful diabetic peripheral neuropathy, glucose control optimised: first-line drug for the pain?",
+      "items": [
+        {
+          "short": "Amitriptyline",
+          "detail": "5–10 mg orally at night, titrate slowly; caution in elderly (anticholinergic effects, falls) and cardiac disease.",
+          "accept": [],
+          "dose": {
+            "text": "5–10 mg orally at night, titrate slowly",
+            "quote": "5–10 mg orally at night, titrate slowly",
+            "accept": [
+              "5 to 10 mg PO nocte",
+              "5–10 mg oral at night"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Pregabalin",
+              "accept": [],
+              "dose": null
+            },
+            {
+              "name": "Duloxetine",
+              "accept": [],
+              "dose": null
+            },
+            {
+              "name": "Gabapentin",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "The trap is opioids or paracetamol, which are not effective for neuropathic pain; if the first agent fails, switch or combine first-line classes.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.nps.org.au/assets/07f7c27169bb23c8-1d249d6217dd-NPS1992_MW_News_NP_v2.pdf",
+          "title": "Neuropathic pain: diagnosis and treatment today",
+          "quote": "first-line medicines for the treatment of neuropathic pain: amitriptyline, duloxetine, gabapentin and pregabalin."
+        },
+        {
+          "url": "https://www.nps.org.au/medical-info/clinical-topics/neuropathic-pain",
+          "title": "Neuropathic pain",
+          "quote": "Low-dose amitriptyline remains a first-line medicine for neuropathic pain."
+        },
+        {
+          "url": "https://www.nps.org.au/australian-prescriber/podcast/episode-29-neuropathic-pain",
+          "title": "Episode 29",
+          "quote": "it's generally started at a much lower dose of around 5–10 mg"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "influenza-vaccination--influenza-vaccine-pregnancy",
+      "group": "Primary care & prevention",
+      "cluster": "Influenza vaccination",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Pregnant woman in her first trimester during flu season, unvaccinated this year: recommended vaccine?",
+      "items": [
+        {
+          "short": "Inactivated influenza vaccine",
+          "detail": "Single IM dose, safe and funded at any stage of pregnancy; protects mother and infant.",
+          "accept": [
+            "Flu vaccine",
+            "Influenza vaccine",
+            "Seasonal influenza vaccine"
+          ],
+          "dose": {
+            "text": "Single IM dose, any stage of pregnancy",
+            "quote": "Single IM dose, safe and funded at any stage of pregnancy",
+            "accept": [
+              "one intramuscular dose at any stage of pregnancy",
+              "single IM dose"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Don't wait for the second trimester, because influenza vaccine is given in any trimester; live vaccines such as MMR and varicella are contraindicated in pregnancy.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://immunisationhandbook.health.gov.au/resources/tables/table-vaccines-that-are-routinely-recommended-in-pregnancy-inactivated-vaccines",
+          "title": "Table. Vaccines that are routinely recommended in pregnancy: inactivated vaccines",
+          "quote": "Recommended as a single dose for all pregnant women at any stage of pregnancy"
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/contents/vaccine-preventable-diseases/influenza-flu",
+          "title": "Influenza (flu)",
+          "quote": "Influenza vaccine is funded through the NIP for all women who are pregnant."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "cervical-screening--cervical-screening-test",
+      "group": "Primary care & prevention",
+      "cluster": "Cervical screening",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Asymptomatic 35-year-old woman, last cervical screening 5 years ago was HPV-negative: recommended screening test?",
+      "items": [
+        {
+          "short": "HPV cervical screening test",
+          "detail": "Primary HPV test every 5 years from age 25 to 74; self-collected vaginal swab is an equal option.",
+          "accept": [
+            "Cervical screening test",
+            "HPV test",
+            "Self-collected HPV test",
+            "CST"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "The classic trap is the old 2-yearly Pap smear: Australia now uses 5-yearly HPV testing from 25, with cytology done only if HPV is detected.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.cancer.org.au/assets/pdf/clinical-guidelines/cervical-screening-quick-reference-guide",
+          "title": "Cervical screening - quick reference guide",
+          "quote": "Frequency: every 5 years (for self-collection and clinician-collection)."
+        },
+        {
+          "url": "https://www.health.gov.au/our-work/national-cervical-screening-program?language=en",
+          "title": "National Cervical Screening Program",
+          "quote": "Women and people with a cervix aged 25 to 74 are invited to have a Cervical Screening Test every 5 years"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "breast-cancer-screening--breast-screening-average-risk",
+      "group": "Primary care & prevention",
+      "cluster": "Breast cancer screening",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Asymptomatic 55-year-old woman at average risk of breast cancer: recommended screening?",
+      "items": [
+        {
+          "short": "Biennial screening mammogram",
+          "detail": "BreastScreen Australia invites women aged 50–74 for a free mammogram every 2 years.",
+          "accept": [
+            "Biennial mammography",
+            "Mammogram every 2 years",
+            "BreastScreen mammogram",
+            "2-yearly mammogram"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Women aged 40–49 and over 75 can attend but are not invited; ultrasound or MRI is for symptoms or high familial risk, not average-risk screening.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.gov.au/our-work/breastscreen-australia-program/about-the-breastscreen-australia-program",
+          "title": "About the BreastScreen Australia Program",
+          "quote": "invites women aged between 50 and 74 years to have a mammogram every 2 years"
+        },
+        {
+          "url": "https://www.cancer.org.au/cancer-information/screening-tests-and-treatments/tests-and-scans/mammogram",
+          "title": "Mammogram",
+          "quote": "Women aged 40-49 and those aged over 74 can also be screened free of charge, but they will not receive invitation letters."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "hypertension--hypertension-diabetes-albuminuria",
+      "group": "Primary care & prevention",
+      "cluster": "Hypertension",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Adult with type 2 diabetes, albuminuria and hypertension needing drug treatment: first-line antihypertensive?",
+      "items": [
+        {
+          "short": "ACE inhibitor",
+          "detail": "e.g. perindopril or ramipril; titrate to highest tolerated dose; monitor potassium and creatinine. ARB equally acceptable.",
+          "accept": [
+            "ACEi",
+            "Perindopril",
+            "Ramipril"
+          ],
+          "dose": null,
+          "alternatives": [
+            {
+              "name": "Angiotensin receptor blocker",
+              "accept": [
+                "ARB"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "If blood pressure is still above target, add a calcium channel blocker or thiazide; never combine an ACE inhibitor with an ARB.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/management-of-type-2-diabetes/summary-of-recommendations",
+          "title": "RACGP - Summary of recommendations",
+          "quote": "We recommend that treatment with an ACEi or an ARB be initiated in patients with diabetes, hypertension and albuminuria"
+        },
+        {
+          "url": "https://kidney.org.au/wp-content/uploads/2025/12/CKD-Management-in-Primary-Care_handbook_2020.1.pdf",
+          "title": "Chronic Kidney Disease (CKD) Management in Primary Care",
+          "quote": "Combined therapy of ACE inhibitor. and ARB is not recommended."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "anaphylaxis--anaphylaxis-community-first-line",
+      "group": "Primary care & prevention",
+      "cluster": "Anaphylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Child with known peanut allergy and an ASCIA action plan develops lip swelling and wheeze at a party: first-line treatment?",
+      "items": [
+        {
+          "short": "Adrenaline",
+          "detail": "Prescribed device; injector IM outer mid-thigh (150 mcg if 7.5–20 kg, 300 mcg if over 20 kg); lay flat/sit; call ambulance.",
+          "accept": [
+            "Adrenaline autoinjector",
+            "IM adrenaline",
+            "Intramuscular adrenaline",
+            "Adrenaline device",
+            "Adrenaline nasal spray"
+          ],
+          "dose": {
+            "text": "IM auto-injector to outer mid-thigh: 150 mcg if 7.5–20 kg, 300 mcg if over 20 kg",
+            "quote": "injector IM outer mid-thigh (150 mcg if 7.5–20 kg, 300 mcg if over 20 kg)",
+            "accept": [
+              "150 micrograms IM if 7.5–20 kg, 300 micrograms if >20 kg",
+              "EpiPen Jr 150 mcg or EpiPen 300 mcg IM thigh by weight"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Give another dose after 5 minutes if there is no response; the trap is giving an antihistamine first or standing the child up.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://allergy.org.au/images/pc/ASCIA_PC_Checklist_Anaphylaxis_2026.pdf",
+          "title": "© ASCIA 2026 Content updated January 2026",
+          "quote": "150 mcg adrenaline injector devices for children weighing 7.5 to 20kg."
+        },
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/first-aid-for-anaphylaxis",
+          "title": "ASCIA First Aid Plan for Anaphylaxis - Australasian Society of Clinical Immunology and Allergy (ASCIA)",
+          "quote": "Further adrenaline may be given if no response after 5 minutes"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/ASCIA_HP_Checklist_Anaphylaxis_Prescribers_2026.pdf",
+          "title": "ASCIA Checklist Anaphylaxis Prescribers 2026",
+          "quote": "300 mcg adrenaline injector devices for children weighing over 20kg and adults, including pregnant"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "recurrent-gout--gout-urate-lowering-first-line",
+      "group": "Primary care & prevention",
+      "cluster": "Recurrent gout",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Adult with recurrent gout attacks, urate-lowering therapy now indicated: first-line drug?",
+      "items": [
+        {
+          "short": "Allopurinol",
+          "detail": "Start low (100 mg daily; 50 mg if CKD), titrate monthly to serum urate below 0.36 mmol/L.",
+          "accept": [
+            "Allopurinol tablets",
+            "Xanthine oxidase inhibitor allopurinol"
+          ],
+          "dose": {
+            "text": "Start 100 mg daily, titrate monthly to serum urate below 0.36 mmol/L",
+            "quote": "Start low (100 mg daily; 50 mg if CKD), titrate monthly to serum urate below 0.36 mmol/L",
+            "accept": [
+              "100 mg daily, increase monthly to urate <0.36 mmol/L",
+              "start 100 mg once daily and titrate monthly to target urate"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Classic trap: start low-dose colchicine prophylaxis alongside it and don't stop allopurinol during a flare; febuxostat is the option if allopurinol isn't tolerated.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2018/june/chronic-gout",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "Commence with allopurinol 100 mg daily (maximum), or 50 mg daily if eGFR ≤50 ml/min."
+        },
+        {
+          "url": "https://arthritisaustralia.com.au/wordpress/wp-content/uploads/2022/11/Gout-Nurse-Manual.pdf",
+          "title": "Jackowski January 2021 ALL ABOUT GOUT",
+          "quote": "Allopurinol is the recommended first line agent."
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2016/may/the-management-of-gout-much-has-changed",
+          "title": "RACGP - The management of gout: Much has changed",
+          "quote": "allopurinol should be started at 50–100 mg per day (or less in those with severe renal impairment) and titrated up"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "chloramphenicol--reverse",
+      "group": "Primary care & prevention",
+      "cluster": "Chloramphenicol",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Chloramphenicol: what is it used for?",
+      "items": [
+        {
+          "short": "Bacterial conjunctivitis",
+          "detail": "Topical eye drops or ointment; not first-line in contact lens wearers (Pseudomonas risk).",
+          "accept": [
+            "Conjunctivitis",
+            "Sticky red eye",
+            "Eye infection"
+          ]
+        },
+        {
+          "short": "Corneal abrasion or foreign body",
+          "detail": "Prophylactic ointment/drops after corneal abrasion or foreign body removal to prevent infection.",
+          "accept": [
+            "Corneal abrasion prophylaxis",
+            "After eye foreign body removal",
+            "Scratched cornea"
+          ]
+        }
+      ],
+      "explanation": "In Australia chloramphenicol is essentially a topical eye antibiotic, first-line for bacterial conjunctivitis.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/chlorsig-eye-drops-and-eye-ointment",
+          "title": "Chlorsig Eye Drops and Eye Ointment",
+          "quote": "CHLORSIG is used to treat an eye infection called bacterial conjunctivitis"
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/5ba22b4d-530e-416c-bb92-34588f25fd5a/Managing-corneal-foreignbodies-in-office-based-ge.aspx",
+          "title": "89 FOCUS REPRINTED FROM AFP VOL.46, NO.3, MARCH 2017",
+          "quote": "Antibiotic ointment such as chloramphenicol 0.5% should be instilled and a double eye pad applied"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2022/november/corneal-ulcers",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "The scrape grew Pseudomonas aeruginosa, which was sensitive to ofloxacin, tazobactram and tobramycin but resistant to chloramphenicol."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Chloramphenicol",
+      "source_checked": true
+    },
+    {
+      "id": "influenza-vaccine--reverse",
+      "group": "Primary care & prevention",
+      "cluster": "Influenza vaccine",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Influenza vaccine: what is it used for?",
+      "items": [
+        {
+          "short": "Pregnancy",
+          "detail": "Any trimester, each pregnancy; protects mother and baby for first months. Free under NIP.",
+          "accept": [
+            "Pregnant women",
+            "Antenatal flu vaccine"
+          ]
+        },
+        {
+          "short": "Adults aged 65 and over",
+          "detail": "Annual; adjuvanted (NIP-funded) or high-dose vaccine preferred over standard dose.",
+          "accept": [
+            "Elderly",
+            "Over 65s",
+            "Older adults"
+          ]
+        },
+        {
+          "short": "Children 6 months to under 5",
+          "detail": "Funded annually; two doses 4 weeks apart in first vaccinated year if under 9.",
+          "accept": [
+            "Young children",
+            "Infants over 6 months",
+            "Under 5s"
+          ]
+        },
+        {
+          "short": "Aboriginal and Torres Strait Islander people",
+          "detail": "Funded annually for all aged 6 months and over.",
+          "accept": [
+            "Indigenous Australians",
+            "First Nations people"
+          ]
+        },
+        {
+          "short": "Chronic medical conditions",
+          "detail": "E.g. heart, lung, renal disease, diabetes, immunosuppression; funded from 6 months.",
+          "accept": [
+            "Medical risk conditions",
+            "Immunocompromised",
+            "Chronic illness"
+          ]
+        },
+        {
+          "short": "Healthcare workers and carers",
+          "detail": "Reduces transmission to vulnerable contacts; includes household contacts of high-risk people.",
+          "accept": [
+            "Health workers",
+            "Aged care staff",
+            "Close contacts of high-risk people"
+          ]
+        }
+      ],
+      "explanation": "Annual influenza vaccination is recommended for everyone 6 months and over, and is funded for pregnant women, people 65+, children 6 months to under 5, Aboriginal and Torres Strait Islander people and those with risk conditions.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://immunisationhandbook.health.gov.au/contents/vaccine-preventable-diseases/influenza-flu",
+          "title": "Influenza (flu)",
+          "quote": "People aged ≥65 years should receive adjuvanted (NIP-funded) or high-dose influenza vaccine"
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/recommendations/women-who-are-pregnant-are-recommended-to-receive-influenza-vaccine-in-each-pregnancy",
+          "title": "Women who are pregnant are recommended to receive influenza vaccine in each pregnancy",
+          "quote": "Women who are pregnant are recommended to receive influenza vaccine in each pregnancy"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Influenza vaccine",
+      "source_checked": true
+    },
+    {
+      "id": "topical-corticosteroids--reverse",
+      "group": "Primary care & prevention",
+      "cluster": "Topical corticosteroids",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Topical corticosteroids: what are they used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Atopic eczema flares",
+          "detail": "Use daily until clear, with emollients; potency is matched to site and severity.",
+          "accept": [
+            "Eczema",
+            "Atopic dermatitis",
+            "Eczema flare"
+          ]
+        },
+        {
+          "short": "Contact dermatitis",
+          "detail": "Irritant or allergic; use alongside avoidance of the trigger.",
+          "accept": [
+            "Allergic contact dermatitis",
+            "Irritant dermatitis"
+          ]
+        },
+        {
+          "short": "Plaque psoriasis",
+          "detail": "Often combined with calcipotriol; potent steroid for body plaques.",
+          "accept": [
+            "Psoriasis",
+            "Chronic plaque psoriasis"
+          ]
+        },
+        {
+          "short": "Seborrhoeic dermatitis",
+          "detail": "Short courses of mild steroid, often with an antifungal.",
+          "accept": [
+            "Seb derm",
+            "Seborrhoeic eczema"
+          ]
+        },
+        {
+          "short": "Lichen sclerosus",
+          "detail": "Ultrapotent steroid, e.g. clobetasol, for vulval or genital disease.",
+          "accept": [
+            "Vulval lichen sclerosus",
+            "LS"
+          ]
+        },
+        {
+          "short": "Lichen planus",
+          "detail": "Potent steroid relieves itch and inflammation.",
+          "accept": [
+            "LP"
+          ]
+        }
+      ],
+      "explanation": "Topical steroids are the mainstay for inflammatory dermatoses such as eczema, dermatitis and psoriasis. Use enough, at the right potency, for long enough; undertreatment from steroid fear is common.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2021/september/selection-of-a-corticosteroid",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "treatment of dermatological disorders such as atopic dermatitis, contact dermatitis, psoriasis and lichenoid disorders"
+        },
+        {
+          "url": "https://www.nps.org.au/australian-prescriber/articles/rational-use-of-topical-corticosteroids",
+          "title": "Rational use of topical corticosteroids - Australian Prescriber",
+          "quote": "seborrhoeic dermatitis and other intertrigos are highly responsive and will respond to a weak topical corticosteroid."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/8845e1a8-ccef-4cc2-b752-2e1b277c62b4/Common-vulval-dermatoses.aspx",
+          "title": "Common vulval dermatoses",
+          "quote": "After a biopsy, commence an ultrapotent corticosteroid ointment twice daily until symptoms resolve"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Topical corticosteroids",
+      "source_checked": true
+    },
+    {
+      "id": "varenicline--reverse",
+      "group": "Primary care & prevention",
+      "cluster": "Varenicline",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Varenicline: what is it used for?",
+      "items": [
+        {
+          "short": "Smoking cessation",
+          "detail": "Most effective single drug: partial nicotinic agonist, 12-week course, set quit date 1-2 weeks after starting; combine with behavioural support.",
+          "accept": [
+            "Quitting smoking",
+            "Nicotine dependence",
+            "Stopping smoking"
+          ]
+        }
+      ],
+      "explanation": "Varenicline is the most effective single pharmacotherapy to help a motivated smoker quit. It is PBS-subsidised with behavioural support, and patients should be warned about nausea and vivid dreams.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.nps.org.au/medicine-finder/varenicline-sandoz",
+          "title": "Varenicline Sandoz - NPS MedicineWise",
+          "quote": "Patients should be treated with Varenicline Sandoz for 12 weeks."
+        },
+        {
+          "url": "https://www.nps.org.au/medicine-finder/varenicline-sandoz",
+          "title": "Varenicline Sandoz - NPS MedicineWise",
+          "quote": "Patients set a date to stop smoking (target quit date, TQD) with dosing starting 1-2 weeks before this date."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Varenicline",
+      "source_checked": true
+    },
+    {
+      "id": "hiv-prep-tenofovir-emtricitabine--athletics-a",
+      "group": "Primary care & prevention",
+      "cluster": "HIV PrEP (tenofovir-emtricitabine)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS A · Action: What does it do, and what is it used for?",
+      "items": [
+        {
+          "short": "Stops HIV multiplying in T cells",
+          "detail": "Blocks reverse transcriptase, so HIV cannot copy itself into DNA and establish infection in CD4 T cells.",
+          "accept": [
+            "Prevents HIV replication",
+            "Blocks HIV copying itself",
+            "Stops HIV establishing infection"
+          ]
+        },
+        {
+          "short": "Combination of two antiretrovirals",
+          "detail": "Tenofovir disoproxil + emtricitabine, both nucleoside/nucleotide reverse transcriptase inhibitors (NRTIs).",
+          "accept": [
+            "NRTIs",
+            "Reverse transcriptase inhibitors",
+            "Two HIV medicines"
+          ]
+        },
+        {
+          "short": "Up to 99% protection via sex",
+          "detail": "When taken as prescribed; protection falls with missed doses.",
+          "accept": [
+            "Reduces sexual HIV risk by ~99%",
+            "Highly effective if taken correctly"
+          ]
+        },
+        {
+          "short": "Prevention only, not HIV treatment",
+          "detail": "For HIV-negative people; two drugs alone cannot treat established HIV.",
+          "accept": [
+            "For HIV-negative people only",
+            "Not a treatment for HIV"
+          ]
+        },
+        {
+          "short": "Protection for injecting drug use",
+          "detail": "Reduces HIV risk from shared injecting equipment (around 74% or more); sterile equipment still essential.",
+          "accept": [
+            "Protects people who inject drugs",
+            "Reduces injecting HIV risk"
+          ]
+        }
+      ],
+      "explanation": "PrEP is two NRTIs that block HIV reverse transcriptase, giving up to 99% protection from sexual HIV when taken properly, but no protection against other STIs or pregnancy.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.healthdirect.gov.au/amp/article/Pre-exposure-prophylaxis-PrEP",
+          "title": "Pre-exposure prophylaxis (PrEP) - healthdirect",
+          "quote": "PrEP can lower your risk of HIV infection from sexual activity by 99%. It can also lower your chance of getting HIV from injecting drugs by 74%."
+        },
+        {
+          "url": "https://contacttracing.ashm.org.au/how-far-back-to-trace/monitoring-hbv-hepatitis-b-and-hcv-hepatitis-c-virus-infections/",
+          "title": "Monitoring HBV Hepatitis B and HCV Hepatitis C virus infections",
+          "quote": "Both TD* and FTC are active against HBV (8)."
+        },
+        {
+          "url": "https://ashm.org.au/wp-content/uploads/2025/08/ASHM-PrEP-guidelines-2025_FINAL.pdf",
+          "title": "ASHM National PrEP Guidelines 2025",
+          "quote": "(TD*/FTC) combination alone is insufficient for treatment of acute or chronic HIV infection."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "A",
+      "drug": "HIV PrEP (tenofovir-emtricitabine)",
+      "source_checked": true
+    },
+    {
+      "id": "hiv-prep-tenofovir-emtricitabine--athletics-t1",
+      "group": "Primary care & prevention",
+      "cluster": "HIV PrEP (tenofovir-emtricitabine)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS T · Timing: When and how often is it taken?",
+      "items": [
+        {
+          "short": "Daily: same time each day",
+          "detail": "One tablet every day; suitable for anyone with ongoing HIV risk, any type of exposure.",
+          "accept": [
+            "Once daily dosing",
+            "Every day at the same time",
+            "Daily PrEP"
+          ]
+        },
+        {
+          "short": "Event-based: around sex",
+          "detail": "2 tablets 2–24 h before sex, then 1 tablet 24 h and 1 tablet 48 h after the first dose.",
+          "accept": [
+            "On-demand PrEP",
+            "2-1-1 dosing",
+            "Event-driven dosing"
+          ]
+        },
+        {
+          "short": "Missed daily dose: take when remembered",
+          "detail": "Skip it if the next dose is due within 12 hours; never double up to catch up.",
+          "accept": [
+            "Take missed pill ASAP",
+            "Don't double up"
+          ]
+        }
+      ],
+      "explanation": "Daily PrEP suits everyone, but most people need 7 daily doses for protection. Cis men (assigned male at birth, not on oestradiol, risk from sex) are protected from 2 h after a double loading dose and can use 2-1-1.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://ashm.org.au/wp-content/uploads/2025/08/ASHM-PrEP-dosing-guidelines-2025_FA.pdf",
+          "title": "ASHM PrEP Dosing Guide 2025",
+          "quote": "7 days of daily TD*/FTC prior to potential HIV exposure, to ensure adequate protection."
+        },
+        {
+          "url": "https://contacttracing.ashm.org.au/ways-of-notifying-contacts/on-demand-prep/",
+          "title": "On-demand PrEP - ASHM",
+          "quote": "On-demand† PrEP involves taking two tablets of TD*/FTC 2–24 hours before a potential sexual exposure to HIV"
+        },
+        {
+          "url": "https://ashm.org.au/wp-content/uploads/2025/07/ASHM_HIV_PrEPtool__July-2025_WEB.pdf",
+          "title": "Prescribing Oral HIV Pre-Exposure Prophylaxis (PrEP) in Australia",
+          "quote": "Suitable for anyone with an ongoing risk of HIV. Start 7 days before HIV risk exposure"
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/general-documents/Sexual-Health/PDF/PREP-decision-making.pdf",
+          "title": "www.ashm.org.au For more information about PrEP: www.ashm.org.au/HIV/PrEP",
+          "quote": "If a patient misses a dose, they should take the missed dose as soon as they remember it."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "T",
+      "drug": "HIV PrEP (tenofovir-emtricitabine)",
+      "source_checked": true
+    },
+    {
+      "id": "hiv-prep-tenofovir-emtricitabine--athletics-h",
+      "group": "Primary care & prevention",
+      "cluster": "HIV PrEP (tenofovir-emtricitabine)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS H · How it's taken: How is it taken?",
+      "items": [
+        {
+          "short": "One oral tablet daily",
+          "detail": "Combined tablet: tenofovir disoproxil 300 mg + emtricitabine 200 mg.",
+          "accept": [
+            "Single combined tablet",
+            "One pill a day by mouth"
+          ]
+        },
+        {
+          "short": "Double loading dose when starting",
+          "detail": "Cis men/assigned male at birth, not on oestradiol: 2 tablets 2–24 h before sex, including after >7 days off.",
+          "accept": [
+            "Loading dose of 2 tablets",
+            "Start with 2 pills"
+          ]
+        },
+        {
+          "short": "Repeated sex: continue every 24 h",
+          "detail": "Keep taking 1 tablet daily until 48 h after the last sex.",
+          "accept": [
+            "Keep going daily until 2 days after last sex",
+            "Continue one a day while having sex"
+          ]
+        },
+        {
+          "short": "Restarting within 7 days: single dose",
+          "detail": "If last event-based dose was under 7 days ago, take 1 tablet (not 2) before sex.",
+          "accept": [
+            "One tablet if dosed in last week",
+            "No double dose if <7 days since last pill"
+          ]
+        },
+        {
+          "short": "Best taken with food",
+          "detail": "With or just after a meal; taking without food does not reduce effectiveness.",
+          "accept": [
+            "Take with a meal",
+            "Food optional",
+            "Food doesn't reduce effectiveness"
+          ]
+        }
+      ],
+      "explanation": "One combined tablet daily, best with food, or event-based 2-1-1 (2 before, 1 at 24 h, 1 at 48 h) for eligible cis men; only 1 loading tablet if the last dose was under 7 days ago.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/tenofoviremtricitabine-300200-arx",
+          "title": "Tenofovir/Emtricitabine 300/200 ARX",
+          "quote": "This medicine is best taken with a meal or just afterwards, however taking it without food should not reduce the effectiveness of the medicine."
+        },
+        {
+          "url": "https://ashm.org.au/wp-content/uploads/2023/08/ASHM-National-PrEP-Guidelines.pdf",
+          "title": "2021 National PrEP Guidelines - ASHM",
+          "quote": "If the person forgets to take a tablet for one day, there is no need to take two tablets the next day."
+        },
+        {
+          "url": "https://ashm.org.au/wp-content/uploads/2025/08/ASHM-PrEP-dosing-guidelines-2025_FA.pdf",
+          "title": "ASHM PrEP Dosing Guide 2025",
+          "quote": "If sex is resumed within one week of the last tablet of PrEP, then a. loading dose of only one tablet of TD*/FTC is required."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "H",
+      "drug": "HIV PrEP (tenofovir-emtricitabine)",
+      "source_checked": true
+    },
+    {
+      "id": "hiv-prep-tenofovir-emtricitabine--athletics-l",
+      "group": "Primary care & prevention",
+      "cluster": "HIV PrEP (tenofovir-emtricitabine)",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS L · Length of treatment: How long is it taken for, and how soon does it work?",
+      "items": [
+        {
+          "short": "Ongoing while at risk",
+          "detail": "Continue as long as there is risk of HIV exposure; periods ('seasons') of use are fine.",
+          "accept": [
+            "As long as at risk of HIV",
+            "Long-term while exposed"
+          ]
+        },
+        {
+          "short": "Cis men: protected after double dose",
+          "detail": "Assigned male at birth, not on oestradiol, sexual risk: 2 tablets at least 2 h (up to 24 h) before sex.",
+          "accept": [
+            "Double dose 2–24 h before sex",
+            "Loading dose protects cis men"
+          ]
+        },
+        {
+          "short": "Everyone else: after 7 daily doses",
+          "detail": "Women, people on oestradiol, and injecting risk need 7 days of daily dosing before protection.",
+          "accept": [
+            "7 days of daily pills first",
+            "One week lead-in"
+          ]
+        }
+      ],
+      "explanation": "PrEP continues while HIV risk lasts. Cis men not on oestradiol can stop 48 h after their last sex, everyone else continues for 7 days after their last exposure, and people with hepatitis B stop only with specialist advice.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://ashm.org.au/wp-content/uploads/2025/07/ASHM_HIV_PrEPtool__July-2025_WEB.pdf",
+          "title": "Prescribing Oral HIV Pre-Exposure Prophylaxis (PrEP) in Australia",
+          "quote": "Only cisgender men and other people assigned male at birth not taking exogenous oestradiol-based. hormones, taking daily or on-demand PrEP, can stop 48 hours after last exposure."
+        },
+        {
+          "url": "https://ashm.org.au/wp-content/uploads/2025/08/ASHM-PrEP-dosing-guidelines-2025_FA.pdf",
+          "title": "ASHM PrEP Dosing Guide 2025",
+          "quote": "National HIV PrEP Guidelines recommend continuation of daily PrEP for 7 days after last potential exposure to HIV."
+        },
+        {
+          "url": "https://contacttracing.ashm.org.au/how-far-back-to-trace/monitoring-hbv-hepatitis-b-and-hcv-hepatitis-c-virus-infections/",
+          "title": "Monitoring HBV Hepatitis B and HCV Hepatitis C virus infections",
+          "quote": "A person taking PrEP who has chronic HBV infection should be assessed by a clinician experienced in the management of hepatitis B before ceasing PrEP."
+        },
+        {
+          "url": "https://contacttracing.ashm.org.au/ways-of-notifying-contacts/on-demand-prep/",
+          "title": "On-demand PrEP - ASHM",
+          "quote": "On-demand† PrEP involves taking two tablets of TD*/FTC 2–24 hours before a potential sexual exposure to HIV"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "L",
+      "drug": "HIV PrEP (tenofovir-emtricitabine)",
+      "source_checked": true
+    },
+    {
+      "id": "hiv-prep-tenofovir-emtricitabine--athletics-e",
+      "group": "Primary care & prevention",
+      "cluster": "HIV PrEP (tenofovir-emtricitabine)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS E · Effects: What are the expected effects and side effects, including red flags?",
+      "items": [
+        {
+          "short": "Nausea and GI upset",
+          "detail": "Nausea, diarrhoea, bloating, flatulence; usually mild, settle within the first month ('start-up syndrome').",
+          "accept": [
+            "Gut upset",
+            "Diarrhoea",
+            "Start-up symptoms"
+          ]
+        },
+        {
+          "short": "Headache",
+          "detail": "Usually mild and settles within the first few weeks.",
+          "accept": [
+            "Headaches"
+          ]
+        },
+        {
+          "short": "Tiredness and dizziness",
+          "detail": "Common early on, usually transient.",
+          "accept": [
+            "Fatigue",
+            "Dizziness"
+          ]
+        },
+        {
+          "short": "Mild reduced kidney function",
+          "detail": "Small creatinine clearance drop; usually mild, non-progressive, reversible. Rarely proximal tubulopathy (Fanconi).",
+          "accept": [
+            "Reduced creatinine clearance",
+            "Kidney effects",
+            "Renal impairment"
+          ]
+        },
+        {
+          "short": "Small decrease in bone density",
+          "detail": "About 1%, reversible on stopping; no increased fracture risk shown.",
+          "accept": [
+            "Bone thinning",
+            "Reduced BMD"
+          ]
+        },
+        {
+          "short": "Red flag: HIV seroconversion symptoms",
+          "detail": "Fever, rash, sore throat, swollen glands, flu-like illness: urgent HIV test.",
+          "accept": [
+            "Flu-like illness",
+            "Acute HIV symptoms",
+            "Fever and rash"
+          ]
+        },
+        {
+          "short": "Red flag: kidney symptoms",
+          "detail": "Passing much more or less urine, excessive thirst, muscle weakness, bone pain.",
+          "accept": [
+            "Change in urine output",
+            "Signs of kidney damage"
+          ]
+        },
+        {
+          "short": "Red flag: liver symptoms",
+          "detail": "Jaundice, dark urine, abdominal pain, especially with hepatitis B or after stopping.",
+          "accept": [
+            "Jaundice",
+            "Yellow skin or eyes",
+            "Hepatitis flare"
+          ]
+        },
+        {
+          "short": "Red flag: allergic reaction",
+          "detail": "Rare: rash, facial swelling, difficulty breathing; seek urgent help.",
+          "accept": [
+            "Anaphylaxis",
+            "Hypersensitivity"
+          ]
+        }
+      ],
+      "explanation": "Start-up nausea and headache settle within the first month; kidney and bone effects are mild and reversible, and any flu-like illness needs an urgent HIV test.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://contacttracing.ashm.org.au/ways-of-notifying-contacts/prep-medication-side-effects/",
+          "title": "PrEP medication side effects",
+          "quote": "These include headache, nausea, flatulence and the potential for renal injury. Hepatotoxicity can occur but it is very uncommon."
+        },
+        {
+          "url": "https://www.health.nsw.gov.au/endinghiv/Pages/medicare-ineligible-prep-access.aspx",
+          "title": "Ending HIV - Free PrEP if you don't have Medicare",
+          "quote": "Short-term side effects can include nausea (feeling like you might vomit), dizziness (feeling like you might fall or the room is moving), headaches (your head hurts), tiredness"
+        },
+        {
+          "url": "https://ashm.org.au/wp-content/uploads/2025/08/ASHM-PrEP-guidelines-2025_FINAL.pdf",
+          "title": "Prevent HIV by prescribing PrEP ashm.org.au",
+          "quote": "Rarely, proximal renal tubular dysfunction (including Fanconi syndrome) may occur with TD* use"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "E",
+      "drug": "HIV PrEP (tenofovir-emtricitabine)",
+      "source_checked": true
+    },
+    {
+      "id": "hiv-prep-tenofovir-emtricitabine--athletics-t2",
+      "group": "Primary care & prevention",
+      "cluster": "HIV PrEP (tenofovir-emtricitabine)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS T · Tests and monitoring: What tests and monitoring are needed?",
+      "items": [
+        {
+          "short": "HIV test before starting",
+          "detail": "4th-generation Ag/Ab test; start PrEP within 7 days of a negative test; exclude acute HIV.",
+          "accept": [
+            "Baseline HIV test",
+            "Confirm HIV negative"
+          ]
+        },
+        {
+          "short": "HIV test every 3 months",
+          "detail": "Scripts are 3-monthly; continued supply depends on a negative test.",
+          "accept": [
+            "3-monthly HIV testing",
+            "Regular HIV tests"
+          ]
+        },
+        {
+          "short": "Renal function (U&Es/eGFR)",
+          "detail": "Baseline, 3 months after starting, then 6-monthly; more often if risk factors (eGFR <90, age ≥40, comorbidities).",
+          "accept": [
+            "Creatinine/eGFR",
+            "Kidney function tests",
+            "U&Es"
+          ]
+        },
+        {
+          "short": "Hepatitis B status at baseline",
+          "detail": "HBsAg, anti-HBs, anti-HBc; vaccinate if non-immune.",
+          "accept": [
+            "Hep B serology",
+            "HBV screen"
+          ]
+        },
+        {
+          "short": "STI screen every 3 months",
+          "detail": "Chlamydia and gonorrhoea (multisite NAAT), syphilis serology.",
+          "accept": [
+            "Sexual health screen",
+            "3-monthly STI tests"
+          ]
+        },
+        {
+          "short": "Urine protein",
+          "detail": "Urine protein:creatinine ratio to detect tubular toxicity; baseline then 6-monthly.",
+          "accept": [
+            "Urine dipstick",
+            "UPCR",
+            "Urinalysis"
+          ]
+        },
+        {
+          "short": "Hepatitis C test",
+          "detail": "Baseline, then annually, or more often if ongoing risk.",
+          "accept": [
+            "HCV antibody",
+            "Hep C screen"
+          ]
+        },
+        {
+          "short": "Pregnancy test if relevant",
+          "detail": "For people of child-bearing potential; PrEP can continue in pregnancy.",
+          "accept": [
+            "Urine hCG",
+            "Pregnancy screen"
+          ]
+        }
+      ],
+      "explanation": "Confirm HIV negative and check hepatitis B and kidneys at baseline, then HIV and STI tests every 3 months, with eGFR at 3 months and then 6-monthly.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://contacttracing.ashm.org.au/timing-the-discussion/assessment-of-renal-function-at-baseline/",
+          "title": "Assessment of renal function at baseline",
+          "quote": "The eGFR should be repeated 3 months after commencing PrEP then 6 monthly thereafter."
+        },
+        {
+          "url": "https://ashm.org.au/wp-content/uploads/2023/08/ASHM-National-PrEP-Guidelines.pdf",
+          "title": "2021 NATIONAL PrEP GUIDELINES 01 01 PREVENT HIV BY PRESCRIBING PrEP",
+          "quote": "HIV testing must be repeated every 3 months when patients attend for a prescription refill."
+        },
+        {
+          "url": "https://ashm.org.au/wp-content/uploads/2022/04/PrEP-dosing-guide-August-2020.pdf",
+          "title": "PrEP DOSING GUIDE",
+          "quote": "vaccinate if not immune for Hepatitis A and B"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "T",
+      "drug": "HIV PrEP (tenofovir-emtricitabine)",
+      "source_checked": true
+    },
+    {
+      "id": "hiv-prep-tenofovir-emtricitabine--athletics-i",
+      "group": "Primary care & prevention",
+      "cluster": "HIV PrEP (tenofovir-emtricitabine)",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS I · Interactions: What are the important interactions?",
+      "items": [
+        {
+          "short": "Duplicate HIV/HBV antivirals",
+          "detail": "Don't combine with other tenofovir, emtricitabine or lamivudine products, or adefovir.",
+          "accept": [
+            "Other tenofovir products",
+            "Lamivudine",
+            "Adefovir"
+          ]
+        },
+        {
+          "short": "NSAIDs",
+          "detail": "Regular or high-dose use increases risk of kidney injury.",
+          "accept": [
+            "Ibuprofen",
+            "Anti-inflammatories",
+            "Diclofenac"
+          ]
+        },
+        {
+          "short": "Other nephrotoxic drugs",
+          "detail": "Aminoglycosides, amphotericin, cidofovir, foscarnet, high-dose aciclovir/valaciclovir: closer renal monitoring.",
+          "accept": [
+            "Kidney-toxic medicines",
+            "Aminoglycosides"
+          ]
+        },
+        {
+          "short": "Sofosbuvir-based hepatitis C treatment",
+          "detail": "Ledipasvir/sofosbuvir and sofosbuvir/velpatasvir raise tenofovir levels; monitor kidney function.",
+          "accept": [
+            "Hep C antivirals",
+            "HCV DAAs"
+          ]
+        },
+        {
+          "short": "No effect on contraception",
+          "detail": "Hormonal contraception and PrEP don't reduce each other's effectiveness.",
+          "accept": [
+            "Safe with the pill",
+            "Doesn't affect contraception"
+          ]
+        },
+        {
+          "short": "Gender-affirming hormones: daily PrEP fine",
+          "detail": "No meaningful interaction with daily dosing; event-based not recommended with oestradiol.",
+          "accept": [
+            "Doesn't affect hormone treatment",
+            "Fine with feminising hormones"
+          ]
+        },
+        {
+          "short": "Tell all prescribers and pharmacists",
+          "detail": "Check new medicines, including over-the-counter ones, for kidney effects.",
+          "accept": [
+            "Check new meds",
+            "Disclose PrEP use"
+          ]
+        },
+        {
+          "short": "Alcohol and recreational drugs",
+          "detail": "No significant direct interaction, but intoxication can lead to missed doses.",
+          "accept": [
+            "Party drugs",
+            "Alcohol is OK"
+          ]
+        }
+      ],
+      "explanation": "PrEP doesn't affect contraception or daily use with hormones; the main interactions are other kidney-toxic drugs like regular NSAIDs.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.tga.gov.au/sites/default/files/auspar-doravirine-doravirine-lamivudine-tenofovir-disoproxil-fumarate-200311-pi-01.pdf",
+          "title": "AusPAR doravirine/lamivudine/tenofovir disoproxil fumarate PI",
+          "quote": "No clinically significant drug interactions have been observed between tenofovir DF and the following medications: entecavir, methadone, oral contraceptives"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/tenofoviremtricitabine-300200-arx",
+          "title": "Tenofovir/Emtricitabine 300/200 ARX",
+          "quote": "Coadministration of tenofovir disoproxil fumarate and ledipasvir/sofosbuvir, sofosbuvir/velpatasvir or sofosbuvir/velpatasvir/voxilaprevir has been shown to increase tenofovir exposure."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/tenofoviremtricitabine-300200-apx",
+          "title": "Tenofovir/Emtricitabine 300/200 APX",
+          "quote": "Drugs that decrease renal function may increase serum concentrations of tenofovir and/or emtricitabine."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "I",
+      "drug": "HIV PrEP (tenofovir-emtricitabine)",
+      "source_checked": true
+    },
+    {
+      "id": "hiv-prep-tenofovir-emtricitabine--athletics-c",
+      "group": "Primary care & prevention",
+      "cluster": "HIV PrEP (tenofovir-emtricitabine)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS C · Complications and contraindications: What are the complications and contraindications?",
+      "items": [
+        {
+          "short": "HIV positive",
+          "detail": "Contraindicated: two drugs can't treat HIV and resistance develops.",
+          "accept": [
+            "Existing HIV infection",
+            "HIV resistance risk"
+          ]
+        },
+        {
+          "short": "Possible acute HIV",
+          "detail": "Recent exposure plus flu-like symptoms: defer PrEP, test, consider PEP.",
+          "accept": [
+            "Seroconversion symptoms",
+            "Recent HIV exposure"
+          ]
+        },
+        {
+          "short": "eGFR below 60",
+          "detail": "Tenofovir disoproxil/emtricitabine not for PrEP if CrCl <60 mL/min; TAF/FTC option if eGFR 30–60.",
+          "accept": [
+            "Significant kidney impairment",
+            "CrCl <60"
+          ]
+        },
+        {
+          "short": "Hepatitis B: risk of flare",
+          "detail": "Stopping can cause hepatitis flare; specialist input; no on-demand if cirrhosis or HBV treatment needed.",
+          "accept": [
+            "HBV flare on stopping",
+            "Hep B reactivation"
+          ]
+        },
+        {
+          "short": "Hypersensitivity to components",
+          "detail": "Allergy to tenofovir or emtricitabine.",
+          "accept": [
+            "Allergy",
+            "Previous reaction"
+          ]
+        },
+        {
+          "short": "Event-based not for vaginal sex",
+          "detail": "On-demand only for people assigned male at birth; vaginal tissue needs 7 days of daily dosing.",
+          "accept": [
+            "No on-demand for vaginal sex",
+            "Daily only for cis women"
+          ]
+        },
+        {
+          "short": "Event-based not with oestradiol",
+          "detail": "Daily dosing only for people taking feminising hormones.",
+          "accept": [
+            "No on-demand with feminising hormones",
+            "Trans women on hormones: daily"
+          ]
+        },
+        {
+          "short": "Event-based not for injecting",
+          "detail": "People who inject drugs need daily PrEP.",
+          "accept": [
+            "No on-demand for PWID"
+          ]
+        },
+        {
+          "short": "Caution: kidney risk factors",
+          "detail": "Diabetes, hypertension, older age, eGFR <90, nephrotoxic drugs: closer renal monitoring.",
+          "accept": [
+            "Renal risk",
+            "Diabetes/hypertension"
+          ]
+        },
+        {
+          "short": "Rare: proximal tubulopathy",
+          "detail": "Fanconi syndrome with tenofovir disoproxil; proteinuria, glycosuria, hypophosphataemia.",
+          "accept": [
+            "Fanconi syndrome",
+            "Renal tubular damage"
+          ]
+        },
+        {
+          "short": "Caution: osteoporosis",
+          "detail": "Osteopenia, osteoporosis or fragility fracture history: weigh bone effects.",
+          "accept": [
+            "Low bone density",
+            "Osteopenia"
+          ]
+        },
+        {
+          "short": "Pregnancy and breastfeeding: can use",
+          "detail": "Considered safe; continue if ongoing HIV risk.",
+          "accept": [
+            "Safe in pregnancy",
+            "OK while breastfeeding"
+          ]
+        }
+      ],
+      "explanation": "Never start PrEP in HIV infection (resistance) or with eGFR <60 for tenofovir disoproxil; in hepatitis B, stopping can cause a flare, so specialist input is needed.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/tenofoviremtricitabine-300200-apx",
+          "title": "Tenofovir/Emtricitabine 300/200 APX",
+          "quote": "for a PrEP indication should not be used if estimated creatinine clearance is less than 60 mL/min."
+        },
+        {
+          "url": "https://ashm.org.au/wp-content/uploads/2025/08/ASHM-PrEP-dosing-guidelines-2025_FA.pdf",
+          "title": "ASHM PrEP dosing guidelines 2025",
+          "quote": "NOT using exogenous oestradiol-based hormones • does NOT have chronic HBV with liver cirrhosis • does NOT require treatment of HBV infection"
+        },
+        {
+          "url": "https://contacttracing.ashm.org.au/women-taking-prep-during-conception-pregnancy-and-breastfeeding/",
+          "title": "Women taking PrEP during conception, pregnancy and breastfeeding",
+          "quote": "The current evidence suggests that PrEP can be used safely during pregnancy and breastfeeding"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "C",
+      "drug": "HIV PrEP (tenofovir-emtricitabine)",
+      "source_checked": true
+    },
+    {
+      "id": "hiv-prep-tenofovir-emtricitabine--athletics-s",
+      "group": "Primary care & prevention",
+      "cluster": "HIV PrEP (tenofovir-emtricitabine)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS S · Supplementary advice: What supplementary advice do you give the patient?",
+      "items": [
+        {
+          "short": "Talk to clinician before stopping",
+          "detail": "Cis men can stop 48 h after last exposure; others continue 28 days; hepatitis B may flare.",
+          "accept": [
+            "Don't stop suddenly",
+            "Stopping rules"
+          ]
+        },
+        {
+          "short": "PEP within 72 hours if unprotected",
+          "detail": "After an exposure without adequate PrEP cover, seek PEP urgently from clinic, ED or PEP line.",
+          "accept": [
+            "Post-exposure prophylaxis",
+            "Emergency HIV medicine"
+          ]
+        },
+        {
+          "short": ">7 pills missed: restart with double dose",
+          "detail": "For anal sex; vaginal sex needs 7 daily doses again. Get an HIV test before restarting.",
+          "accept": [
+            "Reload after a week off",
+            "Restart with 2 tablets"
+          ]
+        },
+        {
+          "short": "Use condoms as well",
+          "detail": "PrEP does not protect against other STIs or pregnancy.",
+          "accept": [
+            "Condoms for STIs",
+            "Safer sex"
+          ]
+        },
+        {
+          "short": "Repeated missed doses reduce protection",
+          "detail": "Protection drops below about 4 doses a week; daily dosing gives the best protection.",
+          "accept": [
+            "Poor adherence lowers protection",
+            "Missing doses increases risk"
+          ]
+        },
+        {
+          "short": "1–2 missed doses fine",
+          "detail": "For anal sex, protection stays high with at least 4 doses a week; vaginal sex and injecting need daily dosing.",
+          "accept": [
+            "Occasional missed dose OK",
+            "At least 4 doses a week for anal sex"
+          ]
+        },
+        {
+          "short": "Adherence aids",
+          "detail": "Phone alarm, pill box, link to daily routine, carry spare doses.",
+          "accept": [
+            "Reminders",
+            "Pill organiser"
+          ]
+        },
+        {
+          "short": "Can stop and restart",
+          "detail": "Safe to stop and restart as risk changes, following dosing rules; have a plan to restart.",
+          "accept": [
+            "Stop/start based on risk",
+            "Seasons of risk"
+          ]
+        }
+      ],
+      "explanation": "Adherence is everything: know the missed-dose and stopping rules, seek PEP within 72 h after an unprotected exposure, and keep using condoms with 3-monthly HIV/STI/kidney checks.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Files/Corporate/general-documents/Sexual-Health/PDF/PREP-decision-making.pdf",
+          "title": "www.ashm.org.au For more information about PrEP: www.ashm.org.au/HIV/PrEP",
+          "quote": "If a patient misses a dose, they should take the missed dose as soon as they remember it."
+        },
+        {
+          "url": "https://ashm.org.au/wp-content/uploads/2025/08/ASHM-PrEP-dosing-guidelines-2025_FA.pdf",
+          "title": "PREP DOSING GUIDE PrEP DOSING REGIMENS Daily PrEP Patient is at risk of HIV 1",
+          "quote": "If sex is resumed more than 7 days after the last PrEP tablet, then the two-tablet loading dose is required again"
+        },
+        {
+          "url": "https://ashm.org.au/wp-content/uploads/2025/07/ASHM_HIV_PrEPtool__July-2025_WEB.pdf",
+          "title": "Prescribing Oral HIV Pre-Exposure Prophylaxis (PrEP) in Australia",
+          "quote": "PrEP can be prescribed by all medical practitioners and nurse practitioners using PBS scripts."
+        },
+        {
+          "url": "https://contacttracing.ashm.org.au/how-far-back-to-trace/monitoring-hbv-hepatitis-b-and-hcv-hepatitis-c-virus-infections/",
+          "title": "Monitoring HBV Hepatitis B and HCV Hepatitis C virus infections",
+          "quote": "A person taking PrEP who has chronic HBV infection should be assessed by a clinician experienced in the management of hepatitis B before ceasing PrEP."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "S",
+      "drug": "HIV PrEP (tenofovir-emtricitabine)",
+      "source_checked": true
+    },
+    {
+      "id": "oral-iron--athletics-a",
+      "group": "Primary care & prevention",
+      "cluster": "Oral iron",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS A · Action: What does it do, and what is it used for?",
+      "items": [
+        {
+          "short": "Treats iron-deficiency anaemia",
+          "detail": "Raises Hb and replaces stores in established iron deficiency, with or without anaemia.",
+          "accept": [
+            "Treats iron deficiency",
+            "Corrects anaemia",
+            "IDA treatment"
+          ]
+        },
+        {
+          "short": "Makes haemoglobin",
+          "detail": "Iron is essential for haemoglobin synthesis, which carries oxygen in red blood cells.",
+          "accept": [
+            "Oxygen transport",
+            "Needed to make red blood cells",
+            "Haemoglobin synthesis"
+          ]
+        },
+        {
+          "short": "Replenishes body iron",
+          "detail": "Mineral supplement absorbed mainly in the duodenum. Restores depleted iron stores (ferritin).",
+          "accept": [
+            "Replaces iron",
+            "Iron replacement",
+            "Restores iron stores"
+          ]
+        },
+        {
+          "short": "Prevents iron deficiency",
+          "detail": "Prophylaxis when requirements or losses are high, e.g. pregnancy, heavy periods, poor intake.",
+          "accept": [
+            "Prophylaxis",
+            "Prevention in pregnancy",
+            "Preventive supplement"
+          ]
+        },
+        {
+          "short": "Myoglobin oxygen supply to muscle",
+          "detail": "Iron in myoglobin stores and delivers oxygen within muscle.",
+          "accept": [
+            "Myoglobin",
+            "Oxygen to muscles"
+          ]
+        }
+      ],
+      "explanation": "Oral iron replaces the iron needed to make haemoglobin, treating or preventing iron deficiency and its anaemia.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://nps.org.au/medical-info/medicine-finder/maltofer-syrup",
+          "title": "Maltofer Tablets, Syrup and Drops - NPS MedicineWise",
+          "quote": "Iron is an essential element required for the oxygen-carrying capacity of haemoglobin (the red pigment in red blood cells) and of myoglobin"
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/medicines/brand/amt,53178011000036104/ferro-gradumet",
+          "title": "Ferro-Gradumet",
+          "quote": "Therapeutic and prophylactic treatment of iron deficiency or iron deficiency anaemia. Supplies iron to the body which is present in a variety of enzymes"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "A",
+      "drug": "Oral iron",
+      "source_checked": true
+    },
+    {
+      "id": "oral-iron--athletics-t1",
+      "group": "Primary care & prevention",
+      "cluster": "Oral iron",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS T · Timing: When and how often is it taken?",
+      "items": [
+        {
+          "short": "Once daily or alternate days",
+          "detail": "Alternate-day dosing gives similar absorption with fewer gut side effects; several doses a day not needed.",
+          "accept": [
+            "Once a day",
+            "Every second day",
+            "Alternate-day dosing"
+          ]
+        },
+        {
+          "short": "Empty stomach",
+          "detail": "Ferrous salts: 1 hour before or 2 hours after a meal. Iron polymaltose (Maltofer) is taken with meals.",
+          "accept": [
+            "1 hour before food",
+            "Before meals",
+            "Away from food"
+          ]
+        },
+        {
+          "short": "Missed dose: take when remembered",
+          "detail": "Skip it if close to the next dose. Never double up.",
+          "accept": [
+            "Don't double dose",
+            "Skip if near next dose"
+          ]
+        }
+      ],
+      "explanation": "Take once daily or on alternate days on an empty stomach (Maltofer with food), accepting food if needed for tolerability, and spaced from binding drugs.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://gplearning.racgp.org.au/Content/2325/Pubs_check/2023/Jan/601Jan.pdf",
+          "title": "www.racgp.org.au/check Unit 601 January–February 2023 Iron deficiency",
+          "quote": "Evidence suggests that alternate-day dosing results in similar levels of iron absorption while limiting side effects, predominantly gastrointestinal."
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Patients-resources/Iron-supplements.pdf",
+          "title": "Iron supplements Consumer medicine information",
+          "quote": "glass of water or fruit juice one hour before or two hours after a meal"
+        },
+        {
+          "url": "https://australianprescriber.tg.org.au/articles/correcting-iron-deficiency-1.html",
+          "title": "Correcting iron deficiency",
+          "quote": "Patients should also be advised to take iron either two hours before or four hours after the ingestion of antacids."
+        },
+        {
+          "url": "https://www.rch.org.au/uploadedFiles/Main/Content/pharmacy/Iron_Preparations.pdf",
+          "title": "About your medication IRON PREPARATIONS",
+          "quote": "Do not take the missed dose if it is close to the next one; just take the next dose as normal. Do not double-up on any doses."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "T",
+      "drug": "Oral iron",
+      "source_checked": true
+    },
+    {
+      "id": "oral-iron--athletics-h",
+      "group": "Primary care & prevention",
+      "cluster": "Oral iron",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS H · How it's taken: How is it taken?",
+      "items": [
+        {
+          "short": "Swallow tablet whole",
+          "detail": "Do not crush or chew, especially controlled-release tablets, e.g. Ferro-Gradumet.",
+          "accept": [
+            "Don't crush or chew",
+            "Swallow whole"
+          ]
+        },
+        {
+          "short": "Dose by elemental iron",
+          "detail": "Adult treatment about 100–200 mg elemental iron daily (or lower alternate-day doses). Lower doses for prophylaxis.",
+          "accept": [
+            "Elemental iron content",
+            "100–200 mg elemental iron"
+          ]
+        },
+        {
+          "short": "Tablet forms available",
+          "detail": "Ferrous sulfate (Ferro-Gradumet), ferrous fumarate (Ferro-tab), iron polymaltose (Maltofer). Choice depends on cost and tolerability.",
+          "accept": [
+            "Ferrous sulfate",
+            "Ferrous fumarate",
+            "Iron polymaltose"
+          ]
+        },
+        {
+          "short": "Liquid options",
+          "detail": "Ferro-Liquid or Maltofer syrup for children or swallowing difficulty. Measure accurately; straw and tooth-brushing limit staining.",
+          "accept": [
+            "Oral solution",
+            "Syrup",
+            "Liquid iron"
+          ]
+        },
+        {
+          "short": "Switch oral product if not tolerated",
+          "detail": "Try a lower dose, alternate days or another formulation before abandoning oral iron.",
+          "accept": [
+            "Try a different preparation",
+            "Lower dose if side effects"
+          ]
+        }
+      ],
+      "explanation": "Swallow the tablet whole with water, away from tea, coffee and dairy, dosing by elemental iron content.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Patients-resources/Iron-supplements.pdf",
+          "title": "Iron supplements Consumer medicine information",
+          "quote": "Swallow capsules or tablets whole, do not crush or chew them."
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/iron_deficiency/",
+          "title": "Clinical Practice Guidelines : Iron deficiency",
+          "quote": "Iron is better absorbed if taken with vitamin C eg orange juice"
+        },
+        {
+          "url": "https://australianprescriber.tg.org.au/articles/correcting-iron-deficiency-1.html",
+          "title": "Correcting iron deficiency",
+          "quote": "Therapeutic Guidelines suggests ferrous sulfate at a dose of 325–650 mg daily (equivalent to 105–210 mg elemental iron)"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "H",
+      "drug": "Oral iron",
+      "source_checked": true
+    },
+    {
+      "id": "oral-iron--athletics-l",
+      "group": "Primary care & prevention",
+      "cluster": "Oral iron",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS L · Length of treatment: How long is it taken for, and how soon does it work?",
+      "items": [
+        {
+          "short": "Continue 3 months after Hb normal",
+          "detail": "At least 3 months after Hb normalises to refill stores (ferritin); some guidelines say 3–6 months.",
+          "accept": [
+            "Keep going after Hb normalises",
+            "Replenish stores",
+            "3 months after normal Hb"
+          ]
+        },
+        {
+          "short": "Hb rises within 2–4 weeks",
+          "detail": "Expect about a 20 g/L rise in 3–4 weeks; full normalisation may take longer.",
+          "accept": [
+            "Response in a few weeks",
+            "Hb up 20 g/L in 3–4 weeks"
+          ]
+        },
+        {
+          "short": "Long-term if ongoing risk",
+          "detail": "Ongoing or intermittent supplementation for continuing losses, poor diet or malabsorption, with periodic review.",
+          "accept": [
+            "Prophylactic long-term use",
+            "Maintenance dosing"
+          ]
+        }
+      ],
+      "explanation": "Continue for at least 3 months after Hb normalises to refill stores, then recheck Hb and ferritin; long-term only if the cause persists.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/iron_deficiency/",
+          "title": "Clinical Practice Guidelines : Iron deficiency",
+          "quote": "Iron supplements should be continued for a minimum of 3 months after anaemia has been corrected to replenish stores. Hb and ferritin should be checked at this time"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0024/1065804/19.Anaemia.pdf",
+          "title": "Anaemia",
+          "quote": "4 weeks by 20 g/L - if no response is observed: Revisit diagnosis"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/march/anaemia-in-pregnancy",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "Once haemoglobin is normalised, replacement should continue for three months and/or until six weeks postpartum."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "L",
+      "drug": "Oral iron",
+      "source_checked": true
+    },
+    {
+      "id": "oral-iron--athletics-e",
+      "group": "Primary care & prevention",
+      "cluster": "Oral iron",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS E · Effects: What are the expected effects and side effects, including red flags?",
+      "items": [
+        {
+          "short": "Nausea and stomach upset",
+          "detail": "Most common side effect, with cramps. Ease with food, taking at night, or a lower dose.",
+          "accept": [
+            "Nausea",
+            "Epigastric pain",
+            "Indigestion"
+          ]
+        },
+        {
+          "short": "Constipation",
+          "detail": "Common. Manage with fluids, fibre and activity; a laxative if needed.",
+          "accept": [
+            "Constipated",
+            "Hard stools"
+          ]
+        },
+        {
+          "short": "Dark/black stools",
+          "detail": "Expected and harmless. Different from sticky, tarry stools with feeling unwell.",
+          "accept": [
+            "Black poo",
+            "Dark-coloured stools",
+            "Stool discolouration"
+          ]
+        },
+        {
+          "short": "Diarrhoea",
+          "detail": "Can occur instead of constipation. Often settles as the body adjusts.",
+          "accept": [
+            "Loose stools",
+            "Runs"
+          ]
+        },
+        {
+          "short": "Metallic taste",
+          "detail": "Usually mild and temporary.",
+          "accept": [
+            "Bad taste",
+            "Taste disturbance"
+          ]
+        },
+        {
+          "short": "Tooth staining (liquids)",
+          "detail": "Liquid iron can stain teeth. Dilute, use a straw and brush afterwards.",
+          "accept": [
+            "Stained teeth",
+            "Teeth discolouration"
+          ]
+        },
+        {
+          "short": "Side effects often improve with time",
+          "detail": "Most GI effects lessen as the body adjusts over the first weeks.",
+          "accept": [
+            "Usually settle",
+            "Improve over time"
+          ]
+        },
+        {
+          "short": "Improved energy and breathlessness",
+          "detail": "Symptoms improve over weeks as Hb recovers.",
+          "accept": [
+            "Feel less tired",
+            "More energy"
+          ]
+        },
+        {
+          "short": "Red flag: blood in stool/vomit",
+          "detail": "Red streaks, tarry sticky black stool with dizziness, or vomiting blood. Seek urgent help.",
+          "accept": [
+            "Melaena",
+            "Haematemesis",
+            "Rectal bleeding"
+          ]
+        },
+        {
+          "short": "Red flag: persistent vomiting/severe abdominal pain",
+          "detail": "Pain or soreness in the tummy needs prompt medical review.",
+          "accept": [
+            "Ongoing vomiting",
+            "Severe tummy pain"
+          ]
+        },
+        {
+          "short": "Red flag: painful swallowing/chest pain",
+          "detail": "Possible pill oesophagitis from a lodged tablet.",
+          "accept": [
+            "Odynophagia",
+            "Oesophageal irritation"
+          ]
+        },
+        {
+          "short": "Red flag: allergic reaction",
+          "detail": "Rash, swelling or difficulty breathing. Call 000.",
+          "accept": [
+            "Anaphylaxis",
+            "Hypersensitivity"
+          ]
+        }
+      ],
+      "explanation": "GI upset and black stools are common and expected; blood in stool or vomit, persistent vomiting, swallowing pain or allergy need urgent help.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Patients-resources/Iron-supplements.pdf",
+          "title": "Iron supplements Consumer medicine information",
+          "quote": "Include nausea, upset stomach, stomach cramps, constipation and diarrhoea"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0036/931698/c-lifeblood-iron.pdf",
+          "title": "A guide to taking iron tablets Information for patients, families and carers",
+          "quote": "If your bowel motions are tarry-looking or have red streaks"
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/docs/Iron%20(oral)%20in%20pregnancy.pdf",
+          "title": "1 of 3 Oral Iron Treatment in Pregnancy May 2023",
+          "quote": "It is also normal for iron tablets to make your stools (poo) turn black."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "E",
+      "drug": "Oral iron",
+      "source_checked": true
+    },
+    {
+      "id": "oral-iron--athletics-t2",
+      "group": "Primary care & prevention",
+      "cluster": "Oral iron",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS T · Tests and monitoring: What tests and monitoring are needed?",
+      "items": [
+        {
+          "short": "Baseline FBC",
+          "detail": "Confirms anaemia and microcytosis, and gives a baseline Hb to measure response.",
+          "accept": [
+            "Full blood count",
+            "Baseline Hb",
+            "FBE"
+          ]
+        },
+        {
+          "short": "Baseline iron studies",
+          "detail": "Ferritin is key (serum iron alone is unreliable); transferrin saturation helps confirm deficiency.",
+          "accept": [
+            "Ferritin",
+            "Transferrin saturation",
+            "Iron studies"
+          ]
+        },
+        {
+          "short": "CRP with ferritin",
+          "detail": "Ferritin rises with inflammation or infection, so it can look falsely normal.",
+          "accept": [
+            "Inflammatory markers",
+            "Check CRP"
+          ]
+        },
+        {
+          "short": "Repeat Hb and retics at 2–4 weeks",
+          "detail": "Hb should rise about 20 g/L over 3–4 weeks; checks diagnosis and adherence.",
+          "accept": [
+            "Check Hb response",
+            "Follow-up FBC",
+            "Reticulocyte count"
+          ]
+        },
+        {
+          "short": "Hb and iron studies at 2–3 months",
+          "detail": "Hb should be normal; continue about 3 months more and confirm stores with ferritin.",
+          "accept": [
+            "Repeat ferritin",
+            "Recheck iron studies"
+          ]
+        },
+        {
+          "short": "Investigate the cause",
+          "detail": "Menstrual and diet history, coeliac serology, GI endoscopy in men and postmenopausal women; consider B12/folate.",
+          "accept": [
+            "Find the source",
+            "Coeliac screen",
+            "Endoscopy/colonoscopy"
+          ]
+        },
+        {
+          "short": "No response: review",
+          "detail": "Check adherence, ongoing bleeding, malabsorption (e.g. coeliac) or wrong diagnosis. Consider IV iron.",
+          "accept": [
+            "Failure to respond needs review",
+            "Consider IV iron if no improvement"
+          ]
+        },
+        {
+          "short": "Periodic review if long-term",
+          "detail": "Ongoing FBC and ferritin to detect relapse or avoid iron overload.",
+          "accept": [
+            "Ongoing monitoring",
+            "Avoid overload"
+          ]
+        }
+      ],
+      "explanation": "Confirm iron deficiency (ferritin with CRP) and its cause, check Hb and retics at 2–4 weeks, then Hb and iron studies at 2–3 months.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/d94a190042c5cbf08adcfe8cd21c605e/Iron+deficiency+management+checklist+for+adults+24-Sep-2024.pdf?MOD=AJPERES",
+          "title": "Iron deficiency management checklist for adults (SA Health BloodSafe)",
+          "quote": "recheck Hb & iron studies at 2 – 3 mths: Hb should be normal."
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Anaemia-Management-during-Pregnancy-and-the-Postnatal-Period.pdf?thn=0",
+          "title": "Anaemia Management during Pregnancy and the Postnatal Period",
+          "quote": "in these cases measurement of C-reactive protein (CRP) will support interpretation of ferritin levels."
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/iron_deficiency/",
+          "title": "Clinical Practice Guidelines : Iron deficiency",
+          "quote": "Iron supplements should be continued for a minimum of 3 months after anaemia has been corrected to replenish stores. Hb and ferritin should be checked at this time"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0024/1065804/19.Anaemia.pdf",
+          "title": "Anaemia",
+          "quote": "4 weeks by 20 g/L - if no response is observed: Revisit diagnosis"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "T",
+      "drug": "Oral iron",
+      "source_checked": true
+    },
+    {
+      "id": "oral-iron--athletics-i",
+      "group": "Primary care & prevention",
+      "cluster": "Oral iron",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS I · Interactions: What are the important interactions?",
+      "items": [
+        {
+          "short": "Calcium and dairy reduce absorption",
+          "detail": "Includes milk, calcium supplements and calcium-containing multivitamins. Separate by 2–3 hours.",
+          "accept": [
+            "Milk",
+            "Calcium supplements"
+          ]
+        },
+        {
+          "short": "Antacids reduce absorption",
+          "detail": "E.g. Mylanta, Gaviscon. Separate by 2–3 hours.",
+          "accept": [
+            "Indigestion remedies"
+          ]
+        },
+        {
+          "short": "Tea and coffee reduce absorption",
+          "detail": "Also chocolate, cola, red wine. Avoid around the time of the dose.",
+          "accept": [
+            "Tannins",
+            "Caffeinated drinks"
+          ]
+        },
+        {
+          "short": "Tetracyclines and quinolones",
+          "detail": "Iron reduces absorption of doxycycline, minocycline and ciprofloxacin. Separate by at least 2 hours.",
+          "accept": [
+            "Doxycycline",
+            "Ciprofloxacin",
+            "Minocycline"
+          ]
+        },
+        {
+          "short": "Levothyroxine",
+          "detail": "Iron reduces thyroxine absorption. Separate by at least 4 hours.",
+          "accept": [
+            "Thyroxine",
+            "Thyroid tablets"
+          ]
+        },
+        {
+          "short": "Other iron-containing products",
+          "detail": "Multivitamins with iron add to the dose, raising toxicity and overload risk.",
+          "accept": [
+            "Duplicate iron",
+            "Multivitamins with iron"
+          ]
+        },
+        {
+          "short": "PPIs/H2 antagonists reduce absorption",
+          "detail": "Lower stomach acid reduces iron uptake; may contribute to poor response.",
+          "accept": [
+            "Acid suppressants",
+            "Omeprazole",
+            "Proton pump inhibitors"
+          ]
+        },
+        {
+          "short": "Bisphosphonates",
+          "detail": "Iron reduces absorption of drugs such as alendronate. Take the bisphosphonate alone first.",
+          "accept": [
+            "Alendronate",
+            "Risedronate"
+          ]
+        },
+        {
+          "short": "Levodopa, methyldopa, penicillamine",
+          "detail": "Iron reduces their absorption. Separate doses.",
+          "accept": [
+            "Parkinson's medicines",
+            "Methyldopa"
+          ]
+        },
+        {
+          "short": "Zinc and integrase inhibitors",
+          "detail": "Iron reduces absorption of zinc and of dolutegravir-type HIV drugs. Separate as advised.",
+          "accept": [
+            "Zinc supplements",
+            "Dolutegravir"
+          ]
+        }
+      ],
+      "explanation": "Vitamin C helps absorption, while calcium, antacids, PPIs and tea hinder it; iron in turn blocks tetracyclines, quinolones, thyroxine and bisphosphonates.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Patients-resources/Iron-supplements.pdf",
+          "title": "Iron supplements Consumer medicine information",
+          "quote": "Do not take within two to three hours of antacids, calcium tablets, (levo) thyroxine, doxycycline or minocycline."
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0036/931698/c-lifeblood-iron.pdf",
+          "title": "A guide to taking iron tablets Information for patients, families and carers",
+          "quote": "DO NOT take your iron tablet or liquid with tea, coffee, milk, chocolate, cola or wine"
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/docs/Iron%20(oral)%20in%20pregnancy.pdf",
+          "title": "1 of 3 Oral Iron Treatment in Pregnancy May 2023",
+          "quote": "proton pump inhibitors like Omeprazole, calcium tablets, thyroxine, methyldopa"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "I",
+      "drug": "Oral iron",
+      "source_checked": true
+    },
+    {
+      "id": "oral-iron--athletics-c",
+      "group": "Primary care & prevention",
+      "cluster": "Oral iron",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS C · Complications and contraindications: What are the complications and contraindications?",
+      "items": [
+        {
+          "short": "Haemochromatosis",
+          "detail": "Contraindicated. Iron overload damages the liver, heart and pancreas.",
+          "accept": [
+            "Hereditary haemochromatosis",
+            "Iron overload disorder"
+          ]
+        },
+        {
+          "short": "Other iron overload",
+          "detail": "Contraindicated in haemosiderosis and in patients having repeated blood transfusions.",
+          "accept": [
+            "Haemosiderosis",
+            "Transfusion overload"
+          ]
+        },
+        {
+          "short": "Anaemia not due to iron deficiency",
+          "detail": "E.g. thalassaemia, lead or sideroachrestic anaemia, haemolytic or B12-deficiency anaemia. Iron won't help, risks overload.",
+          "accept": [
+            "Thalassaemia",
+            "Haemolytic anaemia",
+            "Non-iron-deficiency anaemia"
+          ]
+        },
+        {
+          "short": "Concurrent IV iron",
+          "detail": "Don't combine with injectable iron; this risks overload.",
+          "accept": [
+            "Already on IV iron",
+            "Injectable iron"
+          ]
+        },
+        {
+          "short": "Hypersensitivity",
+          "detail": "Allergy to the product or its excipients.",
+          "accept": [
+            "Allergy",
+            "Previous reaction"
+          ]
+        },
+        {
+          "short": "Pill oesophagitis",
+          "detail": "A lodged tablet can ulcerate the oesophagus, especially with swallowing problems or lying down.",
+          "accept": [
+            "Oesophageal ulceration",
+            "Oesophageal stricture caution"
+          ]
+        },
+        {
+          "short": "Caution: peptic ulcer/IBD",
+          "detail": "GI irritation may worsen symptoms.",
+          "accept": [
+            "Inflammatory bowel disease",
+            "Stomach ulcer",
+            "GI disease"
+          ]
+        },
+        {
+          "short": "Caution: liver disease/alcohol misuse",
+          "detail": "Alcohol increases iron absorption, adding to overload risk.",
+          "accept": [
+            "Alcoholism",
+            "Hepatic impairment"
+          ]
+        },
+        {
+          "short": "Missed underlying cause",
+          "detail": "Investigate before treating; black stools can also visually mask GI bleeding or cancer.",
+          "accept": [
+            "Masks GI malignancy",
+            "Delayed diagnosis"
+          ]
+        }
+      ],
+      "explanation": "Never give iron in haemochromatosis, iron overload or non-iron-deficiency anaemia, and remember it is a dangerous poison for children.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://nps.org.au/medical-info/medicine-finder/maltofer-syrup",
+          "title": "Maltofer Tablets, Syrup and Drops - NPS MedicineWise",
+          "quote": "Iron overload (e.g. haemochromatosis, haemosiderosis). Disturbances in iron utilisation (e.g. lead anaemia, sidero-achrestic anaemia, thalassaemia)."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/maltofer-tablets",
+          "title": "Maltofer Tablets, Syrup and Drops",
+          "quote": "Discoloured (black) stool may visually mask gastrointestinal bleeding."
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/64dd7b804f25bcb2b487fd080fa6802e/Guide_to_taking_iron_tablets+FINAL+for+publication.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-64dd7b804f25bcb2b487fd080fa6802e-mfQpTrc",
+          "title": "A guide to taking iron tablets Information for patients, families and carers",
+          "quote": "A small amount of iron can be poisonous, even fatal in infants and young children."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "C",
+      "drug": "Oral iron",
+      "source_checked": true
+    },
+    {
+      "id": "oral-iron--athletics-s",
+      "group": "Primary care & prevention",
+      "cluster": "Oral iron",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS S · Supplementary advice: What supplementary advice do you give the patient?",
+      "items": [
+        {
+          "short": "Don't stop when feeling better",
+          "detail": "Stopping early leaves stores empty and deficiency recurs.",
+          "accept": [
+            "Complete the course",
+            "Keep taking despite improvement"
+          ]
+        },
+        {
+          "short": "Keep out of reach of children",
+          "detail": "Store securely in the original container. Iron overdose is dangerous. Call Poisons Information 13 11 26.",
+          "accept": [
+            "Child-safe storage",
+            "Poisons risk"
+          ]
+        },
+        {
+          "short": "Attend follow-up blood tests",
+          "detail": "Needed to confirm response and decide when to stop.",
+          "accept": [
+            "Keep appointments",
+            "Repeat bloods"
+          ]
+        },
+        {
+          "short": "Don't self-continue indefinitely",
+          "detail": "Long-term use without review risks iron overload.",
+          "accept": [
+            "Review before long-term use",
+            "Avoid overload"
+          ]
+        },
+        {
+          "short": "Address underlying cause",
+          "detail": "Diet, malabsorption (e.g. coeliac disease), blood loss (heavy periods, GI), or increased demand (e.g. pregnancy).",
+          "accept": [
+            "Treat the cause",
+            "Investigate cause"
+          ]
+        },
+        {
+          "short": "Iron-rich diet",
+          "detail": "Red meat, poultry and fish (best absorbed), plus legumes, leafy greens, dried fruit, nuts, fortified cereals.",
+          "accept": [
+            "Eat iron-rich foods",
+            "Red meat and greens"
+          ]
+        },
+        {
+          "short": "Vitamin C with meals",
+          "detail": "Fruit or juice with plant-based iron boosts absorption.",
+          "accept": [
+            "Citrus with meals",
+            "Vitamin C foods"
+          ]
+        }
+      ],
+      "explanation": "Store iron away from children, take missed doses sensibly, eat iron-rich food with vitamin C, and make sure the cause of the deficiency is found.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/uploadedFiles/Main/Content/pharmacy/Iron_Preparations.pdf",
+          "title": "About your medication IRON PREPARATIONS",
+          "quote": "Do not take the missed dose if it is close to the next one; just take the next dose as normal. Do not double-up on any doses."
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/64dd7b804f25bcb2b487fd080fa6802e/Guide_to_taking_iron_tablets+FINAL+for+publication.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-64dd7b804f25bcb2b487fd080fa6802e-mfQpTrc",
+          "title": "A guide to taking iron tablets Information for patients, families and carers",
+          "quote": "A small amount of iron can be poisonous, even fatal in infants and young children."
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/amp/article/iron-deficiency",
+          "title": "Iron deficiency",
+          "quote": "You may need to repeat the blood tests every few months to check on your progress."
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/iron_deficiency/",
+          "title": "Clinical Practice Guidelines : Iron deficiency",
+          "quote": "Iron supplements should be continued for a minimum of 3 months after anaemia has been corrected to replenish stores. Hb and ferritin should be checked at this time"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "S",
+      "drug": "Oral iron",
+      "source_checked": true
+    },
+    {
+      "id": "antibiotic-steroid-ear-drops--reverse",
+      "group": "Primary care & prevention",
+      "cluster": "Antibiotic-steroid ear drops",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Antibiotic-steroid ear drops: what is it used for?",
+      "items": [
+        {
+          "short": "Otitis externa",
+          "detail": "Includes: Acute otitis externa; Chronic otitis externa",
+          "accept": [
+            "Acute otitis externa",
+            "Swimmer's ear",
+            "Outer ear canal infection",
+            "AOE",
+            "Chronic otitis externa",
+            "Chronic OE"
+          ]
+        }
+      ],
+      "explanation": "Antibiotic-steroid ear drops treat otitis externa after aural toilet. If the eardrum is perforated, has grommets or cannot be seen, avoid aminoglycoside drops and Ciproxin HC and use plain ciprofloxacin 0.3% drops instead.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/ciproxin-hc-ear-drops",
+          "title": "Ciproxin HC Ear Drops",
+          "quote": "Ciproxin HC Ear Drops are, therefore, contraindicated in patients with known or suspected perforation"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/kenacomb-otic",
+          "title": "Kenacomb Otic",
+          "quote": "Kenacomb Otic is indicated for the treatment of otitis externa (acute and chronic) when a topical corticosteroid is required"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2024/december/approach-to-otitis-externa-in-australian-general-p",
+          "title": "Approach to otitis externa in Australian general practice",
+          "quote": "quinolone-based agents are not ototoxic and are advised for AOE with TM perforation or when TM integrity cannot be assessed"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Antibiotic-steroid ear drops",
+      "source_checked": true
+    },
+    {
+      "id": "adrenaline--reverse",
+      "group": "Primary care & prevention",
+      "cluster": "Adrenaline",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Adrenaline: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Anaphylaxis",
+          "detail": "Includes: Anaphylaxis (IM); Adrenaline autoinjector for anaphylaxis risk; Refractory anaphylaxis (IV infusion)",
+          "accept": [
+            "Anaphylaxis (IM)",
+            "Severe allergic reaction",
+            "Anaphylactic reaction",
+            "IM adrenaline for anaphylaxis",
+            "Adrenaline autoinjector for anaphylaxis risk",
+            "EpiPen"
+          ]
+        },
+        {
+          "short": "Cardiac arrest",
+          "detail": "1 mg IV/IO every second loop (about every 4 min). Given immediately in non-shockable rhythms, after the second shock in VF/pVT.",
+          "accept": [
+            "Cardiopulmonary arrest",
+            "CPR",
+            "Asystole/PEA/VF arrest"
+          ]
+        },
+        {
+          "short": "Severe croup",
+          "detail": "Nebulised adrenaline for stridor at rest or significant distress, as a temporary bridge. Give corticosteroid as well.",
+          "accept": [
+            "Nebulised adrenaline for croup",
+            "Laryngotracheobronchitis with stridor at rest"
+          ]
+        },
+        {
+          "short": "Shock / hypotension (infusion)",
+          "detail": "Inotrope or vasopressor infusion in critical care, for example septic or cardiogenic shock.",
+          "accept": [
+            "Septic shock",
+            "Vasopressor",
+            "Inotrope"
+          ]
+        }
+      ],
+      "explanation": "IM adrenaline into the thigh is the first and most important treatment for anaphylaxis; antihistamines and steroids are never a substitute.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/anaphylaxis/",
+          "title": "Clinical Practice Guidelines : Anaphylaxis",
+          "quote": "7.5-20 kg (<5 yrs): 150 microg ... >20 kg (≥5 yrs): 300 microg ... >50 kg (>12 yrs): 500 microg or 300 microg"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/adult/cardiorespiratory-arrest",
+          "title": "Cardiorespiratory arrest",
+          "quote": "Shockable rhythm : after 2 nd shock, then repeat every 2 nd cycle Non–shockable rhythm : immediately, then repeat every 2 nd cycle."
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/croup_laryngotracheobronchitis/",
+          "title": "Clinical Practice Guidelines : Croup (Laryngotracheobronchitis)",
+          "quote": "For severe and life-threatening croup, use nebulised adrenaline and seek a skilled senior clinician for airway support"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Adrenaline",
+      "source_checked": true
+    },
+    {
+      "id": "nicotine-replacement-therapy--reverse",
+      "group": "Primary care & prevention",
+      "cluster": "Nicotine replacement therapy",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Nicotine replacement therapy: what is it used for?",
+      "items": [
+        {
+          "short": "Smoking cessation",
+          "detail": "Includes: Smoking cessation; Cutting down to quit; Smoking cessation in pregnancy",
+          "accept": [
+            "Quitting smoking",
+            "Tobacco dependence",
+            "Nicotine dependence",
+            "Cutting down to quit",
+            "Reduce to quit",
+            "Smoking reduction"
+          ]
+        },
+        {
+          "short": "Nicotine withdrawal during temporary abstinence",
+          "detail": "For example during a hospital admission or a smoke-free workplace; it reduces cravings, irritability and agitation.",
+          "accept": [
+            "Inpatient nicotine withdrawal",
+            "Managing cravings in hospital"
+          ]
+        },
+        {
+          "short": "Quitting nicotine vaping",
+          "detail": "Can support stopping e-cigarettes in nicotine-dependent people.",
+          "accept": [
+            "Vaping cessation",
+            "E-cigarette cessation"
+          ]
+        }
+      ],
+      "explanation": "Combination NRT (patch plus fast-acting form) roughly matches varenicline in effectiveness and is safe even in cardiovascular disease, because it is the smoke, not the nicotine, that causes the harm.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/supporting-smoking-cessation/pharmacotherapy-for-smoking-cessation",
+          "title": "RACGP - Pharmacotherapy for smoking cessation",
+          "quote": "For women who are pregnant and unable to quit smoking with behavioural support alone, clinicians might recommend nicotine replacement therapy (NRT)"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0030/1427763/vaping-cessation-guide.pdf",
+          "title": "E-cigarette and Vaping Cessation Guide",
+          "quote": "combination Nicotine Replacement Therapy (NRT) and varenicline are considered first line options for treatment of vaping cessation"
+        },
+        {
+          "url": "https://www.health.nsw.gov.au/tobacco/Pages/services-to-help-you-quit.aspx",
+          "title": "Services to help you quit - NSW Health",
+          "quote": "People who smoke or vape will be assisted while in hospital to manage symptoms of nicotine withdrawal."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Nicotine replacement therapy",
+      "source_checked": true
+    },
+    {
+      "id": "zoster-vaccine--reverse",
+      "group": "Primary care & prevention",
+      "cluster": "Zoster vaccine",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Zoster vaccine: what is it used for?",
+      "items": [
+        {
+          "short": "Prevent shingles",
+          "detail": "Includes: Prevent shingles in adults ≥65; Aboriginal and Torres Strait Islander ≥50; Immunocompromised adults ≥18; All adults ≥50 (recommended); Previous shingles or prior Zostavax",
+          "accept": [
+            "Prevent shingles in adults ≥65",
+            "Shingrix for older adults",
+            "Herpes zoster prevention in the elderly",
+            "Shingles vaccine at 65",
+            "Aboriginal and Torres Strait Islander ≥50",
+            "First Nations adults over 50"
+          ]
+        },
+        {
+          "short": "Prevent postherpetic neuralgia",
+          "detail": "Preventing zoster substantially reduces the risk of chronic post-shingles nerve pain.",
+          "accept": [
+            "PHN prevention",
+            "Prevent post-shingles pain"
+          ]
+        }
+      ],
+      "explanation": "In Australia the zoster vaccine is now Shingrix: two doses of a non-live recombinant vaccine, funded at ≥65 years, ≥50 for First Nations people, and for high-risk immunocompromised adults.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://australianprescriber.tg.org.au/articles/herpes-zoster-shingles-vaccination-update.html",
+          "title": "Herpes zoster (shingles) vaccination update - Australian Prescriber",
+          "quote": "Immunocompetent people should delay Shingrix for at least 12 months after an episode of herpes zoster"
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/recommendations/people-who-have-previously-received-zostavax-can-receive-shingrix",
+          "title": "People who have previously received Zostavax can receive Shingrix",
+          "quote": "an interval of at least 12 months is recommended between receiving Zostavax and a subsequent dose of Shingrix"
+        },
+        {
+          "url": "https://www.health.gov.au/news/national-immunisation-program-changes-to-shingles-vaccination-from-1-november-2023",
+          "title": "National Immunisation Program",
+          "quote": "people aged 65 years and older - First Nations people aged 50 years and older - immunocompromised people aged 18 years and older"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Zoster vaccine",
+      "source_checked": true
+    }
+  ]
+}

@@ -1,0 +1,2017 @@
+{
+  "group": "Acute care & emergencies",
+  "cards": [
+    {
+      "id": "anaphylaxis--00-ascia-definition",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis: ASCIA recognition and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "ASCIA anaphylaxis: what is the ASCIA definition, and what are the two ways a patient can meet it?",
+      "items": [
+        {
+          "short": "Potentially life-threatening systemic allergic reaction",
+          "detail": "Usually rapid in onset. ASCIA's definition matches the WAO Anaphylaxis Guidance 2020.",
+          "accept": [
+            "severe systemic allergic reaction",
+            "rapid-onset systemic hypersensitivity"
+          ]
+        },
+        {
+          "short": "Skin features PLUS another body system",
+          "detail": "Typical skin features (urticarial rash, erythema or flushing, and/or angioedema) PLUS respiratory and/or cardiovascular and/or persistent severe gastrointestinal symptoms.",
+          "accept": [
+            "skin plus respiratory or cardiovascular",
+            "rash plus resp/CVS/persistent severe GI"
+          ]
+        },
+        {
+          "short": "OR acute hypotension or respiratory impairment",
+          "detail": "Any acute onset of hypotension or respiratory impairment (bronchospasm, upper airway obstruction) where anaphylaxis is considered possible, even if typical skin features are not present.",
+          "accept": [
+            "hypotension or bronchospasm without skin signs",
+            "no rash needed"
+          ]
+        },
+        {
+          "short": "Insect allergy: abdominal pain or vomiting counts",
+          "detail": "For insect allergy, abdominal pain and vomiting are listed as signs of anaphylaxis.",
+          "accept": [
+            "GI symptoms after a sting are anaphylaxis"
+          ]
+        }
+      ],
+      "explanation": "Anaphylaxis can occur without skin symptoms. Sudden hypotension or bronchospasm when anaphylaxis is possible is enough.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/acute-management-guidelines",
+          "title": "ASCIA Guidelines - Acute Management of Anaphylaxis",
+          "quote": "usually a minimum of 1 hour after 1 dose of adrenaline and 4 hours if >1 dose of adrenaline was given"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/ASCIA_HP_Guidelines_Acute_Management_Anaphylaxis_2026_v2.pdf",
+          "title": "ASCIA Guidelines: Acute Management of Anaphylaxis (2026)",
+          "quote": "Observation of patients for at least 4 hours is recommended after the last dose of adrenaline"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/stories/anaphylaxis/2026/ASCIA_Action_Plan_Anaphylaxis_General_2pg.pdf",
+          "title": "ASCIA Action Plan Anaphylaxis Red General 2026",
+          "quote": "Further adrenaline may be given if no response after 5 minutes"
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/resources/tables/table-recognition-and-treatment-of-anaphylaxis",
+          "title": "Australian Immunisation Handbook: Recognition and treatment of anaphylaxis",
+          "quote": "0.01 mL/kg body weight (equivalent to 0.01 mg/kg), up to a maximum of 0.5 mL or 0.5 mg"
+        }
+      ],
+      "reviewed": false,
+      "framework": "anaphylaxis",
+      "stage": 0,
+      "source_checked": true
+    },
+    {
+      "id": "anaphylaxis--01-ascia-severe-signs",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis: ASCIA recognition and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "ASCIA anaphylaxis: which signs of a severe allergic reaction should you watch for (any ONE means anaphylaxis), including the extra signs in infants and children?",
+      "items": [
+        {
+          "short": "Difficult or noisy breathing",
+          "detail": "Any one sign is enough.",
+          "accept": [
+            "stridor",
+            "respiratory distress"
+          ]
+        },
+        {
+          "short": "Swelling of tongue",
+          "detail": "Upper airway sign.",
+          "accept": [
+            "tongue swelling"
+          ]
+        },
+        {
+          "short": "Swelling or tightness in throat",
+          "detail": "Upper airway sign.",
+          "accept": [
+            "throat tightness"
+          ]
+        },
+        {
+          "short": "Wheeze or persistent cough",
+          "detail": "In anaphylaxis a persistent cough usually starts suddenly, unlike the cough in asthma.",
+          "accept": [
+            "bronchospasm",
+            "sudden cough"
+          ]
+        },
+        {
+          "short": "Difficulty talking or hoarse voice",
+          "detail": "Upper airway sign.",
+          "accept": [
+            "hoarseness",
+            "dysphonia"
+          ]
+        },
+        {
+          "short": "Persistent dizziness or collapse",
+          "detail": "Caused by hypotension (critically low blood pressure).",
+          "accept": [
+            "collapse",
+            "hypotension"
+          ]
+        },
+        {
+          "short": "Pale and floppy (young children)",
+          "detail": "Cardiovascular sign in young children.",
+          "accept": [
+            "floppy child"
+          ]
+        },
+        {
+          "short": "Abdominal pain or vomiting (insect allergy)",
+          "detail": "Counts as anaphylaxis when the cause is an insect.",
+          "accept": [
+            "vomiting after a sting"
+          ]
+        },
+        {
+          "short": "Extra signs in infants",
+          "detail": "Drooling, irritability or clinginess, persistent crying, somnolence, hypotonia, mottled skin.",
+          "accept": [
+            "drooling, crying, floppy, mottled"
+          ]
+        },
+        {
+          "short": "Children: persistent tachycardia first",
+          "detail": "Persistent tachycardia is the first sign of cardiovascular compromise. A fall in blood pressure usually comes late. Tachycardia alone may be due to crying, fever, pain or adrenaline.",
+          "accept": [
+            "tachycardia before hypotension"
+          ]
+        }
+      ],
+      "explanation": "Mild to moderate signs (swollen lips, face or eyes; hives; tingling mouth) may not come before anaphylaxis. Any one severe sign means you give adrenaline.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/acute-management-guidelines",
+          "title": "ASCIA Guidelines - Acute Management of Anaphylaxis",
+          "quote": "usually a minimum of 1 hour after 1 dose of adrenaline and 4 hours if >1 dose of adrenaline was given"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/ASCIA_HP_Guidelines_Acute_Management_Anaphylaxis_2026_v2.pdf",
+          "title": "ASCIA Guidelines: Acute Management of Anaphylaxis (2026)",
+          "quote": "Observation of patients for at least 4 hours is recommended after the last dose of adrenaline"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/stories/anaphylaxis/2026/ASCIA_Action_Plan_Anaphylaxis_General_2pg.pdf",
+          "title": "ASCIA Action Plan Anaphylaxis Red General 2026",
+          "quote": "Further adrenaline may be given if no response after 5 minutes"
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/resources/tables/table-recognition-and-treatment-of-anaphylaxis",
+          "title": "Australian Immunisation Handbook: Recognition and treatment of anaphylaxis",
+          "quote": "0.01 mL/kg body weight (equivalent to 0.01 mg/kg), up to a maximum of 0.5 mL or 0.5 mg"
+        }
+      ],
+      "reviewed": false,
+      "framework": "anaphylaxis",
+      "stage": 1,
+      "source_checked": true
+    },
+    {
+      "id": "anaphylaxis--02-ascia-mild-moderate",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis: ASCIA recognition and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "ASCIA Action Plan: what are the signs of a MILD TO MODERATE allergic reaction, and what are the actions for it?",
+      "items": [
+        {
+          "short": "Swelling of lips, face, eyes",
+          "detail": "A mild to moderate sign. It is not anaphylaxis unless a severe sign is also present.",
+          "accept": [
+            "facial swelling",
+            "angioedema of lips or eyes"
+          ]
+        },
+        {
+          "short": "Hives or welts",
+          "detail": "A mild to moderate sign.",
+          "accept": [
+            "urticaria"
+          ]
+        },
+        {
+          "short": "Tingling mouth",
+          "detail": "A mild to moderate sign.",
+          "accept": [
+            "oral tingling"
+          ]
+        },
+        {
+          "short": "Stay with the person, call for help",
+          "detail": "First action.",
+          "accept": [
+            "don't leave them"
+          ]
+        },
+        {
+          "short": "Locate the adrenaline device",
+          "detail": "Have it ready in case the reaction progresses.",
+          "accept": [
+            "get the EpiPen ready"
+          ]
+        },
+        {
+          "short": "Give antihistamine as per the plan",
+          "detail": "For mild to moderate reactions, use only non-sedating antihistamines.",
+          "accept": [
+            "non-sedating antihistamine"
+          ]
+        },
+        {
+          "short": "Phone family or emergency contact",
+          "detail": "Part of the action plan.",
+          "accept": [
+            "call next of kin"
+          ]
+        },
+        {
+          "short": "Insect: flick out sting; tick: freeze it",
+          "detail": "Flick out an insect sting if visible. For a tick, seek medical help or freeze the tick and let it drop off.",
+          "accept": [
+            "remove the sting",
+            "freeze the tick"
+          ]
+        }
+      ],
+      "explanation": "Antihistamines are only for mild to moderate reactions. Watch for any severe sign and switch straight to the anaphylaxis actions.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/acute-management-guidelines",
+          "title": "ASCIA Guidelines - Acute Management of Anaphylaxis",
+          "quote": "usually a minimum of 1 hour after 1 dose of adrenaline and 4 hours if >1 dose of adrenaline was given"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/ASCIA_HP_Guidelines_Acute_Management_Anaphylaxis_2026_v2.pdf",
+          "title": "ASCIA Guidelines: Acute Management of Anaphylaxis (2026)",
+          "quote": "Observation of patients for at least 4 hours is recommended after the last dose of adrenaline"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/stories/anaphylaxis/2026/ASCIA_Action_Plan_Anaphylaxis_General_2pg.pdf",
+          "title": "ASCIA Action Plan Anaphylaxis Red General 2026",
+          "quote": "Further adrenaline may be given if no response after 5 minutes"
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/resources/tables/table-recognition-and-treatment-of-anaphylaxis",
+          "title": "Australian Immunisation Handbook: Recognition and treatment of anaphylaxis",
+          "quote": "0.01 mL/kg body weight (equivalent to 0.01 mg/kg), up to a maximum of 0.5 mL or 0.5 mg"
+        }
+      ],
+      "reviewed": false,
+      "framework": "anaphylaxis",
+      "stage": 2,
+      "source_checked": true
+    },
+    {
+      "id": "anaphylaxis--03-ascia-immediate-steps",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis: ASCIA recognition and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "ASCIA Action/First Aid Plan for Anaphylaxis: what are the immediate actions, in order?",
+      "items": [
+        {
+          "short": "1. Lay the person flat",
+          "detail": "Do NOT allow them to stand or walk. If unconscious or pregnant, use the recovery position (left side if pregnant). If breathing is difficult, sit with legs outstretched.",
+          "accept": [
+            "lie flat",
+            "supine, don't stand or walk"
+          ]
+        },
+        {
+          "short": "2. Give the adrenaline device",
+          "detail": "Give it into the outer mid-thigh, with or without clothing. If in doubt, give adrenaline.",
+          "accept": [
+            "IM adrenaline",
+            "EpiPen"
+          ]
+        },
+        {
+          "short": "3. Phone an ambulance",
+          "detail": "000 in Australia (111 in NZ).",
+          "accept": [
+            "call 000"
+          ]
+        },
+        {
+          "short": "4. Phone family or emergency contact",
+          "detail": "Fourth step on the plan.",
+          "accept": [
+            "call next of kin"
+          ]
+        },
+        {
+          "short": "5. Repeat adrenaline if no response",
+          "detail": "Further adrenaline may be given if there is no response after 5 minutes.",
+          "accept": [
+            "second dose after 5 minutes"
+          ]
+        },
+        {
+          "short": "6. Transfer to hospital for observation",
+          "detail": "Stay in hospital for at least 4 hours of observation.",
+          "accept": [
+            "4 hours observation in hospital"
+          ]
+        },
+        {
+          "short": "CPR at any time",
+          "detail": "Start CPR at any time if the person is unresponsive OR not breathing normally.",
+          "accept": [
+            "start BLS if unresponsive"
+          ]
+        },
+        {
+          "short": "Asthma: adrenaline first, then reliever",
+          "detail": "Known asthma plus allergy with sudden breathing difficulty (wheeze, persistent cough, hoarse voice): give the adrenaline device first, then the asthma reliever.",
+          "accept": [
+            "adrenaline before Ventolin"
+          ]
+        }
+      ],
+      "explanation": "Order: Flat, Adrenaline, Ambulance, Contact, Repeat at 5 minutes, Hospital for 4 hours or more. Delaying adrenaline is associated with fatal anaphylaxis.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/acute-management-guidelines",
+          "title": "ASCIA Guidelines - Acute Management of Anaphylaxis",
+          "quote": "usually a minimum of 1 hour after 1 dose of adrenaline and 4 hours if >1 dose of adrenaline was given"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/ASCIA_HP_Guidelines_Acute_Management_Anaphylaxis_2026_v2.pdf",
+          "title": "ASCIA Guidelines: Acute Management of Anaphylaxis (2026)",
+          "quote": "Observation of patients for at least 4 hours is recommended after the last dose of adrenaline"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/stories/anaphylaxis/2026/ASCIA_Action_Plan_Anaphylaxis_General_2pg.pdf",
+          "title": "ASCIA Action Plan Anaphylaxis Red General 2026",
+          "quote": "Further adrenaline may be given if no response after 5 minutes"
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/resources/tables/table-recognition-and-treatment-of-anaphylaxis",
+          "title": "Australian Immunisation Handbook: Recognition and treatment of anaphylaxis",
+          "quote": "0.01 mL/kg body weight (equivalent to 0.01 mg/kg), up to a maximum of 0.5 mL or 0.5 mg"
+        }
+      ],
+      "reviewed": false,
+      "framework": "anaphylaxis",
+      "stage": 3,
+      "source_checked": true
+    },
+    {
+      "id": "anaphylaxis--04-ascia-positioning",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis: ASCIA recognition and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "ASCIA anaphylaxis: what are the positioning rules (adult, breathing difficulty, pregnancy, child), and how long before the patient may stand?",
+      "items": [
+        {
+          "short": "Lie flat, legs slightly elevated",
+          "detail": "Lying flat or with slightly raised legs (e.g. on a pillow) improves venous return. Standing or walking can cause hypotension, and death can occur within minutes.",
+          "accept": [
+            "supine with legs up"
+          ]
+        },
+        {
+          "short": "Never stand or walk, even if recovered",
+          "detail": "This applies before and after adrenaline is given.",
+          "accept": [
+            "no walking even if better"
+          ]
+        },
+        {
+          "short": "Mainly respiratory: sit with legs outstretched",
+          "detail": "Sit on the bed or floor, not on a chair. Lay them flat and raise the legs straight away if conscious state or blood pressure drops.",
+          "accept": [
+            "sit up with legs out, not on a chair"
+          ]
+        },
+        {
+          "short": "Pregnant or unconscious: recovery position",
+          "detail": "Pregnant women go in the left lateral position.",
+          "accept": [
+            "left lateral if pregnant"
+          ]
+        },
+        {
+          "short": "Young children held flat",
+          "detail": "Hold flat (or seated with legs outstretched) on a carer's lap, not upright or over the shoulder.",
+          "accept": [
+            "don't hold child upright"
+          ]
+        },
+        {
+          "short": "Transfer by stretcher or wheelchair",
+          "detail": "Use a stretcher, trolley bed or wheelchair with legs outstretched, including trips to and from the toilet.",
+          "accept": [
+            "no walking to the toilet"
+          ]
+        },
+        {
+          "short": "Stay lying 1 h (1 dose), 4 h (>1 dose)",
+          "detail": "No standing or walking until haemodynamically stable: usually at least 1 hour after 1 adrenaline dose and 4 hours if more than 1 dose was given.",
+          "accept": [
+            "1 hour after one dose, 4 hours after two or more"
+          ]
+        }
+      ],
+      "explanation": "Do not let a 'recovered' patient walk to the bathroom. Standing can bring back fatal hypotension.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/acute-management-guidelines",
+          "title": "ASCIA Guidelines - Acute Management of Anaphylaxis",
+          "quote": "usually a minimum of 1 hour after 1 dose of adrenaline and 4 hours if >1 dose of adrenaline was given"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/ASCIA_HP_Guidelines_Acute_Management_Anaphylaxis_2026_v2.pdf",
+          "title": "ASCIA Guidelines: Acute Management of Anaphylaxis (2026)",
+          "quote": "Observation of patients for at least 4 hours is recommended after the last dose of adrenaline"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/stories/anaphylaxis/2026/ASCIA_Action_Plan_Anaphylaxis_General_2pg.pdf",
+          "title": "ASCIA Action Plan Anaphylaxis Red General 2026",
+          "quote": "Further adrenaline may be given if no response after 5 minutes"
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/resources/tables/table-recognition-and-treatment-of-anaphylaxis",
+          "title": "Australian Immunisation Handbook: Recognition and treatment of anaphylaxis",
+          "quote": "0.01 mL/kg body weight (equivalent to 0.01 mg/kg), up to a maximum of 0.5 mL or 0.5 mg"
+        }
+      ],
+      "reviewed": false,
+      "framework": "anaphylaxis",
+      "stage": 4,
+      "source_checked": true
+    },
+    {
+      "id": "anaphylaxis--05-ascia-adrenaline-im-dose",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis: ASCIA recognition and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "ASCIA anaphylaxis: what is the IM adrenaline dose (ampoule), where is it given, and when is it repeated? Include the dose table by age and weight.",
+      "items": [
+        {
+          "short": "0.01 mg/kg of 1:1,000 IM",
+          "detail": "0.01 mL/kg of 1:1,000 (= 0.01 mg/kg), up to a maximum of 0.5 mg (0.5 mL) per dose.",
+          "accept": [
+            "10 micrograms per kg",
+            "0.01 mL/kg of 1 in 1000"
+          ]
+        },
+        {
+          "short": "Outer mid-thigh (anterolateral)",
+          "detail": "Deep IM injection into the anterolateral thigh. Use a 1 mL syringe for accurate small doses.",
+          "accept": [
+            "lateral thigh IM"
+          ]
+        },
+        {
+          "short": "Repeat every 5 minutes if no response",
+          "detail": "Repeat doses every 5 minutes until the patient improves.",
+          "accept": [
+            "q5 min"
+          ]
+        },
+        {
+          "short": "About 1–2 years (10 kg): 0.10 mL",
+          "detail": "Use the table when the exact weight is not known. The handbook also lists 0.10 mL for under 1 year (under 7.5 kg).",
+          "accept": [
+            "0.1 mL for 10 kg"
+          ]
+        },
+        {
+          "short": "About 2–3 years (15 kg): 0.15 mL",
+          "detail": "1:1,000 adrenaline.",
+          "accept": [
+            "0.15 mL"
+          ]
+        },
+        {
+          "short": "About 4–6 years (20 kg): 0.20 mL",
+          "detail": "1:1,000 adrenaline.",
+          "accept": [
+            "0.2 mL"
+          ]
+        },
+        {
+          "short": "About 7–10 years (30 kg): 0.30 mL",
+          "detail": "1:1,000 adrenaline.",
+          "accept": [
+            "0.3 mL"
+          ]
+        },
+        {
+          "short": "About 10–12 years (40 kg): 0.40 mL",
+          "detail": "1:1,000 adrenaline.",
+          "accept": [
+            "0.4 mL"
+          ]
+        },
+        {
+          "short": "Over 12 years and adults (over 50 kg): 0.50 mL",
+          "detail": "Includes pregnant women.",
+          "accept": [
+            "0.5 mg adult dose"
+          ]
+        },
+        {
+          "short": "Never give 1:1,000 IV",
+          "detail": "Use 1:1,000 ampoules for IM doses and for an infusion if needed. Do not use 1:10,000.",
+          "accept": [
+            "no IV bolus of 1:1000"
+          ]
+        }
+      ],
+      "explanation": "0.01 mg/kg IM into the outer thigh, maximum 0.5 mg, repeat every 5 minutes. Weight in kg divided by 100 gives the mL of 1:1,000.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/acute-management-guidelines",
+          "title": "ASCIA Guidelines - Acute Management of Anaphylaxis",
+          "quote": "usually a minimum of 1 hour after 1 dose of adrenaline and 4 hours if >1 dose of adrenaline was given"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/ASCIA_HP_Guidelines_Acute_Management_Anaphylaxis_2026_v2.pdf",
+          "title": "ASCIA Guidelines: Acute Management of Anaphylaxis (2026)",
+          "quote": "Observation of patients for at least 4 hours is recommended after the last dose of adrenaline"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/stories/anaphylaxis/2026/ASCIA_Action_Plan_Anaphylaxis_General_2pg.pdf",
+          "title": "ASCIA Action Plan Anaphylaxis Red General 2026",
+          "quote": "Further adrenaline may be given if no response after 5 minutes"
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/resources/tables/table-recognition-and-treatment-of-anaphylaxis",
+          "title": "Australian Immunisation Handbook: Recognition and treatment of anaphylaxis",
+          "quote": "0.01 mL/kg body weight (equivalent to 0.01 mg/kg), up to a maximum of 0.5 mL or 0.5 mg"
+        }
+      ],
+      "reviewed": false,
+      "framework": "anaphylaxis",
+      "stage": 5,
+      "source_checked": true
+    },
+    {
+      "id": "anaphylaxis--06-ascia-adrenaline-devices",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis: ASCIA recognition and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "ASCIA 2026: which adrenaline device dose is prescribed for which weight?",
+      "items": [
+        {
+          "short": "150 mcg injector: 7.5–20 kg",
+          "detail": "EpiPen Jr or Jext Jr. Not usually recommended under 7.5 kg.",
+          "accept": [
+            "EpiPen Jr 7.5 to 20 kg"
+          ]
+        },
+        {
+          "short": "300 mcg injector: over 20 kg and adults",
+          "detail": "EpiPen or Jext. Includes pregnant women.",
+          "accept": [
+            "EpiPen over 20 kg"
+          ]
+        },
+        {
+          "short": "500 mcg injector: over 50 kg",
+          "detail": "Anapen 500. Either 500 or 300 mcg can be prescribed for children over 50 kg and adults.",
+          "accept": [
+            "Anapen 500 over 50 kg"
+          ]
+        },
+        {
+          "short": "neffy 1 mg nasal: 15–30 kg",
+          "detail": "Intranasal adrenaline spray for children 4 years and over weighing 15–30 kg.",
+          "accept": [
+            "nasal adrenaline 1 mg"
+          ]
+        },
+        {
+          "short": "neffy 2 mg nasal: 30 kg and over",
+          "detail": "For children and adults 30 kg and over. An injector can be used for the second dose after neffy.",
+          "accept": [
+            "nasal adrenaline 2 mg"
+          ]
+        },
+        {
+          "short": "Prescribe two devices",
+          "detail": "Two devices are rebated by the PBS. A specialist referral is not needed to adjust the dose.",
+          "accept": [
+            "two auto-injectors"
+          ]
+        }
+      ],
+      "explanation": "150 mcg for 7.5–20 kg, 300 mcg for over 20 kg, 500 mcg option for over 50 kg. Always prescribe two.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/acute-management-guidelines",
+          "title": "ASCIA Guidelines - Acute Management of Anaphylaxis",
+          "quote": "usually a minimum of 1 hour after 1 dose of adrenaline and 4 hours if >1 dose of adrenaline was given"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/ASCIA_HP_Guidelines_Acute_Management_Anaphylaxis_2026_v2.pdf",
+          "title": "ASCIA Guidelines: Acute Management of Anaphylaxis (2026)",
+          "quote": "Observation of patients for at least 4 hours is recommended after the last dose of adrenaline"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/stories/anaphylaxis/2026/ASCIA_Action_Plan_Anaphylaxis_General_2pg.pdf",
+          "title": "ASCIA Action Plan Anaphylaxis Red General 2026",
+          "quote": "Further adrenaline may be given if no response after 5 minutes"
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/resources/tables/table-recognition-and-treatment-of-anaphylaxis",
+          "title": "Australian Immunisation Handbook: Recognition and treatment of anaphylaxis",
+          "quote": "0.01 mL/kg body weight (equivalent to 0.01 mg/kg), up to a maximum of 0.5 mL or 0.5 mg"
+        }
+      ],
+      "reviewed": false,
+      "framework": "anaphylaxis",
+      "stage": 6,
+      "source_checked": true
+    },
+    {
+      "id": "anaphylaxis--07-ascia-no-response-refractory",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis: ASCIA recognition and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "ASCIA anaphylaxis: what do you do if there is NO RESPONSE to IM adrenaline (persistent or refractory anaphylaxis)?",
+      "items": [
+        {
+          "short": "Repeat IM adrenaline every 5 minutes",
+          "detail": "Keep giving repeated IM (or intranasal, preferably IM) adrenaline while anaphylaxis persists.",
+          "accept": [
+            "further IM doses q5min"
+          ]
+        },
+        {
+          "short": "IV or IO access, saline bolus",
+          "detail": "Give a 20 mL/kg bolus of NaCl 0.9%. Use IO access if IV access fails.",
+          "accept": [
+            "20 mL/kg normal saline"
+          ]
+        },
+        {
+          "short": "Supplemental oxygen",
+          "detail": "Start if not already started (high-flow by facemask).",
+          "accept": [
+            "high-flow O2"
+          ]
+        },
+        {
+          "short": "IV adrenaline infusion",
+          "detail": "Refractory anaphylaxis is managed with an IV adrenaline infusion (ASCIA refractory flowchart). Make it up from 1:1,000 ampoules.",
+          "accept": [
+            "adrenaline infusion"
+          ]
+        },
+        {
+          "short": "Transfer if no infusion available",
+          "detail": "Organise transfer to a centre that can provide advanced cardiopulmonary resuscitation.",
+          "accept": [
+            "retrieve to ICU-capable centre"
+          ]
+        },
+        {
+          "short": "Upper airway obstruction: nebulised adrenaline",
+          "detail": "5 mL, e.g. 5 ampoules of 1:1,000. This is an adjunct to IM adrenaline.",
+          "accept": [
+            "neb adrenaline for stridor"
+          ]
+        },
+        {
+          "short": "Persistent wheeze: salbutamol",
+          "detail": "8–12 puffs of 100 µg via spacer, or 5 mg nebulised. This is an adjunct only.",
+          "accept": [
+            "Ventolin as adjunct"
+          ]
+        },
+        {
+          "short": "CPR if unresponsive or not breathing",
+          "detail": "Start at any time.",
+          "accept": [
+            "BLS/ALS"
+          ]
+        }
+      ],
+      "explanation": "No response means more IM adrenaline every 5 minutes, then fluids, oxygen and an adrenaline infusion or transfer. Adjuncts never replace adrenaline.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/acute-management-guidelines",
+          "title": "ASCIA Guidelines - Acute Management of Anaphylaxis",
+          "quote": "usually a minimum of 1 hour after 1 dose of adrenaline and 4 hours if >1 dose of adrenaline was given"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/ASCIA_HP_Guidelines_Acute_Management_Anaphylaxis_2026_v2.pdf",
+          "title": "ASCIA Guidelines: Acute Management of Anaphylaxis (2026)",
+          "quote": "Observation of patients for at least 4 hours is recommended after the last dose of adrenaline"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/stories/anaphylaxis/2026/ASCIA_Action_Plan_Anaphylaxis_General_2pg.pdf",
+          "title": "ASCIA Action Plan Anaphylaxis Red General 2026",
+          "quote": "Further adrenaline may be given if no response after 5 minutes"
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/resources/tables/table-recognition-and-treatment-of-anaphylaxis",
+          "title": "Australian Immunisation Handbook: Recognition and treatment of anaphylaxis",
+          "quote": "0.01 mL/kg body weight (equivalent to 0.01 mg/kg), up to a maximum of 0.5 mL or 0.5 mg"
+        }
+      ],
+      "reviewed": false,
+      "framework": "anaphylaxis",
+      "stage": 7,
+      "source_checked": true
+    },
+    {
+      "id": "anaphylaxis--08-ascia-adjunct-traps",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis: ASCIA recognition and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "ASCIA anaphylaxis: what are the adjunct medications and their doses, and why are they never first line?",
+      "items": [
+        {
+          "short": "Adjuncts never replace IM adrenaline",
+          "detail": "Other medications are only adjuncts to IM or intranasal adrenaline.",
+          "accept": [
+            "adrenaline is the only first-line treatment"
+          ]
+        },
+        {
+          "short": "Antihistamines don't treat anaphylaxis",
+          "detail": "They do not prevent or relieve upper airway obstruction, hypotension or shock, and must not delay adrenaline.",
+          "accept": [
+            "no antihistamine instead of adrenaline"
+          ]
+        },
+        {
+          "short": "Steroids: benefit unproven",
+          "detail": "Oral prednisone or prednisolone 1 mg/kg (maximum 50 mg), or IV hydrocortisone 5 mg/kg (maximum 200 mg). Not first line.",
+          "accept": [
+            "pred 1 mg/kg max 50",
+            "hydrocortisone 5 mg/kg max 200"
+          ]
+        },
+        {
+          "short": "Salbutamol for persistent wheeze",
+          "detail": "8–12 puffs of 100 µg via spacer, or 5 mg nebulised, after adrenaline.",
+          "accept": [
+            "bronchodilator after adrenaline"
+          ]
+        },
+        {
+          "short": "Nebulised adrenaline for upper airway",
+          "detail": "5 mL of 1:1,000 (e.g. 5 ampoules).",
+          "accept": [
+            "neb adrenaline for stridor"
+          ]
+        }
+      ],
+      "explanation": "Common trap: giving an antihistamine or steroid first. Adrenaline always comes first.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/acute-management-guidelines",
+          "title": "ASCIA Guidelines - Acute Management of Anaphylaxis",
+          "quote": "usually a minimum of 1 hour after 1 dose of adrenaline and 4 hours if >1 dose of adrenaline was given"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/ASCIA_HP_Guidelines_Acute_Management_Anaphylaxis_2026_v2.pdf",
+          "title": "ASCIA Guidelines: Acute Management of Anaphylaxis (2026)",
+          "quote": "Observation of patients for at least 4 hours is recommended after the last dose of adrenaline"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/stories/anaphylaxis/2026/ASCIA_Action_Plan_Anaphylaxis_General_2pg.pdf",
+          "title": "ASCIA Action Plan Anaphylaxis Red General 2026",
+          "quote": "Further adrenaline may be given if no response after 5 minutes"
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/resources/tables/table-recognition-and-treatment-of-anaphylaxis",
+          "title": "Australian Immunisation Handbook: Recognition and treatment of anaphylaxis",
+          "quote": "0.01 mL/kg body weight (equivalent to 0.01 mg/kg), up to a maximum of 0.5 mL or 0.5 mg"
+        }
+      ],
+      "reviewed": false,
+      "framework": "anaphylaxis",
+      "stage": 8,
+      "source_checked": true
+    },
+    {
+      "id": "anaphylaxis--09-ascia-observation",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis: ASCIA recognition and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "ASCIA anaphylaxis: how long do you observe after adrenaline, and when is overnight observation recommended?",
+      "items": [
+        {
+          "short": "At least 4 hours after the LAST dose",
+          "detail": "Relapse, refractory and/or biphasic reactions may occur.",
+          "accept": [
+            "minimum 4 h observation"
+          ]
+        },
+        {
+          "short": "Overnight if severe or refractory",
+          "detail": "Strongly recommended, e.g. if repeated adrenaline doses were needed, with or without IV fluid resuscitation or an adrenaline infusion.",
+          "accept": [
+            "admit overnight if more than one dose or infusion"
+          ]
+        },
+        {
+          "short": "Biphasic reactions occur",
+          "detail": "ASCIA cites biphasic reactions after 3–20% of initial anaphylaxis episodes.",
+          "accept": [
+            "second-phase reaction"
+          ]
+        },
+        {
+          "short": "Stay lying until stable",
+          "detail": "Usually at least 1 hour after 1 dose, and 4 hours if more than 1 dose.",
+          "accept": [
+            "no walking for 1 h or 4 h"
+          ]
+        }
+      ],
+      "explanation": "The 4 hours count from the LAST adrenaline dose, not from arrival. Severe or refractory cases stay overnight.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/acute-management-guidelines",
+          "title": "ASCIA Guidelines - Acute Management of Anaphylaxis",
+          "quote": "usually a minimum of 1 hour after 1 dose of adrenaline and 4 hours if >1 dose of adrenaline was given"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/ASCIA_HP_Guidelines_Acute_Management_Anaphylaxis_2026_v2.pdf",
+          "title": "ASCIA Guidelines: Acute Management of Anaphylaxis (2026)",
+          "quote": "Observation of patients for at least 4 hours is recommended after the last dose of adrenaline"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/stories/anaphylaxis/2026/ASCIA_Action_Plan_Anaphylaxis_General_2pg.pdf",
+          "title": "ASCIA Action Plan Anaphylaxis Red General 2026",
+          "quote": "Further adrenaline may be given if no response after 5 minutes"
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/resources/tables/table-recognition-and-treatment-of-anaphylaxis",
+          "title": "Australian Immunisation Handbook: Recognition and treatment of anaphylaxis",
+          "quote": "0.01 mL/kg body weight (equivalent to 0.01 mg/kg), up to a maximum of 0.5 mL or 0.5 mg"
+        }
+      ],
+      "reviewed": false,
+      "framework": "anaphylaxis",
+      "stage": 9,
+      "source_checked": true
+    },
+    {
+      "id": "anaphylaxis--10-ascia-discharge",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis: ASCIA recognition and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "ASCIA anaphylaxis: what are the discharge requirements before the patient goes home?",
+      "items": [
+        {
+          "short": "Prescribe adrenaline device",
+          "detail": "Prescribe it, and dispense it before discharge if possible. Prescribe two devices at the dose for the patient's weight.",
+          "accept": [
+            "EpiPen script",
+            "dispense auto-injector"
+          ]
+        },
+        {
+          "short": "Teach device use with a trainer",
+          "detail": "Teach the patient or carer using a trainer device.",
+          "accept": [
+            "device training"
+          ]
+        },
+        {
+          "short": "ASCIA Action Plan for Anaphylaxis",
+          "detail": "Provide the plan and teach how to use it for any further reactions.",
+          "accept": [
+            "red action plan"
+          ]
+        },
+        {
+          "short": "Always carry device and plan",
+          "detail": "Check expiry dates. Review every 12–18 months to replace devices before they expire.",
+          "accept": [
+            "carry EpiPen at all times"
+          ]
+        },
+        {
+          "short": "Adrenaline first if asthma and sudden breathing difficulty",
+          "detail": "Teach the patient to give adrenaline first, then the reliever, for wheeze, persistent cough or hoarse voice.",
+          "accept": [
+            "adrenaline before puffer"
+          ]
+        },
+        {
+          "short": "Review asthma control",
+          "detail": "Pre-existing asthma or COPD: respiratory arrest from bronchospasm is the commonest cause of death in food and drug anaphylaxis.",
+          "accept": [
+            "optimise asthma"
+          ]
+        },
+        {
+          "short": "Refer to clinical immunology/allergy specialist",
+          "detail": "ALL patients with anaphylaxis should be referred by their GP, to identify or confirm the cause and get education on avoidance.",
+          "accept": [
+            "allergist referral",
+            "immunology referral"
+          ]
+        },
+        {
+          "short": "Record exposures in the preceding 6–8 hours",
+          "detail": "Use the ASCIA allergic reactions event record: food, medication, herbal remedies, bites or stings, and cofactors such as exercise.",
+          "accept": [
+            "document the trigger history"
+          ]
+        },
+        {
+          "short": "Patient support organisation",
+          "detail": "Refer to a patient support group (e.g. Allergy & Anaphylaxis Australia) while awaiting specialist review.",
+          "accept": [
+            "A&AA"
+          ]
+        }
+      ],
+      "explanation": "Discharge checklist: device (two, with training), action plan, asthma review, specialist referral, trigger record, support group.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/acute-management-guidelines",
+          "title": "ASCIA Guidelines - Acute Management of Anaphylaxis",
+          "quote": "usually a minimum of 1 hour after 1 dose of adrenaline and 4 hours if >1 dose of adrenaline was given"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/ASCIA_HP_Guidelines_Acute_Management_Anaphylaxis_2026_v2.pdf",
+          "title": "ASCIA Guidelines: Acute Management of Anaphylaxis (2026)",
+          "quote": "Observation of patients for at least 4 hours is recommended after the last dose of adrenaline"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/stories/anaphylaxis/2026/ASCIA_Action_Plan_Anaphylaxis_General_2pg.pdf",
+          "title": "ASCIA Action Plan Anaphylaxis Red General 2026",
+          "quote": "Further adrenaline may be given if no response after 5 minutes"
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/resources/tables/table-recognition-and-treatment-of-anaphylaxis",
+          "title": "Australian Immunisation Handbook: Recognition and treatment of anaphylaxis",
+          "quote": "0.01 mL/kg body weight (equivalent to 0.01 mg/kg), up to a maximum of 0.5 mL or 0.5 mg"
+        }
+      ],
+      "reviewed": false,
+      "framework": "anaphylaxis",
+      "stage": 10,
+      "source_checked": true
+    },
+    {
+      "id": "anaphylaxis--11-ascia-special-groups",
+      "group": "Acute care & emergencies",
+      "cluster": "Anaphylaxis: ASCIA recognition and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "ASCIA anaphylaxis: what traps do examiners test in asthma, pregnancy and infants?",
+      "items": [
+        {
+          "short": "Sudden wheeze may be anaphylaxis",
+          "detail": "Unexpected sudden wheeze or asthma symptoms should be managed as anaphylaxis. Adrenaline treats bronchospasm in both.",
+          "accept": [
+            "treat sudden asthma as anaphylaxis"
+          ]
+        },
+        {
+          "short": "Pregnancy: don't withhold adrenaline",
+          "detail": "Give 0.01 mg/kg IM up to 0.5 mg, the same as for non-pregnant women. Do not withhold it out of fear of reduced placental perfusion.",
+          "accept": [
+            "same dose in pregnancy"
+          ]
+        },
+        {
+          "short": "Pregnancy: left lateral position",
+          "detail": "Use the recovery position on the left side.",
+          "accept": [
+            "left lateral tilt"
+          ]
+        },
+        {
+          "short": "Infants 7.5 kg or more: 150 mcg device",
+          "detail": "Lower risk than an ampoule and syringe, especially without medical training.",
+          "accept": [
+            "EpiPen Jr for infants over 7.5 kg"
+          ]
+        },
+        {
+          "short": "Infants: persistent pallor can be normal",
+          "detail": "Pallor may persist after adrenaline and can resolve without further doses.",
+          "accept": [
+            "pallor not always ongoing anaphylaxis"
+          ]
+        },
+        {
+          "short": "Infants: more than 2 doses cause hypertension and tachycardia",
+          "detail": "These effects are often mistaken for ongoing anaphylaxis. Use blood pressure to guide the need for further doses.",
+          "accept": [
+            "adrenaline side effects mimic shock"
+          ]
+        }
+      ],
+      "explanation": "When in doubt, give adrenaline. Under-treating anaphylaxis is more dangerous than over-treating a mild reaction.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.allergy.org.au/hp/anaphylaxis/acute-management-guidelines",
+          "title": "ASCIA Guidelines - Acute Management of Anaphylaxis",
+          "quote": "usually a minimum of 1 hour after 1 dose of adrenaline and 4 hours if >1 dose of adrenaline was given"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/ASCIA_HP_Guidelines_Acute_Management_Anaphylaxis_2026_v2.pdf",
+          "title": "ASCIA Guidelines: Acute Management of Anaphylaxis (2026)",
+          "quote": "Observation of patients for at least 4 hours is recommended after the last dose of adrenaline"
+        },
+        {
+          "url": "https://www.allergy.org.au/images/stories/anaphylaxis/2026/ASCIA_Action_Plan_Anaphylaxis_General_2pg.pdf",
+          "title": "ASCIA Action Plan Anaphylaxis Red General 2026",
+          "quote": "Further adrenaline may be given if no response after 5 minutes"
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/resources/tables/table-recognition-and-treatment-of-anaphylaxis",
+          "title": "Australian Immunisation Handbook: Recognition and treatment of anaphylaxis",
+          "quote": "0.01 mL/kg body weight (equivalent to 0.01 mg/kg), up to a maximum of 0.5 mL or 0.5 mg"
+        }
+      ],
+      "reviewed": false,
+      "framework": "anaphylaxis",
+      "stage": 11,
+      "source_checked": true
+    },
+    {
+      "id": "sepsis--00-sa-sepsis-who-when",
+      "group": "Acute care & emergencies",
+      "cluster": "Adult sepsis: SA Health pathway",
+      "kind": "condition",
+      "yield": "high",
+      "question": "SA Health Adult Sepsis Pathway: who is it for, and when do you start it?",
+      "items": [
+        {
+          "short": "Age 16 or older",
+          "detail": "Adults aged 16 and over. 17–18 year olds can use either the adult or the paediatric guidelines.",
+          "accept": [
+            "over 16",
+            "adults 16+"
+          ]
+        },
+        {
+          "short": "Not pregnant or within 6 weeks postpartum",
+          "detail": "Pregnant women and those up to 6 weeks after pregnancy use the SA Perinatal Practice Guideline 'Sepsis in Pregnancy' instead.",
+          "accept": [
+            "not pregnant",
+            "not recently postpartum"
+          ]
+        },
+        {
+          "short": "Not neutropenic",
+          "detail": "Neutropenic patients go on the Febrile Neutropenia Management (Adults) guideline instead.",
+          "accept": [
+            "not febrile neutropenia"
+          ]
+        },
+        {
+          "short": "Anyone asks 'could it be sepsis?'",
+          "detail": "This includes colleagues, family or carers.",
+          "accept": [
+            "could it be sepsis",
+            "family or carer concern"
+          ]
+        },
+        {
+          "short": "Looks very unwell, deteriorating, or raised lactate",
+          "detail": "Observations or trends on the RDR chart show active deterioration, and/or lactate is raised.",
+          "accept": [
+            "deteriorating on RDR chart",
+            "elevated lactate"
+          ]
+        },
+        {
+          "short": "Known sepsis presenting to hospital",
+          "detail": "Hospital presentations, including to ED, with known sepsis.",
+          "accept": [
+            "known sepsis in ED"
+          ]
+        },
+        {
+          "short": "Any clinician can activate it",
+          "detail": "Anyone from allied health or a junior nurse up to a medical consultant.",
+          "accept": [
+            "nurse can activate",
+            "anyone can start the pathway"
+          ]
+        }
+      ],
+      "explanation": "Sepsis = infection plus organ dysfunction, and it is a medical emergency. First check the patient is an adult who is not pregnant and not neutropenic. If they are, use the pregnancy or febrile neutropenia guideline instead.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/clinical+resources/clinical+programs+and+practice+guidelines/medical+conditions/sepsis/sepsis+clinical+pathways+guidelines+and+resources",
+          "title": "Sepsis clinical pathways, guidelines and resources (SA Health)",
+          "quote": "IV Antibiotics: within 30-60 minutes"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/f35521ab-0d02-4cf1-978d-a231f3471d1a/FAQ+-+SA+Health+Adult+Sepsis+Pathway+-+August+2025.pdf?MOD=AJPERES",
+          "title": "FAQ – SA Health Adult Sepsis Pathway (August 2025)",
+          "quote": "RESUSCITATION – Oxygen, Blood Cultures, IV antibiotics & IV fluids within 60mins"
+        },
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0005/291803/Adult-Sepsis-Pathway.PDF",
+          "title": "Adult Sepsis Pathway (NSW Clinical Excellence Commission)",
+          "quote": "TWO or more YELLOW ZONE observations OR additional criteria (including lactate ≥ 2 mmol/L)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/sites/default/files/2022-06/lactate_in_the_deteriorating_patient_-_sepsis_clinical_care_standard.pdf",
+          "title": "Lactate in the deteriorating patient and sepsis (ACSQHC)",
+          "quote": "Treat any patient with a lactate of 4.0 mmol/L or more as a medical emergency"
+        }
+      ],
+      "reviewed": false,
+      "framework": "sepsis",
+      "stage": 0,
+      "source_checked": true
+    },
+    {
+      "id": "sepsis--01-sa-sepsis-high-risk",
+      "group": "Acute care & emergencies",
+      "cluster": "Adult sepsis: SA Health pathway",
+      "kind": "condition",
+      "yield": "high",
+      "question": "SA Health adult sepsis 'could it be sepsis?': which adults are at high risk?",
+      "items": [
+        {
+          "short": "Aged over 65, frail or malnourished",
+          "detail": "SA lists 'malnourished, frail or aged over 65 years'. The NSW CEC pathway, which SA adapted, says aged ≥65 years, frail, chronic condition or recent fall.",
+          "accept": [
+            "elderly",
+            "frail",
+            "age over 65"
+          ]
+        },
+        {
+          "short": "Pregnant, recently pregnant or postpartum",
+          "detail": "These women are high risk, but they are managed on the Sepsis in Pregnancy guideline.",
+          "accept": [
+            "postpartum",
+            "pregnancy"
+          ]
+        },
+        {
+          "short": "Aboriginal and Torres Strait Islander",
+          "detail": "Listed as a high-risk group.",
+          "accept": [
+            "Indigenous",
+            "First Nations"
+          ]
+        },
+        {
+          "short": "Impaired immunity",
+          "detail": "Chemotherapy, chronic illness, steroids, diabetes.",
+          "accept": [
+            "immunocompromised",
+            "on steroids",
+            "diabetic",
+            "on chemo"
+          ]
+        },
+        {
+          "short": "Recent surgery, trauma or procedure",
+          "detail": "Includes trauma such as burns.",
+          "accept": [
+            "post-op",
+            "burns",
+            "recent procedure"
+          ]
+        },
+        {
+          "short": "Medical device or line",
+          "detail": "Includes a device or line that was recently removed.",
+          "accept": [
+            "IDC",
+            "central line",
+            "indwelling device"
+          ]
+        },
+        {
+          "short": "Known infection not responding",
+          "detail": "Known infection that is not responding to treatment.",
+          "accept": [
+            "failed antibiotics",
+            "not improving on antibiotics"
+          ]
+        },
+        {
+          "short": "Re-presentation or carer concern",
+          "detail": "From the NSW CEC pathway: re-presentation, deterioration or no improvement with the same illness, and patient, carer or family concern.",
+          "accept": [
+            "re-presentation",
+            "family concern"
+          ]
+        }
+      ],
+      "explanation": "Older or frail, immunosuppressed, Aboriginal or Torres Strait Islander, recent surgery or a line in place, and failing treatment: in these patients, ask 'could it be sepsis?' early.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/clinical+resources/clinical+programs+and+practice+guidelines/medical+conditions/sepsis/sepsis+clinical+pathways+guidelines+and+resources",
+          "title": "Sepsis clinical pathways, guidelines and resources (SA Health)",
+          "quote": "IV Antibiotics: within 30-60 minutes"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/f35521ab-0d02-4cf1-978d-a231f3471d1a/FAQ+-+SA+Health+Adult+Sepsis+Pathway+-+August+2025.pdf?MOD=AJPERES",
+          "title": "FAQ – SA Health Adult Sepsis Pathway (August 2025)",
+          "quote": "RESUSCITATION – Oxygen, Blood Cultures, IV antibiotics & IV fluids within 60mins"
+        },
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0005/291803/Adult-Sepsis-Pathway.PDF",
+          "title": "Adult Sepsis Pathway (NSW Clinical Excellence Commission)",
+          "quote": "TWO or more YELLOW ZONE observations OR additional criteria (including lactate ≥ 2 mmol/L)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/sites/default/files/2022-06/lactate_in_the_deteriorating_patient_-_sepsis_clinical_care_standard.pdf",
+          "title": "Lactate in the deteriorating patient and sepsis (ACSQHC)",
+          "quote": "Treat any patient with a lactate of 4.0 mmol/L or more as a medical emergency"
+        }
+      ],
+      "reviewed": false,
+      "framework": "sepsis",
+      "stage": 1,
+      "source_checked": true
+    },
+    {
+      "id": "sepsis--02-sa-sepsis-warning-signs",
+      "group": "Acute care & emergencies",
+      "cluster": "Adult sepsis: SA Health pathway",
+      "kind": "condition",
+      "yield": "high",
+      "question": "SA Health adult sepsis: what are the key warning signs, and the adult threshold for each?",
+      "items": [
+        {
+          "short": "Tachypnoea",
+          "detail": "RR >21/min.",
+          "accept": [
+            "fast breathing",
+            "RR over 21"
+          ]
+        },
+        {
+          "short": "Tachycardia",
+          "detail": "HR >99 bpm.",
+          "accept": [
+            "fast heart rate",
+            "HR 100 or more"
+          ]
+        },
+        {
+          "short": "Hypotension",
+          "detail": "SBP <100 mmHg.",
+          "accept": [
+            "low BP",
+            "SBP under 100"
+          ]
+        },
+        {
+          "short": "Abnormal temperature",
+          "detail": "Below 35.6 or above 38 °C.",
+          "accept": [
+            "fever",
+            "hypothermia"
+          ]
+        },
+        {
+          "short": "Altered mental state",
+          "detail": "New confusion, fatigue or drowsiness; in adults this can show up as falls.",
+          "accept": [
+            "confusion",
+            "delirium",
+            "drowsy"
+          ]
+        },
+        {
+          "short": "Raised lactate",
+          "detail": "Above 2 mmol/L.",
+          "accept": [
+            "lactate over 2"
+          ]
+        },
+        {
+          "short": "Oliguria",
+          "detail": "Below 0.5 mL/kg/hr in adults.",
+          "accept": [
+            "low urine output"
+          ]
+        },
+        {
+          "short": "Carer or family concern",
+          "detail": "A loved one is getting worse.",
+          "accept": [
+            "family worried"
+          ]
+        }
+      ],
+      "explanation": "Thresholds to memorise: RR over 21, HR over 99, SBP under 100, temperature under 35.6 or over 38, lactate over 2, urine under 0.5 mL/kg/h, plus confusion. Normal blood pressure does not rule out sepsis.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/clinical+resources/clinical+programs+and+practice+guidelines/medical+conditions/sepsis/sepsis+clinical+pathways+guidelines+and+resources",
+          "title": "Sepsis clinical pathways, guidelines and resources (SA Health)",
+          "quote": "IV Antibiotics: within 30-60 minutes"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/f35521ab-0d02-4cf1-978d-a231f3471d1a/FAQ+-+SA+Health+Adult+Sepsis+Pathway+-+August+2025.pdf?MOD=AJPERES",
+          "title": "FAQ – SA Health Adult Sepsis Pathway (August 2025)",
+          "quote": "RESUSCITATION – Oxygen, Blood Cultures, IV antibiotics & IV fluids within 60mins"
+        },
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0005/291803/Adult-Sepsis-Pathway.PDF",
+          "title": "Adult Sepsis Pathway (NSW Clinical Excellence Commission)",
+          "quote": "TWO or more YELLOW ZONE observations OR additional criteria (including lactate ≥ 2 mmol/L)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/sites/default/files/2022-06/lactate_in_the_deteriorating_patient_-_sepsis_clinical_care_standard.pdf",
+          "title": "Lactate in the deteriorating patient and sepsis (ACSQHC)",
+          "quote": "Treat any patient with a lactate of 4.0 mmol/L or more as a medical emergency"
+        }
+      ],
+      "reviewed": false,
+      "framework": "sepsis",
+      "stage": 2,
+      "source_checked": true
+    },
+    {
+      "id": "sepsis--03-sa-sepsis-infection-symptoms",
+      "group": "Acute care & emergencies",
+      "cluster": "Adult sepsis: SA Health pathway",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Adult sepsis pathway (NSW CEC, which SA adapted), 'could it be sepsis?': what signs or symptoms of infection do you ask about and look for?",
+      "items": [
+        {
+          "short": "Looks very unwell",
+          "detail": "General appearance.",
+          "accept": [
+            "toxic looking"
+          ]
+        },
+        {
+          "short": "Fever, rigors, hypothermia",
+          "detail": "Includes a history of these.",
+          "accept": [
+            "chills",
+            "rigors"
+          ]
+        },
+        {
+          "short": "Respiratory source",
+          "detail": "Tachypnoea, shortness of breath, cough, new oxygen requirement.",
+          "accept": [
+            "chest infection",
+            "pneumonia"
+          ]
+        },
+        {
+          "short": "New confusion or altered consciousness",
+          "detail": "Change in behaviour, altered level of consciousness, delirium.",
+          "accept": [
+            "delirium"
+          ]
+        },
+        {
+          "short": "Urinary source",
+          "detail": "Dysuria, oliguria, frequency, odour.",
+          "accept": [
+            "UTI symptoms"
+          ]
+        },
+        {
+          "short": "Abdominal source",
+          "detail": "Abdominal pain, distension, vomiting, diarrhoea.",
+          "accept": [
+            "intra-abdominal"
+          ]
+        },
+        {
+          "short": "Skin, wound or line",
+          "detail": "Redness, pain, swelling or exudate at a wound or line.",
+          "accept": [
+            "cellulitis",
+            "line infection"
+          ]
+        },
+        {
+          "short": "Non-blanching rash",
+          "detail": "Non-blanching rash.",
+          "accept": [
+            "petechiae",
+            "purpura"
+          ]
+        },
+        {
+          "short": "Unexplained pain",
+          "detail": "Pain without an obvious cause.",
+          "accept": [
+            "severe pain"
+          ]
+        },
+        {
+          "short": "Raised lactate, WCC or CRP",
+          "detail": "If results are known.",
+          "accept": [
+            "raised inflammatory markers"
+          ]
+        }
+      ],
+      "explanation": "Go through each body system to find the likely source (chest, urine, abdomen, skin/wound/line), and screen for a non-blanching rash and unexplained pain.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/clinical+resources/clinical+programs+and+practice+guidelines/medical+conditions/sepsis/sepsis+clinical+pathways+guidelines+and+resources",
+          "title": "Sepsis clinical pathways, guidelines and resources (SA Health)",
+          "quote": "IV Antibiotics: within 30-60 minutes"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/f35521ab-0d02-4cf1-978d-a231f3471d1a/FAQ+-+SA+Health+Adult+Sepsis+Pathway+-+August+2025.pdf?MOD=AJPERES",
+          "title": "FAQ – SA Health Adult Sepsis Pathway (August 2025)",
+          "quote": "RESUSCITATION – Oxygen, Blood Cultures, IV antibiotics & IV fluids within 60mins"
+        },
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0005/291803/Adult-Sepsis-Pathway.PDF",
+          "title": "Adult Sepsis Pathway (NSW Clinical Excellence Commission)",
+          "quote": "TWO or more YELLOW ZONE observations OR additional criteria (including lactate ≥ 2 mmol/L)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/sites/default/files/2022-06/lactate_in_the_deteriorating_patient_-_sepsis_clinical_care_standard.pdf",
+          "title": "Lactate in the deteriorating patient and sepsis (ACSQHC)",
+          "quote": "Treat any patient with a lactate of 4.0 mmol/L or more as a medical emergency"
+        }
+      ],
+      "reviewed": false,
+      "framework": "sepsis",
+      "stage": 3,
+      "source_checked": true
+    },
+    {
+      "id": "sepsis--04-sa-sepsis-escalation-cutoffs",
+      "group": "Acute care & emergencies",
+      "cluster": "Adult sepsis: SA Health pathway",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Adult sepsis pathway (SA, adapted from NSW CEC 2024): which observations or lactate levels trigger which escalation, and what does the senior clinician decide?",
+      "items": [
+        {
+          "short": "A–G assessment and full set of observations",
+          "detail": "Start an A–G assessment and document a full set of vital signs on the observation chart (in SA, the RDR chart).",
+          "accept": [
+            "ABCDEFG",
+            "full set of obs"
+          ]
+        },
+        {
+          "short": "Any red zone obs or lactate ≥4: rapid response",
+          "detail": "Call a rapid response (in SA, a MER call) and check any Resuscitation Plan.",
+          "accept": [
+            "MET call",
+            "MER call",
+            "lactate 4 or more"
+          ]
+        },
+        {
+          "short": "2 or more yellow zone obs or lactate ≥2: clinical review",
+          "detail": "Call for a clinical review within 30 minutes and consult the senior clinician.",
+          "accept": [
+            "review within 30 min",
+            "lactate 2 or more"
+          ]
+        },
+        {
+          "short": "Senior clinician decides: possible sepsis?",
+          "detail": "In SA, a senior clinician review, MDT review or MER call. Look for signs of organ dysfunction: hypotension, tachypnoea, altered mental state, raised lactate.",
+          "accept": [
+            "senior review",
+            "organ dysfunction"
+          ]
+        },
+        {
+          "short": "Probable sepsis: start treatment now",
+          "detail": "High risk of deterioration and septic shock. Start sepsis treatment and inform the Attending Medical Officer.",
+          "accept": [
+            "septic shock",
+            "start the bundle"
+          ]
+        },
+        {
+          "short": "Not sepsis: look for other causes and keep watching",
+          "detail": "Treat any infection with antibiotics, increase observation frequency, and reconsider sepsis if the patient deteriorates.",
+          "accept": [
+            "other causes of deterioration"
+          ]
+        }
+      ],
+      "explanation": "Two triggers: red zone or lactate ≥4 means a MER/rapid response call; two or more yellow zone obs or lactate ≥2 means senior review within 30 minutes. Sepsis is infection plus organ dysfunction.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/clinical+resources/clinical+programs+and+practice+guidelines/medical+conditions/sepsis/sepsis+clinical+pathways+guidelines+and+resources",
+          "title": "Sepsis clinical pathways, guidelines and resources (SA Health)",
+          "quote": "IV Antibiotics: within 30-60 minutes"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/f35521ab-0d02-4cf1-978d-a231f3471d1a/FAQ+-+SA+Health+Adult+Sepsis+Pathway+-+August+2025.pdf?MOD=AJPERES",
+          "title": "FAQ – SA Health Adult Sepsis Pathway (August 2025)",
+          "quote": "RESUSCITATION – Oxygen, Blood Cultures, IV antibiotics & IV fluids within 60mins"
+        },
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0005/291803/Adult-Sepsis-Pathway.PDF",
+          "title": "Adult Sepsis Pathway (NSW Clinical Excellence Commission)",
+          "quote": "TWO or more YELLOW ZONE observations OR additional criteria (including lactate ≥ 2 mmol/L)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/sites/default/files/2022-06/lactate_in_the_deteriorating_patient_-_sepsis_clinical_care_standard.pdf",
+          "title": "Lactate in the deteriorating patient and sepsis (ACSQHC)",
+          "quote": "Treat any patient with a lactate of 4.0 mmol/L or more as a medical emergency"
+        }
+      ],
+      "reviewed": false,
+      "framework": "sepsis",
+      "stage": 4,
+      "source_checked": true
+    },
+    {
+      "id": "sepsis--05-sa-sepsis-bundle",
+      "group": "Acute care & emergencies",
+      "cluster": "Adult sepsis: SA Health pathway",
+      "kind": "condition",
+      "yield": "high",
+      "question": "SA Health adult sepsis: what is the time-critical resuscitation bundle, and what is the time target?",
+      "items": [
+        {
+          "short": "Oxygen",
+          "detail": "Keep SpO2 above 94% (refer to the relevant pathway).",
+          "accept": [
+            "O2 to sats over 94"
+          ]
+        },
+        {
+          "short": "IV or IO access",
+          "detail": "Vascular access, intravenous or intraosseous.",
+          "accept": [
+            "cannula",
+            "IO"
+          ]
+        },
+        {
+          "short": "Blood cultures x2 and serum lactate",
+          "detail": "Take before antibiotics, but never let them delay antibiotics. Also send FBC, EUC, LFTs, VBG and CRP if available (CEC).",
+          "accept": [
+            "two sets of cultures",
+            "lactate"
+          ]
+        },
+        {
+          "short": "IV antibiotics within 30–60 min",
+          "detail": "Chosen according to the Therapeutic Guidelines and SA Health Antimicrobial Guidelines for the likely source.",
+          "accept": [
+            "antibiotics within the hour",
+            "IV abx within 60 min"
+          ]
+        },
+        {
+          "short": "IV fluids: 500 mL crystalloid bolus",
+          "detail": "500 mL crystalloid bolus for adults.",
+          "accept": [
+            "fluid bolus",
+            "500 mL"
+          ]
+        },
+        {
+          "short": "Consider vasopressors",
+          "detail": "Consider vasopressors if haemodynamics do not improve.",
+          "accept": [
+            "pressors",
+            "noradrenaline"
+          ]
+        },
+        {
+          "short": "Source samples",
+          "detail": "Send sputum, urine, pus, etc. if the source is unclear.",
+          "accept": [
+            "find the source",
+            "urine and sputum cultures"
+          ]
+        },
+        {
+          "short": "All within 60 minutes",
+          "detail": "SA FAQ: oxygen, blood cultures, IV antibiotics and IV fluids within 60 minutes.",
+          "accept": [
+            "within the hour",
+            "golden hour"
+          ]
+        }
+      ],
+      "explanation": "Oxygen, cultures + lactate, antibiotics, fluids, all within 60 minutes. Never delay antibiotics to get cultures.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/clinical+resources/clinical+programs+and+practice+guidelines/medical+conditions/sepsis/sepsis+clinical+pathways+guidelines+and+resources",
+          "title": "Sepsis clinical pathways, guidelines and resources (SA Health)",
+          "quote": "IV Antibiotics: within 30-60 minutes"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/f35521ab-0d02-4cf1-978d-a231f3471d1a/FAQ+-+SA+Health+Adult+Sepsis+Pathway+-+August+2025.pdf?MOD=AJPERES",
+          "title": "FAQ – SA Health Adult Sepsis Pathway (August 2025)",
+          "quote": "RESUSCITATION – Oxygen, Blood Cultures, IV antibiotics & IV fluids within 60mins"
+        },
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0005/291803/Adult-Sepsis-Pathway.PDF",
+          "title": "Adult Sepsis Pathway (NSW Clinical Excellence Commission)",
+          "quote": "TWO or more YELLOW ZONE observations OR additional criteria (including lactate ≥ 2 mmol/L)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/sites/default/files/2022-06/lactate_in_the_deteriorating_patient_-_sepsis_clinical_care_standard.pdf",
+          "title": "Lactate in the deteriorating patient and sepsis (ACSQHC)",
+          "quote": "Treat any patient with a lactate of 4.0 mmol/L or more as a medical emergency"
+        }
+      ],
+      "reviewed": false,
+      "framework": "sepsis",
+      "stage": 5,
+      "source_checked": true
+    },
+    {
+      "id": "sepsis--06-sa-sepsis-fluids",
+      "group": "Acute care & emergencies",
+      "cluster": "Adult sepsis: SA Health pathway",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Adult sepsis pathway (SA, adapted from NSW CEC): how do you give fluid resuscitation, what volume, what target, and when do you escalate?",
+      "items": [
+        {
+          "short": "500 mL crystalloid bolus STAT",
+          "detail": "For example sodium chloride 0.9%, Hartmann's or Plasma-Lyte.",
+          "accept": [
+            "500 mL saline",
+            "500 mL Hartmann's"
+          ]
+        },
+        {
+          "short": "Aim for SBP ≥100 mmHg",
+          "detail": "Reassess the response after each bolus.",
+          "accept": [
+            "SBP 100 or more"
+          ]
+        },
+        {
+          "short": "Repeat 500 mL if still hypotensive",
+          "detail": "Give a second 500 mL bolus if hypotension persists.",
+          "accept": [
+            "second bolus"
+          ]
+        },
+        {
+          "short": "Strict fluid balance, consider IDC",
+          "detail": "Monitor and document input and output strictly.",
+          "accept": [
+            "catheter",
+            "fluid balance chart"
+          ]
+        },
+        {
+          "short": "Caution in at-risk patients",
+          "detail": "Monitor closely during repeat boluses if the patient has cardiac or renal dysfunction, pulmonary oedema, or is elderly or frail.",
+          "accept": [
+            "watch for overload",
+            "heart failure caution"
+          ]
+        },
+        {
+          "short": "Still hypotensive: vasopressors and ICU",
+          "detail": "Consider vasopressors and escalate to ICU or retrieval (in non-tertiary SA sites, MedSTAR).",
+          "accept": [
+            "ICU referral",
+            "MedSTAR",
+            "pressors"
+          ]
+        }
+      ],
+      "explanation": "Give 500 mL boluses, reassess each time, aim for SBP ≥100. Watch frail patients and those with heart or kidney disease. Ongoing hypotension means vasopressors and ICU.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/clinical+resources/clinical+programs+and+practice+guidelines/medical+conditions/sepsis/sepsis+clinical+pathways+guidelines+and+resources",
+          "title": "Sepsis clinical pathways, guidelines and resources (SA Health)",
+          "quote": "IV Antibiotics: within 30-60 minutes"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/f35521ab-0d02-4cf1-978d-a231f3471d1a/FAQ+-+SA+Health+Adult+Sepsis+Pathway+-+August+2025.pdf?MOD=AJPERES",
+          "title": "FAQ – SA Health Adult Sepsis Pathway (August 2025)",
+          "quote": "RESUSCITATION – Oxygen, Blood Cultures, IV antibiotics & IV fluids within 60mins"
+        },
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0005/291803/Adult-Sepsis-Pathway.PDF",
+          "title": "Adult Sepsis Pathway (NSW Clinical Excellence Commission)",
+          "quote": "TWO or more YELLOW ZONE observations OR additional criteria (including lactate ≥ 2 mmol/L)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/sites/default/files/2022-06/lactate_in_the_deteriorating_patient_-_sepsis_clinical_care_standard.pdf",
+          "title": "Lactate in the deteriorating patient and sepsis (ACSQHC)",
+          "quote": "Treat any patient with a lactate of 4.0 mmol/L or more as a medical emergency"
+        }
+      ],
+      "reviewed": false,
+      "framework": "sepsis",
+      "stage": 6,
+      "source_checked": true
+    },
+    {
+      "id": "sepsis--07-sa-sepsis-reassess-refer",
+      "group": "Acute care & emergencies",
+      "cluster": "Adult sepsis: SA Health pathway",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Adult sepsis (SA Health and NSW CEC): after the first hour, how do you monitor, reassess, refer and de-escalate?",
+      "items": [
+        {
+          "short": "Repeat lactate within 2 hours",
+          "detail": "Use it to judge response to treatment and pick up deterioration.",
+          "accept": [
+            "repeat lactate"
+          ]
+        },
+        {
+          "short": "Obs every 30 min for 2 h, then hourly for 4 h",
+          "detail": "This is the minimum frequency for vital signs and fluid balance (CEC).",
+          "accept": [
+            "close obs"
+          ]
+        },
+        {
+          "short": "Review micro and antibiotics",
+          "detail": "Review as soon as possible. The national standard says to review antimicrobials within 48 hours of the first dose.",
+          "accept": [
+            "48 hour antibiotic review",
+            "rationalise antibiotics"
+          ]
+        },
+        {
+          "short": "Source control",
+          "detail": "Drain abscesses, remove infected devices, get a surgical consult if needed.",
+          "accept": [
+            "remove line",
+            "drain abscess"
+          ]
+        },
+        {
+          "short": "Escalate if poor response",
+          "detail": "If the response is only transient or absent: higher level of care or ICU, specialist referral; in non-tertiary sites consult SAAS/MedSTAR early.",
+          "accept": [
+            "ICU",
+            "retrieval"
+          ]
+        },
+        {
+          "short": "Goals of care with patient and family",
+          "detail": "Discuss the plan, treatment options and any Advance Care Plan.",
+          "accept": [
+            "advance care plan",
+            "resus plan"
+          ]
+        },
+        {
+          "short": "De-escalate if senior rules out sepsis",
+          "detail": "Document why sepsis was ruled out, keep frequent RDR observations going, and restart the pathway if the patient deteriorates.",
+          "accept": [
+            "stop pathway",
+            "reconsider sepsis"
+          ]
+        },
+        {
+          "short": "Sepsis discharge information",
+          "detail": "Give it to any adult discharged with an infection: signs to watch for and when to come back.",
+          "accept": [
+            "safety-net",
+            "return advice"
+          ]
+        }
+      ],
+      "explanation": "Reassess: repeat lactate within 2 hours, obs every 30 minutes, source control, 48-hour antibiotic review, early ICU or MedSTAR if the patient is not responding.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/clinical+resources/clinical+programs+and+practice+guidelines/medical+conditions/sepsis/sepsis+clinical+pathways+guidelines+and+resources",
+          "title": "Sepsis clinical pathways, guidelines and resources (SA Health)",
+          "quote": "IV Antibiotics: within 30-60 minutes"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/f35521ab-0d02-4cf1-978d-a231f3471d1a/FAQ+-+SA+Health+Adult+Sepsis+Pathway+-+August+2025.pdf?MOD=AJPERES",
+          "title": "FAQ – SA Health Adult Sepsis Pathway (August 2025)",
+          "quote": "RESUSCITATION – Oxygen, Blood Cultures, IV antibiotics & IV fluids within 60mins"
+        },
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0005/291803/Adult-Sepsis-Pathway.PDF",
+          "title": "Adult Sepsis Pathway (NSW Clinical Excellence Commission)",
+          "quote": "TWO or more YELLOW ZONE observations OR additional criteria (including lactate ≥ 2 mmol/L)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/sites/default/files/2022-06/lactate_in_the_deteriorating_patient_-_sepsis_clinical_care_standard.pdf",
+          "title": "Lactate in the deteriorating patient and sepsis (ACSQHC)",
+          "quote": "Treat any patient with a lactate of 4.0 mmol/L or more as a medical emergency"
+        }
+      ],
+      "reviewed": false,
+      "framework": "sepsis",
+      "stage": 7,
+      "source_checked": true
+    },
+    {
+      "id": "sepsis--08-sa-sepsis-lactate",
+      "group": "Acute care & emergencies",
+      "cluster": "Adult sepsis: SA Health pathway",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Lactate in adult sepsis (ACSQHC, used by SA Health): what are the thresholds, and how do you act on each?",
+      "items": [
+        {
+          "short": "Normal below 1.0 mmol/L",
+          "detail": "Applies to all age groups.",
+          "accept": [
+            "normal lactate"
+          ]
+        },
+        {
+          "short": "Measure in all suspected serious infection",
+          "detail": "Measure even if blood pressure and appearance are normal.",
+          "accept": [
+            "lactate for everyone with possible sepsis"
+          ]
+        },
+        {
+          "short": "2.0 or more: escalate and review",
+          "detail": "Above 2.0 is hyperlactataemia. Get review by an experienced clinician and treat promptly.",
+          "accept": [
+            "lactate over 2"
+          ]
+        },
+        {
+          "short": "4.0 or more: medical emergency",
+          "detail": "Urgent treatment and escalation through the rapid response system.",
+          "accept": [
+            "lactate 4",
+            "MER call"
+          ]
+        },
+        {
+          "short": "Below 2 does not exclude sepsis",
+          "detail": "Especially if SBP is low or there are other signs of organ dysfunction.",
+          "accept": [
+            "normal lactate doesn't rule out"
+          ]
+        },
+        {
+          "short": "Raised lactate is not always sepsis",
+          "detail": "It is a non-specific marker of illness severity.",
+          "accept": [
+            "non-specific"
+          ]
+        }
+      ],
+      "explanation": "A lactate of 2 means escalate; 4 means medical emergency. A normal lactate does not rule out sepsis.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/clinical+resources/clinical+programs+and+practice+guidelines/medical+conditions/sepsis/sepsis+clinical+pathways+guidelines+and+resources",
+          "title": "Sepsis clinical pathways, guidelines and resources (SA Health)",
+          "quote": "IV Antibiotics: within 30-60 minutes"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/f35521ab-0d02-4cf1-978d-a231f3471d1a/FAQ+-+SA+Health+Adult+Sepsis+Pathway+-+August+2025.pdf?MOD=AJPERES",
+          "title": "FAQ – SA Health Adult Sepsis Pathway (August 2025)",
+          "quote": "RESUSCITATION – Oxygen, Blood Cultures, IV antibiotics & IV fluids within 60mins"
+        },
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0005/291803/Adult-Sepsis-Pathway.PDF",
+          "title": "Adult Sepsis Pathway (NSW Clinical Excellence Commission)",
+          "quote": "TWO or more YELLOW ZONE observations OR additional criteria (including lactate ≥ 2 mmol/L)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/sites/default/files/2022-06/lactate_in_the_deteriorating_patient_-_sepsis_clinical_care_standard.pdf",
+          "title": "Lactate in the deteriorating patient and sepsis (ACSQHC)",
+          "quote": "Treat any patient with a lactate of 4.0 mmol/L or more as a medical emergency"
+        }
+      ],
+      "reviewed": false,
+      "framework": "sepsis",
+      "stage": 8,
+      "source_checked": true
+    },
+    {
+      "id": "sepsis--09-sa-sepsis-traps",
+      "group": "Acute care & emergencies",
+      "cluster": "Adult sepsis: SA Health pathway",
+      "kind": "condition",
+      "yield": "high",
+      "question": "SA Health adult sepsis: what traps do examiners commonly ask about?",
+      "items": [
+        {
+          "short": "Neutropenic: use febrile neutropenia guideline",
+          "detail": "Neutrophils below 1.0 x10^9/L, chemo in the last 4 weeks, stem cell or bone marrow transplant within 3 months, GVHD steroids, or a Febrile Neutropenia Emergency Letter.",
+          "accept": [
+            "febrile neutropenia",
+            "chemo patient"
+          ]
+        },
+        {
+          "short": "Pregnant or 6 weeks postpartum: different guideline",
+          "detail": "Use the SA Perinatal 'Sepsis in Pregnancy' guideline.",
+          "accept": [
+            "maternal sepsis"
+          ]
+        },
+        {
+          "short": "Under 16: paediatric guideline",
+          "detail": "Use 'Sepsis in Children' (28 days to 16 years).",
+          "accept": [
+            "paeds pathway"
+          ]
+        },
+        {
+          "short": "Don't delay antibiotics for cultures",
+          "detail": "Take cultures immediately, but this must not hold up antimicrobials.",
+          "accept": [
+            "cultures shouldn't delay antibiotics"
+          ]
+        },
+        {
+          "short": "Antibiotics chosen by likely source",
+          "detail": "The pathway gives no set regimen. Use Therapeutic Guidelines: Antibiotic or local guidelines (initial therapy up to 48 h).",
+          "accept": [
+            "source-directed antibiotics",
+            "eTG"
+          ]
+        },
+        {
+          "short": "Restart the pathway anytime",
+          "detail": "Restart or request a new sepsis review if the patient re-presents or keeps deteriorating.",
+          "accept": [
+            "reconsider sepsis"
+          ]
+        }
+      ],
+      "explanation": "Before you start the adult pathway, check the patient is not neutropenic, pregnant/postpartum or under 16. Antibiotics are chosen by source, and cultures never delay them.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/clinical+resources/clinical+programs+and+practice+guidelines/medical+conditions/sepsis/sepsis+clinical+pathways+guidelines+and+resources",
+          "title": "Sepsis clinical pathways, guidelines and resources (SA Health)",
+          "quote": "IV Antibiotics: within 30-60 minutes"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/f35521ab-0d02-4cf1-978d-a231f3471d1a/FAQ+-+SA+Health+Adult+Sepsis+Pathway+-+August+2025.pdf?MOD=AJPERES",
+          "title": "FAQ – SA Health Adult Sepsis Pathway (August 2025)",
+          "quote": "RESUSCITATION – Oxygen, Blood Cultures, IV antibiotics & IV fluids within 60mins"
+        },
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0005/291803/Adult-Sepsis-Pathway.PDF",
+          "title": "Adult Sepsis Pathway (NSW Clinical Excellence Commission)",
+          "quote": "TWO or more YELLOW ZONE observations OR additional criteria (including lactate ≥ 2 mmol/L)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/sites/default/files/2022-06/lactate_in_the_deteriorating_patient_-_sepsis_clinical_care_standard.pdf",
+          "title": "Lactate in the deteriorating patient and sepsis (ACSQHC)",
+          "quote": "Treat any patient with a lactate of 4.0 mmol/L or more as a medical emergency"
+        }
+      ],
+      "reviewed": false,
+      "framework": "sepsis",
+      "stage": 9,
+      "source_checked": true
+    }
+  ]
+}

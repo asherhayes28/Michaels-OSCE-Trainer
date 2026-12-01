@@ -1,0 +1,128 @@
+{
+  "erythema_marginatum": {
+    "type": "image",
+    "file": "images/erythema_marginatum.jpg",
+    "caption": "Erythema marginatum — annular, non-pruritic, evanescent rash on the trunk/limbs (acute rheumatic fever)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Leg_with_erythema_marginatum_Wellcome_L0061869.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Leonard Portal Mark / Wellcome Collection, via Barts Health NHS Trust Archives",
+    "needs_clinical_review": true
+  },
+  "dermatitis_herpetiformis": {
+    "type": "image",
+    "file": "images/dermatitis_herpetiformis.jpg",
+    "caption": "Dermatitis herpetiformis — grouped, intensely pruritic vesicles/papules on the elbow (coeliac disease)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dermatitis_herpetiformis.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Weinstock et al. 2017, via Wikimedia Commons",
+    "needs_clinical_review": true
+  },
+  "koplik_spots": {
+    "type": "image",
+    "file": "images/koplik_spots.jpg",
+    "caption": "Koplik spots — white/grey specks on an erythematous buccal mucosa, pathognomonic prodromal sign of measles",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Koplik_spots,_measles_6111_lores.jpg",
+    "license": "Public domain (CDC Public Health Image Library)",
+    "attribution": "CDC/Public Health Image Library (PHIL #6111)",
+    "needs_clinical_review": false
+  },
+  "scleral_icterus": {
+    "type": "image",
+    "file": "images/scleral_icterus.jpg",
+    "caption": "Scleral icterus — yellow discolouration of the sclerae from hyperbilirubinaemia",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Scleral_Icterus.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Wikimedia Commons contributor (own work)",
+    "needs_clinical_review": true
+  },
+  "diabetic_foot_ulcer": {
+    "type": "image",
+    "file": "images/diabetic_foot_ulcer.jpg",
+    "caption": "Diabetic (neuropathic) foot ulcer — typically painless, punched-out, over a pressure point",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Diabetic_Foot_Ulcer.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "Wikimedia Commons contributor",
+    "needs_clinical_review": true
+  },
+  "clubbing_fingers": {
+    "type": "image",
+    "file": "images/clubbing_fingers.jpg",
+    "caption": "Finger clubbing — loss of the nail bed angle with bulbous fingertip enlargement",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Clubbing_fingers_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Wikimedia Commons contributor",
+    "needs_clinical_review": true
+  },
+  "stemi_ecg": {
+    "type": "image",
+    "file": "images/stemi_ecg.jpg",
+    "caption": "12-lead ECG showing ST-elevation myocardial infarction (STEMI)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:STEMI_Prehospital_ECG_Xmit.jpg",
+    "license": "CC BY-SA 3.0",
+    "attribution": "MoodyGroove, via Wikimedia Commons",
+    "needs_clinical_review": true
+  },
+  "mitral_regurgitation_murmur": {
+    "type": "audio",
+    "file": "audio/mitral_regurgitation.wav",
+    "caption": "Auscultation at the mitral area — pansystolic murmur with mid-systolic click (mitral valve prolapse with mitral regurgitation)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mitral_Valve_Prolapse.wav",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Recorded from patient 'Elizabeth C.', via Wikimedia Commons",
+    "needs_clinical_review": true
+  },
+  "lupus_malar_rash": {
+    "type": "image",
+    "file": "images/lupus_malar_rash.jpg",
+    "caption": "Malar (butterfly) rash — erythematous rash over the cheeks and nasal bridge, sparing the nasolabial folds (SLE)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Butterfly_rash_of_lupus_erythematosus.jpg",
+    "license": "CC BY 4.0",
+    "attribution": "OpenStax Microbiology, via Wikimedia Commons",
+    "needs_clinical_review": true
+  },
+  "palmar_erythema": {
+    "type": "image",
+    "file": "images/palmar_erythema.jpg",
+    "caption": "Palmar erythema — reddening of the palms, seen in chronic liver disease, pregnancy, and other conditions",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Palmar_erythema.jpg",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Wikimedia Commons contributor",
+    "needs_clinical_review": true
+  },
+  "psoriasis_plaque": {
+    "type": "image",
+    "file": "images/psoriasis_plaque.jpg",
+    "caption": "Plaque psoriasis — well-demarcated, erythematous plaques with silvery scale on the back",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Psoriasis_on_back.jpg",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Wikimedia Commons contributor",
+    "needs_clinical_review": true
+  },
+  "atrial_fibrillation_ecg": {
+    "type": "image",
+    "file": "images/atrial_fibrillation_ecg.jpg",
+    "caption": "12-lead ECG showing atrial fibrillation — irregularly irregular rhythm, absent P waves",
+    "source_url": "https://commons.wikimedia.org/wiki/File:ECG_Atrial_Fibrillation_98_bpm.jpg",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Wikimedia Commons contributor",
+    "needs_clinical_review": true
+  },
+  "xanthelasma": {
+    "type": "image",
+    "file": "images/xanthelasma.jpg",
+    "caption": "Xanthelasma — yellowish cholesterol deposits on the eyelids, associated with hyperlipidaemia",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Xanthelasma_palpebrarum.jpg",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Wikimedia Commons contributor",
+    "needs_clinical_review": true
+  },
+  "third_degree_heart_block_ecg": {
+    "type": "image",
+    "file": "images/third_degree_heart_block_ecg.jpg",
+    "caption": "Rhythm strip showing complete (third-degree) heart block — P waves and QRS complexes dissociated",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rhythm_strip_showing_third_degree_heart_block.jpg",
+    "license": "Public domain",
+    "attribution": "Wikimedia Commons contributor",
+    "needs_clinical_review": true
+  }
+}

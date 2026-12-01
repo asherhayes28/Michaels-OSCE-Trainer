@@ -1,0 +1,128 @@
+{
+  "id": "emergency_paracetamol",
+  "key": "paracetamol",
+  "name": "Paracetamol overdose",
+  "type": "structured",
+  "group": "Psychiatry",
+  "stems": [
+    "A 19-year-old woman (60 kg) comes to ED 1 hour after taking 40 × 500 mg paracetamol tablets (20 g) after an argument. She is alert and nauseated. HR 96, BP 122/74, RR 16, SpO2 99% on room air, T 36.7 °C, GCS 15, BGL 5.6. Assess and manage her using an A–E approach.",
+    "A 42-year-old man (80 kg) is brought in by his sister, who found empty paracetamol packets. He says he took 'a lot' about 14 hours ago. He has vomited three times and has right upper quadrant pain. HR 108, BP 104/66, RR 20, SpO2 97% on room air, T 37.2 °C, GCS 15, BGL 4.4. Assess and manage him using an A–E approach.",
+    "A 23-year-old woman (55 kg) says she took 30 × 665 mg modified-release paracetamol tablets (about 20 g) 3 hours ago. She is drowsy but rousable. HR 102, BP 112/70, RR 18, SpO2 98% on room air, GCS 14, BGL 5.0. Assess and manage her using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is a potentially toxic deliberate overdose",
+        "Call the senior ED doctor",
+        "Call Poisons Information Centre 13 11 26",
+        "Continuous monitoring: ECG, SpO2, BP",
+        "Constant observation because of suicide risk"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Airway patent, talking in full sentences",
+        "Low GCS: think co-ingestant, no oral charcoal"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "Check respiratory rate and SpO2",
+        "Oxygen only if SpO2 below 92%"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "Heart rate, BP, capillary refill",
+        "IV cannula",
+        "Paracetamol level, timed from first ingestion",
+        "Bloods: ALT/LFTs, INR, UEC, VBG with lactate",
+        "12-lead ECG for co-ingestants",
+        "IV fluids if vomiting or hypotensive"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "GCS and pupils",
+        "BGL: hypoglycaemia suggests liver failure",
+        "IV glucose if BGL is low"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Check for RUQ tenderness and jaundice",
+        "Weigh the patient: actual body weight for mg/kg",
+        "Look for self-harm injuries"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Toxic dose: ≥10 g or ≥200 mg/kg, whichever is less",
+        "Activated charcoal 50 g if within 2 h (4 h if ≥30 g or modified-release)",
+        "4-hour level on nomogram: treat if ≥150 mg/L",
+        "Start acetylcysteine if level not back within 8 h",
+        "Acetylcysteine 200 mg/kg over 4 h, then 100 mg/kg over 16 h",
+        "Repeat ALT and paracetamol level near end of infusion"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "Admit under toxicology or medical team for infusion",
+        "Continue acetylcysteine if level ≥10 mg/L or ALT rising",
+        "Liver transplant unit if INR >3 at 48 h or >4.5",
+        "ICU if encephalopathy, acidosis or worsening coagulopathy",
+        "Psychiatric assessment before discharge",
+        "GP follow-up and safety plan"
+      ]
+    }
+  ],
+  "pearls": [
+    "Time zero is the first ingestion. Don't use the nomogram for staggered doses, unknown ingestion time or modified-release tablets: give the full acetylcysteine course instead.",
+    "Don't wait for a level after 8 h. Start acetylcysteine straight away, because it almost always prevents liver injury if given within 8 h.",
+    "If the level is more than double the nomogram line (massive overdose, ≥30 g), double bag 2 to 200 mg/kg over 16 h. If it's triple the line or more, call a toxicologist.",
+    "For repeated supratherapeutic doses, give acetylcysteine if paracetamol is >20 mg/L or ALT is >50 U/L."
+  ],
+  "sources": [
+    {
+      "url": "https://www.mja.com.au/journal/2020/212/4/updated-guidelines-management-paracetamol-poisoning-australia-and-new-zealand",
+      "title": "Updated guidelines for the management of paracetamol poisoning in Australia and New Zealand (MJA)",
+      "quote": "two‐bag acetylcysteine infusion regimen (200 mg/kg over 4 h, then 100 mg/kg over 16 h)"
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/paracetamol",
+      "title": "Management of paracetamol overdose – NSW ACI Emergency Care Institute",
+      "quote": "If the paracetamol level will not be available within 8 hours and the dose exceeds the threshold for toxicity"
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/558526/MJA-Guideline-Summary-management-paracetamol-poisoning.pdf",
+      "title": "MJA 2019 Guideline summary: Updated guidelines for the management of paracetamol poisoning",
+      "quote": "INR greater than 3.0 at 48 hours or greater than 4.5 at any time"
+    },
+    {
+      "url": "https://immunisationcalculator.sahealth.sa.gov.au/PracticeGuidelines/Home/DownloadPDF?FileID=2007&Filename=Management+Paracetamol+Poisoning+Adults+and+Children+Clinical+Guideline+V1.0.pdf&FileType=3&DocumentName=Management+Paracetamol+Poisoning+Adults+and+Children&target=_blank",
+      "title": "SA Health Clinical Guideline CG011: Management of Paracetamol Poisoning – Adults and Children",
+      "quote": "If presenting within 2 hours of ingestion, offer Activated charcoal 50g orally"
+    },
+    {
+      "url": "https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/paracetamol-ingestion",
+      "title": "Paracetamol ingestion – Queensland Paediatric Clinical Guidelines",
+      "quote": "Refer patients with a deliberate overdose for a psychiatric assessment as per local practices."
+    },
+    {
+      "url": "https://pch.health.wa.gov.au/For-health-professionals/Emergency-Department-Guidelines/Poisoning-Paracetamol",
+      "title": "Poisoning – Paracetamol – Perth Children's Hospital ED Guidelines",
+      "quote": "if given within 8 hours of ingestion, is almost 100% effective at preventing liver injury"
+    }
+  ],
+  "version_note": "This checklist follows the Australia and New Zealand paracetamol poisoning guideline (Chiew et al., MJA 2020;212(4), published online December 2019, with the two-bag acetylcysteine regimen). Implementations checked: NSW ACI Emergency Care Institute tool and SA Health CG011 v1.0, with RCH, Queensland and Perth Children's for detail. The Poisons Information Centre call is under Call for help, and psychiatric assessment is under Disposition, so Specific management stays within 6 steps. The 92% oxygen threshold, IV glucose for hypoglycaemia and ECG for co-ingestants are standard A–E practice, not taken from the paracetamol guideline.",
+  "searches": 14,
+  "dropped_citations": []
+}

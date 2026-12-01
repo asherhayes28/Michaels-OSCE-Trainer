@@ -1,0 +1,369 @@
+{
+  "id": "ophthalmology-red-eye-01-618bd8",
+  "domain": "ophthalmology",
+  "station_type": "history",
+  "door_stem": "You are a GP registrar in a general practice clinic. Mr. Andrew Bell, a 34-year-old office worker, presents with a red, gritty left eye for the past 3 days.",
+  "reading_time_sec": 120,
+  "station_time_sec": 600,
+  "hidden_brief": {
+    "patient_facts": [
+      "Redness started in the left eye 3 days ago and spread to the right eye yesterday",
+      "Watery, mucopurulent discharge, worse on waking with eyelids stuck together",
+      "Mild grittiness/foreign body sensation, no significant pain",
+      "Vision is normal, no photophobia, no haloes",
+      "No history of trauma or foreign body contact",
+      "Wears contact lenses occasionally for sport but not in the last week",
+      "Colleague at work had a similar 'pink eye' about a week ago",
+      "No significant past ocular history, no glaucoma or uveitis history",
+      "Not using any eye drops currently, no known allergies",
+      "No systemic symptoms - no fever, no rash, no joint pains, no recent URTI symptoms directly but reports mild sore throat 4 days ago",
+      "Denies severe pain, denies contact lens wear during symptoms, denies UV/welding exposure",
+      "Wants to know if he needs antibiotics and whether he should stay off work"
+    ],
+    "examiner_notes": "If the candidate has not asked about photophobia, visual acuity change, pain severity, contact lens use, or discharge character by 3 minutes in, examiner may prompt: 'Is there anything else you'd want to know about the eye symptoms?' During the differential discussion, if candidate only names one diagnosis, examiner should ask 'What else could cause a red eye?' and 'How would you distinguish these clinically?'"
+  },
+  "checklist": [
+    {
+      "id": "t1-intro",
+      "task": "Task 1 - Focused History",
+      "section": "Introduction",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-intro-1",
+          "item": "Introduces self by name and role",
+          "detection": "Candidate states their name and role (e.g. 'I'm [name], one of the GP registrars') at the start of the consultation",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t1-intro-2",
+          "item": "States purpose of consultation before starting history",
+          "detection": "Candidate explicitly says something like 'I understand you're here about your eye, is that right?' or otherwise states the purpose before jumping into questions",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-intro-3",
+          "item": "Uses an open opening question",
+          "detection": "Candidate asks an open question such as 'Can you tell me more about what's been going on with your eye?'",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-hopc",
+      "task": "Task 1 - Focused History",
+      "section": "History of Presenting Complaint",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-hopc-1",
+          "item": "Asks about onset and laterality/spread",
+          "detection": "Candidate asks when symptoms started and whether one or both eyes are affected, or asks if it has spread from one eye to the other",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-hopc-2",
+          "item": "Characterises the discharge",
+          "detection": "Candidate asks about the nature of discharge - watery, mucopurulent/sticky, or asks about eyelids sticking together on waking",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-hopc-3",
+          "item": "Asks about pain severity and character",
+          "detection": "Candidate asks specifically about degree/severity of pain, distinguishing from mild grittiness versus severe pain",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t1-hopc-4",
+          "item": "Asks about photophobia",
+          "detection": "Candidate directly asks whether light bothers or hurts the eye (photophobia)",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t1-hopc-5",
+          "item": "Asks about visual acuity/change in vision",
+          "detection": "Candidate asks whether vision has changed, become blurry, or is affected",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t1-hopc-6",
+          "item": "Asks about itch",
+          "detection": "Candidate asks whether the eye is itchy",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-hopc-7",
+          "item": "Asks about foreign body sensation/gritty feeling",
+          "detection": "Candidate asks about a gritty or foreign body sensation in the eye",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-redflags",
+      "task": "Task 1 - Focused History",
+      "section": "Red Flags and Risk Factors",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-rf-1",
+          "item": "Asks about contact lens use",
+          "detection": "Candidate asks whether the patient wears contact lenses and recent usage pattern",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t1-rf-2",
+          "item": "Asks about trauma or foreign body/chemical exposure",
+          "detection": "Candidate asks about recent trauma, foreign body, or chemical/UV/welding exposure to the eye",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-rf-3",
+          "item": "Asks about sick contacts/exposure to conjunctivitis",
+          "detection": "Candidate asks whether anyone around the patient (family, colleagues) has had a similar red or pink eye",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-rf-4",
+          "item": "Asks about recent upper respiratory tract infection symptoms",
+          "detection": "Candidate asks about recent cold, sore throat, or URTI symptoms",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-rf-5",
+          "item": "Asks about haloes around lights or nausea/vomiting (angle closure red flags)",
+          "detection": "Candidate asks about haloes around lights, or nausea/vomiting associated with the eye symptom",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-rf-6",
+          "item": "Asks about systemic symptoms - fever, rash, joint pains",
+          "detection": "Candidate asks about associated fever, skin rash, or joint pain/systemic symptoms",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-rf-7",
+          "item": "Asks about past ocular history including glaucoma or uveitis",
+          "detection": "Candidate asks about any previous eye conditions, surgeries, or history of glaucoma/uveitis",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-rf-8",
+          "item": "Asks about current eye medications/drops and allergies",
+          "detection": "Candidate asks what eye drops or medications the patient is currently using and about allergies",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-ice",
+      "task": "Task 1 - Focused History",
+      "section": "ICE and Social/Occupational Context",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-ice-1",
+          "item": "Elicits patient's ideas/concerns about the cause",
+          "detection": "Candidate asks the patient what they think might be causing this or what they are concerned it could be",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-ice-2",
+          "item": "Elicits patient's expectations, including concern about work/contagion",
+          "detection": "Candidate asks what the patient is hoping for from today's visit, or directly addresses the patient's question about returning to work or contagiousness",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-ice-3",
+          "item": "Asks about occupation/screen use relevant to eye strain or exposure",
+          "detection": "Candidate asks about the patient's occupation or work environment as it relates to the eyes",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t2-ddx",
+      "task": "Task 2 - Differential Diagnosis",
+      "section": "Differentials with Justification",
+      "domain": "problem_formation",
+      "items": [
+        {
+          "id": "t2-ddx-1",
+          "item": "Names viral conjunctivitis as leading/likely diagnosis with justification",
+          "detection": "Candidate states viral conjunctivitis as a differential and justifies it using features such as bilateral spread, watery/mucoid discharge, contact with a similar case, recent URTI symptoms",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t2-ddx-2",
+          "item": "Names bacterial conjunctivitis as a differential with justification",
+          "detection": "Candidate mentions bacterial conjunctivitis and distinguishes it using purulent/sticky discharge or eyelids stuck together, contrasting with viral cause",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-ddx-3",
+          "item": "Names allergic conjunctivitis as a differential with justification",
+          "detection": "Candidate mentions allergic conjunctivitis and justifies/excludes it based on presence or absence of itch and bilateral symmetric onset",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-ddx-4",
+          "item": "Considers and appropriately excludes a sight-threatening cause (e.g. keratitis, acute angle closure glaucoma, uveitis, scleritis)",
+          "detection": "Candidate mentions at least one sight-threatening differential (keratitis/angle closure glaucoma/uveitis/scleritis) and explains why it is less likely given absence of severe pain, photophobia, visual loss, or haloes",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t2-ddx-5",
+          "item": "Mentions subconjunctival haemorrhage or dry eye as a minor alternative differential",
+          "detection": "Candidate mentions subconjunctival haemorrhage or dry eye disease as an additional less likely differential",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t3-explain",
+      "task": "Task 3 - Counselling and Management",
+      "section": "Explaining the Diagnosis",
+      "domain": "communication",
+      "items": []
+    },
+    {
+      "id": "t3-mx-diagnosis",
+      "task": "Task 3 - Counselling and Management",
+      "section": "Explaining the Diagnosis",
+      "domain": "problem_formation",
+      "items": [
+        {
+          "id": "t3-dx-1",
+          "item": "Clearly names the working diagnosis of viral conjunctivitis in plain language",
+          "detection": "Candidate tells the patient they most likely have viral conjunctivitis, using understandable terms such as 'a viral eye infection'",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-dx-2",
+          "item": "Explains why antibiotics are not needed for a viral cause",
+          "detection": "Candidate explains that antibiotics will not help because the cause is viral, not bacterial",
+          "weight": 1,
+          "critical": true
+        }
+      ]
+    },
+    {
+      "id": "t3-mx-plan",
+      "task": "Task 3 - Counselling and Management",
+      "section": "Management Plan",
+      "domain": "management",
+      "items": [
+        {
+          "id": "t3-mx-1",
+          "item": "Advises supportive care measures",
+          "detection": "Candidate recommends supportive measures such as cool compresses, lubricating eye drops, and avoiding rubbing the eyes",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-mx-2",
+          "item": "Advises on hygiene measures to reduce spread",
+          "detection": "Candidate advises frequent hand washing, avoiding sharing towels/pillows, and not touching or rubbing the eyes to reduce transmission",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-mx-3",
+          "item": "Advises stopping contact lens use until resolved",
+          "detection": "Candidate advises the patient to avoid wearing contact lenses until the eye has fully settled",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-mx-4",
+          "item": "Gives expected timeframe for resolution",
+          "detection": "Candidate tells the patient that symptoms typically resolve within 1-2 weeks without specific treatment",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-mx-5",
+          "item": "Addresses work/contagion question directly with clear advice",
+          "detection": "Candidate directly answers the patient's question about work, advising that the condition is contagious and suggesting staying away from close contact work or high-hygiene-risk settings until discharge settles, or advising good hygiene if returning to work",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t3-mx-6",
+          "item": "Safety-nets by advising return if red flag symptoms develop",
+          "detection": "Candidate explicitly tells the patient to seek urgent review if they develop worsening pain, photophobia, reduced vision, or symptoms not improving as expected",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t3-mx-7",
+          "item": "Arranges appropriate follow-up",
+          "detection": "Candidate arranges or offers a follow-up review or advises to return to GP if not improving in an expected timeframe (e.g. 1-2 weeks)",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-mx-8",
+          "item": "Checks patient understanding and summarises the plan before closing",
+          "detection": "Candidate asks the patient if they have understood or have any questions, and/or provides a brief summary of the plan before ending the consultation",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    }
+  ],
+  "persona": "34-year-old man, mildly anxious about vision, gives clear but somewhat minimising answers unless prompted; works long hours at a computer; will ask directly whether he can still go to work and whether it's contagious.",
+  "discipline": "primary_care",
+  "exam_domains": [
+    "management",
+    "problem_formation",
+    "history_taking"
+  ],
+  "tasks": [
+    {
+      "label": "Take a focused history from Andrew about his red eye",
+      "recommended_minutes": 5
+    },
+    {
+      "label": "Outline your differential diagnoses to the examiner with brief justification",
+      "recommended_minutes": 2
+    },
+    {
+      "label": "Explain your most likely diagnosis to Andrew and counsel him on management, including safety-netting",
+      "recommended_minutes": 3
+    }
+  ],
+  "media": [
+    {
+      "id": "vault_conjunctivitis",
+      "reveal_condition": "Reveal when the candidate examines the eye (inspects the conjunctiva/sclera) for redness, discharge, or asks about the appearance of the eye."
+    }
+  ]
+}

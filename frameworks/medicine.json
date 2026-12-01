@@ -1,0 +1,1832 @@
+{
+  "group": "Medicine",
+  "cards": [
+    {
+      "id": "delirium--00-4at-items",
+      "group": "Medicine",
+      "cluster": "Delirium: 4AT screening and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "4AT: what are the four items, and how is each one scored?",
+      "items": [
+        {
+          "short": "Alertness",
+          "detail": "Observe; if asleep, try to wake with speech or gentle touch. Normal = 0. Mild sleepiness for <10 seconds after waking, then normal = 0. Clearly abnormal (drowsy or agitated) = 4.",
+          "accept": [
+            "Level of alertness",
+            "Arousal",
+            "Drowsy or agitated"
+          ]
+        },
+        {
+          "short": "AMT4",
+          "detail": "Age, date of birth, place (name of the hospital), current year. No mistakes = 0. One mistake = 1. Two or more mistakes, or untestable = 2.",
+          "accept": [
+            "Abbreviated Mental Test 4",
+            "Orientation questions",
+            "Age, DOB, place, year"
+          ]
+        },
+        {
+          "short": "Attention: months of the year backwards",
+          "detail": "7 or more months correct = 0. Starts but gets fewer than 7, or refuses to start = 1. Untestable (cannot start because unwell, drowsy or inattentive) = 2.",
+          "accept": [
+            "Months backwards",
+            "Attention test",
+            "Months of year backwards from December"
+          ]
+        },
+        {
+          "short": "Acute change or fluctuating course",
+          "detail": "Significant change or fluctuation in alertness, cognition or other mental function (e.g. paranoia, hallucinations) arising over the last 2 weeks and still evident in the last 24 hours. No = 0, Yes = 4.",
+          "accept": [
+            "Acute change",
+            "Fluctuation",
+            "Acute onset or fluctuating course"
+          ]
+        }
+      ],
+      "explanation": "Two items score 0 or 4 (alertness, acute change) and two score 0, 1 or 2 (AMT4, months backwards). Total is 0–12. Abnormal alertness or an acute change on its own makes the screen positive.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/6fa6d775-c9ab-4771-b1e9-d78b4333af0c/FINAL+4AT+Assessment+for+Delirium.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-6fa6d775-c9ab-4771-b1e9-d78b4333af0c-nKK9IQ-",
+          "title": "SA Health – 4AT Screening for Delirium & Cognitive Impairment (MR-4AT)",
+          "quote": "Starts but scores < 7 months / refuses to start 1"
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Corp/Documents/Health-for/Infectious-disease/COVID19/COVID19-Management-of-acute-behavioural-disturbance.pdf",
+          "title": "WA Health – Guideline for management of acute behavioural disturbance (4AT appendix)",
+          "quote": "A score of 1-3 suggests cognitive impairment and more detailed cognitive testing and informant history-taking are required."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/clinical-care-standards/delirium",
+          "title": "ACSQHC – Delirium Clinical Care Standard",
+          "quote": "age ≥65 years (≥45 years for Aboriginal and Torres Strait Islander people)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/standards/clinical-care-standards/delirium-clinical-care-standard/information-clinicians-delirium-clinical-care-standard",
+          "title": "ACSQHC – Information for clinicians, Delirium Clinical Care Standard",
+          "quote": "a positive score on a screening tool is not a diagnosis"
+        }
+      ],
+      "reviewed": false,
+      "framework": "delirium",
+      "stage": 0,
+      "source_checked": true
+    },
+    {
+      "id": "delirium--01-4at-score-bands",
+      "group": "Medicine",
+      "cluster": "Delirium: 4AT screening and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "4AT: what do the score bands mean, and what do you do with each?",
+      "items": [
+        {
+          "short": "4 or more: possible delirium",
+          "detail": "Possible delirium ± cognitive impairment. Suggests delirium but is not diagnostic: a more detailed mental state assessment may be needed to make the diagnosis.",
+          "accept": [
+            "≥4 = delirium likely",
+            "Score 4+ positive for delirium"
+          ]
+        },
+        {
+          "short": "1–3: possible cognitive impairment",
+          "detail": "Needs more detailed cognitive testing and an informant history.",
+          "accept": [
+            "1 to 3 = cognitive impairment",
+            "Possible dementia or cognitive impairment"
+          ]
+        },
+        {
+          "short": "0: delirium or severe impairment unlikely",
+          "detail": "Delirium is still possible if the information for item 4 (acute change) is incomplete. A score of 0 does not definitely exclude delirium or cognitive impairment.",
+          "accept": [
+            "Zero = unlikely",
+            "Score 0 negative"
+          ]
+        },
+        {
+          "short": "Positive screen is a prompt, not a diagnosis",
+          "detail": "ACSQHC: a positive score should prompt further assessment, early intervention and early involvement of the family.",
+          "accept": [
+            "Screening tool not diagnostic",
+            "Positive 4AT needs medical review"
+          ]
+        },
+        {
+          "short": "Re-screen when things change",
+          "detail": "SA Health: use at first contact, then re-screen if new behaviour or cognitive problems appear or change significantly.",
+          "accept": [
+            "Repeat 4AT",
+            "Serial screening"
+          ]
+        }
+      ],
+      "explanation": "4+ = possible delirium, 1–3 = possible cognitive impairment, 0 = unlikely. A 4AT screens and does not diagnose, and a 0 does not rule delirium out.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/6fa6d775-c9ab-4771-b1e9-d78b4333af0c/FINAL+4AT+Assessment+for+Delirium.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-6fa6d775-c9ab-4771-b1e9-d78b4333af0c-nKK9IQ-",
+          "title": "SA Health – 4AT Screening for Delirium & Cognitive Impairment (MR-4AT)",
+          "quote": "Starts but scores < 7 months / refuses to start 1"
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Corp/Documents/Health-for/Infectious-disease/COVID19/COVID19-Management-of-acute-behavioural-disturbance.pdf",
+          "title": "WA Health – Guideline for management of acute behavioural disturbance (4AT appendix)",
+          "quote": "A score of 1-3 suggests cognitive impairment and more detailed cognitive testing and informant history-taking are required."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/clinical-care-standards/delirium",
+          "title": "ACSQHC – Delirium Clinical Care Standard",
+          "quote": "age ≥65 years (≥45 years for Aboriginal and Torres Strait Islander people)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/standards/clinical-care-standards/delirium-clinical-care-standard/information-clinicians-delirium-clinical-care-standard",
+          "title": "ACSQHC – Information for clinicians, Delirium Clinical Care Standard",
+          "quote": "a positive score on a screening tool is not a diagnosis"
+        }
+      ],
+      "reviewed": false,
+      "framework": "delirium",
+      "stage": 1,
+      "source_checked": true
+    },
+    {
+      "id": "delirium--02-who-to-screen",
+      "group": "Medicine",
+      "cluster": "Delirium: 4AT screening and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Delirium Clinical Care Standard (ACSQHC 2021): who should be screened, and when? Name the key risk factors.",
+      "items": [
+        {
+          "short": "Age 65 or over",
+          "detail": "Age ≥65 years, or ≥45 years for Aboriginal and Torres Strait Islander people.",
+          "accept": [
+            "Older than 65",
+            "45+ if Indigenous"
+          ]
+        },
+        {
+          "short": "Known cognitive impairment or dementia",
+          "detail": "If the patient has known impairment, get a current score as a baseline.",
+          "accept": [
+            "Dementia",
+            "Pre-existing cognitive impairment"
+          ]
+        },
+        {
+          "short": "Previous delirium",
+          "detail": "Any previous diagnosis of delirium.",
+          "accept": [
+            "History of delirium"
+          ]
+        },
+        {
+          "short": "Severe medical illness",
+          "detail": "A clinical condition that is deteriorating or at risk of deteriorating.",
+          "accept": [
+            "Severely unwell",
+            "At risk of deterioration"
+          ]
+        },
+        {
+          "short": "Current hip fracture",
+          "detail": "Any patient with a current hip fracture.",
+          "accept": [
+            "Fractured neck of femur",
+            "NOF fracture"
+          ]
+        },
+        {
+          "short": "Timing: on presentation or within 24 hours",
+          "detail": "Assess delirium risk in the pre-admission clinic or within 24 hours of presentation. Screen at-risk patients for cognitive impairment with a validated tool such as the 4AT.",
+          "accept": [
+            "Within 24 h of admission",
+            "Pre-admission clinic"
+          ]
+        },
+        {
+          "short": "Acute change during the stay: assess promptly",
+          "detail": "Patients with cognitive impairment on presentation, or an acute change in behaviour or cognition in hospital, need prompt assessment with a validated tool (e.g. 4AT, CAM).",
+          "accept": [
+            "New confusion in hospital",
+            "QS4 assessment"
+          ]
+        },
+        {
+          "short": "Planned admission: discuss the risk",
+          "detail": "Before a planned procedure, assess the delirium risk and discuss it with the patient and carer to inform decision-making and consent.",
+          "accept": [
+            "Informed consent about delirium risk",
+            "Pre-op counselling"
+          ]
+        }
+      ],
+      "explanation": "Key risk factors: age ≥65 (≥45 if Aboriginal or Torres Strait Islander), known cognitive impairment or dementia, previous delirium, severe illness, current hip fracture. Any one of these means screening within 24 hours.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/6fa6d775-c9ab-4771-b1e9-d78b4333af0c/FINAL+4AT+Assessment+for+Delirium.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-6fa6d775-c9ab-4771-b1e9-d78b4333af0c-nKK9IQ-",
+          "title": "SA Health – 4AT Screening for Delirium & Cognitive Impairment (MR-4AT)",
+          "quote": "Starts but scores < 7 months / refuses to start 1"
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Corp/Documents/Health-for/Infectious-disease/COVID19/COVID19-Management-of-acute-behavioural-disturbance.pdf",
+          "title": "WA Health – Guideline for management of acute behavioural disturbance (4AT appendix)",
+          "quote": "A score of 1-3 suggests cognitive impairment and more detailed cognitive testing and informant history-taking are required."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/clinical-care-standards/delirium",
+          "title": "ACSQHC – Delirium Clinical Care Standard",
+          "quote": "age ≥65 years (≥45 years for Aboriginal and Torres Strait Islander people)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/standards/clinical-care-standards/delirium-clinical-care-standard/information-clinicians-delirium-clinical-care-standard",
+          "title": "ACSQHC – Information for clinicians, Delirium Clinical Care Standard",
+          "quote": "a positive score on a screening tool is not a diagnosis"
+        }
+      ],
+      "reviewed": false,
+      "framework": "delirium",
+      "stage": 2,
+      "source_checked": true
+    },
+    {
+      "id": "delirium--03-causes-workup",
+      "group": "Medicine",
+      "cluster": "Delirium: 4AT screening and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Delirium: which common causes do you look for, and what does the comprehensive assessment involve (ACSQHC Quality Statement 5)?",
+      "items": [
+        {
+          "short": "Infection",
+          "detail": "E.g. urinary tract infection, aspiration pneumonia, wound infection.",
+          "accept": [
+            "Sepsis",
+            "UTI",
+            "Pneumonia",
+            "Pus"
+          ]
+        },
+        {
+          "short": "Medicines",
+          "detail": "Full medication history, including recent changes and adverse reactions. Adjust medicines known to contribute, e.g. anticholinergic medicines or benzodiazepines. Consider alcohol or benzodiazepine use.",
+          "accept": [
+            "Drugs",
+            "Pills",
+            "Anticholinergics",
+            "Polypharmacy"
+          ]
+        },
+        {
+          "short": "Pain",
+          "detail": "Assess pain regularly and manage it effectively.",
+          "accept": [
+            "Uncontrolled pain"
+          ]
+        },
+        {
+          "short": "Constipation or urinary retention",
+          "detail": "Check and regulate bladder and bowel function.",
+          "accept": [
+            "Pee and poo",
+            "Bladder and bowel"
+          ]
+        },
+        {
+          "short": "Dehydration and malnutrition",
+          "detail": "Assess hydration and nutritional status.",
+          "accept": [
+            "Hydration",
+            "Nutrition",
+            "Fluids"
+          ]
+        },
+        {
+          "short": "Electrolytes, glucose and hypoxia",
+          "detail": "Abnormal sodium, potassium or glucose; hypoxia, including after surgery or anaesthesia.",
+          "accept": [
+            "Metabolic",
+            "Hyponatraemia",
+            "Hypoglycaemia",
+            "Hypoxia"
+          ]
+        },
+        {
+          "short": "Environment and devices",
+          "detail": "Physical restraint, indwelling catheter, multiple bed moves, surgery, visual or hearing impairment.",
+          "accept": [
+            "Catheter",
+            "Restraints",
+            "Ward moves",
+            "Sensory impairment"
+          ]
+        },
+        {
+          "short": "History, examination and investigations",
+          "detail": "Medical and social history plus a physical examination. Investigations guided by these, e.g. blood and urine tests, chest X-ray. Get collateral from family and a summary from the GP.",
+          "accept": [
+            "Comprehensive assessment",
+            "Septic screen",
+            "Collateral history"
+          ]
+        },
+        {
+          "short": "Multidisciplinary input",
+          "detail": "Consult relevant clinicians, e.g. geriatrician, psychiatrist, dietitian; telehealth in rural settings. Treat the cause once it is identified.",
+          "accept": [
+            "Geriatrics referral",
+            "MDT"
+          ]
+        }
+      ],
+      "explanation": "Causes are often more than one. Mnemonics: PINCH ME (Pain, Infection, Nutrition, Constipation, Hydration, Medication) or the 5 Ps (Pee, Poo, Pain, Pills, Pus). Treat the cause, because that is the treatment for delirium.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/6fa6d775-c9ab-4771-b1e9-d78b4333af0c/FINAL+4AT+Assessment+for+Delirium.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-6fa6d775-c9ab-4771-b1e9-d78b4333af0c-nKK9IQ-",
+          "title": "SA Health – 4AT Screening for Delirium & Cognitive Impairment (MR-4AT)",
+          "quote": "Starts but scores < 7 months / refuses to start 1"
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Corp/Documents/Health-for/Infectious-disease/COVID19/COVID19-Management-of-acute-behavioural-disturbance.pdf",
+          "title": "WA Health – Guideline for management of acute behavioural disturbance (4AT appendix)",
+          "quote": "A score of 1-3 suggests cognitive impairment and more detailed cognitive testing and informant history-taking are required."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/clinical-care-standards/delirium",
+          "title": "ACSQHC – Delirium Clinical Care Standard",
+          "quote": "age ≥65 years (≥45 years for Aboriginal and Torres Strait Islander people)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/standards/clinical-care-standards/delirium-clinical-care-standard/information-clinicians-delirium-clinical-care-standard",
+          "title": "ACSQHC – Information for clinicians, Delirium Clinical Care Standard",
+          "quote": "a positive score on a screening tool is not a diagnosis"
+        }
+      ],
+      "reviewed": false,
+      "framework": "delirium",
+      "stage": 3,
+      "source_checked": true
+    },
+    {
+      "id": "delirium--04-non-drug-prevention",
+      "group": "Medicine",
+      "cluster": "Delirium: 4AT screening and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Delirium Clinical Care Standard: which non-drug interventions prevent and manage delirium (Quality Statement 2)?",
+      "items": [
+        {
+          "short": "Mobilise early and often",
+          "detail": "Mobilisation activities at least once or twice daily, and mobilise early after a procedure. Sit out of bed for meals.",
+          "accept": [
+            "Early mobilisation",
+            "Sit out for meals"
+          ]
+        },
+        {
+          "short": "Glasses and hearing aids",
+          "detail": "Help patients who usually wear hearing or visual aids, and make sure the aids work.",
+          "accept": [
+            "Sensory aids",
+            "Vision and hearing"
+          ]
+        },
+        {
+          "short": "Hydration and nutrition",
+          "detail": "Keep hydration and nutrition optimal, help as needed, and check dentures are in place. Refer to a dietitian if at risk of malnutrition.",
+          "accept": [
+            "Fluids and food",
+            "Dentures"
+          ]
+        },
+        {
+          "short": "Bladder and bowel care",
+          "detail": "Regulate bladder and bowel function.",
+          "accept": [
+            "Avoid constipation and retention"
+          ]
+        },
+        {
+          "short": "Reorientate and reassure",
+          "detail": "Reorientate and reassure regularly. Clock and calendar available (could be a familiar one from home). Lighting appropriate to the time of day.",
+          "accept": [
+            "Orientation",
+            "Clock and calendar"
+          ]
+        },
+        {
+          "short": "Avoid ward moves",
+          "detail": "Avoid moving the person within and between wards.",
+          "accept": [
+            "Minimise bed moves"
+          ]
+        },
+        {
+          "short": "Cognitive stimulation",
+          "detail": "Activities that help cognition, e.g. reminiscence.",
+          "accept": [
+            "Reminiscence",
+            "Stimulating activities"
+          ]
+        },
+        {
+          "short": "Sleep without drugs, quiet environment",
+          "detail": "Non-drug sleep measures, e.g. relaxation techniques or earplugs in ICU. Keep the environment quiet.",
+          "accept": [
+            "Sleep hygiene",
+            "Reduce noise"
+          ]
+        },
+        {
+          "short": "Treat pain and hypoxia",
+          "detail": "Assess pain regularly and provide pain relief. Give oxygen where appropriate.",
+          "accept": [
+            "Analgesia",
+            "Oxygen therapy"
+          ]
+        },
+        {
+          "short": "Medication review and reconciliation",
+          "detail": "Review medicines that raise delirium risk and stop them if appropriate. Reconcile medicines before any transfer of care.",
+          "accept": [
+            "Med rec",
+            "Deprescribe"
+          ]
+        },
+        {
+          "short": "Monitor at least daily",
+          "detail": "Monitor at least daily for changes in cognition, behaviour and clinical deterioration. Risk is higher after surgery.",
+          "accept": [
+            "Daily cognitive monitoring",
+            "Regular review"
+          ]
+        }
+      ],
+      "explanation": "Use these together as a bundle, because evidence is stronger for multicomponent than single interventions. The same bundle is the management once delirium develops.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/6fa6d775-c9ab-4771-b1e9-d78b4333af0c/FINAL+4AT+Assessment+for+Delirium.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-6fa6d775-c9ab-4771-b1e9-d78b4333af0c-nKK9IQ-",
+          "title": "SA Health – 4AT Screening for Delirium & Cognitive Impairment (MR-4AT)",
+          "quote": "Starts but scores < 7 months / refuses to start 1"
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Corp/Documents/Health-for/Infectious-disease/COVID19/COVID19-Management-of-acute-behavioural-disturbance.pdf",
+          "title": "WA Health – Guideline for management of acute behavioural disturbance (4AT appendix)",
+          "quote": "A score of 1-3 suggests cognitive impairment and more detailed cognitive testing and informant history-taking are required."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/clinical-care-standards/delirium",
+          "title": "ACSQHC – Delirium Clinical Care Standard",
+          "quote": "age ≥65 years (≥45 years for Aboriginal and Torres Strait Islander people)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/standards/clinical-care-standards/delirium-clinical-care-standard/information-clinicians-delirium-clinical-care-standard",
+          "title": "ACSQHC – Information for clinicians, Delirium Clinical Care Standard",
+          "quote": "a positive score on a screening tool is not a diagnosis"
+        }
+      ],
+      "reviewed": false,
+      "framework": "delirium",
+      "stage": 4,
+      "source_checked": true
+    },
+    {
+      "id": "delirium--05-antipsychotics",
+      "group": "Medicine",
+      "cluster": "Delirium: 4AT screening and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Delirium Clinical Care Standard (Quality Statement 7): when should you, and should you not, use antipsychotics in delirium, and what do you do first?",
+      "items": [
+        {
+          "short": "Not recommended to treat delirium",
+          "detail": "Routine antipsychotics are not supported: they do not treat the underlying cause and can cause serious harm. Examples named: quetiapine, olanzapine, risperidone.",
+          "accept": [
+            "No routine antipsychotics",
+            "Antipsychotics don't treat delirium"
+          ]
+        },
+        {
+          "short": "First: look for a cause of distress",
+          "detail": "Comprehensive assessment with a medication review. Address pain, discomfort or noise.",
+          "accept": [
+            "Look for a cause of agitation",
+            "Treat pain or retention first"
+          ]
+        },
+        {
+          "short": "De-escalate with non-drug strategies",
+          "detail": "Introduce yourself and use their title. Talk slowly and calmly, don't disagree, listen, show empathy, acknowledge their fear, distract.",
+          "accept": [
+            "Verbal de-escalation",
+            "Calm communication"
+          ]
+        },
+        {
+          "short": "Avoid physical restraints",
+          "detail": "Restraints can increase agitation, prolong delirium and increase the risk of injury.",
+          "accept": [
+            "No restraints",
+            "Avoid mechanical restraint"
+          ]
+        },
+        {
+          "short": "Only if imminent risk of harm",
+          "detail": "Short-term use may be considered only when non-drug strategies have failed and there is imminent risk of the patient harming themselves or others.",
+          "accept": [
+            "Last resort",
+            "Risk to self or others"
+          ]
+        },
+        {
+          "short": "Weigh harms and discuss with family",
+          "detail": "Weigh harms against benefits. Whenever possible, discuss with the patient and family or carer. If given in an emergency, tell them afterwards.",
+          "accept": [
+            "Informed consent",
+            "Discuss with person responsible"
+          ]
+        },
+        {
+          "short": "Lowest dose, shortest time",
+          "detail": "ACSQHC 2020 review: single dose or up to 1 week for delirium. Oral options listed: haloperidol 0.5 mg, risperidone 0.5 mg, olanzapine 2.5 mg; half doses may suit frail elderly.",
+          "accept": [
+            "Low dose short course",
+            "Start low"
+          ]
+        },
+        {
+          "short": "Don't let it continue after discharge",
+          "detail": "Make sure discharge communication is accurate so acutely used antipsychotics are not continued by accident. Longer-term use carries greater harm.",
+          "accept": [
+            "Stop before discharge",
+            "Communicate cessation to GP"
+          ]
+        }
+      ],
+      "explanation": "Manage behaviour without drugs first. An antipsychotic is a short-term last resort only for imminent risk of harm, and never a treatment for delirium itself.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/6fa6d775-c9ab-4771-b1e9-d78b4333af0c/FINAL+4AT+Assessment+for+Delirium.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-6fa6d775-c9ab-4771-b1e9-d78b4333af0c-nKK9IQ-",
+          "title": "SA Health – 4AT Screening for Delirium & Cognitive Impairment (MR-4AT)",
+          "quote": "Starts but scores < 7 months / refuses to start 1"
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Corp/Documents/Health-for/Infectious-disease/COVID19/COVID19-Management-of-acute-behavioural-disturbance.pdf",
+          "title": "WA Health – Guideline for management of acute behavioural disturbance (4AT appendix)",
+          "quote": "A score of 1-3 suggests cognitive impairment and more detailed cognitive testing and informant history-taking are required."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/clinical-care-standards/delirium",
+          "title": "ACSQHC – Delirium Clinical Care Standard",
+          "quote": "age ≥65 years (≥45 years for Aboriginal and Torres Strait Islander people)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/standards/clinical-care-standards/delirium-clinical-care-standard/information-clinicians-delirium-clinical-care-standard",
+          "title": "ACSQHC – Information for clinicians, Delirium Clinical Care Standard",
+          "quote": "a positive score on a screening tool is not a diagnosis"
+        }
+      ],
+      "reviewed": false,
+      "framework": "delirium",
+      "stage": 5,
+      "source_checked": true
+    },
+    {
+      "id": "delirium--06-family-carers",
+      "group": "Medicine",
+      "cluster": "Delirium: 4AT screening and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Delirium Clinical Care Standard: how do you involve family and carers (Quality Statements 2–4 and 8)?",
+      "items": [
+        {
+          "short": "Collateral history of recent change",
+          "detail": "Ask the family or carer about recent changes in thinking or behaviour, e.g. more confused or agitated, or quieter, sleepier or less communicative than usual.",
+          "accept": [
+            "Informant history",
+            "Ask family about baseline"
+          ]
+        },
+        {
+          "short": "Build the prevention plan together",
+          "detail": "Make the delirium prevention plan in partnership with the patient and family, as part of comprehensive care.",
+          "accept": [
+            "Shared care planning"
+          ]
+        },
+        {
+          "short": "Family helps orient and reassure",
+          "detail": "Encourage family to orient and reassure the patient and remind them to eat and drink.",
+          "accept": [
+            "Familiar faces",
+            "Family reorientation"
+          ]
+        },
+        {
+          "short": "Ask them to report changes",
+          "detail": "Ask the family to alert the team to any change in mental or physical condition. They should have ways to escalate directly.",
+          "accept": [
+            "Family escalation",
+            "Report changes to staff"
+          ]
+        },
+        {
+          "short": "Explain delirium early and clearly",
+          "detail": "Educate about delirium before it happens to reduce distress. Give understandable information, with an interpreter if needed.",
+          "accept": [
+            "Patient and carer education",
+            "Explain the diagnosis"
+          ]
+        },
+        {
+          "short": "Support and flexible visiting",
+          "detail": "Delirium is frightening and isolating. Be gentle, support them through it, and offer flexible visiting.",
+          "accept": [
+            "Emotional support",
+            "Open visiting"
+          ]
+        },
+        {
+          "short": "Discharge plan with family and GP",
+          "detail": "Before discharge, make an individualised care plan with the patient and carer, developed with the GP, and give them information about delirium.",
+          "accept": [
+            "Transition of care",
+            "GP handover"
+          ]
+        }
+      ],
+      "explanation": "Family are your best source of the baseline and the acute change (4AT item 4). They are also partners in prevention and should be told early, including about any antipsychotic use.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/6fa6d775-c9ab-4771-b1e9-d78b4333af0c/FINAL+4AT+Assessment+for+Delirium.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-6fa6d775-c9ab-4771-b1e9-d78b4333af0c-nKK9IQ-",
+          "title": "SA Health – 4AT Screening for Delirium & Cognitive Impairment (MR-4AT)",
+          "quote": "Starts but scores < 7 months / refuses to start 1"
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Corp/Documents/Health-for/Infectious-disease/COVID19/COVID19-Management-of-acute-behavioural-disturbance.pdf",
+          "title": "WA Health – Guideline for management of acute behavioural disturbance (4AT appendix)",
+          "quote": "A score of 1-3 suggests cognitive impairment and more detailed cognitive testing and informant history-taking are required."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/clinical-care-standards/delirium",
+          "title": "ACSQHC – Delirium Clinical Care Standard",
+          "quote": "age ≥65 years (≥45 years for Aboriginal and Torres Strait Islander people)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/standards/clinical-care-standards/delirium-clinical-care-standard/information-clinicians-delirium-clinical-care-standard",
+          "title": "ACSQHC – Information for clinicians, Delirium Clinical Care Standard",
+          "quote": "a positive score on a screening tool is not a diagnosis"
+        }
+      ],
+      "reviewed": false,
+      "framework": "delirium",
+      "stage": 6,
+      "source_checked": true
+    },
+    {
+      "id": "delirium--07-traps-standard",
+      "group": "Medicine",
+      "cluster": "Delirium: 4AT screening and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Delirium (4AT and ACSQHC standard): what are the common traps and extras examiners ask about?",
+      "items": [
+        {
+          "short": "Hypoactive delirium is often missed",
+          "detail": "More common in older people, often missed, and has a worse prognosis, including worse long-term cognition when it lasts longer.",
+          "accept": [
+            "Quiet delirium",
+            "Hypoactive subtype"
+          ]
+        },
+        {
+          "short": "Subtypes: hyper, hypo, mixed",
+          "detail": "Agitated and restless (hyperactive), quiet and withdrawn (hypoactive), or moving between the two (mixed).",
+          "accept": [
+            "Three subtypes"
+          ]
+        },
+        {
+          "short": "Missed in dementia and frailty",
+          "detail": "Delirium is less likely to be recognised in frailty or dementia. Some fluctuation can happen in dementia, but marked fluctuation usually means delirium.",
+          "accept": [
+            "Delirium superimposed on dementia"
+          ]
+        },
+        {
+          "short": "Medical emergency",
+          "detail": "Acute disturbance of consciousness, attention, cognition and perception developing over hours to days and fluctuating. Usually reversible if the cause is treated.",
+          "accept": [
+            "Treat urgently",
+            "Acute onset, fluctuating"
+          ]
+        },
+        {
+          "short": "4AT of 0 doesn't exclude delirium",
+          "detail": "Delirium is still possible if the information for acute change is incomplete. A score of 4+ is not diagnostic either.",
+          "accept": [
+            "Screening limits"
+          ]
+        },
+        {
+          "short": "Prevent complications",
+          "detail": "QS6: assess and monitor the risk of functional decline, falls, pressure injury, dehydration and malnutrition.",
+          "accept": [
+            "Falls and pressure injury risk",
+            "Functional decline"
+          ]
+        },
+        {
+          "short": "Eight quality statements",
+          "detail": "Early identification of risk; prevention; patient-centred information; assessment and diagnosis; underlying causes; complications; avoiding antipsychotics; transition from hospital.",
+          "accept": [
+            "ACSQHC 8 statements"
+          ]
+        }
+      ],
+      "explanation": "The quiet, sleepy older patient may have the most dangerous delirium. Screen, look for the cause, and don't assume it's 'just dementia'.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/6fa6d775-c9ab-4771-b1e9-d78b4333af0c/FINAL+4AT+Assessment+for+Delirium.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-6fa6d775-c9ab-4771-b1e9-d78b4333af0c-nKK9IQ-",
+          "title": "SA Health – 4AT Screening for Delirium & Cognitive Impairment (MR-4AT)",
+          "quote": "Starts but scores < 7 months / refuses to start 1"
+        },
+        {
+          "url": "https://www.health.wa.gov.au/~/media/Corp/Documents/Health-for/Infectious-disease/COVID19/COVID19-Management-of-acute-behavioural-disturbance.pdf",
+          "title": "WA Health – Guideline for management of acute behavioural disturbance (4AT appendix)",
+          "quote": "A score of 1-3 suggests cognitive impairment and more detailed cognitive testing and informant history-taking are required."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/clinical-care-standards/delirium",
+          "title": "ACSQHC – Delirium Clinical Care Standard",
+          "quote": "age ≥65 years (≥45 years for Aboriginal and Torres Strait Islander people)"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/standards/clinical-care-standards/delirium-clinical-care-standard/information-clinicians-delirium-clinical-care-standard",
+          "title": "ACSQHC – Information for clinicians, Delirium Clinical Care Standard",
+          "quote": "a positive score on a screening tool is not a diagnosis"
+        }
+      ],
+      "reviewed": false,
+      "framework": "delirium",
+      "stage": 7,
+      "source_checked": true
+    },
+    {
+      "id": "kidney--00-aki-definition",
+      "group": "Medicine",
+      "cluster": "Kidney: KDIGO AKI staging and CKD staging/management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "KDIGO AKI: what are the three criteria that define AKI, with the threshold and time window for each?",
+      "items": [
+        {
+          "short": "Creatinine up ≥26.5 µmol/L in 48 h",
+          "detail": "Serum creatinine rise of ≥0.3 mg/dL (≥26.5 µmol/L) within 48 hours.",
+          "accept": [
+            "absolute creatinine rise 26.5 within 48 hours",
+            "creatinine up 0.3 mg/dL in 48 h"
+          ]
+        },
+        {
+          "short": "Creatinine ≥1.5× baseline within 7 days",
+          "detail": "Creatinine rises to ≥1.5 times baseline, where the rise is known or presumed to have happened within the prior 7 days.",
+          "accept": [
+            "50% rise from baseline within a week",
+            "1.5 times baseline"
+          ]
+        },
+        {
+          "short": "Urine output <0.5 mL/kg/h for 6 h",
+          "detail": "Urine volume under 0.5 mL/kg/h for 6 hours.",
+          "accept": [
+            "oliguria for 6 hours",
+            "UO less than 0.5 per kg per hour for 6 h"
+          ]
+        }
+      ],
+      "explanation": "Any one criterion is enough to call it AKI. Without a recent baseline creatinine, AKI is hard to tell apart from previously unrecognised CKD, so always look for an old result.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://kidney.org.au/wp-content/uploads/2025/12/CKD-Management-in-Primary-Care_handbook_2020.1.pdf",
+          "title": "Chronic Kidney Disease (CKD) Management in Primary Care, 4th edition (Kidney Health Australia)",
+          "quote": "Provided the reduction is less than 25% within two months of starting therapy"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/march/chronic-kidney-disease-monitoring-in-australian-ge",
+          "title": "Chronic kidney disease monitoring in Australian general practice (AJGP 2019)",
+          "quote": "includes three-monthly to six-monthly assessments of blood pressure, weight, urine ACR, eGFR"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/renal/resources/choices/chronic/nephrologist-referral",
+          "title": "Referral to a nephrologist (NSW Agency for Clinical Innovation, adapted from Kidney Health Australia)",
+          "quote": "eGFR below 30 mL/min/1.73 m²; sustained eGFR decrease of 25% or more within 12 months"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/national-guide/chronic-kidney-disease",
+          "title": "RACGP National Guide Chapter 18: Chronic kidney disease",
+          "quote": "Advise treatment with an ACE inhibitor or ARB, regardless of eGFR or BP level"
+        }
+      ],
+      "reviewed": false,
+      "framework": "kidney",
+      "stage": 0,
+      "source_checked": true
+    },
+    {
+      "id": "kidney--01-aki-stages",
+      "group": "Medicine",
+      "cluster": "Kidney: KDIGO AKI staging and CKD staging/management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "KDIGO AKI staging: what are the creatinine and urine-output criteria for stages 1, 2 and 3?",
+      "items": [
+        {
+          "short": "Stage 1: creatinine",
+          "detail": "1.5 to 1.9 times baseline, OR a rise of ≥0.3 mg/dL (≥26.5 µmol/L).",
+          "accept": [
+            "1.5-1.9x baseline or up 26.5"
+          ]
+        },
+        {
+          "short": "Stage 1: urine output",
+          "detail": "Under 0.5 mL/kg/h for 6 to 12 hours.",
+          "accept": [
+            "UO <0.5 for 6-12 h"
+          ]
+        },
+        {
+          "short": "Stage 2: creatinine 2.0–2.9× baseline",
+          "detail": "Serum creatinine 2.0 to 2.9 times baseline.",
+          "accept": [
+            "double baseline creatinine",
+            "2-2.9 times baseline"
+          ]
+        },
+        {
+          "short": "Stage 2: urine output",
+          "detail": "Under 0.5 mL/kg/h for 12 hours or more.",
+          "accept": [
+            "UO <0.5 for ≥12 h"
+          ]
+        },
+        {
+          "short": "Stage 3: creatinine 3× or ≥353.6",
+          "detail": "3.0 times baseline, OR creatinine rises to ≥4.0 mg/dL (≥353.6 µmol/L).",
+          "accept": [
+            "triple baseline",
+            "creatinine over 354 µmol/L"
+          ]
+        },
+        {
+          "short": "Stage 3: starting RRT",
+          "detail": "Starting renal replacement therapy automatically makes it stage 3.",
+          "accept": [
+            "dialysis started",
+            "initiation of renal replacement therapy"
+          ]
+        },
+        {
+          "short": "Stage 3: UO <0.3 for 24 h",
+          "detail": "Urine output under 0.3 mL/kg/h for 24 hours or more.",
+          "accept": [
+            "severe oliguria 24 h"
+          ]
+        },
+        {
+          "short": "Stage 3: anuria ≥12 h",
+          "detail": "No urine output for 12 hours or more.",
+          "accept": [
+            "anuric for 12 hours"
+          ]
+        }
+      ],
+      "explanation": "The multiples are 1.5, 2 and 3 times baseline. Urine output is under 0.5 for 6 h, then under 0.5 for 12 h, then under 0.3 for 24 h or anuria for 12 h. Starting dialysis always means stage 3.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://kidney.org.au/wp-content/uploads/2025/12/CKD-Management-in-Primary-Care_handbook_2020.1.pdf",
+          "title": "Chronic Kidney Disease (CKD) Management in Primary Care, 4th edition (Kidney Health Australia)",
+          "quote": "Provided the reduction is less than 25% within two months of starting therapy"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/march/chronic-kidney-disease-monitoring-in-australian-ge",
+          "title": "Chronic kidney disease monitoring in Australian general practice (AJGP 2019)",
+          "quote": "includes three-monthly to six-monthly assessments of blood pressure, weight, urine ACR, eGFR"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/renal/resources/choices/chronic/nephrologist-referral",
+          "title": "Referral to a nephrologist (NSW Agency for Clinical Innovation, adapted from Kidney Health Australia)",
+          "quote": "eGFR below 30 mL/min/1.73 m²; sustained eGFR decrease of 25% or more within 12 months"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/national-guide/chronic-kidney-disease",
+          "title": "RACGP National Guide Chapter 18: Chronic kidney disease",
+          "quote": "Advise treatment with an ACE inhibitor or ARB, regardless of eGFR or BP level"
+        }
+      ],
+      "reviewed": false,
+      "framework": "kidney",
+      "stage": 1,
+      "source_checked": true
+    },
+    {
+      "id": "kidney--02-aki-initial-bundle",
+      "group": "Medicine",
+      "cluster": "Kidney: KDIGO AKI staging and CKD staging/management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "KDIGO AKI: what is the initial management checklist (the KDIGO bundle) for a patient with, or at high risk of, AKI?",
+      "items": [
+        {
+          "short": "Stop nephrotoxic agents",
+          "detail": "Stop nephrotoxic drugs, and review medicines that build up when GFR is low.",
+          "accept": [
+            "cease nephrotoxins",
+            "withhold nephrotoxic drugs"
+          ]
+        },
+        {
+          "short": "Optimise volume status and perfusion pressure",
+          "detail": "Assess fluid status and make sure perfusion pressure is adequate.",
+          "accept": [
+            "fluid resuscitate as needed",
+            "ensure euvolaemia and adequate BP"
+          ]
+        },
+        {
+          "short": "Consider haemodynamic monitoring",
+          "detail": "Consider haemodynamic monitoring to guide fluids and pressure support.",
+          "accept": [
+            "invasive monitoring if needed"
+          ]
+        },
+        {
+          "short": "Monitor creatinine and urine output",
+          "detail": "Do serial creatinine and measure urine output (hourly mL/kg/h), so you can stage and restage.",
+          "accept": [
+            "fluid balance chart and serial UEC",
+            "strict input/output"
+          ]
+        },
+        {
+          "short": "Avoid hyperglycaemia",
+          "detail": "Keep blood glucose under control.",
+          "accept": [
+            "glycaemic control"
+          ]
+        },
+        {
+          "short": "Consider alternatives to radiocontrast",
+          "detail": "Use non-contrast imaging where possible.",
+          "accept": [
+            "avoid IV contrast"
+          ]
+        },
+        {
+          "short": "Review meds for toxicity and metabolic risk",
+          "detail": "Check for drugs that worsen hypoperfusion, cause direct toxicity, or worsen hyperkalaemia, hyperglycaemia or hypoglycaemia. Adjust doses to the current GFR.",
+          "accept": [
+            "dose adjust for renal function",
+            "withhold drugs causing hyperkalaemia"
+          ]
+        }
+      ],
+      "explanation": "KDIGO bundle checklist: stop nephrotoxins, fix volume and pressure, monitor creatinine and urine output, control glucose, avoid contrast. (I couldn't retrieve an SA Health AKI pathway, so this is the KDIGO bundle.)",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://kidney.org.au/wp-content/uploads/2025/12/CKD-Management-in-Primary-Care_handbook_2020.1.pdf",
+          "title": "Chronic Kidney Disease (CKD) Management in Primary Care, 4th edition (Kidney Health Australia)",
+          "quote": "Provided the reduction is less than 25% within two months of starting therapy"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/march/chronic-kidney-disease-monitoring-in-australian-ge",
+          "title": "Chronic kidney disease monitoring in Australian general practice (AJGP 2019)",
+          "quote": "includes three-monthly to six-monthly assessments of blood pressure, weight, urine ACR, eGFR"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/renal/resources/choices/chronic/nephrologist-referral",
+          "title": "Referral to a nephrologist (NSW Agency for Clinical Innovation, adapted from Kidney Health Australia)",
+          "quote": "eGFR below 30 mL/min/1.73 m²; sustained eGFR decrease of 25% or more within 12 months"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/national-guide/chronic-kidney-disease",
+          "title": "RACGP National Guide Chapter 18: Chronic kidney disease",
+          "quote": "Advise treatment with an ACE inhibitor or ARB, regardless of eGFR or BP level"
+        }
+      ],
+      "reviewed": false,
+      "framework": "kidney",
+      "stage": 2,
+      "source_checked": true
+    },
+    {
+      "id": "kidney--03-aki-red-flags-followup",
+      "group": "Medicine",
+      "cluster": "Kidney: KDIGO AKI staging and CKD staging/management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "AKI/kidney red flags and traps: what needs urgent nephrology referral, and what do you do after an AKI episode?",
+      "items": [
+        {
+          "short": "Acute nephritis is an emergency",
+          "detail": "Oliguria, haematuria, acute hypertension and oedema: treat as a medical emergency and refer without delay.",
+          "accept": [
+            "nephritic picture",
+            "rapidly declining eGFR with nephritis"
+          ]
+        },
+        {
+          "short": "Rapid eGFR decline over 3 months",
+          "detail": "eGFR falling by more than 15% over 3 months needs urgent referral.",
+          "accept": [
+            "rapidly progressive decline"
+          ]
+        },
+        {
+          "short": "Urgent: AKI, or AKI on CKD",
+          "detail": "NSW ACI urgent list: acute renal failure, or acute renal failure on top of CKD.",
+          "accept": [
+            "acute-on-chronic"
+          ]
+        },
+        {
+          "short": "New GFR <15, malignant HTN, nephrotic, vasculitis",
+          "detail": "Also urgent: newly found GFR under 15, accelerated or malignant hypertension, nephrotic syndrome, multisystem disease (e.g. SLE), vasculitis.",
+          "accept": [
+            "lupus nephritis",
+            "nephrotic syndrome"
+          ]
+        },
+        {
+          "short": "eGFR drop ≥20% means repeat within 7 days",
+          "detail": "KHA: an eGFR reduction of 20% or more could be AKI. Repeat eGFR within 7 days and discuss with a nephrologist.",
+          "accept": [
+            "possible AKI repeat in a week"
+          ]
+        },
+        {
+          "short": "After AKI: document and case-find",
+          "detail": "Record the AKI episode in the notes. Case-find for diabetes and hypertension. Clarify which medicines were stopped and restart them where appropriate.",
+          "accept": [
+            "follow-up after AKI",
+            "restart held meds"
+          ]
+        }
+      ],
+      "explanation": "Haematuria with oliguria, hypertension and oedema means nephritis, which is a same-day emergency. Don't wait for the 3-month CKD criteria.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://kidney.org.au/wp-content/uploads/2025/12/CKD-Management-in-Primary-Care_handbook_2020.1.pdf",
+          "title": "Chronic Kidney Disease (CKD) Management in Primary Care, 4th edition (Kidney Health Australia)",
+          "quote": "Provided the reduction is less than 25% within two months of starting therapy"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/march/chronic-kidney-disease-monitoring-in-australian-ge",
+          "title": "Chronic kidney disease monitoring in Australian general practice (AJGP 2019)",
+          "quote": "includes three-monthly to six-monthly assessments of blood pressure, weight, urine ACR, eGFR"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/renal/resources/choices/chronic/nephrologist-referral",
+          "title": "Referral to a nephrologist (NSW Agency for Clinical Innovation, adapted from Kidney Health Australia)",
+          "quote": "eGFR below 30 mL/min/1.73 m²; sustained eGFR decrease of 25% or more within 12 months"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/national-guide/chronic-kidney-disease",
+          "title": "RACGP National Guide Chapter 18: Chronic kidney disease",
+          "quote": "Advise treatment with an ACE inhibitor or ARB, regardless of eGFR or BP level"
+        }
+      ],
+      "reviewed": false,
+      "framework": "kidney",
+      "stage": 3,
+      "source_checked": true
+    },
+    {
+      "id": "kidney--04-ckd-definition-confirm",
+      "group": "Medicine",
+      "cluster": "Kidney: KDIGO AKI staging and CKD staging/management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "CKD (KDIGO/Kidney Health Australia): what is the definition of CKD, and how do you confirm it?",
+      "items": [
+        {
+          "short": "eGFR <60 for ≥3 months",
+          "detail": "eGFR under 60 mL/min/1.73m² for at least 3 months, with or without evidence of kidney damage.",
+          "accept": [
+            "reduced GFR over 3 months"
+          ]
+        },
+        {
+          "short": "Kidney damage for ≥3 months",
+          "detail": "Albuminuria, haematuria (once urological causes are excluded), or pathological or anatomical abnormalities, with or without reduced GFR.",
+          "accept": [
+            "markers of kidney damage",
+            "structural abnormality"
+          ]
+        },
+        {
+          "short": "Repeat eGFR within 7 days",
+          "detail": "If eGFR is under 60, repeat it within 7 days. A diagnosis needs at least 3 reduced eGFRs over 3 months or more.",
+          "accept": [
+            "confirm low eGFR"
+          ]
+        },
+        {
+          "short": "Repeat ACR twice in 3 months",
+          "detail": "Use first morning void if possible. At least 2 of 3 results must be raised to count as persistent albuminuria.",
+          "accept": [
+            "2 of 3 ACR positive",
+            "first morning urine"
+          ]
+        },
+        {
+          "short": "Use CKD-EPI",
+          "detail": "Use the CKD-EPI equation to estimate eGFR.",
+          "accept": [
+            "CKD-EPI eGFR"
+          ]
+        },
+        {
+          "short": "Full label: stage, albuminuria, cause",
+          "detail": "Put eGFR stage, albuminuria stage and underlying diagnosis together, e.g. stage 2 CKD with microalbuminuria due to diabetic kidney disease.",
+          "accept": [
+            "specify the cause"
+          ]
+        }
+      ],
+      "explanation": "\"CKD in itself is not a diagnosis.\" Confirm it's chronic (3 months or more), then state the G stage, the A stage and the cause.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://kidney.org.au/wp-content/uploads/2025/12/CKD-Management-in-Primary-Care_handbook_2020.1.pdf",
+          "title": "Chronic Kidney Disease (CKD) Management in Primary Care, 4th edition (Kidney Health Australia)",
+          "quote": "Provided the reduction is less than 25% within two months of starting therapy"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/march/chronic-kidney-disease-monitoring-in-australian-ge",
+          "title": "Chronic kidney disease monitoring in Australian general practice (AJGP 2019)",
+          "quote": "includes three-monthly to six-monthly assessments of blood pressure, weight, urine ACR, eGFR"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/renal/resources/choices/chronic/nephrologist-referral",
+          "title": "Referral to a nephrologist (NSW Agency for Clinical Innovation, adapted from Kidney Health Australia)",
+          "quote": "eGFR below 30 mL/min/1.73 m²; sustained eGFR decrease of 25% or more within 12 months"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/national-guide/chronic-kidney-disease",
+          "title": "RACGP National Guide Chapter 18: Chronic kidney disease",
+          "quote": "Advise treatment with an ACE inhibitor or ARB, regardless of eGFR or BP level"
+        }
+      ],
+      "reviewed": false,
+      "framework": "kidney",
+      "stage": 4,
+      "source_checked": true
+    },
+    {
+      "id": "kidney--05-ckd-gfr-stages",
+      "group": "Medicine",
+      "cluster": "Kidney: KDIGO AKI staging and CKD staging/management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "CKD staging (KDIGO/KHA): what eGFR range defines each stage, G1 to G5?",
+      "items": [
+        {
+          "short": "G1: ≥90",
+          "detail": "eGFR ≥90 mL/min/1.73m². Not CKD unless there is haematuria or a structural or pathological abnormality (or albuminuria).",
+          "accept": [
+            "stage 1 normal GFR"
+          ]
+        },
+        {
+          "short": "G2: 60–89",
+          "detail": "eGFR 60 to 89. Only counts as CKD if there is a marker of kidney damage.",
+          "accept": [
+            "stage 2"
+          ]
+        },
+        {
+          "short": "G3a: 45–59",
+          "detail": "eGFR 45 to 59.",
+          "accept": [
+            "stage 3a"
+          ]
+        },
+        {
+          "short": "G3b: 30–44",
+          "detail": "eGFR 30 to 44.",
+          "accept": [
+            "stage 3b"
+          ]
+        },
+        {
+          "short": "G4: 15–29",
+          "detail": "eGFR 15 to 29.",
+          "accept": [
+            "stage 4"
+          ]
+        },
+        {
+          "short": "G5: <15 or dialysis",
+          "detail": "eGFR under 15, or on dialysis (kidney failure).",
+          "accept": [
+            "stage 5",
+            "ESKD"
+          ]
+        }
+      ],
+      "explanation": "Remember 90, 60, 45, 30, 15. Stage 3 is split at 45, and G1 to G2 alone are not CKD.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://kidney.org.au/wp-content/uploads/2025/12/CKD-Management-in-Primary-Care_handbook_2020.1.pdf",
+          "title": "Chronic Kidney Disease (CKD) Management in Primary Care, 4th edition (Kidney Health Australia)",
+          "quote": "Provided the reduction is less than 25% within two months of starting therapy"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/march/chronic-kidney-disease-monitoring-in-australian-ge",
+          "title": "Chronic kidney disease monitoring in Australian general practice (AJGP 2019)",
+          "quote": "includes three-monthly to six-monthly assessments of blood pressure, weight, urine ACR, eGFR"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/renal/resources/choices/chronic/nephrologist-referral",
+          "title": "Referral to a nephrologist (NSW Agency for Clinical Innovation, adapted from Kidney Health Australia)",
+          "quote": "eGFR below 30 mL/min/1.73 m²; sustained eGFR decrease of 25% or more within 12 months"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/national-guide/chronic-kidney-disease",
+          "title": "RACGP National Guide Chapter 18: Chronic kidney disease",
+          "quote": "Advise treatment with an ACE inhibitor or ARB, regardless of eGFR or BP level"
+        }
+      ],
+      "reviewed": false,
+      "framework": "kidney",
+      "stage": 5,
+      "source_checked": true
+    },
+    {
+      "id": "kidney--06-ckd-albuminuria-stages",
+      "group": "Medicine",
+      "cluster": "Kidney: KDIGO AKI staging and CKD staging/management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "CKD albuminuria staging: what urine ACR thresholds define A1, A2 and A3 (KDIGO) and normo-, micro- and macroalbuminuria (KHA, sex-specific)?",
+      "items": [
+        {
+          "short": "A1 normal: <3 mg/mmol",
+          "detail": "KDIGO A1 is ACR under 3 mg/mmol. KHA normoalbuminuria is under 2.5 in males and under 3.5 in females.",
+          "accept": [
+            "normoalbuminuria"
+          ]
+        },
+        {
+          "short": "A2 micro: 3–30 mg/mmol",
+          "detail": "KDIGO A2 is 3 to 30 mg/mmol. KHA microalbuminuria is 2.5 to 25 in males and 3.5 to 35 in females.",
+          "accept": [
+            "microalbuminuria",
+            "moderately increased"
+          ]
+        },
+        {
+          "short": "A3 macro: >30 mg/mmol",
+          "detail": "KDIGO A3 is over 30 mg/mmol. KHA macroalbuminuria is over 25 in males and over 35 in females.",
+          "accept": [
+            "macroalbuminuria",
+            "severely increased"
+          ]
+        },
+        {
+          "short": "Nephrotic range ACR >220",
+          "detail": "Qld CPC: persistent ACR over 220 mg/mmol (or PCR over 300) counts as nephrotic-range proteinuria.",
+          "accept": [
+            "nephrotic-range proteinuria"
+          ]
+        }
+      ],
+      "explanation": "Australian ACR cut-offs are sex-specific (males 2.5/25, females 3.5/35). The KDIGO (KHA-CARI) bands are 3/30.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://kidney.org.au/wp-content/uploads/2025/12/CKD-Management-in-Primary-Care_handbook_2020.1.pdf",
+          "title": "Chronic Kidney Disease (CKD) Management in Primary Care, 4th edition (Kidney Health Australia)",
+          "quote": "Provided the reduction is less than 25% within two months of starting therapy"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/march/chronic-kidney-disease-monitoring-in-australian-ge",
+          "title": "Chronic kidney disease monitoring in Australian general practice (AJGP 2019)",
+          "quote": "includes three-monthly to six-monthly assessments of blood pressure, weight, urine ACR, eGFR"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/renal/resources/choices/chronic/nephrologist-referral",
+          "title": "Referral to a nephrologist (NSW Agency for Clinical Innovation, adapted from Kidney Health Australia)",
+          "quote": "eGFR below 30 mL/min/1.73 m²; sustained eGFR decrease of 25% or more within 12 months"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/national-guide/chronic-kidney-disease",
+          "title": "RACGP National Guide Chapter 18: Chronic kidney disease",
+          "quote": "Advise treatment with an ACE inhibitor or ARB, regardless of eGFR or BP level"
+        }
+      ],
+      "reviewed": false,
+      "framework": "kidney",
+      "stage": 6,
+      "source_checked": true
+    },
+    {
+      "id": "kidney--07-kha-colour-plans",
+      "group": "Medicine",
+      "cluster": "Kidney: KDIGO AKI staging and CKD staging/management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Kidney Health Australia CKD action plans: which eGFR/albuminuria combinations put a patient in the green, yellow, orange or red plan, and how often is each reviewed?",
+      "items": [
+        {
+          "short": "Green: no CKD",
+          "detail": "Green means no CKD. Repeat the Kidney Health Check every 1 to 2 years if at risk (annually if diabetes or hypertension).",
+          "accept": [
+            "not CKD"
+          ]
+        },
+        {
+          "short": "Yellow: mild",
+          "detail": "eGFR ≥60 with microalbuminuria, OR eGFR 45 to 59 with normoalbuminuria. Review every 12 months.",
+          "accept": [
+            "12-monthly review",
+            "stage 3a normoalbuminuria"
+          ]
+        },
+        {
+          "short": "Orange: moderate",
+          "detail": "eGFR 30 to 59 with microalbuminuria, OR eGFR 30 to 44 with normoalbuminuria. Review every 3 to 6 months.",
+          "accept": [
+            "3-6 monthly",
+            "stage 3b"
+          ]
+        },
+        {
+          "short": "Red: severe",
+          "detail": "Macroalbuminuria at any eGFR, OR eGFR under 30 at any albuminuria level. Review every 1 to 3 months.",
+          "accept": [
+            "1-3 monthly",
+            "stage 4-5 or macroalbuminuria"
+          ]
+        }
+      ],
+      "explanation": "The colour is set by whichever is worse, eGFR or ACR. Macroalbuminuria alone makes it red even when eGFR is normal. Reviews are 12-monthly for yellow, 3 to 6-monthly for orange and 1 to 3-monthly for red.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://kidney.org.au/wp-content/uploads/2025/12/CKD-Management-in-Primary-Care_handbook_2020.1.pdf",
+          "title": "Chronic Kidney Disease (CKD) Management in Primary Care, 4th edition (Kidney Health Australia)",
+          "quote": "Provided the reduction is less than 25% within two months of starting therapy"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/march/chronic-kidney-disease-monitoring-in-australian-ge",
+          "title": "Chronic kidney disease monitoring in Australian general practice (AJGP 2019)",
+          "quote": "includes three-monthly to six-monthly assessments of blood pressure, weight, urine ACR, eGFR"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/renal/resources/choices/chronic/nephrologist-referral",
+          "title": "Referral to a nephrologist (NSW Agency for Clinical Innovation, adapted from Kidney Health Australia)",
+          "quote": "eGFR below 30 mL/min/1.73 m²; sustained eGFR decrease of 25% or more within 12 months"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/national-guide/chronic-kidney-disease",
+          "title": "RACGP National Guide Chapter 18: Chronic kidney disease",
+          "quote": "Advise treatment with an ACE inhibitor or ARB, regardless of eGFR or BP level"
+        }
+      ],
+      "reviewed": false,
+      "framework": "kidney",
+      "stage": 7,
+      "source_checked": true
+    },
+    {
+      "id": "kidney--08-kha-management-by-plan",
+      "group": "Medicine",
+      "cluster": "Kidney: KDIGO AKI staging and CKD staging/management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Kidney Health Australia CKD action plans: what management and monitoring do you do in the yellow, orange and red plans?",
+      "items": [
+        {
+          "short": "Yellow: find cause, slow progression",
+          "detail": "Investigate the underlying cause and assess absolute cardiovascular risk. Treat BP, lifestyle, lipids and glycaemia. Avoid nephrotoxic drugs and volume depletion.",
+          "accept": [
+            "reduce progression",
+            "absolute CVD risk"
+          ]
+        },
+        {
+          "short": "Yellow tests",
+          "detail": "BP, weight, urine ACR, UEC/eGFR, HbA1c (if diabetic), fasting lipids.",
+          "accept": [
+            "kidney health check bloods"
+          ]
+        },
+        {
+          "short": "Orange: add complications and dosing",
+          "detail": "Same as yellow, plus detect and manage CKD complications early. Adjust drug doses to kidney function, avoid renally excreted drugs, and refer when indicated.",
+          "accept": [
+            "renal dose adjustment"
+          ]
+        },
+        {
+          "short": "Orange: add FBC, Ca/PO4, PTH",
+          "detail": "Same tests as yellow, plus full blood count, calcium, phosphate and parathyroid hormone.",
+          "accept": [
+            "anaemia and bone screen"
+          ]
+        },
+        {
+          "short": "Red: prepare for kidney replacement",
+          "detail": "If eGFR is under 30 and progressing, discuss dialysis, transplant or non-dialysis supportive care. Discuss an advance care directive if dialysis isn't appropriate.",
+          "accept": [
+            "dialysis planning",
+            "conservative care"
+          ]
+        },
+        {
+          "short": "Red: multidisciplinary team and dietitian",
+          "detail": "Involve a multidisciplinary team. If eGFR is under 30, arrange an individualised diet review by an Accredited Practising Dietitian.",
+          "accept": [
+            "MDT",
+            "renal dietitian"
+          ]
+        }
+      ],
+      "explanation": "Each plan builds on the one before. Yellow is about cause and CVD risk. Orange adds complications and drug doses. Red adds the nephrologist, kidney replacement planning and the MDT.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://kidney.org.au/wp-content/uploads/2025/12/CKD-Management-in-Primary-Care_handbook_2020.1.pdf",
+          "title": "Chronic Kidney Disease (CKD) Management in Primary Care, 4th edition (Kidney Health Australia)",
+          "quote": "Provided the reduction is less than 25% within two months of starting therapy"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/march/chronic-kidney-disease-monitoring-in-australian-ge",
+          "title": "Chronic kidney disease monitoring in Australian general practice (AJGP 2019)",
+          "quote": "includes three-monthly to six-monthly assessments of blood pressure, weight, urine ACR, eGFR"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/renal/resources/choices/chronic/nephrologist-referral",
+          "title": "Referral to a nephrologist (NSW Agency for Clinical Innovation, adapted from Kidney Health Australia)",
+          "quote": "eGFR below 30 mL/min/1.73 m²; sustained eGFR decrease of 25% or more within 12 months"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/national-guide/chronic-kidney-disease",
+          "title": "RACGP National Guide Chapter 18: Chronic kidney disease",
+          "quote": "Advise treatment with an ACE inhibitor or ARB, regardless of eGFR or BP level"
+        }
+      ],
+      "reviewed": false,
+      "framework": "kidney",
+      "stage": 8,
+      "source_checked": true
+    },
+    {
+      "id": "kidney--09-ckd-bp-raas",
+      "group": "Medicine",
+      "cluster": "Kidney: KDIGO AKI staging and CKD staging/management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "CKD management (KHA/RACGP): what is the BP target, and how do you use an ACE inhibitor or ARB?",
+      "items": [
+        {
+          "short": "BP consistently <130/80",
+          "detail": "For all people with CKD. KHA notes systolic under 120 may suit some people at very high CVD risk, balanced against falls, syncope, electrolyte problems and AKI.",
+          "accept": [
+            "target 130/80",
+            "SBP <120 if very high risk"
+          ]
+        },
+        {
+          "short": "ACEi or ARB if albuminuria",
+          "detail": "Give one regardless of eGFR or BP, but avoid symptomatic hypotension.",
+          "accept": [
+            "RAAS blockade",
+            "ACE inhibitor or ARB for proteinuria"
+          ]
+        },
+        {
+          "short": "Don't combine ACEi with ARB",
+          "detail": "An ACE inhibitor and an ARB should not normally be prescribed together.",
+          "accept": [
+            "no dual RAAS blockade"
+          ]
+        },
+        {
+          "short": "Recheck bloods 1–2 weeks after starting",
+          "detail": "Acceptable: potassium under 6 mmol/L and an eGFR fall of no more than 25% that stabilises within 2 months.",
+          "accept": [
+            "check K and creatinine after starting"
+          ]
+        },
+        {
+          "short": "eGFR drop >25%: stop it",
+          "detail": "If eGFR falls more than 25% below baseline, stop the ACEi/ARB and consider referral to a nephrologist.",
+          "accept": [
+            "cease if GFR falls over 25%"
+          ]
+        },
+        {
+          "short": "Salt <6 g/day",
+          "detail": "For adults with albuminuria, advise keeping salt intake under 6 g per day.",
+          "accept": [
+            "low salt diet"
+          ]
+        },
+        {
+          "short": "Aim to halve urine ACR",
+          "detail": "KHA albuminuria target: a 50% reduction in urine ACR.",
+          "accept": [
+            "50% ACR reduction"
+          ]
+        }
+      ],
+      "explanation": "A small creatinine rise after starting an ACEi/ARB is expected. Keep going unless eGFR drops more than 25% or K reaches 6 mmol/L or more.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://kidney.org.au/wp-content/uploads/2025/12/CKD-Management-in-Primary-Care_handbook_2020.1.pdf",
+          "title": "Chronic Kidney Disease (CKD) Management in Primary Care, 4th edition (Kidney Health Australia)",
+          "quote": "Provided the reduction is less than 25% within two months of starting therapy"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/march/chronic-kidney-disease-monitoring-in-australian-ge",
+          "title": "Chronic kidney disease monitoring in Australian general practice (AJGP 2019)",
+          "quote": "includes three-monthly to six-monthly assessments of blood pressure, weight, urine ACR, eGFR"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/renal/resources/choices/chronic/nephrologist-referral",
+          "title": "Referral to a nephrologist (NSW Agency for Clinical Innovation, adapted from Kidney Health Australia)",
+          "quote": "eGFR below 30 mL/min/1.73 m²; sustained eGFR decrease of 25% or more within 12 months"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/national-guide/chronic-kidney-disease",
+          "title": "RACGP National Guide Chapter 18: Chronic kidney disease",
+          "quote": "Advise treatment with an ACE inhibitor or ARB, regardless of eGFR or BP level"
+        }
+      ],
+      "reviewed": false,
+      "framework": "kidney",
+      "stage": 9,
+      "source_checked": true
+    },
+    {
+      "id": "kidney--10-ckd-sglt2-other-meds",
+      "group": "Medicine",
+      "cluster": "Kidney: KDIGO AKI staging and CKD staging/management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "CKD management: when do you use an SGLT2 inhibitor, and what other medication and risk-reduction measures apply?",
+      "items": [
+        {
+          "short": "SGLT2 inhibitor if albuminuria",
+          "detail": "RACGP (strong recommendation): adults with albuminuria. KDIGO: everyone with type 2 diabetes and CKD whose eGFR is at least 20.",
+          "accept": [
+            "gliflozin",
+            "empagliflozin or dapagliflozin"
+          ]
+        },
+        {
+          "short": "Don't start if eGFR <20",
+          "detail": "Evidence covers eGFR 20 to 89. There is no evidence for starting below 20, or in polycystic kidney disease or kidney transplant.",
+          "accept": [
+            "eGFR ≥20 to initiate"
+          ]
+        },
+        {
+          "short": "Early eGFR dip is expected",
+          "detail": "SGLT2i reduces hyperfiltration, so eGFR may dip in the first weeks. That dip shouldn't lead you to stop it.",
+          "accept": [
+            "don't stop for initial dip"
+          ]
+        },
+        {
+          "short": "Statin ± ezetimibe",
+          "detail": "Use a statin, or statin plus ezetimibe, for lipid and CVD risk reduction.",
+          "accept": [
+            "lipid lowering"
+          ]
+        },
+        {
+          "short": "HbA1c ≤7% (individualised)",
+          "detail": "Usual target ≤7% (range 6.5 to 7.5), adjusted for duration of diabetes, life expectancy and comorbidities.",
+          "accept": [
+            "glycaemic control"
+          ]
+        },
+        {
+          "short": "Metformin: reduce dose",
+          "detail": "Reduce the dose at eGFR 30 to 60, and stop it temporarily during acute illness.",
+          "accept": [
+            "renal dosing metformin"
+          ]
+        },
+        {
+          "short": "Flu and pneumococcal vaccines",
+          "detail": "Recommended for everyone with diabetes and/or ESKD.",
+          "accept": [
+            "immunisation"
+          ]
+        }
+      ],
+      "explanation": "Kidney protection rests on two drugs: an ACEi/ARB plus an SGLT2 inhibitor (if eGFR is 20 or more), with statins and BP control as well.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://kidney.org.au/wp-content/uploads/2025/12/CKD-Management-in-Primary-Care_handbook_2020.1.pdf",
+          "title": "Chronic Kidney Disease (CKD) Management in Primary Care, 4th edition (Kidney Health Australia)",
+          "quote": "Provided the reduction is less than 25% within two months of starting therapy"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/march/chronic-kidney-disease-monitoring-in-australian-ge",
+          "title": "Chronic kidney disease monitoring in Australian general practice (AJGP 2019)",
+          "quote": "includes three-monthly to six-monthly assessments of blood pressure, weight, urine ACR, eGFR"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/renal/resources/choices/chronic/nephrologist-referral",
+          "title": "Referral to a nephrologist (NSW Agency for Clinical Innovation, adapted from Kidney Health Australia)",
+          "quote": "eGFR below 30 mL/min/1.73 m²; sustained eGFR decrease of 25% or more within 12 months"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/national-guide/chronic-kidney-disease",
+          "title": "RACGP National Guide Chapter 18: Chronic kidney disease",
+          "quote": "Advise treatment with an ACE inhibitor or ARB, regardless of eGFR or BP level"
+        }
+      ],
+      "reviewed": false,
+      "framework": "kidney",
+      "stage": 10,
+      "source_checked": true
+    },
+    {
+      "id": "kidney--11-ckd-nephrology-referral",
+      "group": "Medicine",
+      "cluster": "Kidney: KDIGO AKI staging and CKD staging/management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "CKD (Kidney Health Australia, as adapted by NSW ACI): when do you refer to a nephrologist?",
+      "items": [
+        {
+          "short": "eGFR <30",
+          "detail": "eGFR under 30 mL/min/1.73m², i.e. stage 4 to 5.",
+          "accept": [
+            "stage 4 CKD"
+          ]
+        },
+        {
+          "short": "Sustained eGFR fall",
+          "detail": "A sustained fall of 25% or more within 12 months, or a fall of 15 mL/min/1.73m² per year.",
+          "accept": [
+            "rapid progression"
+          ]
+        },
+        {
+          "short": "Persistent ACR ≥30 mg/mmol",
+          "detail": "Persistent significant albuminuria with urine ACR of 30 mg/mmol or more.",
+          "accept": [
+            "heavy albuminuria"
+          ]
+        },
+        {
+          "short": "BP uncontrolled on ≥3 drugs",
+          "detail": "Hypertension not at target despite at least three agents, including a diuretic (Qld CPC wording).",
+          "accept": [
+            "resistant hypertension"
+          ]
+        },
+        {
+          "short": "Urgent: rapid fall or nephritis",
+          "detail": "Refer urgently if eGFR falls more than 15% over 3 months, or there are signs of acute nephritis.",
+          "accept": [
+            "emergency referral"
+          ]
+        },
+        {
+          "short": "Aboriginal/TSI: refer earlier",
+          "detail": "Refer earlier if eGFR is 45 or less, albuminuria is over 30 mg/mmol, or eGFR is falling by more than 10 per year.",
+          "accept": [
+            "lower threshold for First Nations"
+          ]
+        }
+      ],
+      "explanation": "Remember 30, 25%/15, 30 and 3: eGFR under 30, a sustained fall of 25% or 15 per year, ACR of 30 or more, BP uncontrolled on 3 drugs. The thresholds are lower for Aboriginal and Torres Strait Islander patients.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://kidney.org.au/wp-content/uploads/2025/12/CKD-Management-in-Primary-Care_handbook_2020.1.pdf",
+          "title": "Chronic Kidney Disease (CKD) Management in Primary Care, 4th edition (Kidney Health Australia)",
+          "quote": "Provided the reduction is less than 25% within two months of starting therapy"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/march/chronic-kidney-disease-monitoring-in-australian-ge",
+          "title": "Chronic kidney disease monitoring in Australian general practice (AJGP 2019)",
+          "quote": "includes three-monthly to six-monthly assessments of blood pressure, weight, urine ACR, eGFR"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/renal/resources/choices/chronic/nephrologist-referral",
+          "title": "Referral to a nephrologist (NSW Agency for Clinical Innovation, adapted from Kidney Health Australia)",
+          "quote": "eGFR below 30 mL/min/1.73 m²; sustained eGFR decrease of 25% or more within 12 months"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/national-guide/chronic-kidney-disease",
+          "title": "RACGP National Guide Chapter 18: Chronic kidney disease",
+          "quote": "Advise treatment with an ACE inhibitor or ARB, regardless of eGFR or BP level"
+        }
+      ],
+      "reviewed": false,
+      "framework": "kidney",
+      "stage": 11,
+      "source_checked": true
+    },
+    {
+      "id": "kidney--12-ckd-kidney-health-check",
+      "group": "Medicine",
+      "cluster": "Kidney: KDIGO AKI staging and CKD staging/management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Kidney Health Australia Kidney Health Check: who should be screened for CKD, with what tests, and how often?",
+      "items": [
+        {
+          "short": "Three tests: BP, eGFR, urine ACR",
+          "detail": "The Kidney Health Check is a blood pressure, eGFR from serum creatinine, and urine albumin:creatinine ratio.",
+          "accept": [
+            "kidney health check"
+          ]
+        },
+        {
+          "short": "Diabetes or hypertension",
+          "detail": "Major risk factors. Screen every 1 to 2 years, annually if diabetes or hypertension is present.",
+          "accept": [
+            "diabetic or hypertensive"
+          ]
+        },
+        {
+          "short": "CVD or family history of kidney failure",
+          "detail": "Established cardiovascular disease, or a family history of kidney failure.",
+          "accept": [
+            "FHx renal failure"
+          ]
+        },
+        {
+          "short": "Obesity or smoking",
+          "detail": "Also indications for a Kidney Health Check.",
+          "accept": [
+            "obese smoker"
+          ]
+        },
+        {
+          "short": "Aboriginal/TSI aged ≥30",
+          "detail": "Aboriginal or Torres Strait Islander people aged 30 or over. RACGP suggests checking adults 18 and over at least annually.",
+          "accept": [
+            "First Nations"
+          ]
+        }
+      ],
+      "explanation": "Screen at-risk people with three tests (BP, eGFR, ACR) every 1 to 2 years. Then confirm any abnormal result before labelling it CKD.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://kidney.org.au/wp-content/uploads/2025/12/CKD-Management-in-Primary-Care_handbook_2020.1.pdf",
+          "title": "Chronic Kidney Disease (CKD) Management in Primary Care, 4th edition (Kidney Health Australia)",
+          "quote": "Provided the reduction is less than 25% within two months of starting therapy"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/march/chronic-kidney-disease-monitoring-in-australian-ge",
+          "title": "Chronic kidney disease monitoring in Australian general practice (AJGP 2019)",
+          "quote": "includes three-monthly to six-monthly assessments of blood pressure, weight, urine ACR, eGFR"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/renal/resources/choices/chronic/nephrologist-referral",
+          "title": "Referral to a nephrologist (NSW Agency for Clinical Innovation, adapted from Kidney Health Australia)",
+          "quote": "eGFR below 30 mL/min/1.73 m²; sustained eGFR decrease of 25% or more within 12 months"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/national-guide/chronic-kidney-disease",
+          "title": "RACGP National Guide Chapter 18: Chronic kidney disease",
+          "quote": "Advise treatment with an ACE inhibitor or ARB, regardless of eGFR or BP level"
+        }
+      ],
+      "reviewed": false,
+      "framework": "kidney",
+      "stage": 12,
+      "source_checked": true
+    }
+  ]
+}

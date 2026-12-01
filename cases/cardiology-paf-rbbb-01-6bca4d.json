@@ -1,0 +1,414 @@
+{
+  "id": "cardiology-paf-rbbb-01-6bca4d",
+  "domain": "cardiology",
+  "station_type": "examiner_qa",
+  "door_stem": "You are a medical student on placement in the general medical ward. Overnight, Mr Raymond Clarke, a 68-year-old retired bus driver, was admitted from the emergency department with palpitations. His admission ECG showed atrial fibrillation with a right bundle branch block pattern, which has since spontaneously reverted to sinus rhythm on the repeat ECG this morning. You are asked to take a focused history from him, then discuss the case, ECG findings, and further management with the examiner.",
+  "reading_time_sec": 150,
+  "station_time_sec": 600,
+  "hidden_brief": {
+    "patient_facts": [
+      "Episode began suddenly yesterday evening while watching TV: felt his heart 'flip-flopping' and racing, lasted about 40 minutes then settled on its own before he called an ambulance",
+      "Associated mild shortness of breath and lightheadedness, no chest pain, no loss of consciousness",
+      "This is the third such episode in the past 4 months; previous two lasted under 20 minutes and he did not seek attention",
+      "No prior diagnosis of AF, no known structural heart disease",
+      "Drinks approximately 4-5 standard drinks most evenings, more on weekends ('just to relax') - only reveals this if asked directly about alcohol",
+      "Drinks 3-4 cups of strong coffee daily",
+      "Admits to occasionally forgetting his blood pressure tablet (perindopril) doses, maybe twice a week",
+      "Past medical history: hypertension for 10 years, type 2 diabetes for 6 years, hyperlipidaemia",
+      "Medications: perindopril 5mg daily, metformin 1g BD, atorvastatin 20mg nocte - no anticoagulants, no antiarrhythmics",
+      "No known drug allergies",
+      "Family history: father had a stroke at 72, no known family history of AF or sudden cardiac death",
+      "No history of thyroid disease; denies heat intolerance, tremor, weight loss",
+      "Smoked 15 cigarettes/day for 20 years, quit 8 years ago",
+      "No history of previous stroke or TIA",
+      "No recent febrile illness, denies fevers, night sweats, or unintentional weight loss (constitutional review)",
+      "No GI symptoms: denies reflux, bloating, altered bowel habit, nausea, or abdominal pain when asked directly",
+      "ICE: worried it might be a heart attack, wants to know if this means he can no longer drive his grandchildren around, concerned about missing his part-time volunteer driving role"
+    ],
+    "examiner_notes": "If candidate fails to ask about alcohol/caffeine intake, examiner may prompt 'anything about his lifestyle that might trigger this?'. If candidate does not systematically ask about PMHx, medications (with doses), and allergies, examiner should prompt once with 'have you covered his full medical background?' before moving on. For ECG discussion, expect candidate to describe irregularly irregular rhythm with absent P waves plus a broad QRS (>120ms) with RSR' pattern in V1 and slurred S wave in V1/lateral leads consistent with RBBB, and to distinguish this from VT/pre-excited AF. For management, expect calculation or at least discussion of CHA2DS2-VASc and HAS-BLED scores, and correct application of anticoagulation guidance to paroxysmal AF regardless of current rhythm status."
+  },
+  "checklist": [
+    {
+      "id": "t1-intro",
+      "task": "Task 1 - History taking",
+      "section": "Intro and rapport",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t1-intro-1",
+          "item": "Introduces self and role",
+          "detection": "Candidate states their name and that they are a medical student",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-intro-2",
+          "item": "Confirms patient identity and gains verbal consent to proceed",
+          "detection": "Candidate confirms patient's name/DOB and asks permission to ask questions",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-intro-3",
+          "item": "Uses open question to start the history",
+          "detection": "Candidate asks an open question such as 'can you tell me what happened?' or 'what brought you into hospital?'",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-hopc",
+      "task": "Task 1 - History taking",
+      "section": "History of presenting complaint",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-hopc-1",
+          "item": "Establishes onset, duration and offset of palpitations",
+          "detection": "Candidate asks when the palpitations started, how long they lasted, and whether they resolved spontaneously or with intervention",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-hopc-2",
+          "item": "Characterises the palpitations (regular vs irregular, rate)",
+          "detection": "Candidate asks the patient to describe the sensation, e.g. fast/slow, regular/irregular ('flip-flopping'), or asks him to tap out the rhythm",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-hopc-3",
+          "item": "Asks about associated symptoms: chest pain, dyspnoea, dizziness/presyncope, syncope",
+          "detection": "Candidate specifically asks about chest pain, shortness of breath, lightheadedness or dizziness, and any loss of consciousness",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t1-hopc-4",
+          "item": "Asks about triggers and prior similar episodes",
+          "detection": "Candidate asks whether anything brought the episode on and whether he has had similar episodes before, establishing this is a recurrent/paroxysmal pattern",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-hopc-5",
+          "item": "Asks about precipitants: alcohol and caffeine intake",
+          "detection": "Candidate specifically asks about alcohol consumption (quantity/frequency) and caffeine intake",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-systems",
+      "task": "Task 1 - History taking",
+      "section": "Systems review and risk factors",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-sys-1",
+          "item": "Screens for thyroid dysfunction symptoms",
+          "detection": "Candidate asks about heat/cold intolerance, tremor, weight change, or other thyroid symptoms",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-sys-2",
+          "item": "Enquires about constitutional symptoms",
+          "detection": "Candidate asks about fevers, night sweats, or unintentional weight loss",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-sys-3",
+          "item": "Enquires about gastrointestinal symptoms",
+          "detection": "Candidate asks about reflux, bloating, nausea, vomiting, or bowel habit change",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-sys-4",
+          "item": "Establishes cardiovascular risk factors and stroke risk contributors",
+          "detection": "Candidate asks about hypertension, diabetes, hyperlipidaemia, smoking history, and prior stroke/TIA",
+          "weight": 1,
+          "critical": true
+        }
+      ]
+    },
+    {
+      "id": "t1-background",
+      "task": "Task 1 - History taking",
+      "section": "PMHx, medications, allergies, family and social history",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "t1-bg-1",
+          "item": "Takes a full past medical history",
+          "detection": "Candidate asks about past medical conditions and elicits hypertension, type 2 diabetes, and hyperlipidaemia",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-bg-2",
+          "item": "Takes a complete medication history including doses and frequency, and adherence",
+          "detection": "Candidate asks what medications he takes including names, doses and how often, and asks whether he takes them as prescribed/misses doses",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t1-bg-3",
+          "item": "Asks about drug allergies",
+          "detection": "Candidate asks whether the patient has any allergies to medications",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-bg-4",
+          "item": "Asks about family history of cardiac disease or stroke",
+          "detection": "Candidate asks whether anyone in the family has had heart problems, atrial fibrillation, or stroke",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-bg-5",
+          "item": "Takes relevant social history including smoking",
+          "detection": "Candidate asks about smoking history (current or past) and occupation/driving relevance",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t1-ice",
+      "task": "Task 1 - History taking",
+      "section": "ICE",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t1-ice-1",
+          "item": "Explores patient's ideas about what is going on",
+          "detection": "Candidate asks the patient what he thinks might be causing his symptoms",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-ice-2",
+          "item": "Explores patient's concerns",
+          "detection": "Candidate asks what specifically worries him about this, and elicits fear of a heart attack or stroke",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t1-ice-3",
+          "item": "Explores patient's expectations and functional impact",
+          "detection": "Candidate asks about impact on his life/driving or what he hopes will happen next, and elicits his concern about continuing to drive his grandchildren/volunteer driving",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t2-presentation",
+      "task": "Task 2 - Case presentation and ECG discussion",
+      "section": "Structured case summary",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t2-pres-1",
+          "item": "Gives a concise, structured summary of the history to the examiner",
+          "detection": "Candidate summarises age, presenting complaint, key positives and negatives in a logical order without excessive rambling",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-pres-2",
+          "item": "States a clear leading diagnosis with justification",
+          "detection": "Candidate states paroxysmal atrial fibrillation as the leading diagnosis and links this to the history of recurrent self-terminating palpitation episodes and the admission ECG",
+          "weight": 1,
+          "critical": true
+        }
+      ]
+    },
+    {
+      "id": "t2-ecg",
+      "task": "Task 2 - Case presentation and ECG discussion",
+      "section": "ECG interpretation",
+      "domain": "examination",
+      "items": [
+        {
+          "id": "t2-ecg-1",
+          "item": "Describes the AF component of the ECG",
+          "detection": "Candidate describes an irregularly irregular rhythm with absent/no discernible P waves",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t2-ecg-2",
+          "item": "Describes the RBBB component of the ECG",
+          "detection": "Candidate describes a broad QRS complex greater than 120ms with an RSR' ('M-shaped') pattern in V1 and a slurred S wave in the lateral leads (I, V6)",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-ecg-3",
+          "item": "States rate and any other relevant ECG features",
+          "detection": "Candidate comments on ventricular rate and mentions absence of ST/T wave changes suggestive of ischaemia or absence of delta waves",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-ecg-4",
+          "item": "Discusses relevant differential diagnoses for a broad complex irregular rhythm",
+          "detection": "Candidate mentions considering pre-excited AF (e.g. WPW) or ventricular tachycardia/other broad complex arrhythmia as differentials and gives reasoning for favouring AF with RBBB",
+          "weight": 1,
+          "critical": true
+        }
+      ]
+    },
+    {
+      "id": "t2-differentials",
+      "task": "Task 2 - Case presentation and ECG discussion",
+      "section": "Differential diagnoses for the underlying trigger",
+      "domain": "examination",
+      "items": [
+        {
+          "id": "t2-ddx-1",
+          "item": "Considers secondary/reversible causes of AF",
+          "detection": "Candidate lists at least two of: excess alcohol intake ('holiday heart'), hyperthyroidism, electrolyte disturbance, hypertensive heart disease, or sepsis/infection as possible precipitants",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t2-ddx-2",
+          "item": "Links identified risk factors to the differential",
+          "detection": "Candidate explicitly connects the patient's alcohol intake, hypertension, and diabetes to the aetiology of his AF",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t3-investigations",
+      "task": "Task 3 - Investigations and management",
+      "section": "Further investigations",
+      "domain": "examination",
+      "items": [
+        {
+          "id": "t3-ix-1",
+          "item": "Requests baseline bloods",
+          "detection": "Candidate requests FBC, EUC, and thyroid function tests (TSH)",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-ix-2",
+          "item": "Requests cardiac-specific investigations",
+          "detection": "Candidate requests a transthoracic echocardiogram to assess structural heart disease and left atrial size/function",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-ix-3",
+          "item": "Considers ambulatory rhythm monitoring",
+          "detection": "Candidate suggests Holter monitoring or an ambulatory ECG event monitor to characterise the paroxysmal AF burden",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t3-management",
+      "task": "Task 3 - Investigations and management",
+      "section": "Stroke risk stratification and anticoagulation",
+      "domain": "management",
+      "items": []
+    },
+    {
+      "id": "t3-mgmt-anticoag",
+      "task": "Task 3 - Investigations and management",
+      "section": "Stroke risk stratification and anticoagulation",
+      "domain": "examination",
+      "items": [
+        {
+          "id": "t3-anticoag-1",
+          "item": "Calculates or discusses CHA2DS2-VASc score",
+          "detection": "Candidate explicitly walks through CHA2DS2-VASc components (age, hypertension, diabetes, vascular disease, sex) and arrives at an estimated score",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t3-anticoag-2",
+          "item": "States anticoagulation is indicated despite return to sinus rhythm",
+          "detection": "Candidate states that because this is paroxysmal AF with significant stroke risk factors, anticoagulation (e.g. a DOAC) should be commenced regardless of current rhythm",
+          "weight": 1,
+          "critical": true
+        },
+        {
+          "id": "t3-anticoag-3",
+          "item": "Mentions bleeding risk assessment",
+          "detection": "Candidate mentions assessing bleeding risk, e.g. referencing HAS-BLED or asking about prior bleeding history before starting anticoagulation",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "t3-mgmt-general",
+      "task": "Task 3 - Investigations and management",
+      "section": "Rate/rhythm control and lifestyle",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "t3-gen-1",
+          "item": "Discusses rate or rhythm control strategy",
+          "detection": "Candidate mentions a beta-blocker (or other rate-control agent) for rate control, or discusses referral for consideration of rhythm control/antiarrhythmic therapy or ablation",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-gen-2",
+          "item": "Addresses reversible lifestyle contributors",
+          "detection": "Candidate advises reducing alcohol and caffeine intake and improving blood pressure medication adherence",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "t3-gen-3",
+          "item": "Addresses safety-critical practical implications",
+          "detection": "Candidate raises driving safety/fitness to drive considerations given his palpitations and volunteer driving role, and advises follow-up with cardiology or GP",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    }
+  ],
+  "persona": "68-year-old retired bus driver, mildly anxious but cooperative, gives clear answers when asked directly but does not volunteer detail about alcohol intake or missed medication doses unless specifically asked. Slightly minimises his symptoms ('I'm sure it's nothing much').",
+  "discipline": "medicine",
+  "exam_domains": [
+    "communication",
+    "history_taking",
+    "examination"
+  ],
+  "tasks": [
+    {
+      "label": "Take a focused history from Mr Clarke about his presenting complaint and risk factors for atrial fibrillation",
+      "recommended_minutes": 5
+    },
+    {
+      "label": "Present the case and describe the ECG findings to the examiner, including differential diagnosis",
+      "recommended_minutes": 3
+    },
+    {
+      "label": "Discuss with the examiner your further investigation and management plan, including anticoagulation decision-making",
+      "recommended_minutes": 2
+    }
+  ],
+  "media": [
+    {
+      "id": "atrial_fibrillation_ecg",
+      "reveal_condition": "Candidate asks to see the admission ECG showing the atrial fibrillation rhythm"
+    }
+  ],
+  "checklist_refs": []
+}

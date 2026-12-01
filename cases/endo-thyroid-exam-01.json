@@ -1,0 +1,130 @@
+{
+  "id": "endo-thyroid-exam-01",
+  "domain": "endocrine",
+  "station_type": "physical_exam",
+  "door_stem": "This 38-year-old man has noticed a swelling in his neck. Please perform a focused thyroid examination, describing each step out loud as you would perform it, and report your findings to the examiner.",
+  "reading_time_sec": 150,
+  "station_time_sec": 480,
+  "discipline": "medicine",
+  "exam_domains": ["history_taking", "examination", "communication"],
+  "tasks": [
+    {"label": "Introduce yourself, gain consent, and ask about relevant associated symptoms", "recommended_minutes": 2},
+    {"label": "Perform and narrate your thyroid examination, then report your findings", "recommended_minutes": 6}
+  ],
+  "persona": "Examiner voice: neutral, brief. When the candidate names a specific manoeuvre, narrate a plausible finding consistent with a diffusely enlarged, non-tender goitre with no retrosternal extension.",
+  "hidden_brief": {
+    "patient_facts": [
+      "Diffusely enlarged, smooth, non-tender thyroid goitre",
+      "Moves up on swallowing",
+      "No palpable lymphadenopathy",
+      "Pemberton's sign negative (no facial plethora or venous distension on arm raise)",
+      "No tremor, no lid lag, pulse regular at 78"
+    ],
+    "examiner_notes": "Only narrate a finding when the candidate names a specific manoeuvre (e.g. 'I ask the patient to swallow while I palpate', 'I check for retrosternal extension with Pemberton's sign'). Vague statements like 'I examine the neck' should be met with a neutral prompt to be more specific."
+  },
+  "checklist": [
+    {
+      "id": "e1-intro",
+      "task": "Task 1 — Introduction & History",
+      "section": "Introduction",
+      "domain": "communication",
+      "items": [
+        {
+          "id": "e1-intro-1",
+          "item": "Introduces self and explains the examination",
+          "detection": "Candidate states their name/role and explains what the examination will involve",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "e1-intro-2",
+          "item": "Gains consent and asks about pain before starting",
+          "detection": "Candidate asks permission to examine and/or checks whether the patient has any pain or tenderness before starting",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "e1-history",
+      "task": "Task 1 — Introduction & History",
+      "section": "Relevant history",
+      "domain": "history_taking",
+      "items": [
+        {
+          "id": "e1-history-1",
+          "item": "Asks about thyroid status symptoms (weight change, heat/cold intolerance, palpitations)",
+          "detection": "Candidate asks about at least one thyroid-status symptom such as weight change, heat/cold intolerance, or palpitations",
+          "weight": 1,
+          "critical": false
+        },
+        {
+          "id": "e1-history-2",
+          "item": "Asks how long the swelling has been present and whether it has changed",
+          "detection": "Candidate asks about duration of the swelling and/or whether it has grown or changed",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "e1-inspection",
+      "task": "Task 2 — Examination",
+      "section": "Inspection",
+      "domain": "examination",
+      "items": [
+        {
+          "id": "e1-inspection-1",
+          "item": "Inspects the neck generally before palpating",
+          "detection": "Candidate states they are inspecting the neck/swelling before starting palpation",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "e1-palpation",
+      "task": "Task 2 — Examination",
+      "section": "Palpation",
+      "domain": "examination",
+      "items": [
+        {
+          "id": "e1-palpation-1",
+          "item": "Palpates thyroid from behind with both hands, asks patient to swallow",
+          "detection": "Candidate specifically names palpating from behind with both hands and asking the patient to swallow",
+          "weight": 2,
+          "critical": true
+        },
+        {
+          "id": "e1-palpation-2",
+          "item": "Checks for cervical lymphadenopathy",
+          "detection": "Candidate specifically names palpating cervical lymph nodes",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    },
+    {
+      "id": "e1-special-tests",
+      "task": "Task 2 — Examination",
+      "section": "Special tests",
+      "domain": "examination",
+      "items": [
+        {
+          "id": "e1-special-tests-1",
+          "item": "Checks Pemberton's sign (retrosternal extension)",
+          "detection": "Candidate specifically names checking Pemberton's sign or raising the patient's arms to assess retrosternal extension",
+          "weight": 2,
+          "critical": true
+        },
+        {
+          "id": "e1-special-tests-2",
+          "item": "Screens for thyroid status signs (tremor, lid lag, pulse)",
+          "detection": "Candidate names at least one thyroid-status sign check (tremor, lid lag, or pulse rate)",
+          "weight": 1,
+          "critical": false
+        }
+      ]
+    }
+  ]
+}

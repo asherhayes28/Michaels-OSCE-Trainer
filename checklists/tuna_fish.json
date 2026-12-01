@@ -1,0 +1,45 @@
+{
+  "id": "tuna_fish",
+  "name": "TUNA FISH — back pain red flags",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "back pain",
+    "lower back pain",
+    "spine",
+    "cauda equina"
+  ],
+  "items": [
+    {
+      "letter": "T",
+      "label": "Trauma"
+    },
+    {
+      "letter": "U",
+      "label": "Unexplained weight loss"
+    },
+    {
+      "letter": "N",
+      "label": "Neurological symptoms (saddle anaesthesia, bladder/bowel change, leg weakness)"
+    },
+    {
+      "letter": "A",
+      "label": "Age over 50"
+    },
+    {
+      "letter": "F",
+      "label": "Fever"
+    },
+    {
+      "letter": "I",
+      "label": "IV drug use"
+    },
+    {
+      "letter": "S",
+      "label": "Steroid use (long-term)"
+    },
+    {
+      "letter": "H",
+      "label": "History of cancer"
+    }
+  ]
+}

@@ -1,0 +1,2744 @@
+{
+  "group": "Communication & counselling",
+  "cards": [
+    {
+      "id": "mature-minor--gillick-competence-criteria",
+      "group": "Communication & counselling",
+      "cluster": "Mature minor",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How do you determine whether a minor is Gillick competent to consent to treatment?",
+      "items": [
+        {
+          "short": "Understands the treatment",
+          "detail": "Grasps the nature and purpose of the proposed treatment in their own words.",
+          "accept": [
+            "understands the nature and purpose of the treatment",
+            "understands what the treatment involves",
+            "can explain the treatment in their own words"
+          ]
+        },
+        {
+          "short": "Understands risks and benefits",
+          "detail": "Including likely consequences of the treatment and its side effects.",
+          "accept": [
+            "understands the risks",
+            "understands the pros and cons",
+            "understands the side effects and consequences"
+          ]
+        },
+        {
+          "short": "Understands alternatives",
+          "detail": "Including the option and consequences of having no treatment.",
+          "accept": [
+            "understands the other options",
+            "understands what happens with no treatment",
+            "understands consequences of refusing"
+          ]
+        },
+        {
+          "short": "Retains and weighs information",
+          "detail": "Can hold the information long enough to reason through it and reach a decision.",
+          "accept": [
+            "can retain the information",
+            "can weigh up the information",
+            "uses the information to reason to a decision",
+            "can hold onto the information"
+          ]
+        },
+        {
+          "short": "Communicates a decision",
+          "detail": "States a clear, consistent choice.",
+          "accept": [
+            "can communicate their choice",
+            "can tell you their decision",
+            "expresses a clear consistent decision"
+          ]
+        },
+        {
+          "short": "Decision is voluntary",
+          "detail": "Free from coercion by parents, partner or others; ask about this alone.",
+          "accept": [
+            "no coercion",
+            "not being pressured",
+            "voluntariness",
+            "free from pressure by parents or partner"
+          ]
+        },
+        {
+          "short": "Decision-specific assessment",
+          "detail": "Competence depends on the complexity and gravity of the decision, not age alone.",
+          "accept": [
+            "competence is decision-specific",
+            "depends on the complexity and seriousness of the decision",
+            "not based on age alone",
+            "task-specific capacity"
+          ]
+        }
+      ],
+      "explanation": "Gillick competence is assessed per decision: maturity and understanding matter more than age, and higher-stakes decisions need a higher level of understanding. Some states also legislate, e.g. SA allows those aged 16+ to consent as adults. Document your assessment.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "mature-minor--adolescent-confidentiality-limits",
+      "group": "Communication & counselling",
+      "cluster": "Mature minor",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In which situations can confidentiality be breached for an adolescent patient?",
+      "items": [
+        {
+          "short": "Risk of harm to self",
+          "detail": "Significant suicide risk or serious self-harm.",
+          "accept": [
+            "suicide risk",
+            "serious self-harm",
+            "danger to themselves",
+            "suicidal"
+          ]
+        },
+        {
+          "short": "Risk of harm to others",
+          "detail": "Credible threat of serious harm or violence to another person.",
+          "accept": [
+            "danger to others",
+            "threat to harm someone else",
+            "risk of violence to others"
+          ]
+        },
+        {
+          "short": "Being harmed or abused",
+          "detail": "Physical, sexual or emotional abuse or neglect; mandatory reporting to child protection applies.",
+          "accept": [
+            "abuse",
+            "child abuse or neglect",
+            "being abused or neglected",
+            "child protection concern",
+            "mandatory reporting"
+          ]
+        },
+        {
+          "short": "Legal requirement",
+          "detail": "Court order, subpoena or statutory notification such as notifiable diseases.",
+          "accept": [
+            "required by law",
+            "court order or subpoena",
+            "notifiable disease",
+            "statutory notification"
+          ]
+        }
+      ],
+      "explanation": "Explain confidentiality and its limits at the start of every adolescent consult, not when a disclosure happens. Where possible, tell the young person before breaching and involve them in how it is done.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "mature-minor--heeadsss-domains",
+      "group": "Communication & counselling",
+      "cluster": "Mature minor",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What domains does the HEEADSSS psychosocial assessment cover?",
+      "items": [
+        {
+          "short": "Home",
+          "detail": "Who they live with, relationships, safety at home, recent changes.",
+          "accept": [
+            "home life",
+            "living situation",
+            "who they live with"
+          ]
+        },
+        {
+          "short": "Education/Employment",
+          "detail": "School attendance, performance, bullying, work.",
+          "accept": [
+            "education and employment",
+            "school",
+            "work",
+            "school or work"
+          ]
+        },
+        {
+          "short": "Eating/Exercise",
+          "detail": "Body image, dieting, disordered eating, activity.",
+          "accept": [
+            "eating and exercise",
+            "diet",
+            "eating",
+            "body image"
+          ]
+        },
+        {
+          "short": "Activities",
+          "detail": "Friends, hobbies, social media, peer group.",
+          "accept": [
+            "hobbies",
+            "friends and peer group",
+            "social life",
+            "peer activities"
+          ]
+        },
+        {
+          "short": "Drugs",
+          "detail": "Alcohol, tobacco/vaping, cannabis and other drug use.",
+          "accept": [
+            "drugs and alcohol",
+            "substance use",
+            "alcohol",
+            "smoking or vaping"
+          ]
+        },
+        {
+          "short": "Sexuality",
+          "detail": "Sexual activity, orientation, gender identity, contraception, STI risk, consent.",
+          "accept": [
+            "sex",
+            "sexual activity",
+            "sexual health",
+            "relationships and sexuality"
+          ]
+        },
+        {
+          "short": "Suicide/depression/mood",
+          "detail": "Low mood, self-harm, suicidal ideation, anxiety, sleep.",
+          "accept": [
+            "suicide",
+            "depression",
+            "mood",
+            "mental health",
+            "self-harm"
+          ]
+        },
+        {
+          "short": "Safety",
+          "detail": "Driving, violence, abuse, online safety, risky situations.",
+          "accept": [
+            "safety and risk-taking",
+            "risky behaviour",
+            "online safety",
+            "violence"
+          ]
+        }
+      ],
+      "explanation": "HEEADSSS moves from less to more sensitive topics to build rapport. Do it with the adolescent seen alone after explaining confidentiality. Adolescents can get their own Medicare card from age 15, and from 14 parents lose automatic access to their Medicare and My Health Record information.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "mature-minor--minor-sexual-activity-concerns",
+      "group": "Communication & counselling",
+      "cluster": "Mature minor",
+      "kind": "condition",
+      "yield": "core",
+      "question": "In a sexually active adolescent, which features should raise child protection concerns?",
+      "items": [
+        {
+          "short": "Very young age",
+          "detail": "Under the legal age of consent (16 in most states, 17 in SA and Tas), especially under 12–14.",
+          "accept": [
+            "under the age of consent",
+            "too young to consent",
+            "under 16",
+            "below the legal age"
+          ]
+        },
+        {
+          "short": "Significant age gap",
+          "detail": "Large age or developmental difference between partners.",
+          "accept": [
+            "big age difference",
+            "much older partner",
+            "developmental difference between partners"
+          ]
+        },
+        {
+          "short": "Power imbalance",
+          "detail": "Partner is a teacher, carer, coach or other person in authority.",
+          "accept": [
+            "partner in a position of authority",
+            "partner in a position of trust",
+            "partner is a teacher, coach or carer"
+          ]
+        },
+        {
+          "short": "Coercion or force",
+          "detail": "Threats, violence, pressure, or the young person feels unable to refuse.",
+          "accept": [
+            "forced sex",
+            "pressured into sex",
+            "non-consensual",
+            "feels they can't say no",
+            "threats or violence"
+          ]
+        },
+        {
+          "short": "Intoxication",
+          "detail": "Alcohol or drugs used to facilitate sex.",
+          "accept": [
+            "drugs or alcohol used to get sex",
+            "drunk or high",
+            "given alcohol or drugs"
+          ]
+        },
+        {
+          "short": "Exploitation",
+          "detail": "Gifts, money, accommodation or drugs in exchange for sex.",
+          "accept": [
+            "sexual exploitation",
+            "transactional sex",
+            "sex in exchange for gifts or money",
+            "survival sex"
+          ]
+        },
+        {
+          "short": "Familial relationship",
+          "detail": "Partner is a family member.",
+          "accept": [
+            "incest",
+            "partner is a relative",
+            "intrafamilial abuse",
+            "sex with a family member"
+          ]
+        }
+      ],
+      "explanation": "Sexual activity in a mature minor can be managed confidentially, for example by providing contraception, if it is consensual and peer-aged. These red flags may trigger mandatory reporting, and state laws differ.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "working-with-interpreters--interpreter-indications",
+      "group": "Communication & counselling",
+      "cluster": "Working with interpreters",
+      "kind": "condition",
+      "yield": "high",
+      "question": "When should you engage a professional interpreter?",
+      "items": [
+        {
+          "short": "Limited English proficiency",
+          "detail": "Any doubt about understanding, even if the patient speaks conversational English.",
+          "accept": [
+            "poor English",
+            "language barrier",
+            "doesn't speak English well",
+            "LEP",
+            "any doubt about understanding"
+          ]
+        },
+        {
+          "short": "Patient or family request",
+          "detail": "Always offer one; patients may decline to save face, so offer anyway.",
+          "accept": [
+            "if they ask for one",
+            "always offer one",
+            "patient preference"
+          ]
+        },
+        {
+          "short": "Informed consent",
+          "detail": "Procedures, surgery, research, anaesthesia.",
+          "accept": [
+            "consent",
+            "consent for procedures",
+            "consent for surgery"
+          ]
+        },
+        {
+          "short": "Complex or bad news",
+          "detail": "New diagnoses, cancer, prognosis, end-of-life discussions.",
+          "accept": [
+            "breaking bad news",
+            "new diagnosis",
+            "end-of-life discussions",
+            "discussing prognosis"
+          ]
+        },
+        {
+          "short": "Mental health assessment",
+          "detail": "Nuance of thought and mood can be lost; MHA processes need accurate interpretation.",
+          "accept": [
+            "psychiatric assessment",
+            "mental state exam",
+            "MSE",
+            "Mental Health Act processes"
+          ]
+        },
+        {
+          "short": "Medication and discharge instructions",
+          "detail": "Safety-critical dosing and follow-up information.",
+          "accept": [
+            "explaining medications",
+            "dosing instructions",
+            "discharge instructions",
+            "discharge planning"
+          ]
+        },
+        {
+          "short": "Deaf patients",
+          "detail": "Use an Auslan interpreter rather than written notes or lip-reading.",
+          "accept": [
+            "Auslan interpreter",
+            "sign language interpreter",
+            "Deaf patient needing sign language"
+          ]
+        }
+      ],
+      "explanation": "Patients are often more fluent in social English than in medical English. Under stress, illness or cognitive impairment they may also revert to their first language. If in doubt, use an interpreter.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "working-with-interpreters--interpreter-who-not-to-use",
+      "group": "Communication & counselling",
+      "cluster": "Working with interpreters",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Who should you avoid using as an interpreter in a clinical consultation?",
+      "items": [
+        {
+          "short": "Children",
+          "detail": "Inappropriate burden and role reversal, limited vocabulary, and the patient may withhold sensitive information.",
+          "accept": [
+            "kids",
+            "the patient's children",
+            "minors"
+          ]
+        },
+        {
+          "short": "Family members",
+          "detail": "May filter, edit or add information; confidentiality concerns; may be the perpetrator in family violence.",
+          "accept": [
+            "relatives",
+            "family",
+            "spouse or partner"
+          ]
+        },
+        {
+          "short": "Friends or community members",
+          "detail": "Confidentiality risk in small communities; untrained in medical terminology.",
+          "accept": [
+            "friends",
+            "people from their community",
+            "acquaintances"
+          ]
+        },
+        {
+          "short": "Untrained bilingual staff",
+          "detail": "Not accredited, and it takes them away from their own role; use only for simple non-clinical tasks.",
+          "accept": [
+            "bilingual staff",
+            "staff who speak the language",
+            "non-accredited staff",
+            "ad hoc staff interpreters"
+          ]
+        },
+        {
+          "short": "Other patients",
+          "detail": "Breaches privacy and confidentiality.",
+          "accept": [
+            "another patient",
+            "fellow patients"
+          ]
+        }
+      ],
+      "explanation": "Use a NAATI-certified professional interpreter, for example via TIS National, whose Doctors Priority Line is free for GPs and many private practitioners. If you must use an ad hoc interpreter in an emergency, document it and arrange a professional one as soon as possible.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "working-with-interpreters--interpreter-conducting-consult",
+      "group": "Communication & counselling",
+      "cluster": "Working with interpreters",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What steps should you take before, during and after a consultation conducted with an interpreter?",
+      "items": [
+        {
+          "short": "Brief the interpreter",
+          "detail": "Explain the purpose, sensitive content and any risks beforehand; confirm no personal connection to the patient.",
+          "accept": [
+            "pre-brief",
+            "brief them beforehand",
+            "pre-session briefing",
+            "explain the purpose to the interpreter first"
+          ]
+        },
+        {
+          "short": "Arrange seating appropriately",
+          "detail": "Triangle arrangement so you can face the patient directly.",
+          "accept": [
+            "triangle seating",
+            "seating in a triangle",
+            "position so I face the patient",
+            "seating arrangement"
+          ]
+        },
+        {
+          "short": "Speak directly to patient",
+          "detail": "Use first person ('How is your pain?'), not 'Ask her...'; maintain eye contact with the patient.",
+          "accept": [
+            "use first person",
+            "talk to the patient not the interpreter",
+            "address the patient directly",
+            "eye contact with the patient"
+          ]
+        },
+        {
+          "short": "Short sentences, pause often",
+          "detail": "Plain language, no jargon or idioms; one question at a time.",
+          "accept": [
+            "short sentences",
+            "pause for interpretation",
+            "plain language",
+            "no jargon",
+            "one question at a time"
+          ]
+        },
+        {
+          "short": "Check understanding",
+          "detail": "Use teach-back to confirm the patient has understood key information.",
+          "accept": [
+            "teach-back",
+            "ask them to repeat it back",
+            "confirm understanding"
+          ]
+        },
+        {
+          "short": "Allow extra time",
+          "detail": "Consultations take roughly double the time.",
+          "accept": [
+            "longer appointment",
+            "double the time",
+            "book more time"
+          ]
+        },
+        {
+          "short": "Debrief afterwards",
+          "detail": "Especially after distressing content; clarify any cultural issues raised.",
+          "accept": [
+            "debrief the interpreter",
+            "post-session debrief",
+            "debrief"
+          ]
+        },
+        {
+          "short": "Document",
+          "detail": "Record interpreter name or ID, language, and mode (on-site, phone or video).",
+          "accept": [
+            "document interpreter use",
+            "record the interpreter's name or ID",
+            "document language and mode",
+            "documentation"
+          ]
+        }
+      ],
+      "explanation": "The interpreter is a conduit, and the therapeutic relationship stays between you and the patient. Address the patient directly, keep chunks short, and confirm understanding with teach-back.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "working-with-interpreters--interpreter-booking-checks",
+      "group": "Communication & counselling",
+      "cluster": "Working with interpreters",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What should you check when arranging an interpreter for a patient?",
+      "items": [
+        {
+          "short": "Language and dialect",
+          "detail": "Country of origin alone is not enough; e.g. Arabic dialects and Dari vs Farsi differ.",
+          "accept": [
+            "correct dialect",
+            "right language",
+            "specific language not just country",
+            "dialect"
+          ]
+        },
+        {
+          "short": "Gender preference",
+          "detail": "Important for sexual, obstetric or gynaecological consultations, and for some cultural or religious reasons.",
+          "accept": [
+            "male or female interpreter",
+            "same-gender interpreter",
+            "interpreter's gender"
+          ]
+        },
+        {
+          "short": "Community connection",
+          "detail": "In small communities the patient may prefer phone or out-of-area interpreters for privacy.",
+          "accept": [
+            "whether they know the interpreter",
+            "privacy in small communities",
+            "out-of-area interpreter"
+          ]
+        },
+        {
+          "short": "Mode of interpreting",
+          "detail": "On-site is preferred for complex or sensitive consults; phone or video for brief or urgent ones.",
+          "accept": [
+            "on-site, phone or video",
+            "face-to-face versus phone",
+            "telephone or video interpreter",
+            "in-person interpreter"
+          ]
+        },
+        {
+          "short": "Accreditation",
+          "detail": "NAATI-certified interpreter.",
+          "accept": [
+            "NAATI",
+            "NAATI-certified",
+            "certified interpreter",
+            "accredited professional interpreter",
+            "qualified interpreter"
+          ]
+        }
+      ],
+      "explanation": "Matching dialect, gender and confidentiality preferences builds trust and avoids miscommunication. Ask the patient directly where possible.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "de-escalation--deescalation-verbal",
+      "group": "Communication & counselling",
+      "cluster": "De-escalation",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What verbal strategies would you use to de-escalate an agitated patient?",
+      "items": [
+        {
+          "short": "Introduce yourself calmly",
+          "detail": "Name and role; use the patient's name; one person leads the conversation.",
+          "accept": [
+            "introduce myself",
+            "give name and role",
+            "use the patient's name",
+            "one person leads"
+          ]
+        },
+        {
+          "short": "Calm, low voice",
+          "detail": "Slow and quiet tone; never shout or match their volume.",
+          "accept": [
+            "calm tone",
+            "speak quietly",
+            "speak slowly",
+            "don't shout",
+            "soft voice"
+          ]
+        },
+        {
+          "short": "Short, simple sentences",
+          "detail": "Agitated patients process information poorly; repeat key messages.",
+          "accept": [
+            "simple language",
+            "keep it simple",
+            "repeat key messages",
+            "concise sentences"
+          ]
+        },
+        {
+          "short": "Active listening",
+          "detail": "Let them speak and identify what they want or need.",
+          "accept": [
+            "listen to them",
+            "let them talk",
+            "find out what they want",
+            "listen to their concerns"
+          ]
+        },
+        {
+          "short": "Acknowledge and validate feelings",
+          "detail": "'I can see you're frustrated about waiting'; you can agree with feelings without agreeing with behaviour.",
+          "accept": [
+            "validate",
+            "empathise",
+            "acknowledge their frustration",
+            "show empathy"
+          ]
+        },
+        {
+          "short": "Offer choices",
+          "detail": "Restores a sense of control, e.g. food, drink, quiet room, or oral medication.",
+          "accept": [
+            "give options",
+            "give them a sense of control",
+            "offer food or drink",
+            "offer oral medication"
+          ]
+        },
+        {
+          "short": "Avoid arguing or confrontation",
+          "detail": "Don't argue, threaten, belittle or make promises you can't keep.",
+          "accept": [
+            "don't argue",
+            "don't threaten",
+            "non-confrontational",
+            "don't make promises you can't keep"
+          ]
+        },
+        {
+          "short": "Set clear, respectful limits",
+          "detail": "State calmly which behaviours are unacceptable and what will happen next.",
+          "accept": [
+            "set boundaries",
+            "limit-setting",
+            "explain consequences",
+            "state which behaviour is unacceptable"
+          ]
+        }
+      ],
+      "explanation": "The aim is to help the patient regain control by listening, validating and offering choices, not to win the argument. Basic needs such as pain, hunger, waiting or withdrawal are common drivers, so address them.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "de-escalation--deescalation-environment-safety",
+      "group": "Communication & counselling",
+      "cluster": "De-escalation",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What environmental and safety measures should you take before and during interviewing a potentially aggressive patient?",
+      "items": [
+        {
+          "short": "Ensure clear exit",
+          "detail": "Unobstructed exit for yourself, without blocking the patient's exit; door open if needed.",
+          "accept": [
+            "clear exit route",
+            "escape route",
+            "sit near the door",
+            "don't block the exit",
+            "leave the door open"
+          ]
+        },
+        {
+          "short": "Alert colleagues or security",
+          "detail": "Tell staff where you are; consider security nearby; know the Code Grey process.",
+          "accept": [
+            "tell staff where I am",
+            "security nearby",
+            "Code Grey",
+            "let someone know"
+          ]
+        },
+        {
+          "short": "Duress alarm",
+          "detail": "Carry a personal alarm or know where the room's alarm is.",
+          "accept": [
+            "personal alarm",
+            "panic button",
+            "duress button",
+            "know where the alarm is"
+          ]
+        },
+        {
+          "short": "Remove potential weapons",
+          "detail": "Clear sharps, heavy objects, lanyards and stethoscopes from around your neck.",
+          "accept": [
+            "remove sharps",
+            "remove dangerous objects",
+            "take off lanyard and stethoscope",
+            "clear the room of weapons"
+          ]
+        },
+        {
+          "short": "Quiet, low-stimulation space",
+          "detail": "Move away from noise and crowds; reduce the audience and remove onlookers.",
+          "accept": [
+            "quiet room",
+            "reduce stimulation",
+            "move away from crowds",
+            "remove onlookers"
+          ]
+        },
+        {
+          "short": "Keep safe distance",
+          "detail": "More than an arm's length away; never turn your back.",
+          "accept": [
+            "more than arm's length away",
+            "out of arm's reach",
+            "keep my distance",
+            "don't turn my back"
+          ]
+        },
+        {
+          "short": "Review risk history",
+          "detail": "Check notes for previous violence, intoxication and alerts before entering.",
+          "accept": [
+            "check the notes",
+            "check for previous violence",
+            "check alerts",
+            "review history before going in"
+          ]
+        }
+      ],
+      "explanation": "Your safety comes first. Plan before you enter: check the exit, alarm, backup and history. A calm, low-stimulus environment alone often reduces agitation.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "de-escalation--deescalation-nonverbal",
+      "group": "Communication & counselling",
+      "cluster": "De-escalation",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What non-verbal behaviours help de-escalate an agitated patient?",
+      "items": [
+        {
+          "short": "Open posture",
+          "detail": "Arms uncrossed and relaxed; avoid hands on hips or pointing.",
+          "accept": [
+            "open body language",
+            "arms uncrossed",
+            "relaxed posture",
+            "no pointing"
+          ]
+        },
+        {
+          "short": "Hands visible",
+          "detail": "Palms open and visible, non-threatening.",
+          "accept": [
+            "open palms",
+            "show my hands",
+            "palms up",
+            "hands where they can see them"
+          ]
+        },
+        {
+          "short": "Stand side-on",
+          "detail": "Angled stance is less confrontational and safer than facing square-on.",
+          "accept": [
+            "angled stance",
+            "stand at an angle",
+            "not face-on",
+            "bladed stance"
+          ]
+        },
+        {
+          "short": "Respect personal space",
+          "detail": "Give more space than usual; don't approach suddenly or touch.",
+          "accept": [
+            "give them space",
+            "don't touch them",
+            "don't invade their space"
+          ]
+        },
+        {
+          "short": "Avoid prolonged eye contact",
+          "detail": "Intermittent eye contact; staring can be perceived as a challenge.",
+          "accept": [
+            "don't stare",
+            "intermittent eye contact",
+            "brief eye contact"
+          ]
+        },
+        {
+          "short": "Slow, predictable movements",
+          "detail": "Announce what you are about to do.",
+          "accept": [
+            "no sudden movements",
+            "move slowly",
+            "announce what I'm doing",
+            "explain movements first"
+          ]
+        },
+        {
+          "short": "Match eye level when safe",
+          "detail": "Sit if the patient sits; avoid towering over them.",
+          "accept": [
+            "sit if they sit",
+            "don't tower over them",
+            "same eye level",
+            "get down to their level"
+          ]
+        }
+      ],
+      "explanation": "Most communication is non-verbal. A non-threatening stance and space keep the patient calm and keep you safe if they escalate.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "de-escalation--violence-warning-signs",
+      "group": "Communication & counselling",
+      "cluster": "De-escalation",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the warning signs of imminent violence in an agitated patient?",
+      "items": [
+        {
+          "short": "Pacing and restlessness",
+          "detail": "Increasing motor activity, inability to sit still.",
+          "accept": [
+            "pacing",
+            "restless",
+            "can't sit still",
+            "increasing motor activity",
+            "psychomotor agitation"
+          ]
+        },
+        {
+          "short": "Raised voice or swearing",
+          "detail": "Escalating volume, abusive or demanding language.",
+          "accept": [
+            "shouting",
+            "yelling",
+            "swearing",
+            "abusive language",
+            "getting louder"
+          ]
+        },
+        {
+          "short": "Verbal threats",
+          "detail": "Explicit threats of harm to staff or others; take seriously.",
+          "accept": [
+            "threatening",
+            "threats of violence",
+            "threatening staff"
+          ]
+        },
+        {
+          "short": "Clenched fists or jaw",
+          "detail": "Muscle tension, gripping objects, posturing.",
+          "accept": [
+            "clenched fists",
+            "clenched jaw",
+            "muscle tension",
+            "tense posturing",
+            "gripping objects"
+          ]
+        },
+        {
+          "short": "Staring or glaring",
+          "detail": "Fixed hostile eye contact or a suddenly averted gaze.",
+          "accept": [
+            "hostile stare",
+            "intense eye contact",
+            "glaring",
+            "suddenly averting gaze"
+          ]
+        },
+        {
+          "short": "Invading personal space",
+          "detail": "Approaching staff, standing over people.",
+          "accept": [
+            "getting too close",
+            "approaching staff",
+            "standing over people",
+            "getting in your face"
+          ]
+        },
+        {
+          "short": "Throwing or hitting objects",
+          "detail": "Property damage often precedes violence against people.",
+          "accept": [
+            "property damage",
+            "throwing things",
+            "breaking things",
+            "punching walls",
+            "slamming doors"
+          ]
+        }
+      ],
+      "explanation": "A past history of violence is the strongest predictor of future violence, and intoxication, withdrawal and delirium raise the risk. Recognising escalating signs early lets you de-escalate or call for help before an assault occurs.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "de-escalation--deescalation-failed-next-steps",
+      "group": "Communication & counselling",
+      "cluster": "De-escalation",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the next steps if verbal de-escalation fails in an acutely agitated patient?",
+      "items": [
+        {
+          "short": "Call Code Grey or security",
+          "detail": "Get trained staff before acting; have adequate numbers present.",
+          "accept": [
+            "call security",
+            "Code Grey",
+            "call the duress team",
+            "get trained staff in adequate numbers"
+          ]
+        },
+        {
+          "short": "Offer oral sedation",
+          "detail": "E.g. oral diazepam or olanzapine; offering choice may still avoid IM medication.",
+          "accept": [
+            "offer oral medication",
+            "oral benzodiazepine or antipsychotic",
+            "offer tablets to calm them",
+            "PO sedation",
+            "oral diazepam or olanzapine"
+          ]
+        },
+        {
+          "short": "Parenteral sedation",
+          "detail": "If refused or unsafe: IM droperidol, midazolam or olanzapine per eTG; ketamine for severe agitation in ED.",
+          "accept": [
+            "IM sedation",
+            "intramuscular sedation",
+            "IM droperidol or midazolam",
+            "injectable sedation",
+            "IV or IM sedation"
+          ]
+        },
+        {
+          "short": "Physical restraint as last resort",
+          "detail": "Least restrictive, shortest duration, trained team, never prone with pressure on chest or neck.",
+          "accept": [
+            "restraint as a last resort",
+            "physically restrain only if necessary",
+            "last-resort physical restraint"
+          ]
+        },
+        {
+          "short": "Post-sedation monitoring",
+          "detail": "Airway, sats, obs, GCS; ECG/QTc with antipsychotics; continuous observation.",
+          "accept": [
+            "monitor after sedation",
+            "monitor airway, sats and obs",
+            "continuous observation after sedation",
+            "obs, sats and GCS monitoring"
+          ]
+        },
+        {
+          "short": "Legal framework",
+          "detail": "Duty of care or Mental Health Act; assess capacity and consider an organic cause.",
+          "accept": [
+            "Mental Health Act",
+            "duty of care",
+            "legal basis for treatment",
+            "legal authority to sedate"
+          ]
+        },
+        {
+          "short": "Document and debrief",
+          "detail": "Record indication, interventions and response; debrief staff and patient.",
+          "accept": [
+            "documentation and debriefing",
+            "write it up and debrief",
+            "record it in the notes and debrief the team"
+          ]
+        }
+      ],
+      "explanation": "Escalate in steps from least to most restrictive: verbal measures, then oral medication, then IM sedation, then restraint. Always look for and treat underlying causes such as delirium, hypoglycaemia, intoxication, hypoxia or withdrawal.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "decision-making-capacity--capacity-four-elements",
+      "group": "Communication & counselling",
+      "cluster": "Decision-making capacity",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the elements a patient must demonstrate to have decision-making capacity?",
+      "items": [
+        {
+          "short": "Understand the information",
+          "detail": "Comprehends the nature of the decision, options, and the benefits and risks, including of doing nothing.",
+          "accept": [
+            "understands",
+            "comprehends the information",
+            "understand the risks and benefits",
+            "understanding"
+          ]
+        },
+        {
+          "short": "Retain the information",
+          "detail": "Holds it long enough to make the decision. Brief retention is acceptable.",
+          "accept": [
+            "retains",
+            "remember the information",
+            "hold on to the information",
+            "retention"
+          ]
+        },
+        {
+          "short": "Use and weigh it",
+          "detail": "Applies the information to their own situation and balances the options to reach a choice.",
+          "accept": [
+            "weigh up the information",
+            "use the information",
+            "balance the risks and benefits",
+            "weighs up the options",
+            "reason with the information"
+          ]
+        },
+        {
+          "short": "Communicate the decision",
+          "detail": "By any means, including speech, writing, gestures or aids, with interpreter or communication support if needed.",
+          "accept": [
+            "communicates a choice",
+            "express a decision",
+            "tell you their decision",
+            "communicate"
+          ]
+        }
+      ],
+      "explanation": "Capacity is a functional test of how the person decides, not what they decide or their diagnosis. Check each element with open questions, e.g. 'Tell me in your own words what the operation involves.'",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "decision-making-capacity--capacity-principles",
+      "group": "Communication & counselling",
+      "cluster": "Decision-making capacity",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the key principles underpinning a capacity assessment?",
+      "items": [
+        {
+          "short": "Presumption of capacity",
+          "detail": "Every adult is presumed to have capacity unless shown otherwise. The burden is on the assessor.",
+          "accept": [
+            "assume capacity",
+            "presume capacity",
+            "capacity is assumed unless proven otherwise",
+            "adults are presumed to have capacity"
+          ]
+        },
+        {
+          "short": "Decision-specific",
+          "detail": "A patient may have capacity for a simple decision but not a complex, high-risk one.",
+          "accept": [
+            "specific to the decision",
+            "task-specific",
+            "capacity is decision-specific",
+            "depends on the decision"
+          ]
+        },
+        {
+          "short": "Time-specific",
+          "detail": "Capacity can fluctuate, e.g. delirium. Reassess at a better time if possible.",
+          "accept": [
+            "capacity can fluctuate",
+            "specific to the time",
+            "capacity can change over time",
+            "fluctuating capacity"
+          ]
+        },
+        {
+          "short": "Unwise decision doesn't mean incapacity",
+          "detail": "Patients may make choices others disagree with if they meet the functional test.",
+          "accept": [
+            "Unwise decision ≠ incapacity",
+            "right to make unwise decisions",
+            "an unwise decision isn't lack of capacity",
+            "a bad decision doesn't mean no capacity"
+          ]
+        },
+        {
+          "short": "Support decision-making",
+          "detail": "Maximise capacity first: interpreter, hearing aids, simple language, family support, quiet setting.",
+          "accept": [
+            "supported decision-making",
+            "maximise capacity",
+            "help them to make the decision",
+            "optimise conditions for capacity"
+          ]
+        },
+        {
+          "short": "Not based on diagnosis",
+          "detail": "Dementia, mental illness or intellectual disability does not automatically mean lack of capacity.",
+          "accept": [
+            "diagnosis doesn't determine capacity",
+            "having dementia or mental illness doesn't mean lacking capacity",
+            "not based on their condition",
+            "a diagnosis alone doesn't remove capacity"
+          ]
+        }
+      ],
+      "explanation": "Capacity is presumed, decision- and time-specific, and must be supported before it is judged absent. A diagnosis or an unwise choice alone never removes it.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "decision-making-capacity--capacity-when-to-assess",
+      "group": "Communication & counselling",
+      "cluster": "Decision-making capacity",
+      "kind": "condition",
+      "yield": "core",
+      "question": "In what situations should you formally assess a patient's decision-making capacity?",
+      "items": [
+        {
+          "short": "Refusing recommended treatment",
+          "detail": "Especially high-risk refusals with serious consequences, e.g. declining surgery for a life-threatening condition.",
+          "accept": [
+            "refuses treatment",
+            "declining treatment",
+            "high-risk refusal",
+            "refusing medical advice"
+          ]
+        },
+        {
+          "short": "Acute change in mental state",
+          "detail": "Delirium, head injury, sepsis, hypoglycaemia. Capacity may be temporarily impaired.",
+          "accept": [
+            "delirium",
+            "acute confusion",
+            "altered mental state",
+            "acutely confused"
+          ]
+        },
+        {
+          "short": "Known cognitive impairment",
+          "detail": "Dementia, intellectual disability, acquired brain injury.",
+          "accept": [
+            "cognitive impairment",
+            "dementia or intellectual disability",
+            "known dementia",
+            "acquired brain injury"
+          ]
+        },
+        {
+          "short": "Severe mental illness",
+          "detail": "Psychosis, severe depression, eating disorders can distort weighing of information.",
+          "accept": [
+            "serious mental illness",
+            "psychiatric illness",
+            "psychosis or severe depression"
+          ]
+        },
+        {
+          "short": "Intoxication or sedation",
+          "detail": "Alcohol, drugs, recent anaesthetic or sedative medications.",
+          "accept": [
+            "intoxicated",
+            "under the influence of alcohol or drugs",
+            "sedated",
+            "drunk or on drugs"
+          ]
+        },
+        {
+          "short": "Decision out of character",
+          "detail": "Inconsistent with the patient's known values, or concerns raised by family or staff.",
+          "accept": [
+            "uncharacteristic decision",
+            "decision inconsistent with their values",
+            "out of keeping with their usual wishes"
+          ]
+        }
+      ],
+      "explanation": "Assess capacity when there is a reason to doubt it, not just because the patient disagrees with you. The stakes of the decision determine how rigorous the assessment must be.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "decision-making-capacity--capacity-lacking-management",
+      "group": "Communication & counselling",
+      "cluster": "Decision-making capacity",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How do you proceed if a patient lacks capacity to consent to treatment?",
+      "items": [
+        {
+          "short": "Treat reversible causes",
+          "detail": "Delay non-urgent decisions until capacity may return, e.g. resolution of delirium or intoxication.",
+          "accept": [
+            "treat the cause",
+            "correct reversible factors",
+            "delay non-urgent decisions until capacity returns",
+            "wait for capacity to return"
+          ]
+        },
+        {
+          "short": "Check for advance care directive",
+          "detail": "A valid, applicable directive, including a refusal of treatment, must be followed.",
+          "accept": [
+            "advance directive",
+            "ACD",
+            "advance health directive",
+            "living will"
+          ]
+        },
+        {
+          "short": "Identify substitute decision-maker",
+          "detail": "Statutory hierarchy varies by state: appointed/enduring or tribunal guardian, then spouse, carer, relative or friend.",
+          "accept": [
+            "SDM",
+            "person responsible",
+            "medical treatment decision-maker",
+            "find the enduring guardian"
+          ]
+        },
+        {
+          "short": "Emergency treatment without consent",
+          "detail": "Necessity allows treatment to save life or prevent serious harm when no decision-maker is available.",
+          "accept": [
+            "doctrine of necessity",
+            "treat under necessity",
+            "emergency treatment to save life",
+            "treat in an emergency without consent"
+          ]
+        },
+        {
+          "short": "Guardianship tribunal referral",
+          "detail": "E.g. NCAT/VCAT if there is no decision-maker, a dispute, or concerns about the decision-maker.",
+          "accept": [
+            "refer to NCAT",
+            "refer to VCAT",
+            "guardianship board",
+            "apply for guardianship",
+            "refer to the tribunal"
+          ]
+        },
+        {
+          "short": "Document thoroughly",
+          "detail": "Record the capacity assessment, who was consulted, and the reasoning based on patient's known wishes.",
+          "accept": [
+            "documentation",
+            "document everything",
+            "write it in the notes",
+            "record the capacity assessment and reasoning"
+          ]
+        }
+      ],
+      "explanation": "'Next of kin' has no legal standing in Australia. Follow the advance care directive, then the statutory substitute decision-maker hierarchy, which varies by state. Treat without consent only in a genuine emergency.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "open-disclosure--open-disclosure-steps",
+      "group": "Communication & counselling",
+      "cluster": "Open disclosure",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the steps of the open disclosure process after an adverse event?",
+      "items": [
+        {
+          "short": "Recognise and make safe",
+          "detail": "Provide immediate clinical care to the patient and prevent further harm.",
+          "accept": [
+            "make the patient safe",
+            "immediate clinical care",
+            "prevent further harm",
+            "recognise the event and treat the patient"
+          ]
+        },
+        {
+          "short": "Report the incident",
+          "detail": "Notify the senior clinician/consultant and lodge a report in the incident management system.",
+          "accept": [
+            "incident report",
+            "lodge an incident report",
+            "RiskMan",
+            "IIMS",
+            "notify the consultant and report it"
+          ]
+        },
+        {
+          "short": "Acknowledge to patient early",
+          "detail": "Acknowledge the event to the patient/family promptly, ideally within 24 hours.",
+          "accept": [
+            "Signal need for disclosure early",
+            "acknowledge the event early",
+            "tell the patient promptly",
+            "inform the family within 24 hours",
+            "early acknowledgement"
+          ]
+        },
+        {
+          "short": "Prepare",
+          "detail": "Team meeting to establish known facts, choose a senior lead discloser, and plan the setting and support.",
+          "accept": [
+            "preparation",
+            "team meeting beforehand",
+            "plan the disclosure",
+            "prepare the team and facts"
+          ]
+        },
+        {
+          "short": "Open disclosure discussion",
+          "detail": "Meet in a private setting with a support person and interpreter if needed.",
+          "accept": [
+            "disclosure meeting",
+            "meet with the patient and family",
+            "have the disclosure conversation",
+            "open disclosure meeting"
+          ]
+        },
+        {
+          "short": "Follow-up",
+          "detail": "Share investigation findings and changes made, with ongoing contact and support.",
+          "accept": [
+            "follow up",
+            "share the investigation findings",
+            "ongoing contact",
+            "follow-up meeting"
+          ]
+        },
+        {
+          "short": "Complete and document",
+          "detail": "Record the discussions, agreed actions and the outcome, and close the process.",
+          "accept": [
+            "documentation",
+            "document the process",
+            "close the process",
+            "record the outcome and close"
+          ]
+        }
+      ],
+      "explanation": "The process follows the Australian Open Disclosure Framework (ACSQHC). Safety comes first, then early acknowledgement, a planned conversation led by a senior clinician, and follow-up until the patient is satisfied.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "open-disclosure--open-disclosure-what-to-say",
+      "group": "Communication & counselling",
+      "cluster": "Open disclosure",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the essential elements of the open disclosure conversation with the patient?",
+      "items": [
+        {
+          "short": "Apology including 'sorry'",
+          "detail": "A sincere expression of regret for what happened. The framework specifies the word 'sorry'.",
+          "accept": [
+            "say sorry",
+            "apologise",
+            "sincere apology",
+            "say we're sorry"
+          ]
+        },
+        {
+          "short": "Factual explanation",
+          "detail": "What is known so far, in plain language, without speculation.",
+          "accept": [
+            "explain what happened",
+            "explain the facts",
+            "tell them what we know",
+            "honest explanation"
+          ]
+        },
+        {
+          "short": "Patient tells their story",
+          "detail": "Invite the patient/family to relate their experience and ask questions.",
+          "accept": [
+            "let the patient tell their story",
+            "hear the patient's account",
+            "listen to their experience",
+            "patient's perspective"
+          ]
+        },
+        {
+          "short": "Potential consequences",
+          "detail": "Discuss the likely impact on their health and any further treatment needed.",
+          "accept": [
+            "implications for their health",
+            "likely impact",
+            "what it means for them",
+            "consequences of the event"
+          ]
+        },
+        {
+          "short": "Steps to manage and prevent recurrence",
+          "detail": "Explain what is being done for them now and the review or investigation under way.",
+          "accept": [
+            "what we're doing about it",
+            "plan to stop it happening again",
+            "management plan and investigation",
+            "prevent recurrence"
+          ]
+        },
+        {
+          "short": "Ongoing support and contact",
+          "detail": "Provide a named contact person, support services and information on complaints avenues.",
+          "accept": [
+            "named contact person",
+            "ongoing support",
+            "follow-up contact",
+            "support services and a contact"
+          ]
+        }
+      ],
+      "explanation": "The conversation follows the ACSQHC elements: sorry, facts, listen, consequences, and what's being done. Under state civil liability laws, an apology is not an admission of liability.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "open-disclosure--open-disclosure-what-to-avoid",
+      "group": "Communication & counselling",
+      "cluster": "Open disclosure",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What should you avoid saying or doing during an open disclosure discussion?",
+      "items": [
+        {
+          "short": "Speculating about cause",
+          "detail": "Only give established facts. Say the investigation will clarify the rest.",
+          "accept": [
+            "speculating",
+            "speculation",
+            "guessing what happened",
+            "don't guess the cause"
+          ]
+        },
+        {
+          "short": "Blaming individuals or colleagues",
+          "detail": "Don't attribute fault to staff, other teams or the patient.",
+          "accept": [
+            "blaming",
+            "blaming others",
+            "pointing fingers",
+            "attributing fault"
+          ]
+        },
+        {
+          "short": "Admitting liability",
+          "detail": "Avoid words like 'negligent' or 'our fault'. Express regret without legal conclusions.",
+          "accept": [
+            "admitting fault",
+            "saying it's our fault",
+            "admitting negligence",
+            "accepting legal liability"
+          ]
+        },
+        {
+          "short": "Medical jargon",
+          "detail": "Use plain language and check understanding.",
+          "accept": [
+            "jargon",
+            "technical language",
+            "using medical terms"
+          ]
+        },
+        {
+          "short": "Being defensive or minimising",
+          "detail": "Don't downplay harm or rush. Acknowledge the patient's distress and emotions.",
+          "accept": [
+            "being defensive",
+            "downplaying the harm",
+            "minimising",
+            "dismissing their concerns"
+          ]
+        },
+        {
+          "short": "Unrealistic promises",
+          "detail": "Don't guarantee outcomes or compensation you cannot deliver.",
+          "accept": [
+            "false promises",
+            "overpromising",
+            "guaranteeing outcomes",
+            "promising compensation"
+          ]
+        }
+      ],
+      "explanation": "Honest, factual and empathic disclosure without blame or speculation maintains trust. Saying sorry is encouraged and legally protected, while admitting liability is not your role.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "open-disclosure--open-disclosure-who-attends",
+      "group": "Communication & counselling",
+      "cluster": "Open disclosure",
+      "kind": "condition",
+      "yield": "core",
+      "question": "Who should be present at a formal open disclosure meeting?",
+      "items": [
+        {
+          "short": "Senior clinician lead",
+          "detail": "Usually the consultant responsible, ideally someone the patient knows and trusts.",
+          "accept": [
+            "consultant",
+            "senior doctor",
+            "treating consultant",
+            "lead clinician"
+          ]
+        },
+        {
+          "short": "Patient",
+          "detail": "With their consent. If the patient lacks capacity or has died, involve the substitute decision-maker or family.",
+          "accept": [
+            "the patient",
+            "patient or substitute decision-maker",
+            "patient or SDM if they lack capacity"
+          ]
+        },
+        {
+          "short": "Patient's support person",
+          "detail": "Family member, carer or friend of the patient's choosing.",
+          "accept": [
+            "support person",
+            "family member",
+            "carer",
+            "family or friend"
+          ]
+        },
+        {
+          "short": "Interpreter if needed",
+          "detail": "Use a professional interpreter, not family, for accuracy and confidentiality.",
+          "accept": [
+            "interpreter",
+            "professional interpreter",
+            "translator"
+          ]
+        },
+        {
+          "short": "Support or liaison staff",
+          "detail": "E.g. nurse unit manager, social worker or patient liaison officer to take notes and coordinate follow-up.",
+          "accept": [
+            "Support/liaison staff",
+            "patient liaison officer",
+            "social worker",
+            "nurse unit manager",
+            "someone to take notes"
+          ]
+        }
+      ],
+      "explanation": "Keep the group small and appropriate. A senior clinician leads, the patient chooses their support, and a professional interpreter is used where needed.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "confidentiality-exceptions--confidentiality-exceptions-general",
+      "group": "Communication & counselling",
+      "cluster": "Confidentiality exceptions",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In what circumstances can a doctor disclose patient information without breaching confidentiality?",
+      "items": [
+        {
+          "short": "Patient consent",
+          "detail": "Explicit consent, or implied consent for sharing within the treating team.",
+          "accept": [
+            "with consent",
+            "the patient agrees",
+            "consent from the patient",
+            "implied consent within the team"
+          ]
+        },
+        {
+          "short": "Required by law",
+          "detail": "Mandatory reporting, notifiable diseases, reportable deaths to the coroner.",
+          "accept": [
+            "legal requirement",
+            "statutory obligation",
+            "mandatory reporting",
+            "legally required"
+          ]
+        },
+        {
+          "short": "Court order or subpoena",
+          "detail": "Disclose only what is legally required. Seek defence organisation advice.",
+          "accept": [
+            "subpoena",
+            "court order",
+            "the court requires it",
+            "summons"
+          ]
+        },
+        {
+          "short": "Serious threat to safety",
+          "detail": "Serious threat to life, health or safety of any individual (including the patient) or the public.",
+          "accept": [
+            "risk of serious harm",
+            "threat to life",
+            "risk to self or others",
+            "danger to others"
+          ]
+        },
+        {
+          "short": "Public interest",
+          "detail": "E.g. unfit driver refusing to stop driving. Disclose the minimum necessary.",
+          "accept": [
+            "in the public interest",
+            "public interest grounds"
+          ]
+        }
+      ],
+      "explanation": "Confidentiality is not absolute. Disclose only with consent, legal obligation or serious risk, share only the minimum necessary with the appropriate party, and document your reasoning.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "confidentiality-exceptions--mandatory-reporting-doctors",
+      "group": "Communication & counselling",
+      "cluster": "Confidentiality exceptions",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the mandatory reporting obligations of doctors in Australia?",
+      "items": [
+        {
+          "short": "Child abuse or neglect",
+          "detail": "Reasonable belief of risk of significant harm. Report to state child protection services.",
+          "accept": [
+            "child protection",
+            "child at risk",
+            "report to child protection",
+            "child abuse"
+          ]
+        },
+        {
+          "short": "Notifiable diseases",
+          "detail": "Notify the state public health unit, e.g. measles, meningococcal disease, TB.",
+          "accept": [
+            "notify public health",
+            "notifiable infectious diseases",
+            "communicable disease notification"
+          ]
+        },
+        {
+          "short": "Notifiable conduct to Ahpra",
+          "detail": "Practitioner intoxicated at work, sexual misconduct, or impairment/departure from standards risking substantial harm.",
+          "accept": [
+            "notifiable conduct",
+            "report an impaired colleague to AHPRA",
+            "report practitioner misconduct",
+            "report a doctor to AHPRA"
+          ]
+        },
+        {
+          "short": "Reportable deaths to coroner",
+          "detail": "Unexpected, unnatural or violent deaths, deaths in custody, cause unknown, or health-care related.",
+          "accept": [
+            "coroner",
+            "coronial referral",
+            "report deaths to the coroner",
+            "reportable deaths"
+          ]
+        },
+        {
+          "short": "Unfit drivers in SA and NT",
+          "detail": "Reporting to the licensing authority is mandatory only in these jurisdictions. Elsewhere it is discretionary.",
+          "accept": [
+            "report unfit drivers in South Australia and the Northern Territory",
+            "mandatory driver reporting in SA and NT",
+            "unfit drivers in SA/NT"
+          ]
+        }
+      ],
+      "explanation": "Doctors must report child abuse, notifiable diseases, notifiable practitioner conduct and reportable deaths. Reporters acting in good faith are legally protected.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "confidentiality-exceptions--unfit-driver-refuses",
+      "group": "Communication & counselling",
+      "cluster": "Confidentiality exceptions",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How do you manage a patient who is medically unfit to drive but intends to keep driving?",
+      "items": [
+        {
+          "short": "Explain risk and legal duty",
+          "detail": "Patients must notify the driver licensing authority. Explain the risks to themselves and the public, and insurance implications.",
+          "accept": [
+            "explain the risks and their legal obligation",
+            "tell them they must inform the licensing authority",
+            "explain their legal duty to notify",
+            "explain risks and insurance implications"
+          ]
+        },
+        {
+          "short": "Document the advice",
+          "detail": "Record that the patient was advised not to drive and why, referencing Assessing Fitness to Drive.",
+          "accept": [
+            "document",
+            "write it in the notes",
+            "document that they were advised not to drive",
+            "documentation"
+          ]
+        },
+        {
+          "short": "Encourage self-reporting",
+          "detail": "Give time and support for the patient to notify the authority themselves.",
+          "accept": [
+            "encourage them to notify the authority",
+            "ask them to report themselves",
+            "self-report",
+            "let them notify the licensing authority"
+          ]
+        },
+        {
+          "short": "Seek advice",
+          "detail": "Consult a senior colleague or medical defence organisation.",
+          "accept": [
+            "consult the MDO",
+            "call medical defence",
+            "discuss with a senior colleague",
+            "get advice"
+          ]
+        },
+        {
+          "short": "Report to licensing authority",
+          "detail": "If they keep driving, the doctor may notify directly. This is protected in good faith and mandatory in SA/NT.",
+          "accept": [
+            "notify the licensing authority",
+            "report to VicRoads or RMS",
+            "notify the transport authority",
+            "doctor reports directly",
+            "report them to the RTA"
+          ]
+        }
+      ],
+      "explanation": "The primary responsibility to report lies with the patient, but public safety can justify the doctor breaching confidentiality. Inform the patient before you report and document everything.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "confidentiality-exceptions--threat-to-third-party",
+      "group": "Communication & counselling",
+      "cluster": "Confidentiality exceptions",
+      "kind": "condition",
+      "yield": "core",
+      "question": "How should you respond if a patient discloses an intent to seriously harm a specific person?",
+      "items": [
+        {
+          "short": "Assess the risk",
+          "detail": "Assess seriousness, specificity, imminence, means, mental state, intoxication and history of violence.",
+          "accept": [
+            "risk assessment",
+            "assess how serious and imminent the threat is",
+            "assess the level of danger"
+          ]
+        },
+        {
+          "short": "Seek senior and defence advice",
+          "detail": "Discuss with a consultant or psychiatrist and the medical defence organisation.",
+          "accept": [
+            "discuss with my consultant and medical defence organisation",
+            "get senior and MDO advice",
+            "speak to a senior and my indemnity insurer"
+          ]
+        },
+        {
+          "short": "Consider Mental Health Act",
+          "detail": "Consider involuntary assessment if mental illness is driving the risk.",
+          "accept": [
+            "involuntary psychiatric assessment",
+            "schedule them under the Mental Health Act",
+            "consider involuntary detention for assessment"
+          ]
+        },
+        {
+          "short": "Warn police or the person at risk",
+          "detail": "Disclosure is justified for a serious threat to life, health or safety.",
+          "accept": [
+            "inform the police",
+            "notify the potential victim",
+            "breach confidentiality to warn the person at risk",
+            "duty to warn"
+          ]
+        },
+        {
+          "short": "Disclose minimum necessary",
+          "detail": "Share only what is needed to prevent harm.",
+          "accept": [
+            "only share what's needed",
+            "limit the disclosure",
+            "minimum necessary information"
+          ]
+        },
+        {
+          "short": "Document",
+          "detail": "Record the threat, risk assessment, who was informed and the rationale.",
+          "accept": [
+            "write it in the notes",
+            "document the threat and who I told",
+            "record my reasoning",
+            "clear documentation"
+          ]
+        }
+      ],
+      "explanation": "A serious, credible threat to an identifiable person overrides confidentiality. Act proportionately, seek advice, disclose the minimum necessary and document.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "confidentiality-exceptions--notifiable-diseases-examples",
+      "group": "Communication & counselling",
+      "cluster": "Confidentiality exceptions",
+      "kind": "condition",
+      "yield": "core",
+      "question": "Give examples of notifiable diseases in Australia.",
+      "items": [
+        {
+          "short": "Measles",
+          "detail": "Urgent phone notification on clinical suspicion, before lab confirmation.",
+          "accept": [
+            "rubeola"
+          ]
+        },
+        {
+          "short": "Invasive meningococcal disease",
+          "detail": "Urgent notification so close contacts can receive clearance antibiotics and vaccination.",
+          "accept": [
+            "meningococcal disease",
+            "meningococcal meningitis",
+            "meningococcal septicaemia",
+            "meningococcus"
+          ]
+        },
+        {
+          "short": "Tuberculosis",
+          "detail": "Triggers contact tracing and treatment supervision.",
+          "accept": [
+            "TB"
+          ]
+        },
+        {
+          "short": "Pertussis",
+          "detail": "Allows contact prophylaxis and protection of infants.",
+          "accept": [
+            "whooping cough"
+          ]
+        },
+        {
+          "short": "Viral hepatitis",
+          "detail": "Hepatitis A (urgent), B and C.",
+          "accept": [
+            "hepatitis A, B and C",
+            "hep A",
+            "hep B",
+            "hep C"
+          ]
+        },
+        {
+          "short": "Sexually transmissible infections",
+          "detail": "Syphilis, gonorrhoea, chlamydia, HIV. HIV notifications are de-identified/coded.",
+          "accept": [
+            "STIs",
+            "syphilis",
+            "gonorrhoea",
+            "chlamydia",
+            "HIV"
+          ]
+        },
+        {
+          "short": "Food- and water-borne illness",
+          "detail": "E.g. salmonellosis, listeriosis, typhoid. Enables outbreak investigation.",
+          "accept": [
+            "food poisoning",
+            "salmonella",
+            "listeria",
+            "typhoid",
+            "foodborne illness"
+          ]
+        }
+      ],
+      "explanation": "Notification is a legal requirement that overrides confidentiality. Lists and who notifies (doctor vs laboratory) vary by state, but measles and meningococcal disease need urgent doctor phone notification on clinical suspicion.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "advance-care-planning--acd-key-elements",
+      "group": "Communication & counselling",
+      "cluster": "Advance care planning",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What should be covered and documented in an advance care directive?",
+      "items": [
+        {
+          "short": "Values and goals",
+          "detail": "What matters most to the person, e.g. independence, comfort, being at home; guides decisions in unforeseen situations.",
+          "accept": [
+            "what matters most to them",
+            "personal values",
+            "their priorities and goals"
+          ]
+        },
+        {
+          "short": "Treatment preferences",
+          "detail": "Specific treatments accepted or refused, e.g. CPR, mechanical ventilation, dialysis, artificial nutrition, ICU admission.",
+          "accept": [
+            "which treatments they want or refuse",
+            "whether they want CPR or ventilation",
+            "refusal of specific treatments",
+            "limits of treatment"
+          ]
+        },
+        {
+          "short": "Substitute decision-maker",
+          "detail": "Appoint a trusted person, e.g. enduring guardian or medical power of attorney depending on state legislation.",
+          "accept": [
+            "SDM",
+            "enduring guardian",
+            "medical power of attorney",
+            "appoint someone to decide for them"
+          ]
+        },
+        {
+          "short": "Preferred place of care/death",
+          "detail": "Home, residential aged care, hospice or hospital; informs palliative planning.",
+          "accept": [
+            "preferred place of care and death",
+            "where they want to die",
+            "where they want to be cared for",
+            "preferred place of death"
+          ]
+        },
+        {
+          "short": "Signed and dated with capacity",
+          "detail": "Use the state form where possible; witnessing per state requirements; review after major health changes.",
+          "accept": [
+            "signed and witnessed while they have capacity",
+            "made when competent",
+            "signed while they had capacity",
+            "formally signed and dated"
+          ]
+        },
+        {
+          "short": "Copies shared",
+          "detail": "Give to GP, SDM, hospital and family; upload to My Health Record so it is available when needed.",
+          "accept": [
+            "give copies to the GP and family",
+            "upload to My Health Record",
+            "share it with the GP and hospital",
+            "distribute copies"
+          ]
+        }
+      ],
+      "explanation": "An ACD records values, treatment wishes and who decides when the person cannot. A valid common-law or statutory ACD refusal made with capacity is legally binding in Australia. It only helps if it can be found, so copies must be distributed.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "advance-care-planning--acp-triggers",
+      "group": "Communication & counselling",
+      "cluster": "Advance care planning",
+      "kind": "condition",
+      "yield": "core",
+      "question": "When should you initiate an advance care planning conversation?",
+      "items": [
+        {
+          "short": "Surprise question",
+          "detail": "'Would I be surprised if this patient died in the next 12 months?' If no, start ACP.",
+          "accept": [
+            "would I be surprised if they died in the next year",
+            "would I be surprised if they died within 12 months"
+          ]
+        },
+        {
+          "short": "Serious or life-limiting diagnosis",
+          "detail": "New cancer, advanced heart, lung, renal or liver failure, motor neurone disease.",
+          "accept": [
+            "life-limiting illness",
+            "terminal diagnosis",
+            "new cancer diagnosis",
+            "advanced organ failure",
+            "end-stage disease"
+          ]
+        },
+        {
+          "short": "Early cognitive impairment",
+          "detail": "Early dementia: plan while the person still has capacity to participate.",
+          "accept": [
+            "early dementia",
+            "mild cognitive impairment",
+            "early memory decline while they still have capacity"
+          ]
+        },
+        {
+          "short": "Frailty or older age",
+          "detail": "Increasing frailty, or age 75+; offered in the 75+ health assessment.",
+          "accept": [
+            "increasing frailty",
+            "over 75",
+            "75+ health assessment",
+            "frail elderly"
+          ]
+        },
+        {
+          "short": "Entering residential aged care",
+          "detail": "Transition to aged care is a routine prompt to document wishes.",
+          "accept": [
+            "moving into a nursing home",
+            "admission to aged care",
+            "going into a care home",
+            "RACF admission"
+          ]
+        },
+        {
+          "short": "Recurrent hospital admissions",
+          "detail": "Repeated admissions or deterioration signal declining trajectory; discuss before the next crisis.",
+          "accept": [
+            "frequent admissions",
+            "repeated hospitalisations",
+            "multiple readmissions"
+          ]
+        }
+      ],
+      "explanation": "ACP should be proactive and begun early, ideally with the GP, rather than in a crisis. Use the surprise question and markers of decline as triggers.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "advance-care-planning--capacity-assessment",
+      "group": "Communication & counselling",
+      "cluster": "Advance care planning",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How do you assess whether a patient has capacity to make a medical decision?",
+      "items": [
+        {
+          "short": "Understand the information",
+          "detail": "Can they understand the nature, benefits, risks and alternatives, including no treatment?",
+          "accept": [
+            "comprehend the information",
+            "understand the risks and benefits",
+            "understands what's being proposed"
+          ]
+        },
+        {
+          "short": "Retain the information",
+          "detail": "Can they hold it long enough to make the decision?",
+          "accept": [
+            "remember the information",
+            "hold on to the information",
+            "retain it long enough to decide"
+          ]
+        },
+        {
+          "short": "Use and weigh it",
+          "detail": "Can they apply it to their own situation and weigh up the consequences?",
+          "accept": [
+            "weigh up the information",
+            "weigh the pros and cons",
+            "use the information to make a decision",
+            "apply it to their own situation"
+          ]
+        },
+        {
+          "short": "Communicate the decision",
+          "detail": "Can they express a choice by any means: speech, writing or gesture?",
+          "accept": [
+            "express a choice",
+            "communicate their decision",
+            "tell us their decision by any means"
+          ]
+        }
+      ],
+      "explanation": "Capacity is presumed in adults, is decision-specific and can fluctuate. An unwise decision does not equal incapacity. Optimise first by treating delirium, using interpreters and choosing the best time of day.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "advance-care-planning--substitute-decision-maker-hierarchy",
+      "group": "Communication & counselling",
+      "cluster": "Advance care planning",
+      "kind": "condition",
+      "yield": "high",
+      "question": "If a patient lacks capacity, how do you determine who makes treatment decisions for them?",
+      "items": [
+        {
+          "short": "Valid advance care directive",
+          "detail": "Check for an ACD first; a valid refusal applicable to the situation must be followed.",
+          "accept": [
+            "advance care directive",
+            "ACD",
+            "advance directive",
+            "living will"
+          ]
+        },
+        {
+          "short": "Appointed substitute decision-maker",
+          "detail": "Enduring guardian or medical power of attorney appointed by the patient.",
+          "accept": [
+            "enduring guardian",
+            "medical power of attorney",
+            "someone the patient appointed",
+            "medical treatment decision maker"
+          ]
+        },
+        {
+          "short": "Tribunal-appointed guardian",
+          "detail": "Guardian appointed by the state civil and administrative tribunal or guardianship board.",
+          "accept": [
+            "guardian appointed by the guardianship tribunal",
+            "guardianship board guardian",
+            "NCAT or VCAT appointed guardian",
+            "tribunal guardian"
+          ]
+        },
+        {
+          "short": "Spouse or partner",
+          "detail": "Includes de facto partner in a close, continuing relationship.",
+          "accept": [
+            "husband or wife",
+            "de facto partner",
+            "spouse"
+          ]
+        },
+        {
+          "short": "Unpaid carer",
+          "detail": "Person providing ongoing unpaid care, not a paid carer.",
+          "accept": [
+            "informal carer",
+            "unpaid caregiver",
+            "main carer who isn't paid"
+          ]
+        },
+        {
+          "short": "Close relative or friend",
+          "detail": "Someone with a close personal relationship and genuine interest in the patient's welfare.",
+          "accept": [
+            "family member",
+            "relative",
+            "close friend",
+            "next of kin"
+          ]
+        }
+      ],
+      "explanation": "This 'person responsible' hierarchy is set by state legislation and differs slightly between jurisdictions. The SDM should decide as the patient would have wanted, not by their own preferences. In an emergency, treat to save life if no valid refusal exists.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "advance-care-planning--goals-of-care-discussion",
+      "group": "Communication & counselling",
+      "cluster": "Advance care planning",
+      "kind": "condition",
+      "yield": "core",
+      "question": "How would you structure a goals of care discussion with a seriously unwell patient or their family?",
+      "items": [
+        {
+          "short": "Right setting and people",
+          "detail": "Private room, time set aside, SDM/family and interpreter if needed, nurse present.",
+          "accept": [
+            "private quiet room",
+            "set up the setting",
+            "have family and an interpreter present",
+            "the right people in the room"
+          ]
+        },
+        {
+          "short": "Explore understanding",
+          "detail": "'What have the doctors told you so far?' Find out their perception before giving information.",
+          "accept": [
+            "find out what they know",
+            "what have you been told so far",
+            "ask what they understand",
+            "explore their perception"
+          ]
+        },
+        {
+          "short": "Ask how much they want to know",
+          "detail": "Establish information preferences before sharing details.",
+          "accept": [
+            "invitation",
+            "information preferences",
+            "how much detail would you like",
+            "ask permission before sharing information"
+          ]
+        },
+        {
+          "short": "Explain the situation clearly",
+          "detail": "Warning shot, plain language, small chunks; pause and acknowledge emotion.",
+          "accept": [
+            "give a warning shot",
+            "explain in plain language",
+            "share information in small chunks",
+            "explain the medical situation"
+          ]
+        },
+        {
+          "short": "Explore values and priorities",
+          "detail": "'What matters most to you?' Fears, hopes, acceptable trade-offs and outcomes.",
+          "accept": [
+            "what matters most to you",
+            "ask about their hopes and fears",
+            "find out what's important to them",
+            "explore their priorities"
+          ]
+        },
+        {
+          "short": "Make a recommendation",
+          "detail": "Propose a plan aligned with their values; do not offer non-beneficial treatments like futile CPR as choices.",
+          "accept": [
+            "propose a plan",
+            "recommend a plan based on their values",
+            "suggest a treatment plan",
+            "don't offer futile treatment as an option"
+          ]
+        },
+        {
+          "short": "Document and communicate",
+          "detail": "Record goals of care/resuscitation plan in notes; share with team and GP.",
+          "accept": [
+            "document goals of care",
+            "complete a resuscitation plan",
+            "write it in the notes and tell the team and GP"
+          ]
+        }
+      ],
+      "explanation": "Goals of care discussions follow a SPIKES-like structure: understand first, then inform, then align treatment with what matters to the patient. Doctors are not obliged to provide non-beneficial treatment, but must communicate this sensitively.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "medication-counselling-essentials--new-medication-counselling-points",
+      "group": "Communication & counselling",
+      "cluster": "Medication counselling essentials",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What key points should you cover when counselling a patient on a new medication?",
+      "items": [
+        {
+          "short": "Name and purpose",
+          "detail": "What the medicine is called and why they are taking it, in plain language.",
+          "accept": [
+            "what it's for",
+            "what the drug is and why they're taking it",
+            "indication",
+            "explain why it's prescribed"
+          ]
+        },
+        {
+          "short": "How and when to take it",
+          "detail": "Dose, timing, with or without food, technique (e.g. inhaler), and duration of treatment.",
+          "accept": [
+            "dose and timing",
+            "how to take it",
+            "directions",
+            "dosing instructions"
+          ]
+        },
+        {
+          "short": "Common side effects",
+          "detail": "What to expect, whether they settle, and how to manage them.",
+          "accept": [
+            "common adverse effects",
+            "what side effects to expect",
+            "minor side effects"
+          ]
+        },
+        {
+          "short": "Serious side effects to report",
+          "detail": "Red flags needing urgent review, e.g. rash, swelling, bleeding, chest pain.",
+          "accept": [
+            "red flags",
+            "when to seek urgent help",
+            "serious adverse effects",
+            "warning signs to report"
+          ]
+        },
+        {
+          "short": "Interactions",
+          "detail": "Alcohol, OTC, complementary medicines; tell pharmacist and other doctors they are taking it.",
+          "accept": [
+            "drug interactions",
+            "alcohol and over-the-counter interactions",
+            "check with pharmacist before other medicines",
+            "interactions with herbal medicines"
+          ]
+        },
+        {
+          "short": "Missed doses",
+          "detail": "What to do if a dose is missed; never double up unless advised.",
+          "accept": [
+            "what to do if you forget a dose",
+            "don't double up",
+            "forgotten doses"
+          ]
+        },
+        {
+          "short": "Monitoring and follow-up",
+          "detail": "Blood tests or reviews needed and when, e.g. INR, lithium levels, renal function.",
+          "accept": [
+            "monitoring blood tests",
+            "follow-up appointments",
+            "INR checks",
+            "drug levels"
+          ]
+        },
+        {
+          "short": "Storage",
+          "detail": "Where to store, e.g. fridge for insulin, away from children.",
+          "accept": [
+            "how to store it",
+            "keep in the fridge",
+            "keep away from children"
+          ]
+        }
+      ],
+      "explanation": "Structure counselling around what it is, why, how, what to expect, what to watch for and what happens next. Finish by checking understanding with teach-back and providing written information.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "medication-counselling-essentials--checking-understanding-teach-back",
+      "group": "Communication & counselling",
+      "cluster": "Medication counselling essentials",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How do you check that a patient has understood your medication counselling?",
+      "items": [
+        {
+          "short": "Teach-back",
+          "detail": "Ask the patient to explain in their own words how and why they will take it.",
+          "accept": [
+            "ask them to explain it back",
+            "explain in their own words",
+            "teach back method",
+            "get them to repeat it back"
+          ]
+        },
+        {
+          "short": "Non-shaming phrasing",
+          "detail": "'To make sure I explained it well, can you tell me how you'll take this?' Puts onus on clinician.",
+          "accept": [
+            "put the onus on me",
+            "to make sure I explained it well",
+            "non-judgemental wording",
+            "not making them feel tested"
+          ]
+        },
+        {
+          "short": "Chunk and check",
+          "detail": "Give 2-3 key points at a time, then check before moving on.",
+          "accept": [
+            "chunking",
+            "give information in small chunks and check",
+            "two or three points at a time then check"
+          ]
+        },
+        {
+          "short": "Avoid 'Do you understand?'",
+          "detail": "Closed questions invite a polite 'yes' and miss misunderstandings.",
+          "accept": [
+            "avoid closed questions",
+            "don't ask do you understand",
+            "avoid yes/no questions"
+          ]
+        },
+        {
+          "short": "Re-explain and re-check",
+          "detail": "If incorrect, clarify differently and repeat teach-back until correct.",
+          "accept": [
+            "clarify and check again",
+            "explain it differently if they get it wrong",
+            "repeat teach-back until correct"
+          ]
+        },
+        {
+          "short": "Demonstration",
+          "detail": "Show-me for devices: patient demonstrates inhaler, insulin pen or EpiPen technique.",
+          "accept": [
+            "show me",
+            "ask them to demonstrate the inhaler",
+            "watch their device technique",
+            "return demonstration"
+          ]
+        }
+      ],
+      "explanation": "Teach-back tests the clinician's explanation, not the patient. It is the evidence-based way to detect misunderstanding, especially with low health literacy.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "medication-counselling-essentials--written-medication-information",
+      "group": "Communication & counselling",
+      "cluster": "Medication counselling essentials",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What written information should you provide to a patient starting a new medication?",
+      "items": [
+        {
+          "short": "Consumer Medicine Information",
+          "detail": "TGA-regulated manufacturer leaflet for prescription and pharmacist-only medicines; from pharmacist, in pack or online.",
+          "accept": [
+            "CMI",
+            "consumer medicine information leaflet",
+            "the leaflet in the box",
+            "patient information leaflet",
+            "package insert"
+          ]
+        },
+        {
+          "short": "Updated medicines list",
+          "detail": "Current list of all medicines, doses and indications; bring to every appointment.",
+          "accept": [
+            "medication list",
+            "up-to-date list of medications",
+            "medicines list",
+            "medication card"
+          ]
+        },
+        {
+          "short": "Specific written instructions",
+          "detail": "E.g. steroid taper schedule, methotrexate once WEEKLY, warfarin dosing calendar.",
+          "accept": [
+            "written dosing schedule",
+            "steroid taper plan",
+            "warfarin calendar",
+            "written instructions"
+          ]
+        },
+        {
+          "short": "Action plan where relevant",
+          "detail": "E.g. asthma action plan, ASCIA anaphylaxis action plan, sick day plan for diabetes.",
+          "accept": [
+            "asthma action plan",
+            "anaphylaxis action plan",
+            "sick day plan"
+          ]
+        },
+        {
+          "short": "Translated, plain-language material",
+          "detail": "Information in the patient's language and at an appropriate health literacy level.",
+          "accept": [
+            "information in their own language",
+            "plain English information",
+            "translated leaflet",
+            "material at the right health literacy level"
+          ]
+        }
+      ],
+      "explanation": "Patients forget much of verbal advice, so written information reinforces counselling. CMI is comprehensive, so highlight the key points relevant to them and warn that long side-effect lists do not mean they will occur.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "medication-counselling-essentials--adherence-aids",
+      "group": "Communication & counselling",
+      "cluster": "Medication counselling essentials",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What strategies and aids can improve medication adherence?",
+      "items": [
+        {
+          "short": "Simplify the regimen",
+          "detail": "Once-daily dosing, combination tablets, deprescribe unnecessary medicines.",
+          "accept": [
+            "once-daily dosing",
+            "combination tablets",
+            "reduce pill burden",
+            "deprescribing"
+          ]
+        },
+        {
+          "short": "Dose administration aid",
+          "detail": "Pharmacy-packed blister pack (e.g. Webster-pak) or dosette box sorted by day and time.",
+          "accept": [
+            "Webster pack",
+            "blister pack",
+            "dosette box",
+            "pill organiser",
+            "DAA"
+          ]
+        },
+        {
+          "short": "Home Medicines Review",
+          "detail": "GP referral for accredited pharmacist home visit to review medicines, use and storage.",
+          "accept": [
+            "HMR",
+            "pharmacist home visit",
+            "home medication review by a pharmacist",
+            "DMMR"
+          ]
+        },
+        {
+          "short": "Reminders",
+          "detail": "Phone alarms, apps, linking doses to daily routine like breakfast.",
+          "accept": [
+            "phone alarms",
+            "reminder apps",
+            "link doses to daily routine"
+          ]
+        },
+        {
+          "short": "Involve carer or family",
+          "detail": "Supervision or administration help, especially with cognitive impairment.",
+          "accept": [
+            "carer supervision",
+            "family help with medicines",
+            "supervised administration"
+          ]
+        },
+        {
+          "short": "Address cost",
+          "detail": "PBS safety net, generics, Closing the Gap PBS co-payment for Aboriginal and Torres Strait Islander patients.",
+          "accept": [
+            "PBS safety net",
+            "generic brands",
+            "Closing the Gap scheme",
+            "reduce cost"
+          ]
+        }
+      ],
+      "explanation": "Tailor the aid to the cause of non-adherence. Polypharmacy in older patients is a common target for regimen simplification, Webster-paks and Home Medicines Reviews.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "medication-counselling-essentials--causes-of-non-adherence",
+      "group": "Communication & counselling",
+      "cluster": "Medication counselling essentials",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are common reasons for medication non-adherence that you should explore?",
+      "items": [
+        {
+          "short": "Side effects",
+          "detail": "Experienced or feared adverse effects, e.g. statin myalgia, antidepressant sexual dysfunction.",
+          "accept": [
+            "adverse effects",
+            "fear of side effects",
+            "intolerance"
+          ]
+        },
+        {
+          "short": "Cost",
+          "detail": "Out-of-pocket expense leading to skipped doses or not filling scripts.",
+          "accept": [
+            "can't afford it",
+            "financial barriers",
+            "expense"
+          ]
+        },
+        {
+          "short": "Complex regimen",
+          "detail": "Multiple medicines and dosing times, polypharmacy.",
+          "accept": [
+            "polypharmacy",
+            "too many tablets",
+            "complicated dosing"
+          ]
+        },
+        {
+          "short": "Health beliefs",
+          "detail": "Doubts about need or benefit, especially for asymptomatic conditions like hypertension; concern about 'chemicals'.",
+          "accept": [
+            "doesn't believe they need it",
+            "doubts about benefit",
+            "concern about chemicals",
+            "patient beliefs about medicines"
+          ]
+        },
+        {
+          "short": "Poor understanding",
+          "detail": "Low health literacy, language barrier, inadequate explanation of purpose.",
+          "accept": [
+            "low health literacy",
+            "language barrier",
+            "doesn't understand why they take it"
+          ]
+        },
+        {
+          "short": "Cognitive or physical impairment",
+          "detail": "Memory problems, poor vision, arthritis preventing opening packs or using devices.",
+          "accept": [
+            "memory problems",
+            "forgetfulness",
+            "poor vision",
+            "dexterity problems",
+            "dementia"
+          ]
+        }
+      ],
+      "explanation": "Ask non-judgementally, e.g. 'Many people find it hard to take tablets every day, how often do you miss a dose?' Identifying the specific barrier lets you target the solution.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    }
+  ]
+}

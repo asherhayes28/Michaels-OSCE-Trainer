@@ -1,0 +1,38 @@
+{
+  "id": "six_ps_ischaemia",
+  "name": "6 Ps — acute limb ischaemia",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "acute limb ischaemia",
+    "limb ischaemia",
+    "cold leg",
+    "peripheral vascular",
+    "embolus"
+  ],
+  "items": [
+    {
+      "letter": "P",
+      "label": "Pain"
+    },
+    {
+      "letter": "P",
+      "label": "Pallor"
+    },
+    {
+      "letter": "P",
+      "label": "Pulselessness"
+    },
+    {
+      "letter": "P",
+      "label": "Paraesthesia"
+    },
+    {
+      "letter": "P",
+      "label": "Paralysis"
+    },
+    {
+      "letter": "P",
+      "label": "Perishingly cold"
+    }
+  ]
+}

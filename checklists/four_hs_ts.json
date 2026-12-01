@@ -1,0 +1,23 @@
+{
+  "id": "four_hs_ts",
+  "name": "4 Hs & 4 Ts — reversible causes of cardiac arrest",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "cardiac arrest",
+    "als",
+    "resuscitation",
+    "pea",
+    "asystole",
+    "reversible causes"
+  ],
+  "items": [
+    "Hypoxia",
+    "Hypovolaemia",
+    "Hypo/hyperkalaemia and metabolic",
+    "Hypothermia",
+    "Thrombosis (coronary or pulmonary)",
+    "Tension pneumothorax",
+    "Tamponade (cardiac)",
+    "Toxins"
+  ]
+}

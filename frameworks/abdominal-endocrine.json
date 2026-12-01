@@ -1,0 +1,1230 @@
+{
+  "group": "Abdominal & endocrine",
+  "cards": [
+    {
+      "id": "ugib--00-gbs-labs-bp",
+      "group": "Abdominal & endocrine",
+      "cluster": "Upper GI bleed: Glasgow-Blatchford and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Glasgow-Blatchford score: what are the points bands for urea, haemoglobin (men and women) and systolic BP?",
+      "items": [
+        {
+          "short": "Urea",
+          "detail": "Serum urea (mmol/L): 6.5–7.9 = 2; 8.0–9.9 = 3; 10.0–24.9 = 4; ≥25 = 6",
+          "accept": [
+            "serum urea",
+            "blood urea",
+            "BUN"
+          ]
+        },
+        {
+          "short": "Haemoglobin, men",
+          "detail": "Men (g/L): 120–129 = 1; 100–119 = 3; <100 = 6",
+          "accept": [
+            "Hb in males",
+            "male haemoglobin"
+          ]
+        },
+        {
+          "short": "Haemoglobin, women",
+          "detail": "Women (g/L): 100–119 = 1; <100 = 6",
+          "accept": [
+            "Hb in females",
+            "female haemoglobin"
+          ]
+        },
+        {
+          "short": "Systolic BP",
+          "detail": "SBP (mmHg): 100–109 = 1; 90–99 = 2; <90 = 3",
+          "accept": [
+            "systolic blood pressure",
+            "SBP"
+          ]
+        }
+      ],
+      "explanation": "Urea and Hb carry the most points (up to 6 each). Urea rises because blood is digested in the upper gut. The women's Hb bands start lower than the men's (100 vs 120 g/L).",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/upper-gastrointestinal-bleeding",
+          "title": "Upper gastrointestinal bleeding clinical tool (NSW ACI ECI)",
+          "quote": "Endoscopy is recommended within 24 hours of presentation for the diagnosis and treatment of active UGI bleeding"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/395131/ACI-ECI-Emergency-management-upper-gastrointestinal-haemorrhage-flowchart.pdf",
+          "title": "Emergency Management of Upper Gastrointestinal Haemorrhage flowchart (NSW ACI)",
+          "quote": "Hb < 70 in remainder (Avoid over transfusion – esp in Variceal bleeding)"
+        },
+        {
+          "url": "https://metronorth.health.qld.gov.au/wp-content/uploads/2025/10/io-gastro-hep-ws-plenary-sess-gl-bleeding.pdf",
+          "title": "Inside Out: Gastroenterology & Hepatology – GI bleeding (Metro North Health, 2025)",
+          "quote": "Ceftriaxone 1g IV daily for 5 days"
+        }
+      ],
+      "reviewed": false,
+      "framework": "ugib",
+      "stage": 0,
+      "source_checked": true
+    },
+    {
+      "id": "ugib--01-gbs-other-markers",
+      "group": "Abdominal & endocrine",
+      "cluster": "Upper GI bleed: Glasgow-Blatchford and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Glasgow-Blatchford score: what are the remaining clinical criteria (beyond urea, Hb and SBP) and their points?",
+      "items": [
+        {
+          "short": "Pulse ≥100",
+          "detail": "Heart rate ≥100 bpm = 1 point",
+          "accept": [
+            "tachycardia",
+            "HR over 100"
+          ]
+        },
+        {
+          "short": "Melaena",
+          "detail": "Melaena at presentation = 1 point",
+          "accept": [
+            "black tarry stool",
+            "melena"
+          ]
+        },
+        {
+          "short": "Syncope",
+          "detail": "Recent syncope at presentation = 2 points",
+          "accept": [
+            "collapse",
+            "fainting"
+          ]
+        },
+        {
+          "short": "Hepatic disease",
+          "detail": "History of hepatic disease = 2 points",
+          "accept": [
+            "liver disease",
+            "cirrhosis"
+          ]
+        },
+        {
+          "short": "Cardiac failure",
+          "detail": "History of cardiac failure = 2 points",
+          "accept": [
+            "heart failure",
+            "CCF"
+          ]
+        }
+      ],
+      "explanation": "Score these at presentation, before endoscopy. Total GBS ranges from 0 to 23. Syncope, liver disease and heart failure score 2 each; pulse and melaena score 1 each.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/upper-gastrointestinal-bleeding",
+          "title": "Upper gastrointestinal bleeding clinical tool (NSW ACI ECI)",
+          "quote": "Endoscopy is recommended within 24 hours of presentation for the diagnosis and treatment of active UGI bleeding"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/395131/ACI-ECI-Emergency-management-upper-gastrointestinal-haemorrhage-flowchart.pdf",
+          "title": "Emergency Management of Upper Gastrointestinal Haemorrhage flowchart (NSW ACI)",
+          "quote": "Hb < 70 in remainder (Avoid over transfusion – esp in Variceal bleeding)"
+        },
+        {
+          "url": "https://metronorth.health.qld.gov.au/wp-content/uploads/2025/10/io-gastro-hep-ws-plenary-sess-gl-bleeding.pdf",
+          "title": "Inside Out: Gastroenterology & Hepatology – GI bleeding (Metro North Health, 2025)",
+          "quote": "Ceftriaxone 1g IV daily for 5 days"
+        }
+      ],
+      "reviewed": false,
+      "framework": "ugib",
+      "stage": 1,
+      "source_checked": true
+    },
+    {
+      "id": "ugib--02-gbs-cutoffs",
+      "group": "Abdominal & endocrine",
+      "cluster": "Upper GI bleed: Glasgow-Blatchford and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Glasgow-Blatchford score: which score allows discharge and outpatient management, and what does a high score mean?",
+      "items": [
+        {
+          "short": "GBS 0: low risk, discharge",
+          "detail": "ACI flowchart: GBS 0 is low risk and suitable for discharge, provided there is no other reason to admit. GBS 0 predicts about a 0.5% risk of needing intervention.",
+          "accept": [
+            "score of zero",
+            "GBS = 0 outpatient"
+          ]
+        },
+        {
+          "short": "GBS ≤1: outpatient (ACG)",
+          "detail": "ACG non-variceal guideline: safe outpatient management at GBS ≤1. Metro North 2025: GBS <2 can be discharged from ED. Supporting evidence is graded weak.",
+          "accept": [
+            "score 0–1",
+            "GBS <2 discharge"
+          ]
+        },
+        {
+          "short": "GBS 2–3: discharge being trialled",
+          "detail": "Metro North (Qld) 2025 teaching: discharge at GBS 2–3 is being trialled. This is not yet the standard.",
+          "accept": [
+            "GBS 2-3 trial"
+          ]
+        },
+        {
+          "short": "GBS >7: likely needs intervention",
+          "detail": "Metro North: GBS >7 means the patient is more likely to need intervention (transfusion, endoscopic therapy or surgery). Admit.",
+          "accept": [
+            "high GBS admit",
+            "score over 7"
+          ]
+        },
+        {
+          "short": "Any score: admit if other indication",
+          "detail": "Discharge needs a low GBS and no other indication for inpatient care. Clinical judgment still applies.",
+          "accept": [
+            "clinical judgment",
+            "no other reason to admit"
+          ]
+        }
+      ],
+      "explanation": "The safe answer is that GBS 0 can go home (ACI NSW). Add that ACG and some Australian units accept ≤1 (<2). GBS predicts the need for intervention, not the bleeding source.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/upper-gastrointestinal-bleeding",
+          "title": "Upper gastrointestinal bleeding clinical tool (NSW ACI ECI)",
+          "quote": "Endoscopy is recommended within 24 hours of presentation for the diagnosis and treatment of active UGI bleeding"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/395131/ACI-ECI-Emergency-management-upper-gastrointestinal-haemorrhage-flowchart.pdf",
+          "title": "Emergency Management of Upper Gastrointestinal Haemorrhage flowchart (NSW ACI)",
+          "quote": "Hb < 70 in remainder (Avoid over transfusion – esp in Variceal bleeding)"
+        },
+        {
+          "url": "https://metronorth.health.qld.gov.au/wp-content/uploads/2025/10/io-gastro-hep-ws-plenary-sess-gl-bleeding.pdf",
+          "title": "Inside Out: Gastroenterology & Hepatology – GI bleeding (Metro North Health, 2025)",
+          "quote": "Ceftriaxone 1g IV daily for 5 days"
+        }
+      ],
+      "reviewed": false,
+      "framework": "ugib",
+      "stage": 2,
+      "source_checked": true
+    },
+    {
+      "id": "ugib--03-ugib-resus",
+      "group": "Abdominal & endocrine",
+      "cluster": "Upper GI bleed: Glasgow-Blatchford and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Acute upper GI bleed: what is your initial resuscitation, including transfusion thresholds?",
+      "items": [
+        {
+          "short": "ABC, check for shock",
+          "detail": "Look for early signs of shock. Protect the airway in an unstable bleeder (prepare for vomiting and suction; NGT to empty the stomach; varices are not a contraindication).",
+          "accept": [
+            "airway",
+            "A to E"
+          ]
+        },
+        {
+          "short": "Two large-bore IV cannulas",
+          "detail": "Send FBC, EUC, LFTs and coags",
+          "accept": [
+            "2 large bore IVCs",
+            "bloods"
+          ]
+        },
+        {
+          "short": "Cautious crystalloid",
+          "detail": "500 mL crystalloid aliquots. Avoid giving more than 1 L while awaiting blood.",
+          "accept": [
+            "fluid bolus",
+            "avoid over-resuscitation"
+          ]
+        },
+        {
+          "short": "Transfuse Hb <70 g/L",
+          "detail": "Hb <90 g/L in high-risk patients (coronary artery disease); Hb <70 g/L in the rest. Use a blood warmer. Avoid over-transfusion, especially in variceal bleeds.",
+          "accept": [
+            "restrictive transfusion",
+            "threshold 70"
+          ]
+        },
+        {
+          "short": "Reverse coagulopathy",
+          "detail": "FFP for INR >1.5, plus vitamin K. Platelets if <50 ×10^9/L or platelet dysfunction from aspirin or clopidogrel.",
+          "accept": [
+            "FFP and vitamin K",
+            "platelets"
+          ]
+        },
+        {
+          "short": "Calcium and avoid acidosis",
+          "detail": "In major transfusion, keep ionised calcium >1.13 mmol/L with calcium gluconate",
+          "accept": [
+            "calcium gluconate",
+            "correct calcium"
+          ]
+        },
+        {
+          "short": "Nil by mouth",
+          "detail": "Keep NBM because endoscopy or another intervention may be needed",
+          "accept": [
+            "NBM",
+            "fasted"
+          ]
+        }
+      ],
+      "explanation": "Be restrictive: transfuse at Hb <70 g/L, or <90 g/L with coronary disease. Too much fluid or blood can make the bleeding worse, especially from varices.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/upper-gastrointestinal-bleeding",
+          "title": "Upper gastrointestinal bleeding clinical tool (NSW ACI ECI)",
+          "quote": "Endoscopy is recommended within 24 hours of presentation for the diagnosis and treatment of active UGI bleeding"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/395131/ACI-ECI-Emergency-management-upper-gastrointestinal-haemorrhage-flowchart.pdf",
+          "title": "Emergency Management of Upper Gastrointestinal Haemorrhage flowchart (NSW ACI)",
+          "quote": "Hb < 70 in remainder (Avoid over transfusion – esp in Variceal bleeding)"
+        },
+        {
+          "url": "https://metronorth.health.qld.gov.au/wp-content/uploads/2025/10/io-gastro-hep-ws-plenary-sess-gl-bleeding.pdf",
+          "title": "Inside Out: Gastroenterology & Hepatology – GI bleeding (Metro North Health, 2025)",
+          "quote": "Ceftriaxone 1g IV daily for 5 days"
+        }
+      ],
+      "reviewed": false,
+      "framework": "ugib",
+      "stage": 3,
+      "source_checked": true
+    },
+    {
+      "id": "ugib--04-ugib-ppi-endoscopy",
+      "group": "Abdominal & endocrine",
+      "cluster": "Upper GI bleed: Glasgow-Blatchford and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Acute upper GI bleed (non-variceal): when do you give a PPI and when should endoscopy happen?",
+      "items": [
+        {
+          "short": "IV PPI before endoscopy",
+          "detail": "Give a loading dose then a maintenance infusion. This reduces the need for intervention at endoscopy and reduces rebleeding. It has no proven effect on mortality.",
+          "accept": [
+            "pantoprazole infusion",
+            "pre-endoscopy PPI"
+          ]
+        },
+        {
+          "short": "Endoscopy within 24 hours",
+          "detail": "Endoscopy is the gold standard for diagnosis and treatment. It is recommended within 24 hours of presentation rather than later.",
+          "accept": [
+            "gastroscopy within 24 h",
+            "early endoscopy"
+          ]
+        },
+        {
+          "short": "Monitor Hb and urea",
+          "detail": "Repeat Hb and urea to track ongoing bleeding",
+          "accept": [
+            "serial Hb",
+            "repeat bloods"
+          ]
+        },
+        {
+          "short": "H. pylori serology",
+          "detail": "Consider H. pylori testing as part of the workup",
+          "accept": [
+            "test for Helicobacter"
+          ]
+        },
+        {
+          "short": "Review culprit medications",
+          "detail": "Ask about NSAIDs, antiplatelets, anticoagulants, steroids and iron",
+          "accept": [
+            "stop NSAIDs",
+            "medication history"
+          ]
+        }
+      ],
+      "explanation": "A PPI before endoscopy reduces rebleeding but not mortality. The key timing is endoscopy within 24 hours.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/upper-gastrointestinal-bleeding",
+          "title": "Upper gastrointestinal bleeding clinical tool (NSW ACI ECI)",
+          "quote": "Endoscopy is recommended within 24 hours of presentation for the diagnosis and treatment of active UGI bleeding"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/395131/ACI-ECI-Emergency-management-upper-gastrointestinal-haemorrhage-flowchart.pdf",
+          "title": "Emergency Management of Upper Gastrointestinal Haemorrhage flowchart (NSW ACI)",
+          "quote": "Hb < 70 in remainder (Avoid over transfusion – esp in Variceal bleeding)"
+        },
+        {
+          "url": "https://metronorth.health.qld.gov.au/wp-content/uploads/2025/10/io-gastro-hep-ws-plenary-sess-gl-bleeding.pdf",
+          "title": "Inside Out: Gastroenterology & Hepatology – GI bleeding (Metro North Health, 2025)",
+          "quote": "Ceftriaxone 1g IV daily for 5 days"
+        }
+      ],
+      "reviewed": false,
+      "framework": "ugib",
+      "stage": 4,
+      "source_checked": true
+    },
+    {
+      "id": "ugib--05-variceal-bleed",
+      "group": "Abdominal & endocrine",
+      "cluster": "Upper GI bleed: Glasgow-Blatchford and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Upper GI bleed: when do you suspect a variceal source, and what specific treatment do you give?",
+      "items": [
+        {
+          "short": "Suspect varices",
+          "detail": "Known varices, ascites, platelets <120, liver disease or alcohol excess",
+          "accept": [
+            "portal hypertension",
+            "cirrhotic bleeder"
+          ]
+        },
+        {
+          "short": "Early vasoactive therapy",
+          "detail": "Terlipressin or octreotide, started early and dosed per the Australian Medicines Handbook. Metro North runs octreotide infusion for 72 hours.",
+          "accept": [
+            "terlipressin",
+            "octreotide infusion",
+            "splanchnic vasoconstrictor"
+          ]
+        },
+        {
+          "short": "Antibiotics: ceftriaxone",
+          "detail": "Ceftriaxone 1 g IV daily for 5 days. This reduces infections and mortality.",
+          "accept": [
+            "prophylactic antibiotics",
+            "ceftriaxone"
+          ]
+        },
+        {
+          "short": "Ascitic tap before antibiotics",
+          "detail": "If ascites is present, do a diagnostic tap before antibiotics if possible",
+          "accept": [
+            "diagnostic paracentesis"
+          ]
+        },
+        {
+          "short": "Restrictive transfusion",
+          "detail": "Transfuse carefully because restriction is beneficial. Over-transfusion raises portal pressure; target Hb about 70–80 g/L.",
+          "accept": [
+            "avoid over-transfusion"
+          ]
+        },
+        {
+          "short": "Endoscopy ± TIPS rescue",
+          "detail": "Endoscopic therapy such as band ligation. TIPS is the rescue when endoscopy fails or gastric varices are too large for endoscopic treatment.",
+          "accept": [
+            "banding",
+            "TIPS"
+          ]
+        }
+      ],
+      "explanation": "In a cirrhotic bleeder, three things are added: a vasoactive drug (terlipressin or octreotide), ceftriaxone, and restrictive transfusion.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/upper-gastrointestinal-bleeding",
+          "title": "Upper gastrointestinal bleeding clinical tool (NSW ACI ECI)",
+          "quote": "Endoscopy is recommended within 24 hours of presentation for the diagnosis and treatment of active UGI bleeding"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/395131/ACI-ECI-Emergency-management-upper-gastrointestinal-haemorrhage-flowchart.pdf",
+          "title": "Emergency Management of Upper Gastrointestinal Haemorrhage flowchart (NSW ACI)",
+          "quote": "Hb < 70 in remainder (Avoid over transfusion – esp in Variceal bleeding)"
+        },
+        {
+          "url": "https://metronorth.health.qld.gov.au/wp-content/uploads/2025/10/io-gastro-hep-ws-plenary-sess-gl-bleeding.pdf",
+          "title": "Inside Out: Gastroenterology & Hepatology – GI bleeding (Metro North Health, 2025)",
+          "quote": "Ceftriaxone 1g IV daily for 5 days"
+        }
+      ],
+      "reviewed": false,
+      "framework": "ugib",
+      "stage": 5,
+      "source_checked": true
+    },
+    {
+      "id": "ugib--06-ugib-traps",
+      "group": "Abdominal & endocrine",
+      "cluster": "Upper GI bleed: Glasgow-Blatchford and management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Upper GI bleed: what assessment traps and clues do examiners ask about?",
+      "items": [
+        {
+          "short": "Hb lags behind blood loss",
+          "detail": "FBC may not reflect acute loss for about 24 hours while fluid equilibrates. Too much crystalloid can falsely lower Hb.",
+          "accept": [
+            "normal Hb early",
+            "haemodilution"
+          ]
+        },
+        {
+          "short": "Urea:creatinine ratio",
+          "detail": "Ratio >30 suggests an upper GI source (LR 7.5)",
+          "accept": [
+            "raised urea",
+            "BUN/Cr ratio"
+          ]
+        },
+        {
+          "short": "Melaena on PR",
+          "detail": "Melaena on PR exam: LR 25 for an upper GI bleed. As little as 50 mL of blood can cause melaena.",
+          "accept": [
+            "do a PR",
+            "rectal exam"
+          ]
+        },
+        {
+          "short": "Fresh red blood can be upper GI",
+          "detail": "An upper GI bleed with haemodynamic instability can present as haematochezia in ≤15% of cases",
+          "accept": [
+            "haematochezia",
+            "brisk upper bleed"
+          ]
+        },
+        {
+          "short": "Risk factors in history",
+          "detail": "Ask about alcohol, liver disease, previous GI bleed, coagulopathy, and coronary or renal disease (risk of volume overload)",
+          "accept": [
+            "alcohol and liver history"
+          ]
+        }
+      ],
+      "explanation": "A normal early Hb does not exclude a big bleed. Use urea, the clinical picture and the GBS.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/upper-gastrointestinal-bleeding",
+          "title": "Upper gastrointestinal bleeding clinical tool (NSW ACI ECI)",
+          "quote": "Endoscopy is recommended within 24 hours of presentation for the diagnosis and treatment of active UGI bleeding"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/395131/ACI-ECI-Emergency-management-upper-gastrointestinal-haemorrhage-flowchart.pdf",
+          "title": "Emergency Management of Upper Gastrointestinal Haemorrhage flowchart (NSW ACI)",
+          "quote": "Hb < 70 in remainder (Avoid over transfusion – esp in Variceal bleeding)"
+        },
+        {
+          "url": "https://metronorth.health.qld.gov.au/wp-content/uploads/2025/10/io-gastro-hep-ws-plenary-sess-gl-bleeding.pdf",
+          "title": "Inside Out: Gastroenterology & Hepatology – GI bleeding (Metro North Health, 2025)",
+          "quote": "Ceftriaxone 1g IV daily for 5 days"
+        }
+      ],
+      "reviewed": false,
+      "framework": "ugib",
+      "stage": 6,
+      "source_checked": true
+    },
+    {
+      "id": "t2dm--00-t2dm-hba1c-targets",
+      "group": "Abdominal & endocrine",
+      "cluster": "Type 2 diabetes: stepwise management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "T2DM stepwise management: what HbA1c targets do you set, both the general target and the individualised targets (ADS position statement and RACGP)?",
+      "items": [
+        {
+          "short": "General target ≤53 mmol/mol (7%)",
+          "detail": "ADS 2025 algorithm: commonly ≤53 mmol/mol (7.0%) but individualised. RACGP: <7% (53 mmol/mol) without significant hypoglycaemia for many non-pregnant adults.",
+          "accept": [
+            "HbA1c 7%",
+            "53",
+            "under 7 percent"
+          ]
+        },
+        {
+          "short": "Pregnancy or planning pregnancy: ≤6.0%",
+          "detail": "ADS position statement table: HbA1c ≤6.0% if pregnant or planning pregnancy.",
+          "accept": [
+            "tighter in pregnancy",
+            "6% in pregnancy"
+          ]
+        },
+        {
+          "short": "Short duration, no CVD: ≤6.0%",
+          "detail": "Short-duration diabetes without CVD and at low risk of hypoglycaemia: ≤6.0%. If at risk of hypoglycaemia: 6.5–7.0% (≤6.5% on a sulfonylurea, ≤7.0% on insulin).",
+          "accept": [
+            "young newly diagnosed tighter",
+            "6 to 7 percent if hypo risk"
+          ]
+        },
+        {
+          "short": "Longer duration or CVD: ≤7.0%",
+          "detail": "ADS table: longer-duration diabetes or established CVD, target ≤7.0%.",
+          "accept": [
+            "CVD 7%",
+            "long-standing diabetes 7%"
+          ]
+        },
+        {
+          "short": "High hypoglycaemia risk: ≤8.0%",
+          "detail": "ADS table: ≤8.0% if high risk of hypoglycaemia. RACGP: some older people may aim for 8% (64 mmol/mol) rather than 7%.",
+          "accept": [
+            "64 mmol/mol",
+            "elderly 8%",
+            "relaxed target"
+          ]
+        },
+        {
+          "short": "Limited life expectancy: symptom control",
+          "detail": "Aim for symptomatic control. RACGP says less stringent goals suit limited life expectancy, or cases where the harms of treatment outweigh the benefits.",
+          "accept": [
+            "palliative symptom control",
+            "end of life no strict target"
+          ]
+        },
+        {
+          "short": "Aged care: 7–8.5% (53–69 mmol/mol)",
+          "detail": "Australian aged-care guidelines (AJGP article): individualised targets of 7–8.5% (53–69); 7–8% (53–64) for most residents.",
+          "accept": [
+            "nursing home 53 to 69",
+            "RACF target"
+          ]
+        }
+      ],
+      "explanation": "Default is ≤53 mmol/mol (7%). Go tighter for pregnancy or a short, uncomplicated course, and looser (≤8%, or symptom control only) when hypoglycaemia risk is high or life expectancy is limited.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.diabetessociety.com.au/wp-content/uploads/2026/02/T2D-Treatment-Algorithm-24.02.2025.pdf",
+          "title": "AUSTRALIAN TYPE 2 DIABETES GLYCAEMIC MANAGEMENT ALGORITHM (ADS 2025)",
+          "quote": "commonly ≤53 mmol/mol (7.0%) but should be appropriately individualised"
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/df4380d5-c2f6-40cd-93db-f638b3f32ec3/Australian-type-2-diabetes-management-algorithm-June-2024.pdf.aspx",
+          "title": "AUSTRALIAN TYPE 2 DIABETES GLYCAEMIC MANAGEMENT ALGORITHM (June 2024, RACGP-hosted)",
+          "quote": "addition of a SGLT2i (or GLP-1RA where SGLT2i is not tolerated or contraindicated)"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/management-of-type-2-diabetes/medical-management-of-glycaemia",
+          "title": "RACGP - Medical management of glycaemia",
+          "quote": "unless a person has extreme hyperglycaemic symptoms or HbA1c >11%"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2014/september/hba1c-blood-glucose-monitoring-and-insulin-therapy",
+          "title": "RACGP - HbA1c, blood glucose monitoring and insulin therapy (ADS-derived target table)",
+          "quote": "†Sulphonylurea therapy ≤6.5; insulin therapy ≤7.0"
+        }
+      ],
+      "reviewed": false,
+      "framework": "t2dm",
+      "stage": 0,
+      "source_checked": true
+    },
+    {
+      "id": "t2dm--01-t2dm-first-line",
+      "group": "Abdominal & endocrine",
+      "cluster": "Type 2 diabetes: stepwise management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "T2DM stepwise management (ADS algorithm): what is the first-line treatment, and when is metformin not used?",
+      "items": [
+        {
+          "short": "Lifestyle education for everyone",
+          "detail": "Healthy diet, physical activity and weight management. Reinforce at every stage of treatment.",
+          "accept": [
+            "diet and exercise",
+            "weight loss"
+          ]
+        },
+        {
+          "short": "Set the individual's HbA1c target",
+          "detail": "Commonly ≤53 mmol/mol (7.0%), but individualised.",
+          "accept": [
+            "agree target",
+            "individualise target"
+          ]
+        },
+        {
+          "short": "Metformin monotherapy",
+          "detail": "ADS: metformin is the usual monotherapy unless contraindicated or not tolerated (conditional recommendation as first-line).",
+          "accept": [
+            "metformin first line",
+            "start metformin"
+          ]
+        },
+        {
+          "short": "Metformin XR as an alternative",
+          "detail": "Metformin XR is listed as an option. The ADS statement says slow-release formulations cost about 40% more per dose.",
+          "accept": [
+            "extended release metformin",
+            "slow release metformin"
+          ]
+        },
+        {
+          "short": "Metformin contraindications",
+          "detail": "Contraindicated in severe renal, hepatic or cardiac failure.",
+          "accept": [
+            "avoid in severe renal failure",
+            "liver failure",
+            "heart failure severe"
+          ]
+        },
+        {
+          "short": "CVD or CKD: add SGLT2i regardless",
+          "detail": "Recommendation: add an SGLT2i (or a GLP-1RA if an SGLT2i is not tolerated or contraindicated) in CVD, multiple CV risk factors and/or kidney disease.",
+          "accept": [
+            "cardiorenal protection",
+            "SGLT2 inhibitor for CVD or CKD"
+          ]
+        }
+      ],
+      "explanation": "Lifestyle plus metformin comes first. Cardiovascular or kidney disease triggers an SGLT2i on top of that, whatever the HbA1c.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.diabetessociety.com.au/wp-content/uploads/2026/02/T2D-Treatment-Algorithm-24.02.2025.pdf",
+          "title": "AUSTRALIAN TYPE 2 DIABETES GLYCAEMIC MANAGEMENT ALGORITHM (ADS 2025)",
+          "quote": "commonly ≤53 mmol/mol (7.0%) but should be appropriately individualised"
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/df4380d5-c2f6-40cd-93db-f638b3f32ec3/Australian-type-2-diabetes-management-algorithm-June-2024.pdf.aspx",
+          "title": "AUSTRALIAN TYPE 2 DIABETES GLYCAEMIC MANAGEMENT ALGORITHM (June 2024, RACGP-hosted)",
+          "quote": "addition of a SGLT2i (or GLP-1RA where SGLT2i is not tolerated or contraindicated)"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/management-of-type-2-diabetes/medical-management-of-glycaemia",
+          "title": "RACGP - Medical management of glycaemia",
+          "quote": "unless a person has extreme hyperglycaemic symptoms or HbA1c >11%"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2014/september/hba1c-blood-glucose-monitoring-and-insulin-therapy",
+          "title": "RACGP - HbA1c, blood glucose monitoring and insulin therapy (ADS-derived target table)",
+          "quote": "†Sulphonylurea therapy ≤6.5; insulin therapy ≤7.0"
+        }
+      ],
+      "reviewed": false,
+      "framework": "t2dm",
+      "stage": 1,
+      "source_checked": true
+    },
+    {
+      "id": "t2dm--02-t2dm-second-agent-comorbidity",
+      "group": "Abdominal & endocrine",
+      "cluster": "Type 2 diabetes: stepwise management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "T2DM stepwise management (ADS/RACGP): how do CVD, heart failure, CKD and other factors change the choice of the second agent added to metformin?",
+      "items": [
+        {
+          "short": "Choose by clinical considerations",
+          "detail": "Base the choice on CVD (present or high risk), HF, CKD, hypoglycaemia risk and obesity, plus side effects, contraindications and cost.",
+          "accept": [
+            "individualise dual therapy",
+            "oral or injectable add-on"
+          ]
+        },
+        {
+          "short": "CVD or multiple risk factors: SGLT2i",
+          "detail": "Add an SGLT2i (dapagliflozin or empagliflozin). Use a GLP-1RA instead if an SGLT2i is not tolerated or contraindicated.",
+          "accept": [
+            "empagliflozin",
+            "dapagliflozin",
+            "flozin for IHD"
+          ]
+        },
+        {
+          "short": "Heart failure: SGLT2i preferred",
+          "detail": "AJGP (RACGP): daily SGLT2i may be preferable when heart failure risk is the priority. Stronger evidence for preventing HF hospitalisation.",
+          "accept": [
+            "flozin for heart failure",
+            "dapagliflozin in HFrEF"
+          ]
+        },
+        {
+          "short": "CKD: SGLT2i",
+          "detail": "SGLT2i has stronger evidence for delaying CKD progression. Its glycaemic effect fades as renal function falls.",
+          "accept": [
+            "kidney disease flozin",
+            "renoprotection"
+          ]
+        },
+        {
+          "short": "GLP-1RA for weight or high CVD risk",
+          "detail": "Weekly GLP-1RA: high CVD risk or weight loss wanted; greater weight and HbA1c reduction. Semaglutide improved kidney/CV outcomes in albuminuric kidney disease.",
+          "accept": [
+            "semaglutide",
+            "dulaglutide",
+            "GLP-1 for obesity"
+          ]
+        },
+        {
+          "short": "DPP-4i if neither possible",
+          "detail": "Conditional: DPP-4i in CVD, multiple risk factors or kidney disease when an SGLT2i or GLP-1RA can't be used (intolerance or contraindication).",
+          "accept": [
+            "gliptin",
+            "sitagliptin",
+            "linagliptin"
+          ]
+        },
+        {
+          "short": "Not a sulfonylurea first",
+          "detail": "Conditional recommendation against an SU as the first choice to add to metformin, because it may increase hypoglycaemia risk.",
+          "accept": [
+            "avoid gliclazide as second line",
+            "SU hypo risk"
+          ]
+        }
+      ],
+      "explanation": "With CVD, heart failure or CKD, the second agent is an SGLT2i. Use a GLP-1RA if the SGLT2i can't be used or weight is the priority, and avoid a sulfonylurea as the first add-on.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.diabetessociety.com.au/wp-content/uploads/2026/02/T2D-Treatment-Algorithm-24.02.2025.pdf",
+          "title": "AUSTRALIAN TYPE 2 DIABETES GLYCAEMIC MANAGEMENT ALGORITHM (ADS 2025)",
+          "quote": "commonly ≤53 mmol/mol (7.0%) but should be appropriately individualised"
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/df4380d5-c2f6-40cd-93db-f638b3f32ec3/Australian-type-2-diabetes-management-algorithm-June-2024.pdf.aspx",
+          "title": "AUSTRALIAN TYPE 2 DIABETES GLYCAEMIC MANAGEMENT ALGORITHM (June 2024, RACGP-hosted)",
+          "quote": "addition of a SGLT2i (or GLP-1RA where SGLT2i is not tolerated or contraindicated)"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/management-of-type-2-diabetes/medical-management-of-glycaemia",
+          "title": "RACGP - Medical management of glycaemia",
+          "quote": "unless a person has extreme hyperglycaemic symptoms or HbA1c >11%"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2014/september/hba1c-blood-glucose-monitoring-and-insulin-therapy",
+          "title": "RACGP - HbA1c, blood glucose monitoring and insulin therapy (ADS-derived target table)",
+          "quote": "†Sulphonylurea therapy ≤6.5; insulin therapy ≤7.0"
+        }
+      ],
+      "reviewed": false,
+      "framework": "t2dm",
+      "stage": 2,
+      "source_checked": true
+    },
+    {
+      "id": "t2dm--03-t2dm-escalation-order",
+      "group": "Abdominal & endocrine",
+      "cluster": "Type 2 diabetes: stepwise management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "T2DM stepwise management (ADS algorithm): above target, what do you check first, and in what order do you escalate therapy?",
+      "items": [
+        {
+          "short": "Review before escalating",
+          "detail": "Check self-management understanding, that therapies suit the comorbidities, adherence, tolerability, adverse effects and interactions.",
+          "accept": [
+            "check adherence",
+            "review rule",
+            "check compliance"
+          ]
+        },
+        {
+          "short": "Step 1: metformin monotherapy",
+          "detail": "Usual monotherapy unless contraindicated or not tolerated.",
+          "accept": [
+            "first line metformin"
+          ]
+        },
+        {
+          "short": "Step 2: dual therapy",
+          "detail": "Add an oral or injectable agent: SGLT2i, DPP-4i, GLP-1RA, SU, insulin (or less commonly TZD/acarbose), chosen by comorbidities.",
+          "accept": [
+            "add second agent",
+            "dual therapy"
+          ]
+        },
+        {
+          "short": "Reassess at 3 months",
+          "detail": "Review any added agent that hasn't lowered HbA1c by ≥0.5% after 3 months, weighing glycaemic AND non-glycaemic benefits.",
+          "accept": [
+            "stop if HbA1c not down 0.5%",
+            "3-month review"
+          ]
+        },
+        {
+          "short": "Step 3: triple oral, GLP-1RA or insulin",
+          "detail": "Third line: triple oral therapy, a GLP-1RA or insulin, chosen by the same clinical considerations.",
+          "accept": [
+            "third line",
+            "triple therapy"
+          ]
+        },
+        {
+          "short": "On metformin+SU+DPP-4i: add SGLT2i",
+          "detail": "Or switch the DPP-4i to a GLP-1RA or an SGLT2i.",
+          "accept": [
+            "switch gliptin to GLP-1"
+          ]
+        },
+        {
+          "short": "On metformin+DPP-4i+SGLT2i: SU or insulin",
+          "detail": "ADS online algorithm: consider adding a sulfonylurea or adding insulin.",
+          "accept": [
+            "add gliclazide or insulin"
+          ]
+        },
+        {
+          "short": "On GLP-1RA: add insulin",
+          "detail": "Add basal or premixed/co-formulated insulin. PBS limits apply to GLP-1RA plus insulin (ADS online algorithm).",
+          "accept": [
+            "GLP-1 plus basal insulin"
+          ]
+        },
+        {
+          "short": "On basal insulin: intensify",
+          "detail": "Add an SGLT2i, a GLP-1RA or mealtime bolus insulin, or change to premixed/co-formulated insulin.",
+          "accept": [
+            "basal plus",
+            "basal bolus",
+            "premixed"
+          ]
+        }
+      ],
+      "explanation": "Check adherence first. Then the order is metformin, dual, triple/GLP-1RA/insulin, then insulin intensification, reviewing every 3 months and stopping an agent that hasn't cut HbA1c by ≥0.5% unless it has non-glycaemic benefit.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.diabetessociety.com.au/wp-content/uploads/2026/02/T2D-Treatment-Algorithm-24.02.2025.pdf",
+          "title": "AUSTRALIAN TYPE 2 DIABETES GLYCAEMIC MANAGEMENT ALGORITHM (ADS 2025)",
+          "quote": "commonly ≤53 mmol/mol (7.0%) but should be appropriately individualised"
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/df4380d5-c2f6-40cd-93db-f638b3f32ec3/Australian-type-2-diabetes-management-algorithm-June-2024.pdf.aspx",
+          "title": "AUSTRALIAN TYPE 2 DIABETES GLYCAEMIC MANAGEMENT ALGORITHM (June 2024, RACGP-hosted)",
+          "quote": "addition of a SGLT2i (or GLP-1RA where SGLT2i is not tolerated or contraindicated)"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/management-of-type-2-diabetes/medical-management-of-glycaemia",
+          "title": "RACGP - Medical management of glycaemia",
+          "quote": "unless a person has extreme hyperglycaemic symptoms or HbA1c >11%"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2014/september/hba1c-blood-glucose-monitoring-and-insulin-therapy",
+          "title": "RACGP - HbA1c, blood glucose monitoring and insulin therapy (ADS-derived target table)",
+          "quote": "†Sulphonylurea therapy ≤6.5; insulin therapy ≤7.0"
+        }
+      ],
+      "reviewed": false,
+      "framework": "t2dm",
+      "stage": 3,
+      "source_checked": true
+    },
+    {
+      "id": "t2dm--04-t2dm-start-insulin",
+      "group": "Abdominal & endocrine",
+      "cluster": "Type 2 diabetes: stepwise management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "T2DM stepwise management (RACGP): when do you start insulin, and how do you start it?",
+      "items": [
+        {
+          "short": "Above target on maximum non-insulin therapy",
+          "detail": "RACGP: start insulin on maximum non-insulin doses with HbA1c or BGL above the individualised target, whether symptomatic or asymptomatic.",
+          "accept": [
+            "failed max orals",
+            "insulin when orals maxed"
+          ]
+        },
+        {
+          "short": "Consider GLP-1RA before insulin",
+          "detail": "Unless extreme hyperglycaemic symptoms or HbA1c >11%. GLP-1RA causes weight loss and spares insulin; nausea and PBS limits are the drawbacks.",
+          "accept": [
+            "GLP-1 first unless HbA1c over 11"
+          ]
+        },
+        {
+          "short": "Early insulin if catabolic",
+          "detail": "Early insulin if considerable weight loss, severe hyperglycaemic symptoms or significant ketonuria.",
+          "accept": [
+            "weight loss and ketones",
+            "symptomatic hyperglycaemia"
+          ]
+        },
+        {
+          "short": "Ketoacidosis: think type 1",
+          "detail": "Marked ketonuria or DKA should prompt consideration of T1DM. Check beta-cell autoantibodies and C-peptide once metabolically stable.",
+          "accept": [
+            "check GAD antibodies",
+            "LADA",
+            "C-peptide"
+          ]
+        },
+        {
+          "short": "Don't delay; discuss insulin early",
+          "detail": "Raise possible future insulin early after diagnosis and address reluctance. People who decline take longer to reach targets.",
+          "accept": [
+            "address insulin fear",
+            "psychological insulin resistance"
+          ]
+        },
+        {
+          "short": "Basal 10 units at bedtime",
+          "detail": "RACGP 2016–18 Appendix H: basal insulin 10 units at bedtime (or morning). Don't increase if FBG <4 mmol/L at any time in the preceding week.",
+          "accept": [
+            "glargine 10 units",
+            "start basal insulin"
+          ]
+        },
+        {
+          "short": "Or premixed 10 units, largest meal",
+          "detail": "Premixed insulin 10 units immediately before or soon after the largest meal (usually the evening meal).",
+          "accept": [
+            "premixed insulin"
+          ]
+        },
+        {
+          "short": "Basal plus: rapid-acting 4 units",
+          "detail": "Intensify by adding 4 units rapid-acting insulin before the meal with the most carbohydrate. Continue metformin; consider tapering the SU.",
+          "accept": [
+            "add mealtime insulin",
+            "bolus"
+          ]
+        },
+        {
+          "short": "SMBG on insulin or SU",
+          "detail": "RACGP: self-monitor blood glucose if on insulin or a sulfonylurea because of hypoglycaemia risk.",
+          "accept": [
+            "finger-prick monitoring",
+            "home glucose monitoring"
+          ]
+        }
+      ],
+      "explanation": "Start insulin when HbA1c stays above target on maximum non-insulin therapy (think GLP-1RA first unless HbA1c >11% or symptoms are extreme). Start early if catabolic, and think T1DM if there is ketoacidosis.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.diabetessociety.com.au/wp-content/uploads/2026/02/T2D-Treatment-Algorithm-24.02.2025.pdf",
+          "title": "AUSTRALIAN TYPE 2 DIABETES GLYCAEMIC MANAGEMENT ALGORITHM (ADS 2025)",
+          "quote": "commonly ≤53 mmol/mol (7.0%) but should be appropriately individualised"
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/df4380d5-c2f6-40cd-93db-f638b3f32ec3/Australian-type-2-diabetes-management-algorithm-June-2024.pdf.aspx",
+          "title": "AUSTRALIAN TYPE 2 DIABETES GLYCAEMIC MANAGEMENT ALGORITHM (June 2024, RACGP-hosted)",
+          "quote": "addition of a SGLT2i (or GLP-1RA where SGLT2i is not tolerated or contraindicated)"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/management-of-type-2-diabetes/medical-management-of-glycaemia",
+          "title": "RACGP - Medical management of glycaemia",
+          "quote": "unless a person has extreme hyperglycaemic symptoms or HbA1c >11%"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2014/september/hba1c-blood-glucose-monitoring-and-insulin-therapy",
+          "title": "RACGP - HbA1c, blood glucose monitoring and insulin therapy (ADS-derived target table)",
+          "quote": "†Sulphonylurea therapy ≤6.5; insulin therapy ≤7.0"
+        }
+      ],
+      "reviewed": false,
+      "framework": "t2dm",
+      "stage": 4,
+      "source_checked": true
+    },
+    {
+      "id": "t2dm--05-t2dm-cycle-of-care",
+      "group": "Abdominal & endocrine",
+      "cluster": "Type 2 diabetes: stepwise management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "T2DM stepwise management: what are the diabetes cycle-of-care checks, and how often is each done (RACGP minimum requirements and current recommendations)?",
+      "items": [
+        {
+          "short": "6-monthly: weight, height, BMI",
+          "detail": "Cycle-of-care minimum: at least every 6 months, measure weight and height and calculate BMI.",
+          "accept": [
+            "BMI",
+            "weight check"
+          ]
+        },
+        {
+          "short": "6-monthly: blood pressure",
+          "detail": "Measure BP at least every 6 months.",
+          "accept": [
+            "BP check"
+          ]
+        },
+        {
+          "short": "6-monthly: examine feet",
+          "detail": "Foot exam at least 6-monthly. RACGP: screen for peripheral neuropathy from diagnosis and at least annually.",
+          "accept": [
+            "foot check",
+            "monofilament",
+            "neuropathy screen"
+          ]
+        },
+        {
+          "short": "HbA1c: at least yearly",
+          "detail": "Minimum annually. RACGP: 3-monthly if newly diagnosed, therapy changing or outside target; less often if stable at target.",
+          "accept": [
+            "HbA1c every 3 months"
+          ]
+        },
+        {
+          "short": "Lipids yearly",
+          "detail": "Total cholesterol, triglycerides and HDL at least yearly. Secondary prevention goal: LDL reduction ≥50% from baseline and LDL <1.4 mmol/L.",
+          "accept": [
+            "cholesterol",
+            "fasting lipids"
+          ]
+        },
+        {
+          "short": "Kidneys yearly: uACR and eGFR",
+          "detail": "At least once a year, regardless of treatment. Confirm any positive uACR with a repeat within 3 months.",
+          "accept": [
+            "urine ACR",
+            "microalbuminuria",
+            "renal function"
+          ]
+        },
+        {
+          "short": "Eyes: every 1–2 years",
+          "detail": "Comprehensive eye exam at least 2-yearly. RACGP: 1–2 yearly if no or minimal retinopathy; at least annually if high-risk or Aboriginal/Torres Strait Islander.",
+          "accept": [
+            "retinal screen",
+            "fundoscopy",
+            "ophthalmology"
+          ]
+        },
+        {
+          "short": "2-yearly: diet, activity, smoking, meds",
+          "detail": "Review diet, physical activity, smoking status and medication at least every 2 years. RACGP adds medication review every 3–6 months.",
+          "accept": [
+            "lifestyle review",
+            "smoking status",
+            "medication review"
+          ]
+        },
+        {
+          "short": "≥65: cognitive screen",
+          "detail": "RACGP: screen adults ≥65 for MCI or dementia at the first visit, then annually and as appropriate.",
+          "accept": [
+            "dementia screen",
+            "cognition"
+          ]
+        }
+      ],
+      "explanation": "Feet, BP and BMI 6-monthly; HbA1c, lipids and kidneys (uACR + eGFR) yearly; eyes every 1–2 years; diet, activity, smoking and medicines 2-yearly at minimum.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.diabetessociety.com.au/wp-content/uploads/2026/02/T2D-Treatment-Algorithm-24.02.2025.pdf",
+          "title": "AUSTRALIAN TYPE 2 DIABETES GLYCAEMIC MANAGEMENT ALGORITHM (ADS 2025)",
+          "quote": "commonly ≤53 mmol/mol (7.0%) but should be appropriately individualised"
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/df4380d5-c2f6-40cd-93db-f638b3f32ec3/Australian-type-2-diabetes-management-algorithm-June-2024.pdf.aspx",
+          "title": "AUSTRALIAN TYPE 2 DIABETES GLYCAEMIC MANAGEMENT ALGORITHM (June 2024, RACGP-hosted)",
+          "quote": "addition of a SGLT2i (or GLP-1RA where SGLT2i is not tolerated or contraindicated)"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/management-of-type-2-diabetes/medical-management-of-glycaemia",
+          "title": "RACGP - Medical management of glycaemia",
+          "quote": "unless a person has extreme hyperglycaemic symptoms or HbA1c >11%"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2014/september/hba1c-blood-glucose-monitoring-and-insulin-therapy",
+          "title": "RACGP - HbA1c, blood glucose monitoring and insulin therapy (ADS-derived target table)",
+          "quote": "†Sulphonylurea therapy ≤6.5; insulin therapy ≤7.0"
+        }
+      ],
+      "reviewed": false,
+      "framework": "t2dm",
+      "stage": 5,
+      "source_checked": true
+    },
+    {
+      "id": "t2dm--06-t2dm-traps",
+      "group": "Abdominal & endocrine",
+      "cluster": "Type 2 diabetes: stepwise management",
+      "kind": "condition",
+      "yield": "high",
+      "question": "T2DM stepwise management: what are the common traps and safety points examiners ask about?",
+      "items": [
+        {
+          "short": "GLP-1RA + SGLT2i: PBS restriction",
+          "detail": "Not PBS-approved together unless the SGLT2i is prescribed under the HF or CKD PBS code. PBS GLP-1RA only after inadequate SGLT2i response or intolerance/contraindication.",
+          "accept": [
+            "PBS combination rule"
+          ]
+        },
+        {
+          "short": "SU not the first add-on",
+          "detail": "Risk of hypoglycaemia (conditional recommendation against).",
+          "accept": [
+            "avoid sulfonylurea second line"
+          ]
+        },
+        {
+          "short": "SGLT2i side effects",
+          "detail": "Dehydration, dizziness and genitourinary infections. ADS: avoid combining with loop diuretics because of the diuretic effect.",
+          "accept": [
+            "thrush",
+            "UTI",
+            "volume depletion"
+          ]
+        },
+        {
+          "short": "Stop an agent that doesn't work",
+          "detail": "Review any medicine not lowering HbA1c by ≥0.5% after 3 months, unless it is used for non-glycaemic (cardiorenal) benefit.",
+          "accept": [
+            "deprescribe ineffective drug"
+          ]
+        },
+        {
+          "short": "Over-treating the elderly",
+          "detail": "Intensive control cuts microvascular but not macrovascular complications, and may increase adverse events and mortality. HbA1c >8–8.5% is still linked to harm.",
+          "accept": [
+            "hypoglycaemia in elderly",
+            "deintensify"
+          ]
+        },
+        {
+          "short": "HbA1c can mislead",
+          "detail": "Falsely low with blood loss or haemolytic anaemia; unreliable in haemoglobinopathies, so use glucose monitoring instead.",
+          "accept": [
+            "anaemia affects HbA1c",
+            "haemoglobinopathy"
+          ]
+        },
+        {
+          "short": "Transient albuminuria causes",
+          "detail": "Repeat uACR within 3 months. Causes: UTI, decompensated heart failure, menstruation, acute severe high glucose/BP, recent major exercise, febrile illness.",
+          "accept": [
+            "repeat ACR",
+            "false positive albuminuria"
+          ]
+        }
+      ],
+      "explanation": "The classic traps: the PBS ban on GLP-1RA plus SGLT2i (unless the SGLT2i is under the HF/CKD code), no sulfonylurea as the first add-on, a ≥0.5% HbA1c drop by 3 months or reconsider the agent, and relaxed targets in frail older patients.",
+      "provenance": "guideline",
+      "sources": [
+        {
+          "url": "https://www.diabetessociety.com.au/wp-content/uploads/2026/02/T2D-Treatment-Algorithm-24.02.2025.pdf",
+          "title": "AUSTRALIAN TYPE 2 DIABETES GLYCAEMIC MANAGEMENT ALGORITHM (ADS 2025)",
+          "quote": "commonly ≤53 mmol/mol (7.0%) but should be appropriately individualised"
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/df4380d5-c2f6-40cd-93db-f638b3f32ec3/Australian-type-2-diabetes-management-algorithm-June-2024.pdf.aspx",
+          "title": "AUSTRALIAN TYPE 2 DIABETES GLYCAEMIC MANAGEMENT ALGORITHM (June 2024, RACGP-hosted)",
+          "quote": "addition of a SGLT2i (or GLP-1RA where SGLT2i is not tolerated or contraindicated)"
+        },
+        {
+          "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/management-of-type-2-diabetes/medical-management-of-glycaemia",
+          "title": "RACGP - Medical management of glycaemia",
+          "quote": "unless a person has extreme hyperglycaemic symptoms or HbA1c >11%"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2014/september/hba1c-blood-glucose-monitoring-and-insulin-therapy",
+          "title": "RACGP - HbA1c, blood glucose monitoring and insulin therapy (ADS-derived target table)",
+          "quote": "†Sulphonylurea therapy ≤6.5; insulin therapy ≤7.0"
+        }
+      ],
+      "reviewed": false,
+      "framework": "t2dm",
+      "stage": 6,
+      "source_checked": true
+    }
+  ]
+}

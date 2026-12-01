@@ -1,0 +1,134 @@
+{
+  "id": "emergency_trauma",
+  "key": "trauma",
+  "name": "Major trauma with haemorrhagic shock",
+  "type": "structured",
+  "group": "Medicine",
+  "stems": [
+    "A 34-year-old man arrives by ambulance 40 minutes after a high-speed motorbike crash. He is pale and confused. There is heavy bleeding from a deep wound on his left thigh, and his pelvis is very painful. HR 138, BP 76/48, RR 30, SpO2 91% on room air, GCS 13 (E3 V4 M6), BGL 7.2. Assess and manage him using a <C>ABCDE approach.",
+    "A 26-year-old woman arrives in a rural ED resus bay 1 hour after being stabbed once in the left upper abdomen. She is clammy and anxious. HR 128, BP 84/56, RR 26, SpO2 95% on room air, temperature 35.4°C, GCS 15. Assess and manage her using a <C>ABCDE approach.",
+    "A 68-year-old male pedestrian was hit by a car 90 minutes ago. He has a scalp laceration and a deformed right femur, and his right chest is tender. HR 118, BP 92/60, RR 28, SpO2 89% on 6 L/min, GCS 11 with a sluggish left pupil. Assess and manage him using a <C>ABCDE approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is major trauma with haemorrhagic shock",
+        "Activate the trauma team call",
+        "Monitoring: ECG, SpO2, frequent BP"
+      ]
+    },
+    {
+      "label": "Catastrophic haemorrhage",
+      "items": [
+        "Direct pressure on external bleeding",
+        "Tourniquet for life-threatening limb bleeding",
+        "Pelvic binder at the greater trochanters"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Assess airway: talking, stridor, blood, vomit",
+        "Manual in-line cervical spine stabilisation",
+        "Senior-led RSI if airway threatened"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "High-flow oxygen via non-rebreather mask",
+        "Look for tension pneumothorax, haemothorax, flail chest",
+        "Tension pneumothorax: immediate finger or needle decompression",
+        "Intercostal catheter for haemothorax"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "HR, BP, capillary refill, shock index",
+        "Two large-bore IV cannulas",
+        "Bloods: crossmatch, FBC, coags, fibrinogen, VBG",
+        "Activate the massive transfusion protocol",
+        "Find bleeding: chest, abdomen, pelvis, long bones",
+        "eFAST in the resus bay"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "GCS and pupils",
+        "Check blood glucose"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Expose fully, then cover",
+        "Log roll with spinal precautions",
+        "Prevent hypothermia: warmed blood and forced-air warming"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Tranexamic acid 1 g IV over 10 minutes",
+        "Then tranexamic acid 1 g IV over 8 hours",
+        "Warmed blood products; minimise crystalloid",
+        "Permissive hypotension: target SBP 80–100 mmHg",
+        "Head injury: no permissive hypotension, SBP ≥100",
+        "Replace calcium if ionised Ca below 1.1"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "Still unstable: straight to theatre or interventional radiology",
+        "CT only once haemodynamically stable",
+        "ICU after haemorrhage control",
+        "Transfer to a major trauma service if needed"
+      ]
+    }
+  ],
+  "pearls": [
+    "<C> comes before A: stop the external bleeding and bind the pelvis before you assess the airway.",
+    "Give TXA only within 3 hours of injury: 1 g IV over 10 minutes, then 1 g over 8 hours.",
+    "Use permissive hypotension (SBP 80–100) only if there is no head injury; with a TBI, keep SBP at least 100.",
+    "Give blood, not saline: crystalloid makes the lethal triad worse (hypothermia, acidosis and coagulopathy). Warm everything and check ionised calcium."
+  ],
+  "sources": [
+    {
+      "url": "https://www.rch.org.au/uploadedFiles/Main/Content/bloodtrans/NBA%20Module%201%20Critical%20Bleeding%20Guideline.pdf",
+      "title": "Patient Blood Management Guidelines: Module 1 Critical Bleeding/Massive Transfusion (National Blood Authority)",
+      "quote": "loading dose 1 g over 10 minutes, followed by infusion of 1 g over 8 hours"
+    },
+    {
+      "url": "https://www.mja.com.au/journal/2024/220/4/patient-blood-management-guideline-adults-critical-bleeding",
+      "title": "Patient blood management guideline for adults with critical bleeding (MJA 2024)",
+      "quote": "the reference group suggests the early (within three hours of injury) use of tranexamic acid as part of an MHP"
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/networks/trauma/resources/traumatic-haemorrhagic-shock",
+      "title": "Management of traumatic haemorrhagic shock: Quick reference guide (NSW ACI ITIM)",
+      "quote": "Administer tranexamic acid (TXA) if < 3 hours of injury"
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0019/634330/Trauma-Penetrating-Trauma-Guideline.pdf",
+      "title": "Penetrating Trauma Guideline (NSW ACI)",
+      "quote": "SBP in the non-head injured patient with major haemorrhage should be targeted between 80-100mmHg."
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/ecat/adult/traumatic-injury",
+      "title": "ECAT Adult: Traumatic injury (NSW ACI)",
+      "quote": "In cases of limb haemorrhage, i.e. arterial bleeding, use a tourniquet"
+    },
+    {
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/Major_paediatric_trauma_the_primary_survey/",
+      "title": "RCH Clinical Practice Guidelines: Trauma - primary survey",
+      "quote": "Apply a pelvic binder if a pelvic fracture is suspected and there is haemodynamic compromise"
+    }
+  ],
+  "version_note": "Sources used: the National Blood Authority's Patient blood management guideline for adults with critical bleeding (2023, summarised in MJA 2024), which supports TXA within 3 hours as part of the massive haemorrhage protocol. The TXA dose (1 g over 10 minutes, then 1 g over 8 hours) comes from NBA Module 1 (2011); this is the current version of the guideline I could find. Also the NSW ACI/ITIM traumatic haemorrhagic shock quick reference guide (current web version), ACI penetrating trauma guideline (2021), ECAT adult traumatic injury and ACI Trauma 'Code Crimson' pathway (August 2025). The RCH primary survey guideline was used for the general <C>ABCDE steps (pelvic binder, tourniquet, hypothermia). It is a paediatric guideline, so I wrote these steps for adults. Blood-target differences: the ACI quick reference guide says SBP 80–90 is adequate, while the NBA and ACI penetrating guidelines say 80–100. The ACI critical calcium threshold is ionised Ca below 1.1 mmol/L. I could not find an SA Health adult trauma or massive transfusion page, so follow your hospital's own protocol for MTP pack contents and blood ratios.",
+  "searches": 14,
+  "dropped_citations": []
+}

@@ -1,0 +1,615 @@
+{
+  "cvd": {
+    "key": "cvd",
+    "name": "Absolute cardiovascular risk: AusCVDRisk",
+    "group": "Cardiorespiratory",
+    "triggers": [
+      "Heart Health Check or 'check my heart' visit in someone aged 45–79 with no known CVD",
+      "'Should I be on a statin or a blood pressure tablet?' with a lipid or BP result given",
+      "Adult with diabetes aged 35 or over at a routine review",
+      "Aboriginal or Torres Strait Islander adult at a health check (aged 30–79 for the calculator; 18–29 for risk factors)",
+      "Asymptomatic person with a raised BP reading or high cholesterol on routine bloods",
+      "Family history of early heart attack or stroke",
+      "Smoker, AF, or someone living in a disadvantaged area asking about heart risk",
+      "Person with severe mental illness on long-term specialist treatment (metabolic or CVD screening)",
+      "CKD found on eGFR/uACR, or suspected familial hypercholesterolaemia (TC ≥7.5)"
+    ],
+    "version_note": "These cards follow the 2023 Australian Guideline for assessing and managing cardiovascular disease risk (Heart Foundation/ACDPA, released July 2023), which replaces the 2012 guideline. Main sources: cvdcheck.org.au and the calculator, the Australian Prescriber summary, RACGP National Guide chapter 16, and Queensland Health pages. The CAC cut-offs come from the Heart Foundation's 2021 CAC position statement. The First Nations 18–29 high-risk conditions come from the 2020 consensus statement on the Heart Foundation site. I left out specific BP and LDL targets, lifestyle numbers and drug doses because I couldn't confirm them in the sources I retrieved; the calculator refers you to hypertension and lipid guidelines for these. I also couldn't confirm exact eGFR/uACR cut-offs for reclassification in people without diabetes, or which other ethnic groups get moved up, so those aren't on the cards.",
+    "citations": [
+      {
+        "url": "https://www.cvdcheck.org.au/",
+        "title": "Assessing and managing cardiovascular disease risk - 2023 Australian guideline and calculator",
+        "quote": "First Nations people aged 30–79 years. Assess individual CVD risk factors in First Nations people aged 18–29 years."
+      },
+      {
+        "url": "https://www.cvdcheck.org.au/calculator",
+        "title": "Australian cardiovascular disease risk calculator",
+        "quote": "Very high blood pressure (i.e. blood pressure above 160/100 mmHg) may warrant initiation of blood pressure-lowering pharmacotherapy."
+      },
+      {
+        "url": "https://australianprescriber.tg.org.au/articles/assessing-communicating-and-managing-cardiovascular-disease-risk-a-practical-summary-of-the-2023-guideline.html",
+        "title": "Assessing and communicating cardiovascular disease risk: a practical summary of the 2023 guideline - Australian Prescriber",
+        "quote": "sustained estimated glomerular filtration rate [eGFR] less than 45 mL/min/1.73m2"
+      },
+      {
+        "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/national-guide/cardiovascular-disease",
+        "title": "RACGP - Chapter 16 | Cardiovascular disease",
+        "quote": "Prescribe blood pressure-lowering and lipid-modifying medication, unless contraindicated or clinically inappropriate"
+      },
+      {
+        "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0015/1451103/cvd-hypertension-protocol.pdf",
+        "title": "Cardiovascular Disease (CVD) Risk Reduction Program",
+        "quote": "Reassess CVD risk every 5 years for patients at low CVD risk, or every 2 years for"
+      },
+      {
+        "url": "https://www.csanz.edu.au/Common/Uploaded%20files/Smart%20Suite/Smart%20Library/8d61cea1-1ae8-48ad-b1bc-a91b74a38f48/NHFA-Position-Statement-Coronary-artery-calcium-scoring_May_2021.pdf",
+        "title": "Heart Foundation position statement on coronary artery calcium scoring (2021)",
+        "quote": "a CAC score of 0 AU could reclassify a person to a low absolute cardiovascular risk status"
+      }
+    ],
+    "searches": 14,
+    "dropped_citations": []
+  },
+  "hf": {
+    "key": "hf",
+    "name": "Heart failure: classification and HFrEF management",
+    "group": "Cardiorespiratory",
+    "triggers": [
+      "Breathless on exertion plus orthopnoea or PND",
+      "Bilateral ankle oedema, raised JVP or crackles",
+      "Known heart failure with weight up more than 2 kg in 2 days",
+      "Echo report in the stem that gives an LVEF",
+      "Previous MI or ischaemic heart disease with reduced exercise tolerance",
+      "Sudden severe breathlessness, hypoxia, crackles, sitting upright (acute pulmonary oedema)",
+      "Medication review or discharge of a patient on furosemide, ACE inhibitor, beta blocker or spironolactone",
+      "Fatigue, nocturnal cough, abdominal bloating or confusion in an older patient"
+    ],
+    "version_note": "Built on the NHFA/CSANZ Australian Heart Failure Guidelines 2018. My searches found no newer national NHFA/CSANZ heart failure guideline. The four pillars (ARNI, beta blocker, MRA, SGLT2 inhibitor), the HFmrEF 41–49% label and the 'start before discharge' timing come from newer state sources: the Queensland Health Heart Failure Support Services guideline (current), the Qld Chronic Conditions Manual, an RACGP AJGP 2022 review and CSANZ 2023 educational material. Acute doses come from the Victorian intern manual. The flexible diuretic regimen comes from NSW ACI (2024). I couldn't find an SA Health heart failure pathway. Left out because I couldn't confirm them in what I retrieved: target drug doses, an exact gram limit for sodium, and pneumococcal vaccination specifically for heart failure.",
+    "citations": [
+      {
+        "url": "https://www.health.qld.gov.au/system-governance/policies-standards/guidelines/heart-failure-support-services-in-queensland",
+        "title": "Heart Failure Support Services in Queensland",
+        "quote": "HFmrEF (heart failure with a mildly reduced ejection fraction 41-49%)"
+      },
+      {
+        "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0024/1507074/qh-gdl-517.pdf",
+        "title": "Queensland Government Heart Failure Support Services in Queensland (guideline PDF)",
+        "quote": "SGLT2 Inhibitors: Dapagliflozin or empagliflozin."
+      },
+      {
+        "url": "https://www.ccm.health.qld.gov.au/management-of-diagnosed-conditions/heart-failure",
+        "title": "Heart failure – Chronic Conditions Manual (Queensland Health)",
+        "quote": "Class IV · Symptoms on any physical activity or at rest"
+      },
+      {
+        "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0033/961467/heart-failure-guidelines-2018.pdf",
+        "title": "NHFA/CSANZ Guidelines for the Prevention, Detection and Management of Heart Failure in Australia 2018",
+        "quote": "Intravenous loop diuretics are recommended in patients with acute heart failure associated with congestion"
+      },
+      {
+        "url": "https://www.heartfoundation.org.au/for-professionals/heart-failure-resources-for-patients",
+        "title": "Heart failure resources for patients – Heart Foundation",
+        "quote": "if they put weight on quickly (more than 2kg in two days), they should speak to their doctor"
+      },
+      {
+        "url": "http://m.health.vic.gov.au/intern/Pulmonary%20oedema.html",
+        "title": "Intern manual 3rd edition - Pulmonary oedema (Victoria)",
+        "quote": "Give IV frusemide 40 mg (if patient on regular dose of frusemide then double it"
+      }
+    ],
+    "searches": 14,
+    "dropped_citations": []
+  },
+  "af": {
+    "key": "af",
+    "name": "Atrial fibrillation: CHA2DS2-VA and management",
+    "group": "Cardiorespiratory",
+    "triggers": [
+      "Irregularly irregular pulse or palpitations at a GP or ED station",
+      "ECG stem: irregular R-R intervals with no discernible P waves (new AF)",
+      "Older patient with known AF and no anticoagulant ('should I be on a blood thinner?')",
+      "TIA or stroke with an irregular pulse, or a known AF patient after a stroke",
+      "AF with heart failure, hypertension, diabetes or vascular disease (counting score points)",
+      "AF in a patient with a mechanical valve or rheumatic mitral stenosis (warfarin, not a DOAC)",
+      "AF on warfarin or a DOAC: bleeding, NSAIDs, alcohol, labile INR, kidney function",
+      "Recurrent symptomatic AF with obesity, sleep apnoea, alcohol excess or inactivity",
+      "AF with a fast ventricular rate (rate vs rhythm control, cardioversion, ablation)",
+      "Device- or smartwatch-detected AF"
+    ],
+    "version_note": "I couldn't find a 2025 NHFA/CSANZ atrial fibrillation guideline; check this before the exam. The Heart Foundation pages I found still list the 2018 NHFA/CSANZ guideline (Brieger et al., Heart Lung Circ 2018), which is where the sexless CHA2DS2-VA score comes from. The cards follow that 2018 guideline. The two 2025 NHFA/CSANZ documents I did find cover acute coronary syndromes and rheumatic heart disease, not AF. Extra sources: the 2024 CSANZ position statement on ablation (early rhythm control, anticoagulation after ablation), the 2024 ESC/EACTS AF guideline via a PMC review (AF-CARE pillars, first-line ablation), Queensland Health Chronic Conditions Manual pages (score definitions, INR targets, cardioversion anticoagulation) and the 2025 Australian ACS guideline for one trap. If you get a 2025 AF guideline, recheck the thresholds and rate targets against it.",
+    "citations": [
+      {
+        "url": "https://csanz.edu.au/Common/Uploaded%20files/Smart%20Suite/Smart%20Library/2fce1bd1-ba62-4138-9e9a-6ac4358b5932/NHFA_CSANZ%20Australian%20Clinical%20Guidelines%20for%20the%20Diagnosis%20and%20Management%20of%20Atrial%20Fibrillation%20(2018).pdf",
+        "title": "NHFA/CSANZ Australian Clinical Guidelines for the Diagnosis and Management of Atrial Fibrillation 2018",
+        "quote": "recommended in patients with non-valvular AF (N-VAF) whose CHA 2 DS 2-VA score is 2 or more"
+      },
+      {
+        "url": "https://www.ccm.health.qld.gov.au/appendices/chadsva",
+        "title": "CHA2DS2-VA – Chronic Conditions Manual, Queensland Health",
+        "quote": "Resting blood pressure > 140/90 mmHg on ≥ 2 occasions OR current antihypertensive pharmacological treatment"
+      },
+      {
+        "url": "https://www.ccm.health.qld.gov.au/appendices/safe-use-of-warfarin",
+        "title": "Safe use of warfarin – Chronic Conditions Manual, Queensland Health",
+        "quote": "Mechanical prosthetic heart valves · Indefinite · 2.5–3.5 for mitral"
+      },
+      {
+        "url": "https://www.csanz.edu.au/Common/Uploaded%20files/Smart%20Suite/Smart%20Library/ddf3748f-2158-461c-a448-9e80c579f74f/2024%20Cardiac%20Society%20of%20Australia%20and%20New%20Zealand%20Expert%20Position%20Statement%20on%20Catheter%20and%20Surgical%20Ablation%20for%20Atrial%20Fibrillation.pdf",
+        "title": "2024 CSANZ Expert Position Statement on Catheter and Surgical Ablation for AF",
+        "quote": "It is recommended that the therapeutic anticoagulation be continued for at least 6 weeks after AF ablation."
+      },
+      {
+        "url": "https://www1.racgp.org.au/getattachment/b15b6423-404c-4fc6-9bbe-0077f0c3ee49/Atrial-fibrillation.aspx",
+        "title": "Atrial fibrillation – AJGP (RACGP)",
+        "quote": "or alcohol (1 point each)"
+      }
+    ],
+    "searches": 14,
+    "dropped_citations": [
+      "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11666470/"
+    ]
+  },
+  "cap": {
+    "key": "cap",
+    "name": "Community-acquired pneumonia: CURB-65, SMART-COP and treatment",
+    "group": "Cardiorespiratory",
+    "triggers": [
+      "Fever with productive cough, pleuritic chest pain or shortness of breath: think CAP and score severity",
+      "Focal crackles or bronchial breathing, or consolidation on the chest X-ray",
+      "Febrile patient who is tachypnoeic or hypoxic, e.g. RR 30 or more, SpO2 below 90% on room air",
+      "Older patient with new confusion plus cough or fever, or low BP",
+      "'Sepsis, likely respiratory source' in the ED: decide ward vs ICU (SMART-COP, need for IRVS)",
+      "Young adult with dry cough for 5 or more days and bilateral lower-zone infiltrates (atypical organisms)",
+      "Pregnant patient with pneumonia (avoid doxycycline, consider oseltamivir)",
+      "Recent travel overseas or to northern Australia (tropical CAP: melioidosis risk)",
+      "Penicillin allergy stated in a pneumonia stem (choosing antibiotics by allergy type)"
+    ],
+    "version_note": "Antibiotic tiers and doses follow SA Health CG267 Community Acquired Pneumonia (Adults) v2.0 (Jan 2021), which is aligned to Therapeutic Guidelines: Antibiotic (the guideline doesn't name the version). SMART-COP cut-offs and regimens come from the Queensland Health adult sepsis pathway v2.00 (03/2025). CURB-65 criteria and bands come from published reviews describing the BTS 2003 score. Caveat: my search limit ran out before I could find a source for SMART-COP's individual point values and age-adjusted thresholds, so those details are left out. Before the OSCE, check them in the current eTG and confirm any eTG updates since 2021.",
+    "citations": [
+      {
+        "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/9da8d680432af0a6a631f68cd21c605e/CAP+Clinical+Guideline+(Adults)_v2_FINAL_Jan2021+(2).pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-9da8d680432af0a6a631f68cd21c605e-nKLcqiH",
+        "title": "SA Health Clinical Guideline CG267 Community Acquired Pneumonia (Adults) v2.0",
+        "quote": "“red flags” are now recommended over the previous severity scoring systems"
+      },
+      {
+        "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0033/1383963/SW1283-v2.pdf",
+        "title": "Queensland Health adult sepsis pathway SW1283 v2.00 (03/2025)",
+        "quote": "Benzylpenicillin 1.2g IV, 6 hourly. PLUS Azithromycin 500mg IV, daily. If IRVS§ required or SMART-COP. ≥5, replace Benzylpenicillin with."
+      },
+      {
+        "url": "https://australianprescriber.tg.org.au/articles/controversies-in-the-management-of-community-acquired-pneumonia-in-adults.html",
+        "title": "Controversies in the management of community-acquired pneumonia in adults - Australian Prescriber",
+        "quote": "Amoxicillin+clavulanate is not recommended as initial empirical therapy for CAP"
+      }
+    ],
+    "searches": 14,
+    "dropped_citations": [
+      "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11557729/",
+      "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3642519/"
+    ]
+  },
+  "copd": {
+    "key": "copd",
+    "name": "COPD: CAT, mMRC, GOLD ABE and COPD-X management",
+    "group": "Cardiorespiratory",
+    "triggers": [
+      "Long-term smoker with progressive exertional breathlessness",
+      "Chronic cough with sputum, or repeated 'winter colds' and chest infections",
+      "Spirometry result given: post-bronchodilator FEV1/FVC below 0.7",
+      "Known COPD at review: 'on inhalers, still breathless' or 'needing more puffers'",
+      "COPD flare: worse breathlessness, more sputum or purulent sputum",
+      "GP follow-up after a COPD exacerbation, ED visit or admission",
+      "Patient asks for a COPD action plan, rescue pack or help stopping smoking",
+      "Case finding: person aged 35 or over with respiratory symptoms"
+    ],
+    "version_note": "Sources: GOLD 2026 Report v1.3 (Dec 2025) and its 2026 Key Changes summary; COPD-X Plan v2.77-2.78 (Oct 2025); COPD-X Handbook v1.1 (2025); Lung Foundation Australia exacerbation algorithm (2025). The search limit ran out before I could open GOLD 2026 Figures 2.13 and 3.8. So the exact 2026 group E cut-off is only confirmed as '1 moderate exacerbation is now the threshold'. The A/B rules and initial-therapy details come from the GOLD 2023-2025 text. GOLD grade 1-3 FEV1 cut-offs, influenza/Australian vaccine schedules and inpatient oxygen/NIV targets were not in what I retrieved, so they are left out. Check them in the 2026 Pocket Guide and COPD-X before the exam.",
+    "citations": [
+      {
+        "url": "https://goldcopd.org/wp-content/uploads/2026/01/GOLD-REPORT-2026-v1.3-8Dec2025_WMV2.pdf",
+        "title": "GOLD 2026 Report (v1.3, 8 Dec 2025)",
+        "quote": "The threshold of one moderate exacerbation should now be used to consider treatment escalation"
+      },
+      {
+        "url": "https://goldcopd.org/wp-content/uploads/2024/11/Pocket-Guide-2025-v1.0-12Nov2024_WMV-Draft.pdf",
+        "title": "GOLD 2025 Pocket Guide",
+        "quote": "Consider LABA+LAMA+ICS in group E if eos ≥ 300 cells/µL (practical recommendation)."
+      },
+      {
+        "url": "https://lungfoundation.com.au/wp-content/uploads/2025/06/COPD-X_Handbook_Version1-1.pdf",
+        "title": "COPD-X Handbook (Lung Foundation Australia, v1.1)",
+        "quote": "I stop for breath after walking about 100 meters or after a few minutes on the level."
+      },
+      {
+        "url": "https://lungfoundation.com.au/wp-content/uploads/2025/06/Managing_Exacerbation-Algorithm_Digital_Final.pdf",
+        "title": "Lung Foundation Australia COPD Exacerbation Algorithm",
+        "quote": "Oral prednisolone 30-50mg daily for 5 days"
+      }
+    ],
+    "searches": 14,
+    "dropped_citations": [
+      "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11037508/",
+      "https://cdn.clinicaltrials.gov/large-docs/60/NCT02155660/SAP_001.pdf"
+    ]
+  },
+  "asthma": {
+    "key": "asthma",
+    "name": "Asthma: Australian Asthma Handbook",
+    "group": "Cardiorespiratory",
+    "triggers": [
+      "Adolescent or adult with asthma booked for a review or script renewal: assess control over the past 4 weeks",
+      "Using a blue puffer (salbutamol) more than 2 days a week, or has a reliever-only prescription",
+      "Woken at night by cough or wheeze, or symptoms on waking",
+      "Exercise or activity limited by wheeze or breathlessness",
+      "Newly diagnosed asthma: what to start with",
+      "Still symptomatic on a preventer: step up, or check adherence and inhaler technique first?",
+      "Patient asks for an asthma action plan, or is being discharged after an ED visit for asthma",
+      "Acutely breathless wheezy patient in ED who can't finish sentences, uses accessory muscles, has low SpO2 or is drowsy"
+    ],
+    "version_note": "These cards follow the Australian Asthma Handbook V3.0 (National Asthma Council, released September 2025) and the NAC treatment-levels chart (reviewed December 2025). The V3.0 acute asthma sections were an interim update, not a full one. I only had partial search results, and a search limit stopped me before I could look further. So: (1) The good/partial/poor split comes from the NAC 2024 quick reference guide, which was based on the 2022 Handbook; the V3.0 web text simply calls control poor if any feature is present. (2) Acute severity features are only partly listed (the source table was cut off), so check the full table on the ED page. (3) ED salbutamol doses, plus exact Level 4 options and inhalation counts for medium-dose MART, weren't in the retrieved text, so I left them out. (4) I couldn't confirm action-plan zone names, so that card covers the required contents instead. Check these four points against asthmahandbook.org.au before the exam.",
+    "citations": [
+      {
+        "url": "https://www.asthmahandbook.org.au/management/adults-and-adolescents/principles-of-management/assessing-and-reviewing-asthma-in-adults-and-adolescents",
+        "title": "Australian Asthma Handbook: Assessing and reviewing asthma in adults and adolescents",
+        "quote": "Good asthma symptom control means few daytime asthma symptoms (≤2 days per week), no limitation of activities due to asthma"
+      },
+      {
+        "url": "https://www.asthmahandbook.org.au/management/adults-and-adolescents/medication-management/treatment-levels-for-adults-and-adolescents",
+        "title": "Australian Asthma Handbook: Treatment levels for adults and adolescents",
+        "quote": "Level 1. Low-dose budesonide–formoterol, taken as needed (AIR-only)"
+      },
+      {
+        "url": "https://www.asthmahandbook.org.au/management/adults-and-adolescents/principles-of-management/educating-adults-and-adolescents-to-self-manage-asthma",
+        "title": "Australian Asthma Handbook: Educating adults and adolescents to manage their asthma",
+        "quote": "up to the daily maximum of 12 inhalations in a day"
+      },
+      {
+        "url": "https://www.asthmahandbook.org.au/acute-asthma/adults-and-adolescents/managing-acute-asthma-in-adults-and-adolescents-in-the-ed",
+        "title": "Australian Asthma Handbook: Managing acute asthma in adults and adolescents in the ED",
+        "quote": "titrate saturation to target 92–96% (88–92% for patients at risk of hypercapnoea)"
+      },
+      {
+        "url": "https://files.nationalasthma.org.au/resources/NAC039-Asthma-in-Adults_Quick-Reference-Guide_Oct-2024_WEB.pdf",
+        "title": "Asthma in adults: A quick reference guide for primary care health professionals (NAC, 2024)",
+        "quote": "Oxygen saturation >94%"
+      },
+      {
+        "url": "https://files.nationalasthma.org.au/resources/NAC060-AIR_FINAL-2026.pdf",
+        "title": "NAC: Anti-inflammatory reliever is the recommended starting treatment for asthma",
+        "quote": "The lowest acceptable level of treatment is now as-needed budesonide-formoterol"
+      }
+    ],
+    "searches": 14,
+    "dropped_citations": []
+  },
+  "ugib": {
+    "key": "ugib",
+    "name": "Upper GI bleed: Glasgow-Blatchford and management",
+    "group": "Abdominal & endocrine",
+    "triggers": [
+      "Vomiting blood or coffee-ground material (haematemesis)",
+      "Black, tarry stools (melaena)",
+      "History of cirrhosis, alcohol excess, known varices or ascites in a patient who is vomiting blood",
+      "Taking NSAIDs, antiplatelets, anticoagulants or steroids, with dark stools or a falling Hb",
+      "Fainting (syncope) or a fast pulse and low BP alongside GI symptoms",
+      "Known peptic ulcer disease or dyspepsia, now with bleeding",
+      "Urea raised out of proportion to creatinine",
+      "Stem asks whether a well patient with a small upper GI bleed can go home"
+    ],
+    "version_note": "I didn't find an SA Health upper GI bleed guideline. These cards follow the NSW ACI ECI upper GI bleeding clinical tool and its emergency flowchart (current online versions) and Metro North Health (Qld) 2025 gastroenterology teaching slides. The GBS point bands come from the standard Blatchford table (ESGE 2015 version) as reproduced in a trial protocol. The ACG outpatient cut-off of ≤1 is cited through a 2025 review. I couldn't confirm adult PPI and terlipressin doses or a variceal endoscopy target under 12 hours in the sources I retrieved, so I left them out. Check doses in the AMH or your local SA protocol.",
+    "citations": [
+      {
+        "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/upper-gastrointestinal-bleeding",
+        "title": "Upper gastrointestinal bleeding clinical tool (NSW ACI ECI)",
+        "quote": "Endoscopy is recommended within 24 hours of presentation for the diagnosis and treatment of active UGI bleeding"
+      },
+      {
+        "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/395131/ACI-ECI-Emergency-management-upper-gastrointestinal-haemorrhage-flowchart.pdf",
+        "title": "Emergency Management of Upper Gastrointestinal Haemorrhage flowchart (NSW ACI)",
+        "quote": "Hb < 70 in remainder (Avoid over transfusion – esp in Variceal bleeding)"
+      },
+      {
+        "url": "https://metronorth.health.qld.gov.au/wp-content/uploads/2025/10/io-gastro-hep-ws-plenary-sess-gl-bleeding.pdf",
+        "title": "Inside Out: Gastroenterology & Hepatology – GI bleeding (Metro North Health, 2025)",
+        "quote": "Ceftriaxone 1g IV daily for 5 days"
+      }
+    ],
+    "searches": 14,
+    "dropped_citations": [
+      "https://cdn.clinicaltrials.gov/large-docs/24/NCT05415124/Prot_SAP_000.pdf",
+      "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12065547/"
+    ]
+  },
+  "vte": {
+    "key": "vte",
+    "name": "Suspected PE and DVT: Wells, PERC and D-dimer",
+    "group": "Cardiorespiratory",
+    "triggers": [
+      "Sudden shortness of breath or pleuritic chest pain with no obvious cause",
+      "Haemoptysis",
+      "Unexplained tachycardia (HR >100) or low SpO2",
+      "Recent surgery, plaster cast, being bed-bound or other immobilisation",
+      "Oestrogen use: OCP or HRT",
+      "Pregnant or postpartum woman who is breathless (weigh D-dimer and imaging choice)",
+      "One swollen, painful or tender calf or leg",
+      "Active cancer or palliative care",
+      "Past DVT or PE"
+    ],
+    "version_note": "Cards follow the current ACI NSW PE evaluation pathway and D-dimer tool, the Queensland Health ED Suspected PE Diagnostic Pathway (non-pregnant adults, SW1028), WA Diagnostic Imaging Pathways for leg DVT (literature search 2017), Queensland Health DVT clinical pathways, RACGP AFP reviews (PE imaging 2013, PE update 2017, DVT 2010; RACGP check 2021), and TGA-approved rivaroxaban and apixaban product information. Gaps: I couldn't find an SA Health adult PE/DVT diagnostic pathway. The Australian VTE guideline is the THANZ guideline (Tran et al., MJA 2019); it is cited by these sources, but I didn't retrieve its full text. So the drug doses come from the TGA product information, not from that guideline's first-line recommendation. The Wells PE malignancy item is scored 1 point, per RACGP 2017 and the Qld total of 12.5. The ACI table shows 1.5. PERC sats are >94% on ACI and ≥95% on Qld.",
+    "citations": [
+      {
+        "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/respiratory/pe/pulmonary-thromboembolism-pe---evaluation-pathway",
+        "title": "Pulmonary thromboembolism - evaluation pathway (ACI NSW)",
+        "quote": "PE Likely - >4 Points"
+      },
+      {
+        "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0028/1427770/suspected-pe-diagnostic-pathway-poster.pdf",
+        "title": "Suspected Pulmonary Embolus Diagnostic Pathway for non-pregnant adults (Queensland Health)",
+        "quote": "Patient 50 years or older with D-dimer result LESS than age-adjusted ratio (0.01 x age"
+      },
+      {
+        "url": "http://www.imagingpathways.health.wa.gov.au/index.php/imaging-pathways/cardiovascular/leg-deep-venous-thrombosis?tmpl=component",
+        "title": "Diagnostic Imaging Pathways - Deep Venous Thrombosis (Leg)",
+        "quote": "Score of 2 or higher = DVT likely"
+      },
+      {
+        "url": "https://www.racgp.org.au/afp/2013/september/pulmonary-embolism",
+        "title": "RACGP - Pulmonary embolism: assessment and imaging",
+        "quote": "moderate-to-severe renal impairment and VQ is preferable in these patients"
+      },
+      {
+        "url": "https://www.tga.gov.au/sites/default/files/auspar-rivaroxaban-191022-pi.pdf",
+        "title": "Product Information: Rivaroxaban (TGA AusPAR)",
+        "quote": "15 mg XARELTO twice daily for the first three weeks followed by 20 mg XARELTO once daily"
+      },
+      {
+        "url": "https://www.tga.gov.au/sites/default/files/auspar-apixaban-151111.pdf",
+        "title": "Australian Public Assessment Report for Apixaban (TGA)",
+        "quote": "10 mg taken orally twice daily for 7 days, followed by 5 mg taken orally twice daily"
+      }
+    ],
+    "searches": 14,
+    "dropped_citations": []
+  },
+  "anaphylaxis": {
+    "key": "anaphylaxis",
+    "name": "Anaphylaxis: ASCIA recognition and management",
+    "group": "Acute care & emergencies",
+    "triggers": [
+      "Sudden onset within minutes to hours of exposure to a food, medication, insect sting or tick bite",
+      "Hives, flushing or swelling of the lips, face or eyes together with breathing difficulty, dizziness or collapse",
+      "Difficult or noisy breathing, stridor, hoarse voice, throat tightness or tongue swelling",
+      "Sudden wheeze or persistent cough in a person with asthma and a known allergy, even without a rash",
+      "Unexplained low blood pressure, collapse or persistent dizziness after an exposure such as an antibiotic, contrast or vaccine",
+      "Abdominal pain or vomiting after an insect sting",
+      "Infant who is pale and floppy, drooling, unusually irritable, sleepy or mottled after a new food",
+      "Patient feeling better after adrenaline and asking to go home, walk to the toilet or get up",
+      "Discharge or counselling station after an allergic reaction, covering the action plan, adrenaline device or referral"
+    ],
+    "version_note": "These cards follow the ASCIA Guidelines for Acute Management of Anaphylaxis, updated 2026 (the web page links a version dated October 2026), and the 2026 ASCIA Action and First Aid Plans and prescriber checklist. The age and weight ampoule dose table comes from the Australian Immunisation Handbook. Gaps: I couldn't open the ASCIA initial and refractory flowcharts or the adrenaline-dose PDF in full, so the infusion dose and some overnight-observation criteria are left out. I didn't find an SA Health pathway, so none is used.",
+    "citations": [
+      {
+        "url": "https://www.allergy.org.au/hp/anaphylaxis/acute-management-guidelines",
+        "title": "ASCIA Guidelines - Acute Management of Anaphylaxis",
+        "quote": "usually a minimum of 1 hour after 1 dose of adrenaline and 4 hours if >1 dose of adrenaline was given"
+      },
+      {
+        "url": "https://www.allergy.org.au/images/ASCIA_HP_Guidelines_Acute_Management_Anaphylaxis_2026_v2.pdf",
+        "title": "ASCIA Guidelines: Acute Management of Anaphylaxis (2026)",
+        "quote": "Observation of patients for at least 4 hours is recommended after the last dose of adrenaline"
+      },
+      {
+        "url": "https://www.allergy.org.au/images/stories/anaphylaxis/2026/ASCIA_Action_Plan_Anaphylaxis_General_2pg.pdf",
+        "title": "ASCIA Action Plan Anaphylaxis Red General 2026",
+        "quote": "Further adrenaline may be given if no response after 5 minutes"
+      },
+      {
+        "url": "https://immunisationhandbook.health.gov.au/resources/tables/table-recognition-and-treatment-of-anaphylaxis",
+        "title": "Australian Immunisation Handbook: Recognition and treatment of anaphylaxis",
+        "quote": "0.01 mL/kg body weight (equivalent to 0.01 mg/kg), up to a maximum of 0.5 mL or 0.5 mg"
+      },
+      {
+        "url": "https://www.allergy.org.au/images/ASCIA_HP_Checklist_Anaphylaxis_Prescribers_2026.pdf",
+        "title": "ASCIA Checklist Anaphylaxis Prescribers 2026",
+        "quote": "150 mcg adrenaline injector devices for children weighing 7.5 to 20kg."
+      },
+      {
+        "url": "https://www.allergy.org.au/images/ASCIA_HP_Guidelines_Acute_Management_Anaphylaxis_2026.pdf",
+        "title": "ASCIA Guidelines: Acute Management of Anaphylaxis 2026",
+        "quote": "Prescribe and, if possible, dispense an adrenaline device before discharge."
+      }
+    ],
+    "searches": 14,
+    "dropped_citations": []
+  },
+  "sepsis": {
+    "key": "sepsis",
+    "name": "Adult sepsis: SA Health pathway",
+    "group": "Acute care & emergencies",
+    "triggers": [
+      "Adult (16 or older) with a suspected or known infection who looks very unwell or is getting worse",
+      "Fever, rigors or low temperature (below 35.6) with fast heart rate (over 99) or fast breathing (RR over 21)",
+      "Hypotension (SBP below 100) in an older, frail or immunosuppressed patient",
+      "New confusion, drowsiness or a fall in an older person with UTI, pneumonia or cellulitis symptoms",
+      "Post-op day, IDC, central line or other device, with fever or worsening observations",
+      "Lactate above 2 mmol/L, or low urine output (below 0.5 mL/kg/h)",
+      "A family member or carer worried that the patient 'isn't themselves'",
+      "Known infection not improving on antibiotics, or a return visit with the same illness"
+    ],
+    "version_note": "These cards follow the SA Health Adult Sepsis Pathway as described on the SA Health sepsis resources page and the clinician FAQ (August 2025). SA adapted its pathway from the NSW CEC Adult Sepsis Pathway (2024 revision) and aligned it with the ACSQHC Sepsis Clinical Care Standard (June 2022). I could not retrieve the SA pathway poster itself, so the escalation steps (red zone or lactate ≥4; two or more yellow zone obs or lactate ≥2) and the fluid details come from the CEC 2024 pathway. Those details are labelled CEC on the cards. The exact SA RDR chart zone values are not included. SA uses its own RDR chart and calls a MER rather than a rapid response, so check the poster at your hospital.",
+    "citations": [
+      {
+        "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/clinical+resources/clinical+programs+and+practice+guidelines/medical+conditions/sepsis/sepsis+clinical+pathways+guidelines+and+resources",
+        "title": "Sepsis clinical pathways, guidelines and resources (SA Health)",
+        "quote": "IV Antibiotics: within 30-60 minutes"
+      },
+      {
+        "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/f35521ab-0d02-4cf1-978d-a231f3471d1a/FAQ+-+SA+Health+Adult+Sepsis+Pathway+-+August+2025.pdf?MOD=AJPERES",
+        "title": "FAQ – SA Health Adult Sepsis Pathway (August 2025)",
+        "quote": "RESUSCITATION – Oxygen, Blood Cultures, IV antibiotics & IV fluids within 60mins"
+      },
+      {
+        "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0005/291803/Adult-Sepsis-Pathway.PDF",
+        "title": "Adult Sepsis Pathway (NSW Clinical Excellence Commission)",
+        "quote": "TWO or more YELLOW ZONE observations OR additional criteria (including lactate ≥ 2 mmol/L)"
+      },
+      {
+        "url": "https://www.safetyandquality.gov.au/sites/default/files/2022-06/lactate_in_the_deteriorating_patient_-_sepsis_clinical_care_standard.pdf",
+        "title": "Lactate in the deteriorating patient and sepsis (ACSQHC)",
+        "quote": "Treat any patient with a lactate of 4.0 mmol/L or more as a medical emergency"
+      },
+      {
+        "url": "https://safetyandquality.gov.au/sites/default/files/2022-06/sepsis_clinical_care_standard_2022.pdf",
+        "title": "Sepsis Clinical Care Standard June 2022 (ACSQHC)",
+        "quote": "appropriate antimicrobials are started within 60 minutes"
+      }
+    ],
+    "searches": 14,
+    "dropped_citations": []
+  },
+  "delirium": {
+    "key": "delirium",
+    "name": "Delirium: 4AT screening and management",
+    "group": "Medicine",
+    "triggers": [
+      "Older inpatient who is newly 'confused', agitated or pulling at lines, especially at night",
+      "Post-op day 1–3 change in behaviour or cognition, e.g. after a hip fracture repair",
+      "Aged 65 or over (45 or over if Aboriginal or Torres Strait Islander) presenting with acute illness or a deteriorating condition",
+      "Family or carer says 'she's not herself', or that the confusion comes and goes over hours to days",
+      "Known dementia with an acute worsening in thinking or behaviour",
+      "Drowsy, quiet or withdrawn older patient who is 'not eating' (possible hypoactive delirium)",
+      "Older patient with a UTI, pneumonia, constipation, urinary retention, pain, dehydration or recent medicine changes",
+      "Nurse asks you to 'chart something to settle' an agitated older patient (antipsychotic or restraint request)",
+      "Pre-admission clinic visit for a planned procedure in an older or cognitively impaired patient"
+    ],
+    "version_note": "These cards follow the ACSQHC Delirium Clinical Care Standard (revised September 2021; 8 quality statements, 2023 print version) and the 4AT (MacLullich, Ryan, Cash 2011, the4AT.com) as printed on SA Health's MR-4AT form, with WA Health and ACSQHC 4AT notes. PINCH ME, the 5 Ps and the precipitants list come from NSW local health district (SWSLHD/SESLHD) teaching material, not the national standard. The antipsychotic doses and the 'single dose or up to 1 week' duration come from the ACSQHC 2020 literature review summarising AMH and eTG. The 2021 standard itself gives no doses, so check eTG or AMH before quoting a dose. My searches hit the tool limit before I could fully check two details: the 'E' of PINCH ME and the full medicine list in Quality Statement 7 (only anticholinergics were visible). Both are left out or only partly stated.",
+    "citations": [
+      {
+        "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/6fa6d775-c9ab-4771-b1e9-d78b4333af0c/FINAL+4AT+Assessment+for+Delirium.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-6fa6d775-c9ab-4771-b1e9-d78b4333af0c-nKK9IQ-",
+        "title": "SA Health – 4AT Screening for Delirium & Cognitive Impairment (MR-4AT)",
+        "quote": "Starts but scores < 7 months / refuses to start 1"
+      },
+      {
+        "url": "https://www.health.wa.gov.au/~/media/Corp/Documents/Health-for/Infectious-disease/COVID19/COVID19-Management-of-acute-behavioural-disturbance.pdf",
+        "title": "WA Health – Guideline for management of acute behavioural disturbance (4AT appendix)",
+        "quote": "A score of 1-3 suggests cognitive impairment and more detailed cognitive testing and informant history-taking are required."
+      },
+      {
+        "url": "https://www.safetyandquality.gov.au/clinical-care-standards/delirium",
+        "title": "ACSQHC – Delirium Clinical Care Standard",
+        "quote": "age ≥65 years (≥45 years for Aboriginal and Torres Strait Islander people)"
+      },
+      {
+        "url": "https://www.safetyandquality.gov.au/standards/clinical-care-standards/delirium-clinical-care-standard/information-clinicians-delirium-clinical-care-standard",
+        "title": "ACSQHC – Information for clinicians, Delirium Clinical Care Standard",
+        "quote": "a positive score on a screening tool is not a diagnosis"
+      },
+      {
+        "url": "https://www.safetyandquality.gov.au/sites/default/files/2023-02/delirium_clinical_care_standard_2021_print.pdf",
+        "title": "ACSQHC – Delirium Clinical Care Standard 2021 (print version)",
+        "quote": "Perform mobilisation activities at least once or twice daily, and mobilise a patient early after a procedure"
+      },
+      {
+        "url": "https://www.safetyandquality.gov.au/sites/default/files/resources/attachments/use_of_antipsychotic_medicines_-_a_literature_review_2020.pdf",
+        "title": "ACSQHC – Use of antipsychotic medicines: a literature review (2020)",
+        "quote": "only for a single dose or up to 1 week for delirium."
+      }
+    ],
+    "searches": 14,
+    "dropped_citations": []
+  },
+  "t2dm": {
+    "key": "t2dm",
+    "name": "Type 2 diabetes: stepwise management",
+    "group": "Abdominal & endocrine",
+    "triggers": [
+      "New type 2 diabetes diagnosis, or an HbA1c result to explain and act on",
+      "HbA1c above target on metformin alone or on dual therapy ('what next?')",
+      "Type 2 diabetes with ischaemic heart disease, stroke, PAD or several cardiovascular risk factors",
+      "Type 2 diabetes with heart failure",
+      "Type 2 diabetes with CKD, low eGFR or albuminuria (high uACR)",
+      "Patient reluctant to start insulin, or already on maximum oral therapy",
+      "Annual diabetes review, GP care plan or 'cycle of care' station",
+      "Older or aged-care resident with diabetes and hypoglycaemia or falls (individualised target)",
+      "Weight loss, severe hyperglycaemic symptoms or ketonuria in a person with diabetes"
+    ],
+    "version_note": "The cards follow the ADS Australian Type 2 Diabetes Glycaemic Management Algorithm dated 24 Feb 2025, plus the June 2024 RACGP-hosted version for the recommendation wording. ADS files dated 2026 also turned up in searches, but I could only read fragments: their PBS GLP-1RA/SGLT2i wording looked the same, and I couldn't review the rest. Other sources: RACGP 'Management of type 2 diabetes: A handbook for general practice' (recommendations as of 14/11/2024). Some details come from older RACGP material, so check these against the current RACGP handbook (Box 1 for the cycle of care) or SA Health: individualised targets (ADS position statement table via AFP 2014), insulin start doses (RACGP 2016–18 Appendix H), cycle-of-care intervals (RACGP article) and the third/fourth-line steps (earlier ADS online algorithm). My search budget ran out before I could pull up those current pages. SA Health and Kidney Health Australia were not searched.",
+    "citations": [
+      {
+        "url": "https://www.diabetessociety.com.au/wp-content/uploads/2026/02/T2D-Treatment-Algorithm-24.02.2025.pdf",
+        "title": "AUSTRALIAN TYPE 2 DIABETES GLYCAEMIC MANAGEMENT ALGORITHM (ADS 2025)",
+        "quote": "commonly ≤53 mmol/mol (7.0%) but should be appropriately individualised"
+      },
+      {
+        "url": "https://www.racgp.org.au/getattachment/df4380d5-c2f6-40cd-93db-f638b3f32ec3/Australian-type-2-diabetes-management-algorithm-June-2024.pdf.aspx",
+        "title": "AUSTRALIAN TYPE 2 DIABETES GLYCAEMIC MANAGEMENT ALGORITHM (June 2024, RACGP-hosted)",
+        "quote": "addition of a SGLT2i (or GLP-1RA where SGLT2i is not tolerated or contraindicated)"
+      },
+      {
+        "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/management-of-type-2-diabetes/medical-management-of-glycaemia",
+        "title": "RACGP - Medical management of glycaemia",
+        "quote": "unless a person has extreme hyperglycaemic symptoms or HbA1c >11%"
+      },
+      {
+        "url": "https://www.racgp.org.au/afp/2014/september/hba1c-blood-glucose-monitoring-and-insulin-therapy",
+        "title": "RACGP - HbA1c, blood glucose monitoring and insulin therapy (ADS-derived target table)",
+        "quote": "†Sulphonylurea therapy ≤6.5; insulin therapy ≤7.0"
+      },
+      {
+        "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/management-of-type-2-diabetes/summary-of-recommendations",
+        "title": "RACGP - Summary of recommendations",
+        "quote": "At least once a year, assess urine albumin to creatinine ratio (uACR) and estimated glomerular filtration rate (eGFR)"
+      },
+      {
+        "url": "https://www.racgp.org.au/getattachment/ff5b6512-898b-4331-b59f-b4c2ca1b031e/attachment.aspx",
+        "title": "Diabetes 'cycles of care' in general practice",
+        "quote": "At least once every year: – assess diabetes control by measuring HbA1c"
+      }
+    ],
+    "searches": 14,
+    "dropped_citations": []
+  },
+  "kidney": {
+    "key": "kidney",
+    "name": "Kidney: KDIGO AKI staging and CKD staging/management",
+    "group": "Medicine",
+    "triggers": [
+      "Inpatient or post-op patient whose creatinine is rising compared with baseline or a recent result",
+      "Low urine output in a catheterised or septic patient (mL/kg/h over 6 to 24 h)",
+      "Sick patient (vomiting, diarrhoea, sepsis) on metformin, an ACEi/ARB, an NSAID or an SGLT2 inhibitor",
+      "Planned or recent contrast imaging in a patient at risk",
+      "GP review of someone with diabetes or hypertension that includes eGFR and urine ACR results",
+      "Incidental eGFR under 60, or an eGFR that has dropped by 20% or more",
+      "Raised urine albumin:creatinine ratio (ACR) or haematuria on a routine check",
+      "GP follow-up after a hospital admission for AKI",
+      "Aboriginal or Torres Strait Islander adult health check, or a family history of kidney failure"
+    ],
+    "version_note": "AKI: KDIGO Clinical Practice Guideline for AKI (2012; still the current KDIGO AKI guideline), as reproduced in trial protocols. The initial-management checklist is the KDIGO bundle. I couldn't retrieve an SA Health AKI pathway. CKD: Kidney Health Australia 'CKD Management in Primary Care' 4th edition (2020, RACGP-endorsed). BP target <130/80. Colour plans: yellow 12-monthly, orange 3–6 monthly, red 1–3 monthly. SGLT2i: RACGP National Guide Ch 18 (2022 update citing KDIGO 2022 diabetes-in-CKD guideline), AJGP Dec 2024 and KDIGO 2024 CKD guideline summaries. Referral: KHA criteria as adapted by NSW ACI, plus Qld CPC. KDIGO A1–A3 mg/mmol bands taken from the KHA-CARI guideline.",
+    "citations": [
+      {
+        "url": "https://kidney.org.au/wp-content/uploads/2025/12/CKD-Management-in-Primary-Care_handbook_2020.1.pdf",
+        "title": "Chronic Kidney Disease (CKD) Management in Primary Care, 4th edition (Kidney Health Australia)",
+        "quote": "Provided the reduction is less than 25% within two months of starting therapy"
+      },
+      {
+        "url": "https://www1.racgp.org.au/ajgp/2019/march/chronic-kidney-disease-monitoring-in-australian-ge",
+        "title": "Chronic kidney disease monitoring in Australian general practice (AJGP 2019)",
+        "quote": "includes three-monthly to six-monthly assessments of blood pressure, weight, urine ACR, eGFR"
+      },
+      {
+        "url": "https://aci.health.nsw.gov.au/networks/renal/resources/choices/chronic/nephrologist-referral",
+        "title": "Referral to a nephrologist (NSW Agency for Clinical Innovation, adapted from Kidney Health Australia)",
+        "quote": "eGFR below 30 mL/min/1.73 m²; sustained eGFR decrease of 25% or more within 12 months"
+      },
+      {
+        "url": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/national-guide/chronic-kidney-disease",
+        "title": "RACGP National Guide Chapter 18: Chronic kidney disease",
+        "quote": "Advise treatment with an ACE inhibitor or ARB, regardless of eGFR or BP level"
+      }
+    ],
+    "searches": 14,
+    "dropped_citations": [
+      "https://clinicaltrials.gov/study/NCT04647396",
+      "https://cdn.clinicaltrials.gov/large-docs/75/NCT03384875/Prot_000.pdf"
+    ]
+  }
+}

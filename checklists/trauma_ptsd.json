@@ -1,0 +1,39 @@
+{
+  "id": "trauma_ptsd",
+  "name": "TRAUMA — PTSD screen",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "ptsd",
+    "trauma",
+    "post-traumatic stress",
+    "flashbacks",
+    "nightmares",
+    "psychiatry"
+  ],
+  "items": [
+    {
+      "letter": "T",
+      "label": "Traumatic event (actual or threatened death, serious injury, sexual violence)"
+    },
+    {
+      "letter": "R",
+      "label": "Re-experiencing (flashbacks, nightmares, intrusive memories)"
+    },
+    {
+      "letter": "A",
+      "label": "Avoidance of reminders"
+    },
+    {
+      "letter": "U",
+      "label": "Unable to function (distress or impairment)"
+    },
+    {
+      "letter": "M",
+      "label": "Month or more of symptoms"
+    },
+    {
+      "letter": "A",
+      "label": "Arousal increased (hypervigilance, startle, poor sleep, irritability)"
+    }
+  ]
+}

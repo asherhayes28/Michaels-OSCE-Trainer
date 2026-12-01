@@ -1,0 +1,149 @@
+{
+  "id": "physicalexam_cardiovascular",
+  "name": "Physical Examination — Cardiovascular System (CVS)",
+  "type": "structured",
+  "trigger_keywords": [
+    "cardiovascular exam",
+    "cvs exam",
+    "heart exam",
+    "cardiac examination",
+    "chest pain",
+    "murmur",
+    "heart failure",
+    "endocarditis",
+    "valve disease",
+    "praecordial exam"
+  ],
+  "items": [
+    {
+      "label": "Introduction",
+      "items": [
+        "Identifies self & role / Identifies patient / Informed consent",
+        "Hand hygiene",
+        "Positions patient at 45 degrees (now or prior to neck examination)"
+      ]
+    },
+    {
+      "label": "Category One",
+      "items": [
+        {
+          "label": "General Inspection",
+          "items": [
+            "Looks well/unwell/distressed (dyspnoea, pain)",
+            "Observes for features of Marfan's, Turner's, Trisomy 21"
+          ]
+        },
+        {
+          "label": "Vital Signs",
+          "items": [
+            "Pulse rate AND rhythm",
+            "Radio-radial delay",
+            "Respiratory rate",
+            "Ask for blood pressure, temperature, O2 sats"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Category Two",
+      "items": [
+        {
+          "label": "Hands",
+          "items": [
+            "Peripheral stigmata of endocarditis, clubbing (both hands), tobacco stains",
+            "Peripheral cyanosis, capillary refill"
+          ]
+        },
+        {
+          "label": "Face",
+          "items": [
+            "Eyes - conjunctival pallor, xanthelasma of lids",
+            "Mouth: central cyanosis, dentition, arch of palate"
+          ]
+        },
+        {
+          "label": "Neck",
+          "items": [
+            "Positions patient at 45 degrees",
+            "Palpates carotids one at a time",
+            "Auscultates carotids (now or following praecordial exam)",
+            "Assesses JVP height"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Category Three",
+      "items": [
+        {
+          "label": "Praecordial Examination",
+          "items": [
+            "Inspects chest (shape, scars, pacemaker, visible apex beat)",
+            "Palpates for apex beat, searches laterally if not found in 5th ICS MCL",
+            "Palpates for heaves and thrills"
+          ]
+        },
+        {
+          "label": "Heart Auscultation",
+          "items": [
+            "Auscultates with diaphragm in 4 positions: mitral, tricuspid, pulmonary, aortic",
+            "Auscultates both carotids with bell (can be done with neck exam)",
+            "Accentuates mitral murmur: rolls into left lateral position, then auscultates with bell after expiration",
+            "Accentuates aortic murmur: sits patient up and leans forward, auscultates with diaphragm at left 3rd ICS in expiration"
+          ]
+        },
+        {
+          "label": "Posterior Chest",
+          "items": [
+            "Percussion of upper and lower lobes posterior chest",
+            "Auscultation of upper and lower lobes posterior chest",
+            "Sacral oedema: asks patient to lean forward and presses for at least 3 seconds"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Category Four",
+      "items": [
+        {
+          "label": "Abdomen (lying flat, abdomen exposed)",
+          "items": [
+            "Inspection: distension, striae, scars, pulsations",
+            "Liver: palpates starting in the RIF, feels on inspiration, moves hand on expiration, uses side of index finger or tips of fingers",
+            "If liver palpable, percusses and measures liver span in MCL",
+            "Aorta: palpates and estimates size"
+          ]
+        },
+        {
+          "label": "Legs and Feet",
+          "items": [
+            "Inspection: comments on oedema, colour, ulcers",
+            {
+              "label": "Palpation",
+              "items": [
+                "Checks for pitting oedema bilaterally by pressing firmly on a bony part for 3 seconds",
+                "Calves for tenderness",
+                "Temperature of legs",
+                "Posterior tibial and dorsalis pedis pulses and comments on presence, symmetry"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Conclusion",
+      "items": [
+        "Thanks the patient, suggests getting dressed, hand hygiene"
+      ]
+    },
+    {
+      "label": "Global Ratings",
+      "items": [
+        "Overall professionalism",
+        "Attends to patient comfort",
+        "Overall structure"
+      ]
+    }
+  ]
+}

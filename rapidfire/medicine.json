@@ -1,0 +1,4275 @@
+{
+  "group": "Medicine",
+  "cards": [
+    {
+      "id": "acute-gout--gout-acute-ckd-anticoag",
+      "group": "Medicine",
+      "cluster": "Acute gout",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Acute gout flare in a patient with eGFR 25 on warfarin: first-line drug?",
+      "items": [
+        {
+          "short": "Oral prednisolone",
+          "detail": "Prednisolone about 0.5 mg/kg orally daily for 5–10 days, with gradual taper.",
+          "accept": [
+            "Prednisolone",
+            "Oral corticosteroid",
+            "Corticosteroid"
+          ],
+          "dose": {
+            "text": "About 0.5 mg/kg orally daily for 5–10 days, then gradual taper",
+            "quote": "Prednisolone about 0.5 mg/kg orally daily for 5–10 days, with gradual taper",
+            "accept": [
+              "0.5 mg/kg PO daily for 5 to 10 days with taper",
+              "0.5 mg per kg oral prednisolone daily, 5–10 days, tapering"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Prednisone",
+              "accept": [
+                "Prednisone"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "The trap is giving an NSAID, which is unsafe with CKD and warfarin; colchicine also needs dose reduction or avoidance at low eGFR.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/afp/2016/may/the-management-of-gout-much-has-changed",
+          "title": "RACGP - The management of gout: Much has changed",
+          "quote": "oral corticosteroids are reserved for those who cannot tolerate, or who have contraindications, to first-line agents."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/6f415d6d-7f39-41eb-9738-c1054da5abe7/The-management-of-gout-Much-has-changed.aspx",
+          "title": "The management of gout: Much has changed",
+          "quote": "Oral corticosteroids, such as 0.5 mg/kg prednisone for five to 10 days with gradual"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "svt--svt-stable-vagal-failed",
+      "group": "Medicine",
+      "cluster": "SVT",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Stable narrow-complex SVT, vagal manoeuvres failed: first-line drug?",
+      "items": [
+        {
+          "short": "Adenosine",
+          "detail": "6 mg rapid IV push into a large proximal vein with saline flush, then 12 mg if no response; continuous ECG.",
+          "accept": [
+            "IV adenosine"
+          ],
+          "dose": {
+            "text": "6 mg rapid IV push, then 12 mg if no response",
+            "quote": "6 mg rapid IV push into a large proximal vein with saline flush, then 12 mg if no response",
+            "accept": [
+              "6 then 12 mg IV",
+              "6 mg rapid IV bolus with flush, then 12 mg",
+              "6 mg IV push, 12 mg if no response"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Use verapamil if adenosine fails or is contraindicated (e.g. severe asthma); synchronised DC cardioversion if the patient becomes unstable.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/supraventricular-tachycardia",
+          "title": "Supraventricular tachycardia clinical tool",
+          "quote": "Give undiluted adenosine 6 mg by rapid intravenous injection. If ineffective after 2 minutes, give 12 mg by rapid intravenous injection."
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/supraventricular-tachycardia",
+          "title": "Supraventricular tachycardia clinical tool",
+          "quote": "Mainstay of treatment is chemical cardioversion using intravenous adenosine"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "atrial-fibrillation--af-rate-control-no-hf",
+      "group": "Medicine",
+      "cluster": "Atrial fibrillation",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Haemodynamically stable AF with rapid ventricular rate, no heart failure: first-line rate-control drug?",
+      "items": [
+        {
+          "short": "Beta blocker",
+          "detail": "e.g. metoprolol; a non-dihydropyridine calcium channel blocker is equally first-line without heart failure.",
+          "accept": [
+            "Metoprolol"
+          ],
+          "dose": null,
+          "alternatives": [
+            {
+              "name": "Non-dihydropyridine calcium channel blocker",
+              "accept": [
+                "Non-dihydropyridine calcium channel blocker",
+                "Diltiazem",
+                "Verapamil"
+              ],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Avoid diltiazem and verapamil in HFrEF, and always assess stroke risk (CHA2DS2-VA) for anticoagulation.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://csanz.edu.au/Common/Uploaded%20files/Smart%20Suite/Smart%20Library/2fce1bd1-ba62-4138-9e9a-6ac4358b5932/NHFA_CSANZ%20Australian%20Clinical%20Guidelines%20for%20the%20Diagnosis%20and%20Management%20of%20Atrial%20Fibrillation%20(2018).pdf",
+          "title": "NHFA/CSANZ Australian Clinical Guidelines for the Diagnosis and Management of Atrial Fibrillation 2018",
+          "quote": "Recommendation: Beta adrenoceptor antagonists or non-dihydropyridine calcium channel antagonists should be"
+        },
+        {
+          "url": "https://heartfoundation.org.au/getmedia/3b4c9ab2-c7ce-42a9-98da-6e02160fde78/AF_mx_-_central_role_of_the_GP_-_medicine_today_2019.pdf",
+          "title": "AF management - central role of the GP (Medicine Today 2019)",
+          "quote": "Adapted from the full Australian atrial fibrillation guidelines 2018."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "hypothyroidism--primary-hypothyroidism-adult",
+      "group": "Medicine",
+      "cluster": "Hypothyroidism",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Overt primary hypothyroidism in a young healthy adult: first-line drug?",
+      "items": [
+        {
+          "short": "Levothyroxine",
+          "detail": "About 1.6 microg/kg orally daily on an empty stomach; recheck TSH in 6 weeks.",
+          "accept": [
+            "Thyroxine",
+            "T4"
+          ],
+          "dose": {
+            "text": "About 1.6 micrograms/kg orally daily on an empty stomach",
+            "quote": "About 1.6 microg/kg orally daily on an empty stomach",
+            "accept": [
+              "1.6 mcg/kg PO once daily",
+              "1.6 micrograms per kg orally daily"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Classic trap: in the elderly or those with ischaemic heart disease, start low (25 microg) and titrate slowly to avoid precipitating angina.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/afp/2012/august/hypothyroidism",
+          "title": "RACGP - Hypothyroidism - Investigation and management",
+          "quote": "Treatment is with thyroxine replacement (1.6 µg/kg lean body weight daily)."
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2012/august/hypothyroidism",
+          "title": "RACGP - Hypothyroidism - Investigation and management",
+          "quote": "The TSH level should be measured in 6–8 weeks after commencement of therapy"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "primary-hyperaldosteronism--hyperaldo-bilateral-hyperplasia",
+      "group": "Medicine",
+      "cluster": "Primary hyperaldosteronism",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Primary hyperaldosteronism due to bilateral adrenal hyperplasia: first-line drug?",
+      "items": [
+        {
+          "short": "Spironolactone",
+          "detail": "Start 12.5–25 mg orally daily and titrate; monitor potassium and renal function.",
+          "accept": [
+            "Mineralocorticoid receptor antagonist",
+            "Aldosterone antagonist"
+          ],
+          "dose": {
+            "text": "12.5–25 mg orally daily, then titrate",
+            "quote": "Start 12.5–25 mg orally daily and titrate",
+            "accept": [
+              "12.5 to 25 mg PO daily, titrated",
+              "start 12.5–25 mg once daily orally"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Switch to eplerenone if gynaecomastia develops; a unilateral aldosterone-producing adenoma is instead treated with laparoscopic adrenalectomy.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2022/june/hypokalaemia-in-a-patient-with-hypertension",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "Spironolactone is suggested as the drug of choice. The starting dose for spironolactone is 12.5–25 mg/day in a single dose"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2020/march/screening-for-primary-aldosteronism",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "BAH can be managed using targeted medical therapy in the form of mineralocorticoid receptor antagonists such as spironolactone or eplerenone"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "hyponatraemia--siadh-chronic-mild",
+      "group": "Medicine",
+      "cluster": "Hyponatraemia",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Chronic asymptomatic hyponatraemia (Na 126) due to SIADH, euvolaemic: first-line management?",
+      "items": [
+        {
+          "short": "Fluid restriction",
+          "detail": "Restrict to about 800–1000 mL/day; treat the underlying cause and stop culprit drugs.",
+          "accept": [
+            "Water restriction",
+            "Restrict fluids"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Correct no faster than 8–10 mmol/L in 24 hours to avoid osmotic demyelination; severe symptoms (seizures) need 3% hypertonic saline instead.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/afp/2017/september/the-suspect-siadh",
+          "title": "RACGP - The suspect",
+          "quote": "Fluid restriction of 800–1200 mL/24 hours is the mainstay of treatment."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "dvt--dvt-proximal-standard",
+      "group": "Medicine",
+      "cluster": "DVT",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Confirmed proximal DVT, normal renal function, not pregnant, no active cancer: first-line anticoagulant?",
+      "items": [
+        {
+          "short": "Apixaban",
+          "detail": "10 mg orally twice daily for 7 days, then 5 mg twice daily; at least 3 months.",
+          "accept": [
+            "DOAC",
+            "Direct oral anticoagulant"
+          ],
+          "dose": {
+            "text": "10 mg orally twice daily for 7 days, then 5 mg twice daily",
+            "quote": "10 mg orally twice daily for 7 days, then 5 mg twice daily",
+            "accept": [
+              "10 mg BD for a week then 5 mg BD",
+              "10 mg PO bd for 7 days, then 5 mg bd"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Rivaroxaban",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Use enoxaparin then warfarin (or enoxaparin alone in pregnancy) if a DOAC is contraindicated, e.g. severe renal impairment or antiphospholipid syndrome.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0015/1152213/statewide-anticoagulant-guideline.pdf",
+          "title": "Anticoagulant Guideline for Hospitalised Adult Patients",
+          "quote": "Apixaban  25 mL/min or greater  10 mg twice daily for 7 days  THEN  5 mg twice daily."
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0015/1152213/statewide-anticoagulant-guideline.pdf",
+          "title": "Anticoagulant Guideline for Hospitalised Adult Patients",
+          "quote": "either therapeutic or low dose DOAC is preferred over High Strong  warfarin in the absence of contraindications."
+        },
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0005/917807/DOAC-guidelines.pdf",
+          "title": "DOAC Guidelines Version 1.1 Page 1 of 35 DOAC Guidelines",
+          "quote": "10 mg twice daily for 7 days. then. 5 mg twice daily."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "urinary-tract-infection--cystitis-nonpregnant-woman",
+      "group": "Medicine",
+      "cluster": "Urinary tract infection",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Acute uncomplicated cystitis in a non-pregnant woman: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Nitrofurantoin",
+          "detail": "100 mg orally 6-hourly for 5 days; avoid if eGFR <30 mL/min or pyelonephritis suspected.",
+          "accept": [
+            "Macrocrystalline nitrofurantoin"
+          ],
+          "dose": {
+            "text": "100 mg orally 6-hourly for 5 days",
+            "quote": "100 mg orally 6-hourly for 5 days",
+            "accept": [
+              "100 mg PO QID for 5 days",
+              "100 mg four times daily for 5 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Trap: trimethoprim is no longer first-line because of high E. coli resistance (eTG 2025); fosfomycin or trimethoprim are used only if nitrofurantoin cannot be.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/newsgp/clinical/unprecedented-update-to-antibiotic-guidelines",
+          "title": "newsGP - ‘Unprecedented’ update to antibiotic guidelines",
+          "quote": "Nitrofurantoin is now recommended as the first-line treatment of acute cystitis in nonpregnant adults"
+        },
+        {
+          "url": "https://www.health.vic.gov.au/sites/default/files/2026-02/protocol-for-management-of-urinary-tract-infections.pdf",
+          "title": "OFFICIAL Protocol for Management of Urinary Tract Infections",
+          "quote": "trimethoprim is no longer the first-line empirical recommendation for acute cystitis"
+        },
+        {
+          "url": "https://www.health.nsw.gov.au/pharmaceutical/pharmacists/Documents/practice-standards-uti.pdf",
+          "title": "Page 1 of 4 NSW PHARMACIST PRACTICE STANDARDS FOR MANAGEMENT OF",
+          "quote": "First line - Nitrofurantoin 100mg orally, every 6 hours for 5 days"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "hypercalcaemia--hypercalcaemia-severe-symptomatic",
+      "group": "Medicine",
+      "cluster": "Hypercalcaemia",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Severe symptomatic hypercalcaemia of malignancy in a dehydrated patient: first-line management?",
+      "items": [
+        {
+          "short": "IV 0.9% sodium chloride",
+          "detail": "Aggressive IV rehydration; volume sufficient to maintain urine output >60 mL/hr, monitoring fluid balance.",
+          "accept": [
+            "IV normal saline",
+            "IV saline rehydration",
+            "IV sodium chloride 0.9%"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Follow rehydration with an IV bisphosphonate (zoledronic acid or pamidronate), and stop thiazides, calcium and vitamin D supplements.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/clinical-practice/guidelines-procedures/medicines/safety/electrolyte-disturbances/hyper",
+          "title": "HYPER-electrolyte disturbances",
+          "quote": "rehydration – intravenous sodium chloride 0.9%. Volume infused should be sufficient to maintain a urine output greater than 60 mL/hr."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "hyperkalaemia--hyperkalaemia-ecg-changes",
+      "group": "Medicine",
+      "cluster": "Hyperkalaemia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Severe hyperkalaemia with ECG changes (peaked T waves, wide QRS): first-line drug?",
+      "items": [
+        {
+          "short": "IV calcium gluconate",
+          "detail": "Calcium gluconate 10% 10 mL (2.2 mmol) IV over 2–3 min into large vein; repeat if ECG not normalised in 10 min.",
+          "accept": [
+            "Calcium gluconate",
+            "IV calcium"
+          ],
+          "dose": {
+            "text": "10 mL of 10% calcium gluconate IV over 2–3 minutes",
+            "quote": "Calcium gluconate 10% 10 mL (2.2 mmol) IV over 2–3 min",
+            "accept": [
+              "10 mL 10% calcium gluconate IV",
+              "2.2 mmol calcium gluconate IV over 2–3 min",
+              "10 mL of 10% IV over 2 to 3 minutes"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Calcium chloride",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Calcium only stabilises the myocardium and does not lower potassium, so follow immediately with IV insulin plus glucose and nebulised salbutamol.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/clinical-practice/guidelines-procedures/medicines/safety/electrolyte-disturbances/hyper",
+          "title": "HYPER-electrolyte disturbances",
+          "quote": "If ECG abnormalities are present – calcium gluconate one ampoule (2.2 mmol of calcium) IV via a central vein or slowly over 2 to 3 minutes into a large vein."
+        },
+        {
+          "url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Hyperkalaemia-Guideline.pdf?thn=0",
+          "title": "WACHS Hyperkalaemia Guideline",
+          "quote": "If ECG changes present: Give calcium gluconate under continuous ECG monitoring"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "ventricular-tachycardia--stable-monomorphic-vt",
+      "group": "Medicine",
+      "cluster": "Ventricular tachycardia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Sustained monomorphic VT with a pulse, conscious and haemodynamically stable: first-line drug?",
+      "items": [
+        {
+          "short": "Amiodarone",
+          "detail": "Amiodarone 5 mg/kg (usually 300 mg) IV over 20–120 min, then infusion.",
+          "accept": [
+            "IV amiodarone"
+          ],
+          "dose": {
+            "text": "5 mg/kg (usually 300 mg) IV over 20–120 min, then infusion",
+            "quote": "Amiodarone 5 mg/kg (usually 300 mg) IV over 20–120 min, then infusion",
+            "accept": [
+              "300 mg IV over 20–120 minutes then infusion",
+              "5 mg/kg IV loading then infusion",
+              "300 mg IV load, then infusion"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If adverse features develop (hypotension, chest pain, reduced consciousness), proceed to synchronised DC cardioversion; never give verapamil for a wide-complex tachycardia.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/getattachment/ec0f9a8f-09cd-48e7-b91f-b1fd32f99ceb/attachment.aspx",
+          "title": "Reprinted from Australian Family Physician Vol. 37, No. 7, July 2008",
+          "quote": "otherwise amiodarone is the drug of choice."
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/SESLHDMG%20108%20-%20Amiodarone%20Intravenous%20Medicine%20Guideline_0.pdf",
+          "title": "SESLHDMG/108 Medicine Guideline Amiodarone Intravenous Version: 2",
+          "quote": "Non-cardiac arrest  Loading dose: 300 mg over 30 – 60 minutes  Maintenance dose: 900 mg over 24 hours"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "complete-heart-block--unstable-bradycardia-chb",
+      "group": "Medicine",
+      "cluster": "Complete heart block",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Complete heart block with symptomatic bradycardia and hypotension: first-line drug?",
+      "items": [
+        {
+          "short": "Atropine",
+          "detail": "Atropine 600 microgram IV, repeat every 3–5 min to a maximum of 3 mg.",
+          "accept": [
+            "IV atropine"
+          ],
+          "dose": {
+            "text": "600 micrograms IV, repeat every 3–5 min to a maximum of 3 mg",
+            "quote": "Atropine 600 microgram IV, repeat every 3–5 min to a maximum of 3 mg",
+            "accept": [
+              "600 mcg IV, max 3 mg"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Atropine often fails in infranodal complete heart block, so move to adrenaline or isoprenaline infusion or transcutaneous pacing, then a permanent pacemaker.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/adult/compromising-bradycardia",
+          "title": "Compromising bradycardia (suspected)",
+          "quote": "Atropine | 0.6 mg Maximum total dose 3 mg | IV/intraosseous | Repeat every 3–5 minutes"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/ecat/adult/compromising-bradycardia",
+          "title": "Compromising bradycardia (suspected)",
+          "quote": "Symptomatic complete heart block will require pacing and/or urgent transfer to definitive care."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "recurrent-gout--recurrent-gout-urate-lowering",
+      "group": "Medicine",
+      "cluster": "Recurrent gout",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Recurrent gout (two or more flares a year), current flare settled: first-line long-term urate-lowering drug?",
+      "items": [
+        {
+          "short": "Allopurinol",
+          "detail": "Start 50–100 mg orally daily (lower in CKD), titrate monthly to serum urate <0.36 mmol/L.",
+          "accept": [
+            "Xanthine oxidase inhibitor"
+          ],
+          "dose": {
+            "text": "50–100 mg orally daily, titrate monthly to urate <0.36 mmol/L",
+            "quote": "Start 50–100 mg orally daily (lower in CKD), titrate monthly to serum urate <0.36 mmol/L",
+            "accept": [
+              "50 to 100 mg PO daily, titrated monthly",
+              "start 50–100 mg once daily and titrate to target urate"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Starting allopurinol can trigger flares, so give low-dose colchicine prophylaxis for the first months; do not stop allopurinol if a flare occurs.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/afp/2016/may/the-management-of-gout-much-has-changed",
+          "title": "RACGP - The management of gout: Much has changed",
+          "quote": "allopurinol should be started at 50–100 mg per day (or less in those with severe renal impairment) and titrated up so patients reach their serum urate target"
+        },
+        {
+          "url": "https://metronorth.health.qld.gov.au/wp-content/uploads/2025/06/championing-generalism-main-25.pdf",
+          "title": "Championing Generalism Workshop 2025 presentations",
+          "quote": "Usually 100 mg daily starting dose & increase by 100 mg/day – monthly intervals"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "cellulitis--mild-cellulitis-oral",
+      "group": "Medicine",
+      "cluster": "Cellulitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Mild non-purulent cellulitis in an adult, no wound or abscess, no systemic features, no penicillin allergy: first-line oral antibiotic?",
+      "items": [
+        {
+          "short": "Phenoxymethylpenicillin",
+          "detail": "Phenoxymethylpenicillin 500 mg orally 6-hourly for 5 days; elevate the limb.",
+          "accept": [
+            "Penicillin V",
+            "Oral penicillin V",
+            "Oral phenoxymethylpenicillin"
+          ],
+          "dose": {
+            "text": "500 mg orally 6-hourly for 5 days",
+            "quote": "Phenoxymethylpenicillin 500 mg orally 6-hourly for 5 days",
+            "accept": [
+              "500 mg PO QID for 5 days",
+              "500 mg four times daily for 5 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "The trap is reflexively giving flucloxacillin: use di/flucloxacillin only when a wound, boil or abscess suggests S. aureus, cefalexin for non-severe delayed penicillin allergy, and IV therapy if systemic features develop.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/clinical-practice/guidelines-procedures/clinical-pathways/residential-aged-care-clinical-pathways/all-pathways/cellulitis",
+          "title": "Cellulitis",
+          "quote": "Phenoxymethylpenicillin 500mg orally every 6 hours for 5 days"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0029/1138871/23.Cellulitis.pdf",
+          "title": "Cellulitis",
+          "quote": "Erysipelas or non-purulent erythema and no associated wound, then use:"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "opioid-overdose--opioid-overdose-resp-depression",
+      "group": "Medicine",
+      "cluster": "Opioid overdose",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Opioid overdose with respiratory depression (RR 6), airway supported with bag-valve-mask: first-line drug?",
+      "items": [
+        {
+          "short": "Naloxone",
+          "detail": "Naloxone 100–200 microgram IV every 2–3 min, titrated to respiration (400 microgram IM if no IV access).",
+          "accept": [
+            "IV naloxone",
+            "IM naloxone"
+          ],
+          "dose": {
+            "text": "100–200 micrograms IV every 2–3 min, titrated to respiration (400 micrograms IM if no IV access)",
+            "quote": "Naloxone 100–200 microgram IV every 2–3 min, titrated to respiration (400 microgram IM if no IV access)",
+            "accept": [
+              "100 to 200 mcg IV titrated, or 400 mcg IM"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Naloxone's half-life is shorter than most opioids', so watch for re-sedation and consider an infusion, especially with long-acting or slow-release opioids.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/SESLHDMG142%20-%20Medicine%20Guideline%20-%20Naloxone%20for%20treatment%20of%20opioid%20induced%20over-sedation%20and%20respiratory%20depression.PDF",
+          "title": "SESLHDMG/142 Medicine Guideline Naloxone for treatment of opioid induced over-sedation and respiratory depression",
+          "quote": "100 – 200 micrograms, repeated every 2 to 3 minutes"
+        },
+        {
+          "url": "https://www.poisonsinfo.health.qld.gov.au/for-health-professionals/antidote-stocking-recommendations/naloxone",
+          "title": "Naloxone",
+          "quote": "Due to the short half-life of naloxone (30-90min), opioid toxicity may recur when naloxone wears off."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "end-of-life-care--terminal-respiratory-secretions",
+      "group": "Medicine",
+      "cluster": "End-of-life care",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Noisy respiratory secretions in a dying patient, repositioning already tried: first-line drug?",
+      "items": [
+        {
+          "short": "Hyoscine butylbromide",
+          "detail": "Hyoscine butylbromide 20 mg subcut 2-hourly as needed, or by syringe driver.",
+          "accept": [
+            "Subcut hyoscine butylbromide"
+          ],
+          "dose": {
+            "text": "20 mg subcut 2-hourly as needed, or by syringe driver",
+            "quote": "Hyoscine butylbromide 20 mg subcut 2-hourly as needed, or by syringe driver",
+            "accept": [
+              "20 mg SC 2-hourly PRN",
+              "20 mg subcutaneously every 2 hours as needed"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Glycopyrronium",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Anticholinergics reduce new secretions but do not clear existing ones, so start early, reassure the family it is rarely distressing to the patient, and avoid deep suctioning.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0009/359343/LDOL-Flowchart-RESPIRATORY-TRACT-SECRETIONS-2017.pdf",
+          "title": "Management of RESPIRATORY TRACT SECRETIONS in the last days of life",
+          "quote": "20mg subcut 2 hourly PRN"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/303827804a23c94db3fdf390d529bdaa/Clinical_Guideline+Pharmacological+Management+of+Symptoms+for+Adults_Oct2015.pdf?MOD=AJPERES&CACHEID=303827804a23c94db3fdf390d529bdaa",
+          "title": "OFFICIAL SA Health Clinical Guideline No: CG226 Pharmacological Management of Symptoms for Adults",
+          "quote": "Starting dose: hyoscine butylbromide 20mg by subcutaneous injection every two to four"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "chronic-kidney-disease--ckd-albuminuria-hypertension",
+      "group": "Medicine",
+      "cluster": "Chronic kidney disease",
+      "kind": "medication",
+      "yield": "core",
+      "question": "CKD with hypertension and albuminuria (raised ACR), untreated: first-line antihypertensive?",
+      "items": [
+        {
+          "short": "ACE inhibitor",
+          "detail": "E.g. perindopril or ramipril; recheck potassium and eGFR at 1–2 weeks; eGFR fall under 25% acceptable.",
+          "accept": [
+            "ACEI",
+            "Perindopril",
+            "Ramipril"
+          ],
+          "dose": null,
+          "alternatives": [
+            {
+              "name": "Angiotensin receptor blocker",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Never combine an ACE inhibitor with an ARB; add an SGLT2 inhibitor for further renal protection where eligible.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2021/april/advances-in-chronic-kidney-disease-pathophysiology",
+          "title": "Advances in chronic kidney disease pathophysiology and management",
+          "quote": "First-line medication for hypertension in CKD is therefore an ACE inhibitor or ARB. These should not be combined."
+        },
+        {
+          "url": "https://kidney.org.au/wp-content/uploads/2025/12/CKD-Management-in-Primary-Care_handbook_2020.1.pdf",
+          "title": "Chronic Kidney Disease (CKD) Management in Primary Care",
+          "quote": "Provided the reduction is less than 25% within two months of starting therapy, the ACE inhibitor or ARB should be continued."
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/a7f4211b-749b-461c-97f3-83ffdfb71929/CKD-in-the-elderly.aspx",
+          "title": "Chronic kidney disease in the elderly",
+          "quote": "biochemistry should be rechecked 1–2 weeks after initiation of treatment"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "iron-deficiency-anaemia--ida-oral-iron-first-line",
+      "group": "Medicine",
+      "cluster": "Iron deficiency anaemia",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Iron deficiency anaemia in an adult, able to tolerate oral therapy, cause being investigated: first-line treatment?",
+      "items": [
+        {
+          "short": "Oral iron",
+          "detail": "E.g. ferrous sulfate 100–200 mg elemental iron daily or alternate days, on empty stomach; continue 3 months after Hb normalises.",
+          "accept": [
+            "Ferrous sulfate",
+            "Oral ferrous sulfate",
+            "Oral iron supplementation",
+            "Ferrous fumarate"
+          ],
+          "dose": {
+            "text": "100–200 mg elemental iron orally daily or alternate days, on an empty stomach",
+            "quote": "ferrous sulfate 100–200 mg elemental iron daily or alternate days, on empty stomach",
+            "accept": [
+              "100 to 200 mg elemental iron daily or on alternate days",
+              "ferrous sulfate 100–200 mg elemental iron PO daily"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Use IV iron (ferric carboxymaltose) if intolerant, malabsorbing or not responding, and the trap is skipping the cause: men and postmenopausal women need gastroscopy and colonoscopy.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/d94a190042c5cbf08adcfe8cd21c605e/Iron+deficiency+management+checklist+for+adults+24-Sep-2024.pdf?MOD=AJPERES",
+          "title": "Iron deficiency management checklist for adults (SA Health)",
+          "quote": "Oral iron is 1st line therapy in most patients. Dose is ≈ 100 - 200 mg elemental iron daily"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/81d0f6804f7202a8b7aef774733d1f2b/bloodsafe_iron_tablets_chart_tp-l3-410+v2.0+jul+2018_final+for+web.pdf?mod=ajperes",
+          "title": "Oral Preparations for Treatment of Iron Deficiency in Australia",
+          "quote": "best absorbed if taken on an empty stomach 1 hour"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "urinary-tract-infection--cystitis-pregnancy-antibiotic",
+      "group": "Medicine",
+      "cluster": "Urinary tract infection",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Acute cystitis in a pregnant woman, no systemic features: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Cefalexin",
+          "detail": "500 mg orally 12-hourly for 5 days; send urine culture first.",
+          "accept": [
+            "Cephalexin"
+          ],
+          "dose": {
+            "text": "500 mg orally 12-hourly for 5 days",
+            "quote": "500 mg orally 12-hourly for 5 days",
+            "accept": [
+              "500 mg PO BD for 5 days",
+              "500 mg twice daily for 5 days"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Nitrofurantoin",
+              "accept": [],
+              "dose": {
+                "text": "100 mg orally 6-hourly for 5 days",
+                "quote": "2. Nitrofurantoin 100 mg oral 6 hourly for 5 days",
+                "accept": []
+              }
+            }
+          ]
+        }
+      ],
+      "explanation": "Always culture and do a test of cure after treatment, and avoid trimethoprim in the first trimester (folate antagonist).",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/4bf52c004eee77c8bfa3bf6a7ac0d6e4/Urinary+Tract+Infection+in+Pregnancy_PPG_v4_0.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-4bf52c004eee77c8bfa3bf6a7ac0d6e4-nDEZfVn",
+          "title": "South Australian Perinatal Practice Guideline Urinary Tract Infection in Pregnancy",
+          "quote": "1. Cefalexin 500 mg oral twice daily for 5 days 2. Nitrofurantoin 100 mg oral 6 hourly for 5 days"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "vte-prophylaxis--vte-prophylaxis-medical-inpatient",
+      "group": "Medicine",
+      "cluster": "VTE prophylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Medical inpatient at high VTE risk, normal renal function, no bleeding risk: first-line pharmacological prophylaxis?",
+      "items": [
+        {
+          "short": "Enoxaparin",
+          "detail": "40 mg subcut once daily; reduce to 20 mg daily if CrCl below 30 mL/min.",
+          "accept": [
+            "LMWH",
+            "Low molecular weight heparin",
+            "Subcutaneous enoxaparin"
+          ],
+          "dose": {
+            "text": "40 mg subcut once daily",
+            "quote": "40 mg subcut once daily",
+            "accept": [
+              "40 mg SC daily",
+              "40 mg subcutaneously once a day"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If active bleeding or thrombocytopenia contraindicates anticoagulation, use mechanical prophylaxis (intermittent pneumatic compression) instead.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0031/812938/vte-prevention-guideline.pdf",
+          "title": "Medication Services Queensland Guideline for the Prevention of Venous Thromboembolism",
+          "quote": "Standard prophylactic dose in medical patients | LMWH | Enoxaparin | 40mg subcutaneously once daily"
+        },
+        {
+          "url": "https://www.safercare.vic.gov.au/sites/default/files/2023-10/Guideline%20for%20the%20Prevention%20of%20Venous%20Thromboembolism.pdf",
+          "title": "Guideline for the Prevention of Venous Thromboembolism",
+          "quote": "Enoxaparin 40 mg daily Cr Cl < 30 ml/min - reduce to 20 mg daily"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "end-of-life-symptom-management--terminal-agitation-midazolam",
+      "group": "Medicine",
+      "cluster": "End-of-life symptom management",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Terminal restlessness in a dying patient, no delirium features, reversible causes (urinary retention, pain, constipation) excluded: first-line drug?",
+      "items": [
+        {
+          "short": "Midazolam",
+          "detail": "Start 2.5 mg subcut hourly as needed; if 3 or more doses needed in 24 h, start a continuous subcut infusion.",
+          "accept": [
+            "Subcutaneous midazolam",
+            "SC midazolam"
+          ],
+          "dose": {
+            "text": "2.5 mg subcut hourly as needed",
+            "quote": "Start 2.5 mg subcut hourly as needed",
+            "accept": [
+              "2.5 mg SC hourly PRN",
+              "2.5 mg subcutaneously every hour as needed"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "The classic trap is sedating before checking for a full bladder or uncontrolled pain; if delirium features are present, haloperidol becomes first-line.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/303827804a23c94db3fdf390d529bdaa/Clinical_Guideline+Pharmacological+Management+of+Symptoms+for+Adults_Oct2015.pdf?MOD=AJPERES&CACHEID=303827804a23c94db3fdf390d529bdaa",
+          "title": "SA Health Clinical Guideline CG226 Pharmacological Management of Symptoms for Adults in the Last Days of Life",
+          "quote": "Starting dose: midazolam 2.5mg by subcutaneous injection every hour as required"
+        },
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0010/359344/LDOL-Flowchart-RESTLESSNESS-and-AGITATION-2017.pdf",
+          "title": "Management of RESTLESSNESS and/or AGITATION in the last days of life",
+          "quote": "MIDAZOLAM 2.5mg subcut 2 hourly PRN"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "necrotising-fasciitis--nec-fasc-definitive-management",
+      "group": "Medicine",
+      "cluster": "Necrotising fasciitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Suspected necrotising fasciitis with septic shock, resuscitation and IV antibiotics started: definitive first-line management?",
+      "items": [
+        {
+          "short": "Urgent surgical debridement",
+          "detail": "Emergency surgical review for debridement in theatre; do not delay for imaging.",
+          "accept": [
+            "Emergency surgical debridement",
+            "Surgical debridement",
+            "Urgent surgery",
+            "Debridement in theatre"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Antibiotics alone fail (broad-spectrum IV cover plus clindamycin for toxin suppression only supports surgery); pain out of proportion to signs is the red flag.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0030/1446627/adult-sepsis-antimicrobial-prescribing-guideline.pdf",
+          "title": "Adult sepsis antimicrobial guidelines digital downtime form",
+          "quote": "Arrange immediate surgical consultation regarding debridement"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2021/august/necrotising-soft-tissue-infection",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "Surgery with major debridement is the key management strategy for NSTIs."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "acute-kidney-injury--aki-prerenal-fluids",
+      "group": "Medicine",
+      "cluster": "Acute kidney injury",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Prerenal AKI from vomiting and diarrhoea, clinically hypovolaemic, no fluid overload: first-line management?",
+      "items": [
+        {
+          "short": "IV crystalloid fluids",
+          "detail": "Isotonic crystalloid bolus (250–500 mL sodium chloride 0.9% or Hartmann's), reassess and repeat; monitor urine output.",
+          "accept": [
+            "IV fluid resuscitation",
+            "IV fluids",
+            "Fluid bolus",
+            "Isotonic crystalloid"
+          ],
+          "dose": {
+            "text": "250–500 mL IV isotonic crystalloid bolus, reassess and repeat",
+            "quote": "Isotonic crystalloid bolus (250–500 mL sodium chloride 0.9% or Hartmann's), reassess and repeat",
+            "accept": [
+              "250 to 500 mL bolus of 0.9% saline or Hartmann's, then reassess",
+              "250–500 mL IV fluid bolus, repeat after reassessment"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Also withhold nephrotoxic and sick-day drugs (NSAIDs, ACE inhibitors/ARBs, diuretics, metformin), and if there is no response, bladder scan and image for a renal or postrenal cause.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://kidney.org.au/wp-content/uploads/2025/10/KHA-Factsheet-Acute-Kidney-Injury-2025.pdf",
+          "title": "Kidney Health Australia Factsheet: Acute Kidney Injury 2025",
+          "quote": "prescribe medicines and fluids to support your kidneys"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/sites/default/files/2026-07/guidance-intravenous-fluid-therapy.pdf",
+          "title": "Intravenous fluid therapy",
+          "quote": "The type and volume of IV fluid administration should be guided by the patient's clinical condition, intravascular volume status and electrolyte levels."
+        },
+        {
+          "url": "https://www.swslhd.health.nsw.gov.au/btf/pdfs/Education/Sepsis/inpatient_adult_sepsis_pathway.pdf",
+          "title": "Adult Inpatient Sepsis Pathway",
+          "quote": "Give initial 250-500mL 0.9% sodium chloride bolus STAT"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "atrial-fibrillation--af-stroke-prevention-doac",
+      "group": "Medicine",
+      "cluster": "Atrial fibrillation",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Non-valvular AF, CHA2DS2-VA score 3, normal renal function: first-line long-term stroke-prevention drug?",
+      "items": [
+        {
+          "short": "DOAC (apixaban)",
+          "detail": "E.g. apixaban 5 mg orally twice daily; check renal function and bleeding risk.",
+          "accept": [
+            "Apixaban",
+            "Rivaroxaban",
+            "Dabigatran",
+            "DOAC",
+            "NOAC"
+          ],
+          "dose": {
+            "text": "5 mg orally twice daily",
+            "quote": "apixaban 5 mg orally twice daily",
+            "accept": [
+              "5 mg PO BD",
+              "5 mg twice a day"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Warfarin is used instead with a mechanical valve or moderate–severe mitral stenosis, and aspirin is not recommended for AF stroke prevention.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0015/1152213/statewide-anticoagulant-guideline.pdf",
+          "title": "Anticoagulant Guideline for Hospitalised Adult Patients",
+          "quote": "non-valvular AF, a DOAC—apixaban, dabigatran, or rivaroxaban—is preferred over warfarin."
+        },
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0005/917807/DOAC-guidelines.pdf",
+          "title": "NSW CEC DOAC guidelines",
+          "quote": "Apixaban Patient with CrCl ≥ 25 mL/min 5 mg twice daily Ongoing"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2019/october/atrial-fibrillation",
+          "title": "RACGP - AJGP Atrial fibrillation",
+          "quote": "CHA_2DS_2-VA = 2: OACs are recommended."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "type-2-diabetes--t2dm-first-line-metformin",
+      "group": "Medicine",
+      "cluster": "Type 2 diabetes",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Newly diagnosed type 2 diabetes, HbA1c above target despite lifestyle measures, no CVD, CKD or heart failure: first-line drug?",
+      "items": [
+        {
+          "short": "Metformin",
+          "detail": "Start 500 mg orally daily with food, titrate slowly; extended-release improves GI tolerance.",
+          "accept": [
+            "Metformin XR",
+            "Metformin extended release",
+            "Biguanide"
+          ],
+          "dose": {
+            "text": "500 mg orally daily with food, titrate slowly",
+            "quote": "Start 500 mg orally daily with food, titrate slowly",
+            "accept": [
+              "500 mg PO once daily with meals, titrated",
+              "start 500 mg daily with food"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Withhold metformin if eGFR is below 30, for iodinated contrast or acute illness, and with established CVD, CKD or heart failure an SGLT2 inhibitor or GLP-1 agonist is added regardless of HbA1c.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/getattachment/df4380d5-c2f6-40cd-93db-f638b3f32ec3/Australian-type-2-diabetes-management-algorithm-June-2024.pdf.aspx",
+          "title": "AUSTRALIAN TYPE 2 DIABETES GLYCAEMIC MANAGEMENT ALGORITHM",
+          "quote": "Metformin is the usual monotherapy unless contraindicated or not tolerated"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0024/621564/sdcn-metformin.pdf",
+          "title": "Metformin information Department of Health Great state. Great opportunity.",
+          "quote": "Your starting dose is: Metformin 500 mgs tablet(s) per day—take with food"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/metformin-lupin-xr",
+          "title": "Metformin Lupin XR",
+          "quote": "The usual starting dose is 1 tablet (500 mg) once daily with the evening meal. Your doctor may increase the dose slowly"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true
+    },
+    {
+      "id": "glycopyrronium--reverse",
+      "group": "Medicine",
+      "cluster": "Glycopyrronium",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Glycopyrronium: what is it used for?",
+      "items": [
+        {
+          "short": "End-of-life respiratory secretions",
+          "detail": "SC antimuscarinic for noisy breathing ('death rattle') after repositioning; does not cause sedation or delirium.",
+          "accept": [
+            "Death rattle",
+            "Terminal secretions",
+            "Noisy breathing when dying"
+          ]
+        },
+        {
+          "short": "Reversal of neuromuscular blockade",
+          "detail": "Given with neostigmine to block its muscarinic effects (bradycardia, secretions).",
+          "accept": [
+            "With neostigmine",
+            "Muscle relaxant reversal"
+          ]
+        },
+        {
+          "short": "Pre-anaesthetic antisialagogue",
+          "detail": "Reduces salivary and airway secretions before or during anaesthesia.",
+          "accept": [
+            "Reduce secretions in anaesthesia",
+            "Premedication"
+          ]
+        },
+        {
+          "short": "Intraoperative bradycardia",
+          "detail": "Treats vagally mediated bradycardia during surgery.",
+          "accept": [
+            "Bradycardia under anaesthesia",
+            "Vagal bradycardia"
+          ]
+        },
+        {
+          "short": "COPD maintenance (inhaled)",
+          "detail": "Long-acting muscarinic antagonist (LAMA) bronchodilator, alone or in combination inhalers.",
+          "accept": [
+            "LAMA for COPD",
+            "Inhaled bronchodilator"
+          ]
+        },
+        {
+          "short": "Drooling (sialorrhoea)",
+          "detail": "E.g. in neurological disorders such as cerebral palsy or motor neurone disease.",
+          "accept": [
+            "Excess saliva",
+            "Hypersalivation"
+          ]
+        }
+      ],
+      "explanation": "Glycopyrronium is a quaternary antimuscarinic that does not cross the blood-brain barrier, so it dries secretions without sedation or confusion.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0007/359269/LDOL-Toolkit-Implementation-Guide-Prescribing-Last-Days-of-Life-Medications.pdf",
+          "title": "Clinical Excellence Commission Last Days of Life Toolkit",
+          "quote": "GLYCOPYRROLATE / GLYCOPYRRONIUM and HYOSCINE BUTYLBROMIDE (BUSCOPAN) are the recommended anti-secretories for the management of respiratory tract secretions"
+        },
+        {
+          "url": "https://nps.org.au/medical-info/medicine-finder/robinul-solution-for-injection",
+          "title": "Robinul Injection - NPS MedicineWise",
+          "quote": "ROBINUL is used before surgery to decrease the volume of secretions from your mouth, lungs and stomach."
+        },
+        {
+          "url": "https://www.tga.gov.au/sites/default/files/auspar-glycopyrronium-130710-pi.pdf",
+          "title": "Seebri Breezhaler Product Information (AusPAR)",
+          "quote": "SEEBRI BREEZHALER is indicated as a once-daily maintenance bronchodilator treatment to relieve symptoms of patients with chronic obstructive pulmonary disease (COPD)."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Glycopyrronium",
+      "source_checked": true
+    },
+    {
+      "id": "hyoscine-butylbromide--reverse",
+      "group": "Medicine",
+      "cluster": "Hyoscine butylbromide",
+      "kind": "medication",
+      "yield": "core",
+      "question": "Hyoscine butylbromide: what is it used for?",
+      "items": [
+        {
+          "short": "End-of-life respiratory secretions",
+          "detail": "SC for noisy breathing in the dying after repositioning; non-sedating.",
+          "accept": [
+            "Death rattle",
+            "Terminal secretions",
+            "Noisy breathing when dying"
+          ]
+        },
+        {
+          "short": "Abdominal cramps and GI spasm",
+          "detail": "Antispasmodic for colicky abdominal pain, including IBS-related cramping.",
+          "accept": [
+            "Stomach cramps",
+            "Bowel colic",
+            "IBS cramps"
+          ]
+        },
+        {
+          "short": "Malignant bowel obstruction",
+          "detail": "Reduces colic and GI secretions, easing vomiting in palliative care.",
+          "accept": [
+            "Bowel obstruction in cancer",
+            "Inoperable bowel obstruction"
+          ]
+        },
+        {
+          "short": "Renal or biliary colic (adjunct)",
+          "detail": "Relaxes smooth muscle of urinary and biliary tracts alongside analgesia.",
+          "accept": [
+            "Kidney stone pain adjunct",
+            "Biliary spasm"
+          ]
+        },
+        {
+          "short": "Reduce motility for procedures",
+          "detail": "Relaxes bowel for imaging (e.g. MRI, CT colonography) or endoscopy.",
+          "accept": [
+            "Imaging antispasmodic",
+            "Endoscopy aid"
+          ]
+        }
+      ],
+      "explanation": "Hyoscine butylbromide (Buscopan) is a quaternary antimuscarinic that does not cross the blood-brain barrier, unlike sedating hyoscine hydrobromide.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/buscopan-ampoules",
+          "title": "Buscopan Ampoules",
+          "quote": "It is also used to help relax gallbladder spasms and kidney spasms, and as a diagnostic aid in radiology."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/buscopan",
+          "title": "Buscopan",
+          "quote": "Buscopan ampoules. Spasm of the gastrointestinal tract, biliary spasm, renal spasm, diagnostic aid in radiology."
+        },
+        {
+          "url": "https://www.ccm.health.qld.gov.au/management-of-diagnosed-conditions/palliative-care",
+          "title": "Palliative care",
+          "quote": "Respiratory secretions · Reposition into a semi-prone position"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Hyoscine butylbromide",
+      "source_checked": true
+    },
+    {
+      "id": "phenoxymethylpenicillin--reverse",
+      "group": "Medicine",
+      "cluster": "Phenoxymethylpenicillin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Phenoxymethylpenicillin: what is it used for?",
+      "items": [
+        {
+          "short": "Streptococcal pharyngitis/tonsillitis",
+          "detail": "10 days to prevent rheumatic fever in high-risk patients (e.g. Aboriginal and Torres Strait Islander people) or scarlet fever.",
+          "accept": [
+            "Strep throat",
+            "Group A strep sore throat",
+            "Tonsillitis",
+            "Scarlet fever"
+          ]
+        },
+        {
+          "short": "Mild non-purulent cellulitis",
+          "detail": "Covers streptococci in cellulitis or erysipelas without wound, abscess or systemic features.",
+          "accept": [
+            "Cellulitis",
+            "Erysipelas",
+            "Skin infection"
+          ]
+        },
+        {
+          "short": "Rheumatic fever secondary prophylaxis",
+          "detail": "Oral alternative when IM benzathine benzylpenicillin is not feasible.",
+          "accept": [
+            "Rheumatic heart disease prophylaxis",
+            "Preventing recurrent rheumatic fever"
+          ]
+        },
+        {
+          "short": "Asplenia prophylaxis",
+          "detail": "Daily prophylaxis against pneumococcal sepsis after splenectomy or hyposplenism.",
+          "accept": [
+            "Post-splenectomy prophylaxis",
+            "Hyposplenism",
+            "No spleen"
+          ]
+        },
+        {
+          "short": "Dental infections",
+          "detail": "Acute dentoalveolar infection when antibiotics needed alongside dental drainage.",
+          "accept": [
+            "Dental abscess",
+            "Tooth infection",
+            "Dentoalveolar infection"
+          ]
+        }
+      ],
+      "explanation": "Phenoxymethylpenicillin (penicillin V) is a narrow-spectrum oral penicillin for streptococcal infections: strep throat, mild cellulitis and rheumatic fever/asplenia prophylaxis.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/ChAMP-Monographs/Phenoxymethylpenicillin.pdf",
+          "title": "Perth Children's Hospital Children's Antimicrobial Management Program (ChAMP)",
+          "quote": "organisms in susceptible hosts (e.g. asplenia, post haematopoietic stem cell transplantation) and as secondary prophylaxis for ARF"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/sore_throat/",
+          "title": "Clinical Practice Guidelines : Sore throat",
+          "quote": "Phenoxymethylpenicillin Oral 15 mg/kg (max 500 mg) BD 10 days"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/?a=1160005",
+          "title": "What's new in the PCCM 12th edition 2025",
+          "quote": "Phenoxymethylpenicillin and clindamycin drug boxes added (for Strep infection in non remote/MRSA area)"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Phenoxymethylpenicillin",
+      "source_checked": true
+    },
+    {
+      "id": "corticosteroids-oral-prednisolone--athletics-a",
+      "group": "Medicine",
+      "cluster": "Corticosteroids (oral prednisolone)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS A · Action: What does it do, and what is it used for?",
+      "items": [
+        {
+          "short": "Glucocorticoid receptor agonist",
+          "detail": "Synthetic version of the body's own cortisol; binds glucocorticoid receptors inside cells.",
+          "accept": [
+            "Synthetic cortisol",
+            "Steroid hormone like cortisol"
+          ]
+        },
+        {
+          "short": "Reduces inflammation",
+          "detail": "Lowers swelling, redness, pain and heat in affected tissues, e.g. airways, joints, bowel, skin.",
+          "accept": [
+            "Anti-inflammatory",
+            "Calms inflammation"
+          ]
+        },
+        {
+          "short": "Suppresses the immune system",
+          "detail": "Dampens an overactive immune response, useful in autoimmune disease, allergy and transplant.",
+          "accept": [
+            "Immunosuppressive",
+            "Calms immune system"
+          ]
+        },
+        {
+          "short": "Treats many inflammatory conditions",
+          "detail": "E.g. asthma/COPD flares, severe allergy, arthritis and gout, IBD, skin disease, autoimmune disease such as lupus.",
+          "accept": [
+            "Used for asthma, arthritis, IBD",
+            "Used for autoimmune and allergic conditions",
+            "Many different conditions"
+          ]
+        },
+        {
+          "short": "Controls rather than cures",
+          "detail": "Relieves symptoms and controls disease activity; does not cure the underlying condition.",
+          "accept": [
+            "Symptom control not cure",
+            "Doesn't cure underlying disease"
+          ]
+        }
+      ],
+      "explanation": "Prednisolone is synthetic cortisol that switches off inflammation and calms the immune system, used across many inflammatory and autoimmune conditions to control (not cure) disease.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.healthdirect.gov.au/prednisolone",
+          "title": "Prednisolone",
+          "quote": "Prednisolone is used to treat many different conditions, including but not limited to: severe allergies asthma some types of arthritis and gout skin problems inflammatory diseases of the bowel autoimmune diseases"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/solone-tablets",
+          "title": "Solone",
+          "quote": "Solone is used to help reduce inflammation in your body or suppress your immune system"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/predsolone",
+          "title": "Predsolone",
+          "quote": "It is a synthetic version of a naturally occurring body hormone called cortisol."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "A",
+      "drug": "Corticosteroids (oral prednisolone)",
+      "source_checked": true
+    },
+    {
+      "id": "corticosteroids-oral-prednisolone--athletics-t1",
+      "group": "Medicine",
+      "cluster": "Corticosteroids (oral prednisolone)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS T · Timing: When and how often is it taken?",
+      "items": [
+        {
+          "short": "Once daily in the morning",
+          "detail": "Usual regimen; morning dosing mimics natural cortisol rhythm and reduces trouble sleeping.",
+          "accept": [
+            "Morning dose",
+            "Take in the morning",
+            "Once a day at breakfast"
+          ]
+        },
+        {
+          "short": "Missed dose advice",
+          "detail": "Take when remembered; skip if nearly time for next dose; never double up.",
+          "accept": [
+            "Don't double dose",
+            "Forgotten dose"
+          ]
+        },
+        {
+          "short": "Alternate days if prescribed",
+          "detail": "Some long-term regimens use one dose every second morning to reduce side effects and adrenal suppression.",
+          "accept": [
+            "Every second day",
+            "Alternate-day dosing"
+          ]
+        }
+      ],
+      "explanation": "Usually take the whole daily dose in the morning with breakfast to mimic cortisol rhythm and avoid insomnia; follow any divided or alternate-day schedule exactly.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/documents/48664929-4f54-4861-aa33-a53300febed9?cmiFormat=pdf",
+          "title": "Panafcortelone 1 Panafcortelone Consumer Medicine Information (CMI) summary",
+          "quote": "If you take it once a day or every second day, then it is best taken at breakfast time."
+        },
+        {
+          "url": "https://arthritisaustralia.com.au/medication-search/prednisolone/",
+          "title": "Prednisolone & Prednisone - Arthritis Australia",
+          "quote": "It is usually taken in the morning, with or immediately after food."
+        },
+        {
+          "url": "https://rheumatology.org.au/Portals/2/Prednisolone%20Apr%202024.pdf",
+          "title": "1 Prednisolone/Prednisone April 2024",
+          "quote": "It might also make it hard to sleep, but taking the medicine in the morning can help."
+        },
+        {
+          "url": "https://australianprescriber.tg.org.au/articles/practical-guidance-for-stopping-glucocorticoids.html",
+          "title": "Practical guidance for stopping glucocorticoids - Australian Prescriber",
+          "quote": "They should be provided with a written plan for periods of mild, moderate and severe illness and be offered a medic alert bracelet."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "T",
+      "drug": "Corticosteroids (oral prednisolone)",
+      "source_checked": true
+    },
+    {
+      "id": "corticosteroids-oral-prednisolone--athletics-h",
+      "group": "Medicine",
+      "cluster": "Corticosteroids (oral prednisolone)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS H · How it's taken: How is it taken?",
+      "items": [
+        {
+          "short": "Orally as tablets",
+          "detail": "Most commonly tablets in 1, 5 and 25 mg strengths.",
+          "accept": [
+            "By mouth",
+            "Tablet form"
+          ]
+        },
+        {
+          "short": "Take with or after food",
+          "detail": "Reduces indigestion and heartburn.",
+          "accept": [
+            "With meals",
+            "After eating",
+            "Take with breakfast"
+          ]
+        },
+        {
+          "short": "Swallow with a glass of water",
+          "detail": "Swallow tablets whole with water.",
+          "accept": [
+            "With water",
+            "Swallow whole"
+          ]
+        },
+        {
+          "short": "Take all tablets together",
+          "detail": "If once daily, take the whole daily dose at once, even if several tablets are needed.",
+          "accept": [
+            "Single daily dose",
+            "All tablets at once"
+          ]
+        },
+        {
+          "short": "Check tablet strength and dose",
+          "detail": "Several strengths exist; confirm number of tablets each day, especially during tapering.",
+          "accept": [
+            "Check mg dose",
+            "Confirm tablet strength"
+          ]
+        }
+      ],
+      "explanation": "Swallow the whole daily dose with food and a glass of water, check the tablet strength, and follow a written plan when the dose changes.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/documents/48664929-4f54-4861-aa33-a53300febed9?cmiFormat=pdf",
+          "title": "Panafcortelone 1 Panafcortelone Consumer Medicine Information (CMI) summary",
+          "quote": "PANAFCORTELONE is best taken with or immediately after food. Swallow the tablet whole with a glass of water."
+        },
+        {
+          "url": "https://www.rch.org.au/uploadedFiles/Main/Content/gastro/Corticosteroids%20for%20IBD.pdf",
+          "title": "Corticosteroids for IBD Gastroenterological Society of Australia Page 1 of 3",
+          "quote": "Prednisolone is available in a 1mg, 5mg and 25mg tablet as well as a liquid."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/redipred-oral-liquid",
+          "title": "Redipred Oral Liquid",
+          "quote": "REDIPRED is best taken immediately with or soon after food."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "H",
+      "drug": "Corticosteroids (oral prednisolone)",
+      "source_checked": true
+    },
+    {
+      "id": "corticosteroids-oral-prednisolone--athletics-l",
+      "group": "Medicine",
+      "cluster": "Corticosteroids (oral prednisolone)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS L · Length of treatment: How long is it taken for, and how soon does it work?",
+      "items": [
+        {
+          "short": "Varies by condition",
+          "detail": "Short course for acute flares, or long term (months to years) for chronic disease.",
+          "accept": [
+            "Depends on condition",
+            "Short or long term"
+          ]
+        },
+        {
+          "short": "Works quickly, within days",
+          "detail": "Symptoms such as pain, stiffness or swelling often improve within a few days.",
+          "accept": [
+            "Fast acting",
+            "Works in a few days",
+            "Rapid onset"
+          ]
+        },
+        {
+          "short": "Short courses a few days",
+          "detail": "E.g. asthma or COPD flare, often about 5 days (up to 2 weeks); usually no taper needed.",
+          "accept": [
+            "Short burst",
+            "Few days course",
+            "5-day course"
+          ]
+        }
+      ],
+      "explanation": "Prednisolone works within days; use the lowest dose for the shortest time, and anything longer than about 2–3 weeks needs a gradual taper because the adrenal glands are suppressed.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://rheumatology.org.au/Portals/2/Prednisolone%20Apr%202024.pdf",
+          "title": "1 Prednisolone/Prednisone April 2024",
+          "quote": "Prednisolone works very quickly. Within a few days you may notice your pain and stiffness is much better"
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Prednisolone.pdf?thn=0",
+          "title": "ADULT MEDICATION GUIDELINE Prednisolone Scope (Staff): All WNHS Staff",
+          "quote": "If used long-term, do not stop taking abruptly; taper dose before ceasing"
+        },
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2021/march/multiple-short-courses-of-corticosteroids-in-child",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "Dose tapering is not required for courses under two weeks' duration."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "L",
+      "drug": "Corticosteroids (oral prednisolone)",
+      "source_checked": true
+    },
+    {
+      "id": "corticosteroids-oral-prednisolone--athletics-e",
+      "group": "Medicine",
+      "cluster": "Corticosteroids (oral prednisolone)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS E · Effects: What are the expected effects and side effects, including red flags?",
+      "items": [
+        {
+          "short": "Insomnia, mood changes, increased appetite",
+          "detail": "Common even in short courses: poor sleep, irritability, euphoria, hunger, weight gain.",
+          "accept": [
+            "Trouble sleeping",
+            "Mood swings",
+            "Hunger and weight gain"
+          ]
+        },
+        {
+          "short": "Indigestion and peptic ulcer",
+          "detail": "Higher risk with NSAIDs; red flag: black stools, vomiting blood, severe abdominal pain.",
+          "accept": [
+            "Stomach upset",
+            "Stomach ulcers",
+            "Heartburn"
+          ]
+        },
+        {
+          "short": "Increased infection risk",
+          "detail": "Infections may be more severe or masked; red flag: fever, chills, feeling very unwell.",
+          "accept": [
+            "Immunosuppression",
+            "Infections",
+            "Lower immunity"
+          ]
+        },
+        {
+          "short": "High blood sugar/diabetes",
+          "detail": "Red flag: excessive thirst, frequent urination, tiredness; diabetics need closer glucose monitoring.",
+          "accept": [
+            "Hyperglycaemia",
+            "Steroid-induced diabetes"
+          ]
+        },
+        {
+          "short": "Hypertension and fluid retention",
+          "detail": "Ankle swelling, rising blood pressure, low potassium.",
+          "accept": [
+            "High blood pressure",
+            "Swelling",
+            "Oedema"
+          ]
+        },
+        {
+          "short": "Osteoporosis",
+          "detail": "Bone loss begins within months; fracture risk rises with long-term use.",
+          "accept": [
+            "Bone thinning",
+            "Brittle bones",
+            "Fractures"
+          ]
+        },
+        {
+          "short": "Cushingoid features",
+          "detail": "Round face, central weight gain, thin skin, easy bruising, striae, acne with long-term use.",
+          "accept": [
+            "Cushing's syndrome",
+            "Moon face",
+            "Thin skin and bruising"
+          ]
+        },
+        {
+          "short": "Proximal muscle weakness",
+          "detail": "Difficulty rising from chair or climbing stairs with prolonged use.",
+          "accept": [
+            "Steroid myopathy",
+            "Muscle weakness"
+          ]
+        },
+        {
+          "short": "Cataracts and glaucoma",
+          "detail": "Red flag: blurred vision, eye pain or visual changes.",
+          "accept": [
+            "Eye problems",
+            "Blurred vision"
+          ]
+        },
+        {
+          "short": "Psychiatric effects",
+          "detail": "Red flag: depression, psychosis, confusion or suicidal thoughts; seek urgent help.",
+          "accept": [
+            "Depression",
+            "Psychosis",
+            "Suicidal thoughts"
+          ]
+        },
+        {
+          "short": "Adrenal crisis",
+          "detail": "Red flag: after abrupt stop or illness: severe fatigue, vomiting, abdominal pain, dizziness, collapse; emergency.",
+          "accept": [
+            "Adrenal insufficiency",
+            "Steroid withdrawal",
+            "Collapse"
+          ]
+        }
+      ],
+      "explanation": "Short courses mostly cause sleep, mood and appetite changes; long-term use risks bone, eye, metabolic and infection problems, and abrupt stopping risks adrenal crisis.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://rheumatology.org.au/For-Patients/Adult-Medication-Information/N-R/Prednisolone",
+          "title": "Prednisolone",
+          "quote": "Prednisolone may cause an increase in blood pressure or make it more difficult to control."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/predsolone",
+          "title": "Predsolone",
+          "quote": "Serious side effects include severe stomach/intestinal pain, epileptic fits, psychiatric disturbances, sudden changes in your vision"
+        },
+        {
+          "url": "https://nps.org.au/medical-info/medicine-finder/predsolone-tablets",
+          "title": "Predsolone - NPS MedicineWise",
+          "quote": "you may develop symptoms of cortisol deficiency such as fainting, weakness, restlessness, nausea, vomiting, headache, dizziness"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "E",
+      "drug": "Corticosteroids (oral prednisolone)",
+      "source_checked": true
+    },
+    {
+      "id": "corticosteroids-oral-prednisolone--athletics-t2",
+      "group": "Medicine",
+      "cluster": "Corticosteroids (oral prednisolone)",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS T · Tests and monitoring: What tests and monitoring are needed?",
+      "items": [
+        {
+          "short": "Blood pressure",
+          "detail": "Baseline and at each review; steroids raise BP or make it harder to control.",
+          "accept": [
+            "BP checks",
+            "BP"
+          ]
+        },
+        {
+          "short": "Blood glucose/HbA1c",
+          "detail": "Baseline and periodically; diabetics test more often and report changed readings.",
+          "accept": [
+            "Blood sugar",
+            "HbA1c",
+            "BGL"
+          ]
+        },
+        {
+          "short": "Bone density (DXA)",
+          "detail": "Before courses likely to last over 3 months; consider calcium, vitamin D, bone protection.",
+          "accept": [
+            "DEXA scan",
+            "Bone scan",
+            "BMD"
+          ]
+        },
+        {
+          "short": "Infection screening before long term",
+          "detail": "Hepatitis B, TB screening (and others) before prolonged high-dose immunosuppression.",
+          "accept": [
+            "Hep B and TB screen",
+            "Screen for latent infection"
+          ]
+        },
+        {
+          "short": "Electrolytes (potassium)",
+          "detail": "Periodically on long-term or high doses, especially with diuretics; hypokalaemia risk.",
+          "accept": [
+            "Potassium",
+            "UEC",
+            "EUC"
+          ]
+        },
+        {
+          "short": "Eye examination",
+          "detail": "Periodic checks with long-term use for cataracts and raised eye pressure.",
+          "accept": [
+            "Eye check",
+            "Optometrist review",
+            "Eye exam"
+          ]
+        },
+        {
+          "short": "Symptom and disease response",
+          "detail": "Assesses effectiveness and guides dose reduction.",
+          "accept": [
+            "Disease activity",
+            "Treatment response"
+          ]
+        },
+        {
+          "short": "Growth in children",
+          "detail": "Height and growth monitored with prolonged use.",
+          "accept": [
+            "Height monitoring",
+            "Growth checks"
+          ]
+        }
+      ],
+      "explanation": "Long-term prednisolone needs monitoring of BP, glucose, lipids, bone density and eyes, plus infection screening before prolonged high doses.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://lungfoundation.com.au/wp-content/uploads/2025/06/Living-with-pulmonary-fibrosis-corticosteroid-medication-Prednisolone.pdf",
+          "title": "Living with pulmonary fibrosis: Corticosteroid medication (Prednisolone)",
+          "quote": "blood sugar levels, blood pressure, bone density and eye health checks"
+        },
+        {
+          "url": "https://www.racgp.org.au/getattachment/7d5b9d07-97f9-4df1-be24-80451a3e36bf/Osteoporosis-pharmacological-prevention-and-manage.aspx",
+          "title": "Osteoporosis",
+          "quote": "clinicians assess BMD before initiating corticosteroid treatment which is likely to last longer than 3 months"
+        },
+        {
+          "url": "https://arthritisaustralia.com.au/medication-search/prednisolone/",
+          "title": "Prednisolone & Prednisone - Arthritis Australia",
+          "quote": "Blood sugar and cholesterol levels can be increased by corticosteroids, so you may need to have blood tests to check these levels."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "T",
+      "drug": "Corticosteroids (oral prednisolone)",
+      "source_checked": true
+    },
+    {
+      "id": "corticosteroids-oral-prednisolone--athletics-i",
+      "group": "Medicine",
+      "cluster": "Corticosteroids (oral prednisolone)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS I · Interactions: What are the important interactions?",
+      "items": [
+        {
+          "short": "NSAIDs",
+          "detail": "Increased GI ulceration and bleeding risk; co-prescribe PPI if unavoidable.",
+          "accept": [
+            "Ibuprofen",
+            "Anti-inflammatories",
+            "Naproxen"
+          ]
+        },
+        {
+          "short": "Live vaccines",
+          "detail": "Avoid on immunosuppressive doses; delay at least 1 month after stopping high-dose steroids.",
+          "accept": [
+            "MMR",
+            "Varicella vaccine",
+            "Zoster live vaccine"
+          ]
+        },
+        {
+          "short": "CYP3A4 inhibitors",
+          "detail": "Ritonavir, cobicistat, ketoconazole, clarithromycin increase steroid levels and side effects.",
+          "accept": [
+            "HIV protease inhibitors",
+            "Azole antifungals",
+            "Ritonavir"
+          ]
+        },
+        {
+          "short": "Enzyme inducers",
+          "detail": "Rifampicin, phenytoin, carbamazepine, phenobarbital reduce prednisolone levels and effect.",
+          "accept": [
+            "Anticonvulsants",
+            "Rifampicin",
+            "CYP3A4 inducers"
+          ]
+        },
+        {
+          "short": "Anticoagulants (warfarin)",
+          "detail": "INR may change and GI bleeding risk increases; monitor INR closely.",
+          "accept": [
+            "Warfarin",
+            "Blood thinners"
+          ]
+        },
+        {
+          "short": "Diabetes medications",
+          "detail": "Steroids raise glucose; insulin or oral hypoglycaemic doses may need increasing.",
+          "accept": [
+            "Insulin",
+            "Hypoglycaemics",
+            "Metformin"
+          ]
+        },
+        {
+          "short": "Other immunosuppressants",
+          "detail": "Methotrexate, biologics, azathioprine add to infection risk.",
+          "accept": [
+            "Methotrexate",
+            "Biologics",
+            "Immunosuppressants"
+          ]
+        },
+        {
+          "short": "Digoxin",
+          "detail": "Steroid-induced hypokalaemia increases digoxin toxicity risk.",
+          "accept": [
+            "Digitalis"
+          ]
+        },
+        {
+          "short": "Fluoroquinolone antibiotics",
+          "detail": "Ciprofloxacin, moxifloxacin increase tendon rupture risk, especially in elderly.",
+          "accept": [
+            "Ciprofloxacin",
+            "Quinolones"
+          ]
+        },
+        {
+          "short": "Limit alcohol, stop smoking",
+          "detail": "Alcohol increases stomach problems; smoking worsens bone and cardiovascular risk.",
+          "accept": [
+            "Quit smoking",
+            "Reduce alcohol"
+          ]
+        }
+      ],
+      "explanation": "Key interactions: NSAIDs (GI bleeding), live vaccines, warfarin, enzyme inducers/inhibitors, diabetes drugs and potassium-lowering drugs.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/predsolone",
+          "title": "Predsolone",
+          "quote": "antidiabetic agents (oral or insulin), digitalis glycosides, diuretics, drugs which induce hepatic microsomal enzymes, such as barbiturates, phenytoin and rifampicin"
+        },
+        {
+          "url": "https://arthritisaustralia.com.au/wordpress/wp-content/uploads/2017/09/Prednisolone.pdf",
+          "title": "Patient information on prednisolone & prednisone",
+          "quote": "Prednisolone and other corticosteroids should be taken with caution with nonsteroidal anti-inflammatory drugs (NSAIDs)"
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/contents/vaccination-for-special-risk-groups/vaccination-for-people-who-are-immunocompromised/secondary-acquired-immunodeficiency-due-to-medical-therapies",
+          "title": "Secondary (acquired) immunodeficiency due to medical therapies - Australian Immunisation Handbook",
+          "quote": "≥4 weeks after treatment ends"
+        },
+        {
+          "url": "https://australianprescriber.tg.org.au/articles/practical-guidance-for-stopping-glucocorticoids.html",
+          "title": "Practical guidance for stopping glucocorticoids - Australian Prescriber",
+          "quote": "They should be provided with a written plan for periods of mild, moderate and severe illness and be offered a medic alert bracelet."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "I",
+      "drug": "Corticosteroids (oral prednisolone)",
+      "source_checked": true
+    },
+    {
+      "id": "corticosteroids-oral-prednisolone--athletics-c",
+      "group": "Medicine",
+      "cluster": "Corticosteroids (oral prednisolone)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS C · Complications and contraindications: What are the complications and contraindications?",
+      "items": [
+        {
+          "short": "Active untreated systemic infection",
+          "detail": "Uncontrolled or systemic fungal infection is a PI contraindication; steroids worsen and mask infection.",
+          "accept": [
+            "Acute systemic infection",
+            "Untreated infection",
+            "Fungal infection"
+          ]
+        },
+        {
+          "short": "Hypersensitivity to prednisolone",
+          "detail": "Previous allergic reaction to prednisolone, prednisone or excipients.",
+          "accept": [
+            "Allergy",
+            "Previous reaction"
+          ]
+        },
+        {
+          "short": "Active or latent TB, hepatitis B",
+          "detail": "Active TB only with TB treatment; screen latent TB/hep B before long-term high doses.",
+          "accept": [
+            "Past TB",
+            "Hep B",
+            "Chronic infection"
+          ]
+        },
+        {
+          "short": "Peptic ulcer disease",
+          "detail": "Contraindication in some PIs; ulceration and bleeding risk, especially with NSAIDs.",
+          "accept": [
+            "Stomach ulcers",
+            "GI bleeding history"
+          ]
+        },
+        {
+          "short": "Osteoporosis",
+          "detail": "Contraindication in some PIs; accelerates bone loss; consider bone protection.",
+          "accept": [
+            "Low bone density",
+            "Fracture history"
+          ]
+        },
+        {
+          "short": "Psychosis or psychiatric history",
+          "detail": "Psychoses listed in some PIs; risk of depression, psychosis or mania; monitor mood.",
+          "accept": [
+            "Mental illness",
+            "Depression",
+            "Psychosis history"
+          ]
+        },
+        {
+          "short": "Diabetes",
+          "detail": "Worsens glucose control; intensify monitoring and adjust treatment.",
+          "accept": [
+            "Hyperglycaemia",
+            "Diabetes mellitus"
+          ]
+        },
+        {
+          "short": "Hypertension and heart failure",
+          "detail": "Fluid retention and raised BP may worsen these.",
+          "accept": [
+            "High blood pressure",
+            "Heart failure",
+            "CCF"
+          ]
+        },
+        {
+          "short": "Glaucoma or cataracts",
+          "detail": "Steroids raise eye pressure and promote cataract formation.",
+          "accept": [
+            "Eye disease",
+            "Raised eye pressure"
+          ]
+        },
+        {
+          "short": "Epilepsy, liver disease, recent wounds",
+          "detail": "Caution in epilepsy, hepatic impairment and unhealed wounds (delayed healing).",
+          "accept": [
+            "Epilepsy",
+            "Hepatic impairment",
+            "Poor wound healing"
+          ]
+        },
+        {
+          "short": "Pregnancy, breastfeeding, children",
+          "detail": "Weigh benefit vs risk; crosses placenta, small amounts in breast milk; monitor children's growth.",
+          "accept": [
+            "Pregnancy",
+            "Breastfeeding",
+            "Paediatric growth"
+          ]
+        }
+      ],
+      "explanation": "Contraindicated in uncontrolled or systemic fungal infection and hypersensitivity, and avoid live vaccines on high doses; peptic ulcer, osteoporosis, psychosis, diabetes, hypertension and eye disease need caution.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/solone-tablets",
+          "title": "Solone",
+          "quote": "Systemic fungal infections and known hypersensitivity to prednisolone or any of the excipients. Peptic ulcer, osteoporosis, psychoses or severe psychoneuroses."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/panafcortelone",
+          "title": "Panafcortelone",
+          "quote": "Uncontrolled infections; known hypersensitivity to prednisolone or any of the excipients in the tablet."
+        },
+        {
+          "url": "https://lungfoundation.com.au/wp-content/uploads/2025/06/Living-with-pulmonary-fibrosis-corticosteroid-medication-Prednisolone.pdf",
+          "title": "Living with pulmonary fibrosis: Corticosteroid medication (Prednisolone)",
+          "quote": "in particular diabetes, high blood pressure or heart disease, osteoporosis or osteopenia (bone thinning), frequent infections or cancer"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "C",
+      "drug": "Corticosteroids (oral prednisolone)",
+      "source_checked": true
+    },
+    {
+      "id": "corticosteroids-oral-prednisolone--athletics-s",
+      "group": "Medicine",
+      "cluster": "Corticosteroids (oral prednisolone)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS S · Supplementary advice: What supplementary advice do you give the patient?",
+      "items": [
+        {
+          "short": "Never stop abruptly",
+          "detail": "After more than 3–4 weeks of use, taper gradually as directed; adrenal suppression risks adrenal crisis.",
+          "accept": [
+            "Don't stop suddenly",
+            "Wean gradually",
+            "Taper off"
+          ]
+        },
+        {
+          "short": "Doctor gives a reduction plan",
+          "detail": "Taper speed depends on dose, duration and disease; never self-adjust.",
+          "accept": [
+            "Tapering schedule",
+            "Weaning plan"
+          ]
+        },
+        {
+          "short": "Sick day rules",
+          "detail": "Follow written sick-day plan; dose often increased (e.g. doubled) for a few days when unwell, then back to usual.",
+          "accept": [
+            "Double dose when sick",
+            "Stress dosing",
+            "Sick day plan"
+          ]
+        },
+        {
+          "short": "Vomiting means urgent care",
+          "detail": "If unable to keep tablets down, seek urgent care for injectable hydrocortisone.",
+          "accept": [
+            "Can't keep tablets down",
+            "Go to ED if vomiting"
+          ]
+        },
+        {
+          "short": "Carry steroid card/alert bracelet",
+          "detail": "Offered to patients on long-term steroids, with a written sick-day plan, so emergency staff know.",
+          "accept": [
+            "Steroid alert card",
+            "Medical alert bracelet",
+            "MedicAlert"
+          ]
+        },
+        {
+          "short": "Tell health professionals",
+          "detail": "Remind doctors, dentists, pharmacists; especially before surgery, as dose may need increasing.",
+          "accept": [
+            "Inform doctors and dentists",
+            "Tell surgeon"
+          ]
+        },
+        {
+          "short": "Avoid chickenpox/measles exposure",
+          "detail": "Infections can be more serious; seek medical advice promptly if exposed.",
+          "accept": [
+            "Avoid shingles contact",
+            "Seek help if exposed"
+          ]
+        },
+        {
+          "short": "Protect bone health",
+          "detail": "Adequate calcium and vitamin D, weight-bearing exercise; bone medication may be prescribed.",
+          "accept": [
+            "Calcium and vitamin D",
+            "Bone protection",
+            "Weight-bearing exercise"
+          ]
+        }
+      ],
+      "explanation": "The safety essentials: never stop suddenly after more than 3–4 weeks of use, follow a written sick-day plan, carry a medical alert, and get urgent injectable hydrocortisone if vomiting.",
+      "provenance": "vault",
+      "sources": [
+        {
+          "url": "https://australianprescriber.tg.org.au/articles/practical-guidance-for-stopping-glucocorticoids.html",
+          "title": "Practical guidance for stopping glucocorticoids - Australian Prescriber",
+          "quote": "They should be provided with a written plan for periods of mild, moderate and severe illness and be offered a medic alert bracelet."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/documents/48664929-4f54-4861-aa33-a53300febed9?cmiFormat=pdf",
+          "title": "Panafcortelone Consumer Medicine Information (CMI)",
+          "quote": "Remind any doctor, dentist or pharmacist you visit that you are using PANAFCORTE LONE."
+        },
+        {
+          "url": "https://immunisationhandbook.health.gov.au/contents/vaccination-for-special-risk-groups/vaccination-for-people-who-are-immunocompromised/secondary-acquired-immunodeficiency-due-to-medical-therapies",
+          "title": "Secondary (acquired) immunodeficiency due to medical therapies",
+          "quote": "People receiving corticosteroids at a higher dose (≥2 mg/kg/day for children, or ≥20 mg/day for adults, prednisolone-equivalent dosing) or over a longer time (≥14 days)"
+        },
+        {
+          "url": "https://rheumatology.org.au/Portals/2/Prednisolone%20Apr%202024.pdf",
+          "title": "1 Prednisolone/Prednisone April 2024",
+          "quote": "Prednisolone works very quickly. Within a few days you may notice your pain and stiffness is much better"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "S",
+      "drug": "Corticosteroids (oral prednisolone)",
+      "source_checked": true
+    },
+    {
+      "id": "oxycodone-opioid-analgesia--athletics-a",
+      "group": "Medicine",
+      "cluster": "Oxycodone (opioid analgesia)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS A · Action: What does it do, and what is it used for?",
+      "items": [
+        {
+          "short": "Opioid (mu-receptor) agonist",
+          "detail": "Strong full agonist at mu-opioid receptors in the brain and spinal cord.",
+          "accept": [
+            "Strong opioid",
+            "Morphine-like painkiller",
+            "Acts on opioid receptors"
+          ]
+        },
+        {
+          "short": "Reduces pain perception",
+          "detail": "Dampens pain signals and how the brain feels pain. Reduces pain but rarely removes it completely.",
+          "accept": [
+            "Blocks pain signals",
+            "Changes how pain is felt"
+          ]
+        },
+        {
+          "short": "Severe pain when others insufficient",
+          "detail": "E.g. trauma, fracture, surgery, cancer pain. Used only when paracetamol/NSAIDs aren't enough or can't be used.",
+          "accept": [
+            "Severe pain",
+            "Strong pain relief",
+            "Post-operative pain"
+          ]
+        },
+        {
+          "short": "Treats pain, not its cause",
+          "detail": "Symptomatic relief only. The underlying injury or illness still needs managing.",
+          "accept": [
+            "Symptom relief only",
+            "Doesn't fix the problem"
+          ]
+        },
+        {
+          "short": "Targin contains naloxone",
+          "detail": "Naloxone blocks gut opioid receptors to reduce constipation. Little is absorbed into the body.",
+          "accept": [
+            "Oxycodone/naloxone",
+            "Naloxone component reduces constipation"
+          ]
+        }
+      ],
+      "explanation": "Oxycodone is a strong mu-opioid agonist for severe pain when other analgesics fail; it turns down pain perception without treating the cause, IR lasting 4-6 h and CR 12 h.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.healthdirect.gov.au/oxycodone",
+          "title": "Oxycodone - about, side effects, alternatives",
+          "quote": "Oxycodone reduces feelings of pain by interrupting the way nerves signal pain between the brain and the body."
+        },
+        {
+          "url": "https://pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Our-Services/Pharmacy-Health-Facts/Oxycodone-immediate-release.pdf",
+          "title": "Oxycodone (OxyNorm®, Endone®) What is oxycodone?",
+          "quote": "These forms of oxycodone are designed to give up to 6 hours of pain control"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/targin-5-2-5-mg-modified-release-tablets",
+          "title": "Targin Tablets",
+          "quote": "The naloxone in TARGIN tablets will help prevent and treat opioid-induced constipation."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "A",
+      "drug": "Oxycodone (opioid analgesia)",
+      "source_checked": true
+    },
+    {
+      "id": "oxycodone-opioid-analgesia--athletics-t1",
+      "group": "Medicine",
+      "cluster": "Oxycodone (opioid analgesia)",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS T · Timing: When and how often is it taken?",
+      "items": [
+        {
+          "short": "IR: every 4-6 h when needed",
+          "detail": "Only for significant pain, not routinely. Never exceed the prescribed maximum daily doses.",
+          "accept": [
+            "PRN",
+            "As needed",
+            "Breakthrough pain"
+          ]
+        },
+        {
+          "short": "CR: every 12 h, regular times",
+          "detail": "E.g. 8 am and 8 pm, taken on a schedule. Not for as-needed use.",
+          "accept": [
+            "Twice daily",
+            "Regular schedule",
+            "12-hourly"
+          ]
+        },
+        {
+          "short": "Missed dose: don't double",
+          "detail": "Never take two doses to catch up. Ask your pharmacist or doctor what to do.",
+          "accept": [
+            "Never take two doses together",
+            "No double dose"
+          ]
+        }
+      ],
+      "explanation": "IR oxycodone is used as needed every 4-6 h; CR is taken every 12 h at fixed times, never as needed.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/oxynorm-liquid",
+          "title": "OxyNorm Liquid",
+          "quote": "Take OxyNorm liquid every 4 to 6 hours or as directed by your doctor."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/oxycontin-tablets",
+          "title": "OxyContin Tablets",
+          "quote": "OxyContin tablets should be taken at 12-hourly intervals."
+        },
+        {
+          "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Oxycodone/",
+          "title": "Kids Health Info : Oxycodone",
+          "quote": "slow-acting preparations are usually given twice a day, 12 hours apart."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/oxycontin",
+          "title": "OxyContin",
+          "quote": "Do not break, cut, chew, crush or dissolve the tablets."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "T",
+      "drug": "Oxycodone (opioid analgesia)",
+      "source_checked": true
+    },
+    {
+      "id": "oxycodone-opioid-analgesia--athletics-h",
+      "group": "Medicine",
+      "cluster": "Oxycodone (opioid analgesia)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS H · How it's taken: How is it taken?",
+      "items": [
+        {
+          "short": "Swallow CR tablets whole",
+          "detail": "Never crush, chew, break or dissolve. This releases the whole dose at once and can cause fatal overdose.",
+          "accept": [
+            "Don't crush or chew",
+            "Don't split slow-release"
+          ]
+        },
+        {
+          "short": "With a full glass of water",
+          "detail": "One tablet at a time. Don't pre-soak, lick or wet OxyContin tablets before swallowing.",
+          "accept": [
+            "Swallow with water",
+            "Plenty of water"
+          ]
+        },
+        {
+          "short": "Measure liquid accurately",
+          "detail": "Use the oral syringe or measuring cup supplied, never a kitchen spoon. Check mg versus mL.",
+          "accept": [
+            "Use a measuring syringe",
+            "Oral solution dosing"
+          ]
+        },
+        {
+          "short": "With or without food",
+          "detail": "Food may reduce nausea. For CR, take it the same way relative to meals each time.",
+          "accept": [
+            "Food optional",
+            "Take with food if nauseated"
+          ]
+        },
+        {
+          "short": "Use alongside other analgesics",
+          "detail": "Keep taking regular paracetamol and/or an NSAID as advised. This lowers the opioid dose needed.",
+          "accept": [
+            "Multimodal analgesia",
+            "Continue paracetamol"
+          ]
+        }
+      ],
+      "explanation": "Slow-release oxycodone must be swallowed whole, because crushing or chewing it can release a fatal dose.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/oxycontin",
+          "title": "OxyContin",
+          "quote": "Do not break, cut, chew, crush or dissolve the tablets."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/oxycodone-sandoz",
+          "title": "Oxycodone Sandoz",
+          "quote": "If you forget to take your tablets, contact your doctor or pharmacist for advice."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/oxynorm-liquid",
+          "title": "OxyNorm Liquid",
+          "quote": "Measure the dose accurately with a medicine measure."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "H",
+      "drug": "Oxycodone (opioid analgesia)",
+      "source_checked": true
+    },
+    {
+      "id": "oxycodone-opioid-analgesia--athletics-l",
+      "group": "Medicine",
+      "cluster": "Oxycodone (opioid analgesia)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS L · Length of treatment: How long is it taken for, and how soon does it work?",
+      "items": [
+        {
+          "short": "Shortest time possible",
+          "detail": "For acute pain usually only a few days (often ≤3, rarely >7). Uses a small pack size.",
+          "accept": [
+            "Short course",
+            "Few days only"
+          ]
+        },
+        {
+          "short": "IR works within 30-60 min",
+          "detail": "Fast-acting forms relieve pain within about 30 min. CR builds to steady levels over about a day.",
+          "accept": [
+            "Onset 30 minutes",
+            "Works quickly"
+          ]
+        },
+        {
+          "short": "Not for long-term chronic non-cancer pain",
+          "detail": "Limited long-term benefit with increasing harm. Long-term use needs specialist-guided review.",
+          "accept": [
+            "Not a long-term solution",
+            "Avoid for chronic pain"
+          ]
+        }
+      ],
+      "explanation": "Oxycodone for acute pain is a short, few-day course that starts working within about 30-60 min (IR); step down as pain settles and taper rather than stop suddenly after regular use.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/cfe6c68049e4dcf0b464fe3a89b74631/Information+for+patients+given+oxycodone+for+short-term+of+acute+pain+-+consumer+fact+sheet.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-cfe6c68049e4dcf0b464fe3a89b74631-nuTAIUH",
+          "title": "Oxycodone for short-term management of acute pain",
+          "quote": "Do not take oxycodone longer than one week as you may form a habit or become addicted."
+        },
+        {
+          "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Oxycodone/",
+          "title": "Kids Health Info : Oxycodone",
+          "quote": "Fast-acting preparations start to relieve pain within 30 minutes"
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/oxycodone",
+          "title": "Oxycodone - about, side effects, alternatives",
+          "quote": "It is not usually recommended for the treatment of chronic (long-term) pain."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "L",
+      "drug": "Oxycodone (opioid analgesia)",
+      "source_checked": true
+    },
+    {
+      "id": "oxycodone-opioid-analgesia--athletics-e",
+      "group": "Medicine",
+      "cluster": "Oxycodone (opioid analgesia)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS E · Effects: What are the expected effects and side effects, including red flags?",
+      "items": [
+        {
+          "short": "Pain relief",
+          "detail": "Aim is to reduce pain enough to function (sleep, mobilise, physio), not zero pain.",
+          "accept": [
+            "Reduced pain",
+            "Analgesia"
+          ]
+        },
+        {
+          "short": "Constipation",
+          "detail": "Very common and does not wear off. Prevent with laxatives from day one.",
+          "accept": [
+            "Hard stools",
+            "Opioid-induced constipation"
+          ]
+        },
+        {
+          "short": "Nausea and vomiting",
+          "detail": "Common at the start and usually settles in a few days. An antiemetic may help.",
+          "accept": [
+            "Feeling sick",
+            "Nausea"
+          ]
+        },
+        {
+          "short": "Drowsiness and dizziness",
+          "detail": "Worse at the start, with dose increases, or with alcohol. Increases falls risk, especially in the elderly.",
+          "accept": [
+            "Sedation",
+            "Sleepiness",
+            "Falls risk"
+          ]
+        },
+        {
+          "short": "Confusion",
+          "detail": "Particularly in older people or those with kidney impairment.",
+          "accept": [
+            "Delirium",
+            "Muddled thinking"
+          ]
+        },
+        {
+          "short": "Itch, sweating, dry mouth",
+          "detail": "Common, nuisance side effects.",
+          "accept": [
+            "Pruritus",
+            "Itchiness"
+          ]
+        },
+        {
+          "short": "Urinary retention",
+          "detail": "Difficulty passing urine, especially in older men with enlarged prostate.",
+          "accept": [
+            "Trouble passing urine",
+            "Can't wee"
+          ]
+        },
+        {
+          "short": "Tolerance and dependence",
+          "detail": "With regular use, larger doses may be needed. The body adapts, causing withdrawal if stopped.",
+          "accept": [
+            "Addiction risk",
+            "Physical dependence"
+          ]
+        },
+        {
+          "short": "Long-term hormonal effects",
+          "detail": "Low libido, erectile dysfunction, irregular periods and low testosterone. Also opioid-induced hyperalgesia.",
+          "accept": [
+            "Low sex drive",
+            "Hormone changes",
+            "Hyperalgesia"
+          ]
+        },
+        {
+          "short": "RED FLAG: overdose signs",
+          "detail": "Hard to wake, slow or shallow breathing, snoring, pinpoint pupils, blue lips. Call 000 and give naloxone.",
+          "accept": [
+            "Respiratory depression",
+            "Can't be woken",
+            "Slow breathing"
+          ]
+        },
+        {
+          "short": "RED FLAG: allergic reaction",
+          "detail": "Facial or throat swelling, wheeze or widespread rash. Seek emergency help.",
+          "accept": [
+            "Anaphylaxis",
+            "Severe allergy"
+          ]
+        },
+        {
+          "short": "RED FLAG: severe abdominal pain/no bowels",
+          "detail": "Bloating or vomiting with no bowel motion may indicate bowel obstruction. Seek urgent care.",
+          "accept": [
+            "Bowel obstruction",
+            "Ileus"
+          ]
+        }
+      ],
+      "explanation": "Expect pain reduction plus constipation, nausea and drowsiness; slow breathing or being hard to wake is an overdose emergency needing 000 and naloxone.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/endone",
+          "title": "Endone",
+          "quote": "tolerance (except constipation) generally develops with long-term use. In normal doses, the most common side effects of oxycodone are nausea, vomiting, constipation"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/oxycontin",
+          "title": "OxyContin",
+          "quote": "Uncommon: amenorrhoea, erectile dysfunction, hypogonadism."
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/oxycodone",
+          "title": "Oxycodone - about, side effects, alternatives",
+          "quote": "Overdose of opioid medicines can cause you to stop breathing."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "E",
+      "drug": "Oxycodone (opioid analgesia)",
+      "source_checked": true
+    },
+    {
+      "id": "oxycodone-opioid-analgesia--athletics-t2",
+      "group": "Medicine",
+      "cluster": "Oxycodone (opioid analgesia)",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS T · Tests and monitoring: What tests and monitoring are needed?",
+      "items": [
+        {
+          "short": "Sedation and respiratory rate",
+          "detail": "Sedation is the early warning of respiratory depression. Monitored closely in hospital, especially early or after dose increases.",
+          "accept": [
+            "Sedation score",
+            "Breathing rate",
+            "RR"
+          ]
+        },
+        {
+          "short": "Pain and function review",
+          "detail": "Is it achieving the agreed goals (sleep, mobility, activity)? Stop or reduce if not.",
+          "accept": [
+            "Pain scores",
+            "Functional goals"
+          ]
+        },
+        {
+          "short": "Renal and liver function",
+          "detail": "Impairment causes accumulation, so a lower dose and longer interval are needed.",
+          "accept": [
+            "Kidney function",
+            "eGFR",
+            "LFTs"
+          ]
+        },
+        {
+          "short": "Signs of misuse or dependence",
+          "detail": "Early refills, lost scripts, escalating doses, cravings, or use for mood or sleep.",
+          "accept": [
+            "Aberrant behaviour",
+            "Addiction screening"
+          ]
+        },
+        {
+          "short": "Bowel habit",
+          "detail": "Check for constipation regularly and adjust laxatives.",
+          "accept": [
+            "Bowel chart",
+            "Constipation check"
+          ]
+        },
+        {
+          "short": "Real-time prescription monitoring",
+          "detail": "E.g. SafeScript. Prescribers and pharmacists check for multiple sources or high-risk combinations.",
+          "accept": [
+            "RTPM",
+            "SafeScript",
+            "PDMP"
+          ]
+        },
+        {
+          "short": "Mood and falls risk",
+          "detail": "Watch for depression, cognitive change and falls, particularly in the elderly.",
+          "accept": [
+            "Mental health check",
+            "Falls assessment"
+          ]
+        },
+        {
+          "short": "Hormones if long-term",
+          "detail": "Consider testosterone or menstrual review with prolonged use.",
+          "accept": [
+            "Testosterone",
+            "Endocrine review"
+          ]
+        }
+      ],
+      "explanation": "Monitoring centres on benefit versus harm: pain/function goals, sedation and breathing, bowels, and misuse via real-time prescription monitoring.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/standards/clinical-care-standards/opioid-analgesic-stewardship-acute-pain-clinical-care-standard/quality-statements/quality-statement-6-monitoring-and-management-opioid-analgesic-adverse-effects",
+          "title": "Opioid Analgesic Stewardship in Acute Pain Clinical Care Standard",
+          "quote": "Excess sedation is a reliable indicator of respiratory depression (OIVI)."
+        },
+        {
+          "url": "https://cec.health.nsw.gov.au/therapeutics-safety/high-risk/opioid-analgesics",
+          "title": "Opioid analgesics",
+          "quote": "SafeScript NSW (real time prescription monitoring system) is to be utilised to access real-time information"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/endone",
+          "title": "Endone",
+          "quote": "dosage in such patients should be reduced and adjusted according to the clinical situation."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "T",
+      "drug": "Oxycodone (opioid analgesia)",
+      "source_checked": true
+    },
+    {
+      "id": "oxycodone-opioid-analgesia--athletics-i",
+      "group": "Medicine",
+      "cluster": "Oxycodone (opioid analgesia)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS I · Interactions: What are the important interactions?",
+      "items": [
+        {
+          "short": "Alcohol",
+          "detail": "Additive sedation and respiratory depression, which can be fatal. Avoid completely.",
+          "accept": [
+            "Drinking",
+            "Ethanol"
+          ]
+        },
+        {
+          "short": "Benzodiazepines",
+          "detail": "E.g. diazepam, temazepam. Major cause of fatal overdose when combined with opioids.",
+          "accept": [
+            "Benzos",
+            "Sleeping tablets",
+            "Diazepam"
+          ]
+        },
+        {
+          "short": "Gabapentinoids",
+          "detail": "Pregabalin and gabapentin increase sedation and respiratory depression risk.",
+          "accept": [
+            "Pregabalin",
+            "Gabapentin",
+            "Lyrica"
+          ]
+        },
+        {
+          "short": "Other opioids",
+          "detail": "Includes codeine, tramadol and tapentadol. Additive effects and overdose risk.",
+          "accept": [
+            "Codeine",
+            "Tramadol",
+            "Doubling up opioids"
+          ]
+        },
+        {
+          "short": "Other sedatives",
+          "detail": "Sedating antihistamines, antipsychotics, sedating antidepressants and Z-drugs add to CNS depression.",
+          "accept": [
+            "CNS depressants",
+            "Promethazine",
+            "Quetiapine"
+          ]
+        },
+        {
+          "short": "Buprenorphine or naltrexone",
+          "detail": "Block oxycodone's effect and can precipitate withdrawal.",
+          "accept": [
+            "Partial agonists",
+            "Opioid antagonists",
+            "Suboxone"
+          ]
+        },
+        {
+          "short": "CYP3A4 inhibitors",
+          "detail": "Raise oxycodone levels and overdose risk. E.g. clarithromycin, erythromycin, azole antifungals, ritonavir, grapefruit.",
+          "accept": [
+            "Clarithromycin",
+            "Ketoconazole",
+            "Grapefruit juice"
+          ]
+        },
+        {
+          "short": "CYP3A4 inducers",
+          "detail": "Lower levels, so less pain relief or withdrawal; levels rise if inducer stopped. E.g. rifampicin, carbamazepine, phenytoin, St John's wort.",
+          "accept": [
+            "Rifampicin",
+            "Carbamazepine",
+            "St John's wort"
+          ]
+        },
+        {
+          "short": "Cannabis and illicit drugs",
+          "detail": "Additive sedation and overdose risk.",
+          "accept": [
+            "Recreational drugs",
+            "Marijuana"
+          ]
+        },
+        {
+          "short": "Anticholinergics",
+          "detail": "Worsen constipation and urinary retention, e.g. tricyclics, oxybutynin.",
+          "accept": [
+            "Amitriptyline",
+            "Oxybutynin"
+          ]
+        }
+      ],
+      "explanation": "The deadly interactions are other CNS depressants (alcohol, benzodiazepines, gabapentinoids, other opioids); CYP3A4 inhibitors like clarithromycin also raise oxycodone levels.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/oxycodone-sandoz",
+          "title": "Oxycodone Sandoz",
+          "quote": "Concomitant use of opioids with benzodiazepines, gabapentinoids, antihistamines, tricyclic antidepressants, antipsychotics, cannabis or other central nervous system (CNS) depressants"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/oxycontin",
+          "title": "OxyContin",
+          "quote": "CYP3A4 inducers, such as rifampin, carbamazepine, phenytoin and St. John's wort, may induce the metabolism of oxycodone"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/oxycodone-bnm",
+          "title": "Oxycodone BNM",
+          "quote": "Oxycodone should not be given to patients taking non-selective MAOIs or within 14 days of stopping such treatment."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "I",
+      "drug": "Oxycodone (opioid analgesia)",
+      "source_checked": true
+    },
+    {
+      "id": "oxycodone-opioid-analgesia--athletics-c",
+      "group": "Medicine",
+      "cluster": "Oxycodone (opioid analgesia)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS C · Complications and contraindications: What are the complications and contraindications?",
+      "items": [
+        {
+          "short": "Respiratory depression",
+          "detail": "Contraindicated in respiratory depression, severe respiratory disease or acute asthma.",
+          "accept": [
+            "Breathing problems",
+            "Hypoventilation",
+            "Acute asthma"
+          ]
+        },
+        {
+          "short": "Paralytic ileus/bowel obstruction",
+          "detail": "Opioids further slow gut motility; stop immediately if ileus suspected.",
+          "accept": [
+            "Ileus",
+            "Gut obstruction",
+            "Surgical abdomen"
+          ]
+        },
+        {
+          "short": "Opioid hypersensitivity",
+          "detail": "True allergy, not just nausea or itch.",
+          "accept": [
+            "Allergy",
+            "Anaphylaxis to opioids"
+          ]
+        },
+        {
+          "short": "Non-selective MAOI within 14 days",
+          "detail": "Risk of serious interaction; caution with selective MAOIs.",
+          "accept": [
+            "Recent MAOI",
+            "Phenelzine/tranylcypromine"
+          ]
+        },
+        {
+          "short": "Head injury/raised intracranial pressure",
+          "detail": "Sedation and CO2 retention worsen intracranial pressure and mask neurological signs.",
+          "accept": [
+            "Raised ICP",
+            "Head trauma"
+          ]
+        },
+        {
+          "short": "Severe hepatic impairment",
+          "detail": "Accumulation and toxicity risk. Targin (oxycodone/naloxone) contraindicated in moderate-severe impairment.",
+          "accept": [
+            "Liver failure",
+            "Hepatic impairment"
+          ]
+        },
+        {
+          "short": "Renal impairment",
+          "detail": "Start at 1/3–1/2 dose because of accumulation; contraindicated if CrCl <10 mL/min.",
+          "accept": [
+            "Kidney disease",
+            "Low eGFR"
+          ]
+        },
+        {
+          "short": "COPD and sleep apnoea: caution",
+          "detail": "Higher risk of respiratory depression, especially during sleep.",
+          "accept": [
+            "OSA",
+            "Lung disease"
+          ]
+        },
+        {
+          "short": "Elderly or frail: caution",
+          "detail": "Start low and go slow because of falls, confusion and constipation.",
+          "accept": [
+            "Older patients",
+            "Start low go slow"
+          ]
+        },
+        {
+          "short": "Substance use or mental health history",
+          "detail": "Higher risk of misuse, dependence and overdose.",
+          "accept": [
+            "Addiction history",
+            "Mental illness"
+          ]
+        },
+        {
+          "short": "Pregnancy and breastfeeding: caution",
+          "detail": "Regular use risks neonatal opioid withdrawal. In breastfeeding, watch baby for drowsiness and poor feeding.",
+          "accept": [
+            "Neonatal abstinence syndrome",
+            "Lactation"
+          ]
+        },
+        {
+          "short": "Other cautions",
+          "detail": "Hypothyroidism, adrenal insufficiency, prostatic hypertrophy, biliary disease, pancreatitis, hypotension, myasthenia gravis.",
+          "accept": [
+            "BPH",
+            "Addison's",
+            "Hypothyroid"
+          ]
+        }
+      ],
+      "explanation": "Avoid oxycodone in respiratory depression, ileus, raised ICP, severe liver or kidney disease or recent non-selective MAOIs; use with caution in the elderly, OSA/COPD and addiction history.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/oxycodone-wockhardt",
+          "title": "Oxycodone Wockhardt",
+          "quote": "Paralytic ileus, suspected surgical abdomen. Severe renal impairment (creatinine clearance < 10 mL/min). Moderate to severe hepatic impairment"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/endone",
+          "title": "Endone",
+          "quote": "Oxycodone should be used with extreme caution in patients with head injuries and raised intracranial pressure"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/arx-oxycodonenaloxone-tablets",
+          "title": "ARX-Oxycodone/Naloxone Tablets",
+          "quote": "In patients with moderate and severe hepatic impairment ARX-Oxycodone/Naloxone tablets is contraindicated"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "C",
+      "drug": "Oxycodone (opioid analgesia)",
+      "source_checked": true
+    },
+    {
+      "id": "oxycodone-opioid-analgesia--athletics-s",
+      "group": "Medicine",
+      "cluster": "Oxycodone (opioid analgesia)",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS S · Supplementary advice: What supplementary advice do you give the patient?",
+      "items": [
+        {
+          "short": "Don't stop suddenly after regular use",
+          "detail": "After more than about 1-2 weeks of regular use, taper as directed to avoid withdrawal.",
+          "accept": [
+            "Taper",
+            "Gradual reduction",
+            "Avoid abrupt cessation"
+          ]
+        },
+        {
+          "short": "Take exactly as prescribed",
+          "detail": "Never take extra or earlier doses, even if pain persists. Contact the doctor instead.",
+          "accept": [
+            "Don't exceed the dose",
+            "Stick to the prescribed dose"
+          ]
+        },
+        {
+          "short": "Take-home naloxone",
+          "detail": "Free without prescription in pharmacies (Take Home Naloxone program). Family should know how to use it.",
+          "accept": [
+            "Nyxoid",
+            "Naloxone nasal spray",
+            "Overdose reversal"
+          ]
+        },
+        {
+          "short": "Store securely",
+          "detail": "Lock away, out of reach of children and visitors. Even one tablet can kill a child.",
+          "accept": [
+            "Locked cupboard",
+            "Away from children"
+          ]
+        },
+        {
+          "short": "No driving when affected",
+          "detail": "Avoid when starting, after dose changes, or if drowsy. Driving impaired is illegal and dangerous.",
+          "accept": [
+            "Don't drive",
+            "No machinery"
+          ]
+        },
+        {
+          "short": "Start laxatives early",
+          "detail": "E.g. stimulant plus softener such as senna/docusate, or macrogol. Also fluids, fibre and activity.",
+          "accept": [
+            "Prevent constipation",
+            "Movicol",
+            "Coloxyl with senna"
+          ]
+        },
+        {
+          "short": "Tell all health professionals",
+          "detail": "Including dentist and pharmacist, before new medicines or OTC sleep or cold products.",
+          "accept": [
+            "Inform doctors",
+            "Check before new meds"
+          ]
+        },
+        {
+          "short": "Seek help if craving or overusing",
+          "detail": "Talk to the GP early about dependence. Support is available.",
+          "accept": [
+            "Addiction support",
+            "Concerned about dependence"
+          ]
+        }
+      ],
+      "explanation": "Every patient going home on oxycodone needs laxatives, a naloxone offer, no alcohol or driving when affected, secure storage, no sharing, and a plan to return leftovers.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.nsw.gov.au/aod/programs/Pages/naloxone.aspx",
+          "title": "Drug and alcohol program - Take home naloxone program",
+          "quote": "Community pharmacies across Australia can supply PBS subsidised naloxone for free and without a prescription."
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/medicines/oxycodone",
+          "title": "Oxycodone - about, side effects, alternatives",
+          "quote": "Don't keep unused oxycodone 'just in case', as this can lead to dangerous or inappropriate use. Keep oxycodone out of reach of children and pets."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/oxyndone",
+          "title": "Oxyndone",
+          "quote": "Do not drive or operate machinery until you know how OXYNDONE affects you. Drinking alcohol · Do not drink alcohol while you are taking this medicine."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/oxycontin",
+          "title": "OxyContin",
+          "quote": "Do not break, cut, chew, crush or dissolve the tablets."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "S",
+      "drug": "Oxycodone (opioid analgesia)",
+      "source_checked": true
+    },
+    {
+      "id": "furosemide--athletics-a",
+      "group": "Medicine",
+      "cluster": "Furosemide",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS A · Action: What does it do, and what is it used for?",
+      "items": [
+        {
+          "short": "Loop diuretic",
+          "detail": "Potent, fast-acting 'fluid tablet'; produces a large, short-lived diuresis.",
+          "accept": [
+            "Fluid tablet",
+            "Water tablet",
+            "High-ceiling diuretic"
+          ]
+        },
+        {
+          "short": "Blocks Na-K-2Cl cotransporter",
+          "detail": "Inhibits NKCC2 in the thick ascending limb of the loop of Henle.",
+          "accept": [
+            "Inhibits NKCC2",
+            "Blocks sodium-potassium-chloride pump in loop of Henle"
+          ]
+        },
+        {
+          "short": "Increases salt and water excretion",
+          "detail": "Sodium and chloride stay in the urine and draw water with them, so urine output rises.",
+          "accept": [
+            "Kidneys pass more salt and water",
+            "Increases urine output"
+          ]
+        },
+        {
+          "short": "Treats fluid overload in heart failure",
+          "detail": "Relieves breathlessness, ankle swelling and lung congestion. Improves symptoms but does not improve survival.",
+          "accept": [
+            "Heart failure congestion",
+            "Relieves breathlessness and swelling"
+          ]
+        },
+        {
+          "short": "Oedema from kidney or liver disease",
+          "detail": "Used for nephrotic syndrome, CKD fluid overload, and cirrhotic ascites (usually with spironolactone).",
+          "accept": [
+            "Renal or hepatic oedema",
+            "Ascites"
+          ]
+        }
+      ],
+      "explanation": "Furosemide blocks Na-K-2Cl reabsorption in the loop of Henle, causing a powerful diuresis that relieves congestion and wastes potassium.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.healthdirect.gov.au/medicines/brand/amt,1159771000168108/furosemide-noumed",
+          "title": "Furosemide (Noumed)",
+          "quote": "Treatment of oedema associated with congestive heart failure, cirrhosis of the liver and renal disease, including the nephrotic syndrome."
+        },
+        {
+          "url": "https://www.healthdirect.gov.au/medicines/brand/amt,1637931000168101/furosemide-aft",
+          "title": "Furosemide (AFT)",
+          "quote": "also indicated as adjunctive therapy in acute pulmonary oedema and cerebral oedema where intense and rapid onset of diuresis is desired"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0033/961467/heart-failure-guidelines-2018.pdf",
+          "title": "National Heart Foundation of Australia and Cardiac Society of Australia and New Zealand: Guidelines for Heart Failure 2018",
+          "quote": "they act by reducing sodium reabsorption in the ascending limb of the loop of Henle and result in increased sodium and water excretion"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "A",
+      "drug": "Furosemide",
+      "source_checked": true
+    },
+    {
+      "id": "furosemide--athletics-t1",
+      "group": "Medicine",
+      "cluster": "Furosemide",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS T · Timing: When and how often is it taken?",
+      "items": [
+        {
+          "short": "In the morning",
+          "detail": "Prevents getting up at night to pass urine.",
+          "accept": [
+            "Take it first thing",
+            "Morning dose"
+          ]
+        },
+        {
+          "short": "Second dose by early afternoon",
+          "detail": "If taken twice daily, suggested times are 8 am and around 2 pm, not in the evening.",
+          "accept": [
+            "Not after mid-afternoon",
+            "Avoid evening doses"
+          ]
+        },
+        {
+          "short": "Missed dose: take if early in day",
+          "detail": "If you remember late afternoon or evening, skip that dose. Never take a double dose.",
+          "accept": [
+            "Don't double up",
+            "Skip if late in the day"
+          ]
+        }
+      ],
+      "explanation": "Take furosemide in the morning, with any second dose around 2 pm, because it works within an hour and lasts 6–8 hours.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/noumed-furosemide",
+          "title": "Noumed Furosemide",
+          "quote": "If given twice daily, 8 am and 2 pm are the suggested times to take Noumed Furosemide."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/noumed-furosemide",
+          "title": "Noumed Furosemide",
+          "quote": "The onset of diuresis following oral administration is within 1 hour. The peak effect occurs within the first or second hour. The duration of diuretic effect is 6 to 8 hours."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/furosemide-aft",
+          "title": "Furosemide-AFT",
+          "quote": "a maximum injection rate of 4 mg/minute should be used to minimise the risk of ototoxicity"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0011/958466/ACI-Flexible-Diuretic-Regimen-CPG.pdf",
+          "title": "CLINICAL PRACTICE GUIDE Flexible diuretic regimen Cardiac Network AUGUST 2024",
+          "quote": "increase the furosemide dose by 40 mg daily, if their weight increases over 2 kg in two days"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "T",
+      "drug": "Furosemide",
+      "source_checked": true
+    },
+    {
+      "id": "furosemide--athletics-h",
+      "group": "Medicine",
+      "cluster": "Furosemide",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS H · How it's taken: How is it taken?",
+      "items": [
+        {
+          "short": "Swallow with a glass of water",
+          "detail": "Tablets are taken by mouth. An oral solution is available; measure it with the supplied syringe or cup.",
+          "accept": [
+            "Take orally with water",
+            "By mouth"
+          ]
+        },
+        {
+          "short": "Exact dose as prescribed",
+          "detail": "Usual oral dose is 20–80 mg, up to 400 mg daily. Do not change the dose yourself unless following an action plan.",
+          "accept": [
+            "Take as directed",
+            "Stick to prescribed dose"
+          ]
+        },
+        {
+          "short": "Preferably on an empty stomach",
+          "detail": "Food can interfere with absorption; e.g. 1 hour before or 2 hours after meals. Be consistent each day.",
+          "accept": [
+            "Before food",
+            "Empty stomach",
+            "Take the same way each day"
+          ]
+        },
+        {
+          "short": "Flexible dosing per action plan",
+          "detail": "In heart failure, a written plan may advise an extra dose if weight rises more than 2 kg in 2 days.",
+          "accept": [
+            "Weight-based dose adjustment",
+            "Heart failure action plan dosing"
+          ]
+        },
+        {
+          "short": "IV injection in hospital",
+          "detail": "For acute pulmonary oedema or when oral absorption is impaired; give slowly (max 4 mg/min) to avoid ototoxicity.",
+          "accept": [
+            "Injection in hospital",
+            "Intravenous"
+          ]
+        }
+      ],
+      "explanation": "Swallow furosemide at the prescribed dose, preferably on an empty stomach and the same way each day; take a missed dose only if it is still early in the day, and never double up.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/noumed-furosemide",
+          "title": "Noumed Furosemide",
+          "quote": "Swallow the tablets with water on an empty stomach. Food can interfere with how furosemide is absorbed."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/furosemide-aft",
+          "title": "Furosemide-AFT",
+          "quote": "a maximum injection rate of 4 mg/minute should be used to minimise the risk of ototoxicity"
+        },
+        {
+          "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0011/958466/ACI-Flexible-Diuretic-Regimen-CPG.pdf",
+          "title": "CLINICAL PRACTICE GUIDE Flexible diuretic regimen Cardiac Network AUGUST 2024",
+          "quote": "increase the furosemide dose by 40 mg daily, if their weight increases over 2 kg in two days"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "H",
+      "drug": "Furosemide",
+      "source_checked": true
+    },
+    {
+      "id": "furosemide--athletics-l",
+      "group": "Medicine",
+      "cluster": "Furosemide",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS L · Length of treatment: How long is it taken for, and how soon does it work?",
+      "items": [
+        {
+          "short": "Works within 1 hour",
+          "detail": "Urine output rises within an hour of a tablet, peaks at 1–2 hours and lasts 6–8 hours.",
+          "accept": [
+            "Starts working quickly",
+            "Onset within an hour",
+            "Works the same day"
+          ]
+        },
+        {
+          "short": "Often long term",
+          "detail": "In chronic heart failure, CKD or cirrhosis it is usually ongoing to keep fluid off.",
+          "accept": [
+            "Ongoing",
+            "Indefinitely",
+            "Lifelong in heart failure"
+          ]
+        },
+        {
+          "short": "Short course for acute oedema",
+          "detail": "May be used only until the fluid clears, then stopped or reduced.",
+          "accept": [
+            "Temporary",
+            "Until swelling resolves"
+          ]
+        }
+      ],
+      "explanation": "Furosemide works within an hour and is often continued long term in heart failure; don't stop it without advice, though the dose is regularly adjusted and paused on sick days.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/noumed-furosemide",
+          "title": "Noumed Furosemide",
+          "quote": "The onset of diuresis following oral administration is within 1 hour."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/documents/87c05df8-f09a-4cca-b0b4-b1da00bc2338?cmiFormat=pdf",
+          "title": "FRUSEMIX-M Consumer Medicine Information (CMI) summary",
+          "quote": "Do not stop taking FRUSEMIX-M or lower the dose, without first checking with your doctor."
+        },
+        {
+          "url": "https://australianprescriber.tg.org.au/articles/medication-management-on-sick-days.html",
+          "title": "Medication management on sick days - Australian Prescriber",
+          "quote": "Some drugs may need to be temporarily suspended, such as metformin, diuretics and sodium-glucose co-transporter 2 inhibitors"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "L",
+      "drug": "Furosemide",
+      "source_checked": true
+    },
+    {
+      "id": "furosemide--athletics-e",
+      "group": "Medicine",
+      "cluster": "Furosemide",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS E · Effects: What are the expected effects and side effects, including red flags?",
+      "items": [
+        {
+          "short": "Passing a lot more urine",
+          "detail": "Expected within an hour of a dose, lasting about 6 hours. May cause urgency or worsen incontinence.",
+          "accept": [
+            "Frequent urination",
+            "Increased urine output",
+            "Urgency"
+          ]
+        },
+        {
+          "short": "Less swelling and breathlessness",
+          "detail": "Expected benefit, with weight falling as fluid is lost.",
+          "accept": [
+            "Reduced oedema",
+            "Weight loss from fluid"
+          ]
+        },
+        {
+          "short": "Dizziness on standing",
+          "detail": "Postural hypotension, especially in the elderly or with other BP drugs. Raises falls risk.",
+          "accept": [
+            "Postural hypotension",
+            "Lightheadedness",
+            "Low blood pressure"
+          ]
+        },
+        {
+          "short": "Dehydration",
+          "detail": "Thirst, dry mouth, reduced urine output. Can lead to acute kidney injury.",
+          "accept": [
+            "Thirst",
+            "Dry mouth",
+            "Volume depletion"
+          ]
+        },
+        {
+          "short": "Low potassium",
+          "detail": "Causes muscle cramps, weakness and palpitations. Arrhythmia risk, especially with digoxin.",
+          "accept": [
+            "Hypokalaemia",
+            "Cramps"
+          ]
+        },
+        {
+          "short": "Low sodium or magnesium",
+          "detail": "Low sodium causes confusion, headache and nausea, especially in elderly patients. Low magnesium causes cramps and arrhythmias.",
+          "accept": [
+            "Hyponatraemia",
+            "Hypomagnesaemia",
+            "Confusion"
+          ]
+        },
+        {
+          "short": "Ringing ears or hearing loss",
+          "detail": "Ototoxicity with high doses, rapid IV use, renal impairment or aminoglycosides. Report immediately.",
+          "accept": [
+            "Tinnitus",
+            "Ototoxicity",
+            "Deafness"
+          ]
+        },
+        {
+          "short": "Seek help: fainting, palpitations, confusion",
+          "detail": "Signs of severe dehydration or electrolyte disturbance. Seek urgent review.",
+          "accept": [
+            "Collapse",
+            "Irregular heartbeat",
+            "Severe weakness"
+          ]
+        },
+        {
+          "short": "Seek help: little urine, severe rash, abdominal pain",
+          "detail": "Little or no urine suggests AKI. Blistering rash suggests SJS/TEN. Severe upper abdominal pain suggests pancreatitis.",
+          "accept": [
+            "Reduced urine output",
+            "Blistering skin",
+            "Severe stomach pain"
+          ]
+        },
+        {
+          "short": "Gout flare",
+          "detail": "Raises uric acid, so may trigger a painful, swollen joint.",
+          "accept": [
+            "Hyperuricaemia",
+            "Gout attack"
+          ]
+        },
+        {
+          "short": "Raised blood glucose",
+          "detail": "May worsen diabetes control.",
+          "accept": [
+            "Hyperglycaemia",
+            "High blood sugar"
+          ]
+        },
+        {
+          "short": "Sun sensitivity and rash",
+          "detail": "Photosensitivity can occur. Rarely, a severe blistering skin reaction develops.",
+          "accept": [
+            "Photosensitivity",
+            "Skin rash"
+          ]
+        }
+      ],
+      "explanation": "Expect much more urine and less swelling, but watch for dizziness, dehydration, low potassium and sodium, gout and hearing changes, and seek help for fainting, palpitations, confusion or little urine.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/uremide",
+          "title": "Uremide",
+          "quote": "The onset of diuresis following oral administration is within 1 hour. The peak effect occurs within the first or second hour. The duration of diuretic effect is 6 to 8 hours."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/furosemide-baxter",
+          "title": "Furosemide-Baxter",
+          "quote": "Heart-related: Irregular or fast heart beat Ear-related: Deafness or ringing in the ears Skin-related: Flaking or peeling of skin Increased sensitivity to sunlight"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/furosemide-wgr",
+          "title": "Furosemide-WGR",
+          "quote": "Hypomagnesaemia and, in rare cases, tetany or cardiac arrhythmias have been observed as a consequence of increased renal magnesium loss."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "E",
+      "drug": "Furosemide",
+      "source_checked": true
+    },
+    {
+      "id": "furosemide--athletics-t2",
+      "group": "Medicine",
+      "cluster": "Furosemide",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS T · Tests and monitoring: What tests and monitoring are needed?",
+      "items": [
+        {
+          "short": "Electrolytes: potassium, sodium, magnesium",
+          "detail": "Baseline, then within 1–2 weeks of starting (within 2–3 days after a dose increase), then periodically.",
+          "accept": [
+            "UEC",
+            "EUC",
+            "Electrolytes"
+          ]
+        },
+        {
+          "short": "Kidney function",
+          "detail": "Creatinine and eGFR at the same intervals as electrolytes; watch for AKI from over-diuresis.",
+          "accept": [
+            "Renal function",
+            "Creatinine",
+            "eGFR"
+          ]
+        },
+        {
+          "short": "Daily weights",
+          "detail": "Weigh at the same time each morning, after the toilet and before breakfast. Report a gain over 2 kg in 2 days, or rapid loss.",
+          "accept": [
+            "Weigh every morning",
+            "Daily weight diary"
+          ]
+        },
+        {
+          "short": "Dose reviewed regularly",
+          "detail": "Adjusted to weight, symptoms, kidney function and electrolytes; doses are often reduced once the patient is 'dry'.",
+          "accept": [
+            "Dose titrated",
+            "Regular review"
+          ]
+        },
+        {
+          "short": "Blood pressure incl. standing",
+          "detail": "Detects postural hypotension and over-diuresis.",
+          "accept": [
+            "Lying and standing BP",
+            "Postural BP"
+          ]
+        },
+        {
+          "short": "Fluid status and symptoms",
+          "detail": "Check oedema, breathlessness, JVP and signs of dehydration at reviews.",
+          "accept": [
+            "Clinical fluid assessment",
+            "Volume status"
+          ]
+        },
+        {
+          "short": "Digoxin or lithium levels if co-prescribed",
+          "detail": "Hypokalaemia increases digoxin toxicity; furosemide can raise lithium levels.",
+          "accept": [
+            "Drug levels",
+            "Digoxin level",
+            "Lithium level"
+          ]
+        },
+        {
+          "short": "Blood glucose in diabetes",
+          "detail": "Furosemide may raise glucose levels.",
+          "accept": [
+            "BSL",
+            "HbA1c"
+          ]
+        }
+      ],
+      "explanation": "Monitor daily weights, electrolytes and kidney function (at baseline, soon after starting or a dose change, then regularly) and postural blood pressure.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.heartfoundation.org.au/for-professionals/heart-failure-resources-for-patients",
+          "title": "Heart failure resources for patients",
+          "quote": "if they put weight on quickly (more than 2kg in two days), they should speak to their doctor, nurse or health worker"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/uremide",
+          "title": "Uremide",
+          "quote": "All patients receiving furosemide therapy should be observed for signs of fluid or electrolyte imbalance; namely hyponatraemia, hypochloraemic alkalosis and hypokalaemia."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/uremide-20",
+          "title": "Uremide 20",
+          "quote": "it is recommended that lithium levels are carefully monitored in patients receiving this combination."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/noumed-furosemide",
+          "title": "Noumed Furosemide",
+          "quote": "The onset of diuresis following oral administration is within 1 hour."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "T",
+      "drug": "Furosemide",
+      "source_checked": true
+    },
+    {
+      "id": "furosemide--athletics-i",
+      "group": "Medicine",
+      "cluster": "Furosemide",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS I · Interactions: What are the important interactions?",
+      "items": [
+        {
+          "short": "NSAIDs",
+          "detail": "Reduce the diuretic effect and cause AKI. 'Triple whammy' with an ACE inhibitor or ARB. Includes OTC ibuprofen.",
+          "accept": [
+            "Anti-inflammatories",
+            "Ibuprofen",
+            "Triple whammy"
+          ]
+        },
+        {
+          "short": "ACE inhibitors or ARBs",
+          "detail": "Additive hypotension, especially first-dose, and AKI risk when volume depleted.",
+          "accept": [
+            "Ramipril",
+            "Perindopril",
+            "Candesartan"
+          ]
+        },
+        {
+          "short": "Lithium",
+          "detail": "Reduced lithium clearance leads to toxicity; avoid the combination or monitor levels closely.",
+          "accept": [
+            "Lithium toxicity"
+          ]
+        },
+        {
+          "short": "Digoxin",
+          "detail": "Hypokalaemia and hypomagnesaemia increase digoxin toxicity and arrhythmias.",
+          "accept": [
+            "Digoxin toxicity"
+          ]
+        },
+        {
+          "short": "Aminoglycosides and ototoxic drugs",
+          "detail": "Gentamicin, certain cephalosporins and cisplatin add to ototoxicity and nephrotoxicity, especially in renal impairment.",
+          "accept": [
+            "Gentamicin",
+            "Ototoxic drugs",
+            "Cisplatin"
+          ]
+        },
+        {
+          "short": "QT-prolonging drugs",
+          "detail": "Sotalol, amiodarone and some antipsychotics: hypokalaemia increases the torsades risk.",
+          "accept": [
+            "Sotalol",
+            "Torsades risk"
+          ]
+        },
+        {
+          "short": "Other blood-pressure-lowering drugs",
+          "detail": "Additive hypotension and falls; includes alpha-blockers, nitrates and SGLT2 inhibitors (volume depletion).",
+          "accept": [
+            "Antihypertensives",
+            "Additive hypotension"
+          ]
+        },
+        {
+          "short": "Other potassium-lowering drugs",
+          "detail": "Thiazides, corticosteroids, high-dose salbutamol and laxatives. Metolazone causes profound diuresis.",
+          "accept": [
+            "Thiazides",
+            "Corticosteroids",
+            "Metolazone"
+          ]
+        },
+        {
+          "short": "Alcohol",
+          "detail": "Additive hypotension, dizziness and dehydration.",
+          "accept": [
+            "Drinking alcohol"
+          ]
+        },
+        {
+          "short": "Diabetes medicines",
+          "detail": "Glucose may rise, so doses may need adjusting.",
+          "accept": [
+            "Antidiabetics",
+            "Insulin",
+            "Metformin"
+          ]
+        }
+      ],
+      "explanation": "Watch NSAIDs (the triple whammy with an ACE inhibitor or ARB), lithium, digoxin (via hypokalaemia), ototoxic drugs and anything else that lowers BP or potassium.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/furosemide-aft",
+          "title": "Furosemide-AFT",
+          "quote": "Furosemide-AFT should not be used concomitantly with etacrynic acid or cisplatin because of the possibility of ototoxicity."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/furosemide-wgr",
+          "title": "Furosemide-WGR",
+          "quote": "In patients with dehydration or pre-existing hypovolaemia, non-steroidal anti-inflammatory drugs may cause acute renal failure."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/uremide-20",
+          "title": "Uremide 20",
+          "quote": "Furosemide decreases the excretion of lithium salts and may cause increased serum lithium levels, resulting in increased risk of lithium toxicity"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "I",
+      "drug": "Furosemide",
+      "source_checked": true
+    },
+    {
+      "id": "furosemide--athletics-c",
+      "group": "Medicine",
+      "cluster": "Furosemide",
+      "kind": "medication",
+      "yield": "high",
+      "question": "ATHLETICS C · Complications and contraindications: What are the complications and contraindications?",
+      "items": [
+        {
+          "short": "Anuria",
+          "detail": "Complete renal shutdown or no urine output; it will not work and adds toxicity.",
+          "accept": [
+            "No urine output",
+            "Anuric renal failure"
+          ]
+        },
+        {
+          "short": "Severe dehydration, hypovolaemia or hypotension",
+          "detail": "Contraindicated until fluid balance and blood pressure are restored; worsens shock and kidney injury.",
+          "accept": [
+            "Hypovolaemia",
+            "Volume depletion",
+            "Low blood pressure"
+          ]
+        },
+        {
+          "short": "Severe hypokalaemia or hyponatraemia",
+          "detail": "Correct before starting or continuing.",
+          "accept": [
+            "Severe electrolyte depletion",
+            "Uncorrected low potassium or sodium"
+          ]
+        },
+        {
+          "short": "Furosemide or sulfonamide allergy",
+          "detail": "PI contraindication: possible cross-sensitivity with sulfonamide antibiotics or sulfonylureas; take an allergy history.",
+          "accept": [
+            "Allergy to furosemide",
+            "Sulfa allergy",
+            "Hypersensitivity"
+          ]
+        },
+        {
+          "short": "Hepatic encephalopathy",
+          "detail": "Hepatic coma or precoma: electrolyte shifts can precipitate encephalopathy.",
+          "accept": [
+            "Hepatic coma",
+            "Precoma"
+          ]
+        },
+        {
+          "short": "Complication: acute kidney injury",
+          "detail": "From over-diuresis, especially with NSAIDs, ACE inhibitors or ARBs, or acute illness.",
+          "accept": [
+            "AKI",
+            "Pre-renal failure"
+          ]
+        },
+        {
+          "short": "Complication: arrhythmia from hypokalaemia",
+          "detail": "Hypokalaemia and hypomagnesaemia can trigger serious arrhythmias.",
+          "accept": [
+            "Arrhythmia",
+            "Palpitations"
+          ]
+        },
+        {
+          "short": "Renal impairment",
+          "detail": "Higher doses are needed; there is greater ototoxicity risk and kidney function needs monitoring.",
+          "accept": [
+            "CKD",
+            "Kidney disease"
+          ]
+        },
+        {
+          "short": "Urinary retention or prostatic enlargement",
+          "detail": "Rapid diuresis may cause acute urinary retention with overflow; urinary outflow must be secured.",
+          "accept": [
+            "BPH",
+            "Bladder outflow obstruction"
+          ]
+        },
+        {
+          "short": "Pregnancy and breastfeeding",
+          "detail": "PI contraindication; in pregnancy only if compelling reasons. Passes into breast milk and inhibits lactation.",
+          "accept": [
+            "Pregnant",
+            "Lactation"
+          ]
+        },
+        {
+          "short": "Elderly or falls risk",
+          "detail": "More prone to hypotension, falls, hyponatraemia and incontinence.",
+          "accept": [
+            "Older patients",
+            "Frailty"
+          ]
+        },
+        {
+          "short": "Gout or diabetes",
+          "detail": "May precipitate gout and worsen glucose control.",
+          "accept": [
+            "Hyperuricaemia",
+            "Diabetes mellitus"
+          ]
+        }
+      ],
+      "explanation": "Avoid furosemide in anuria, severe dehydration or hypotension, severe electrolyte depletion, hepatic coma, sulfonamide allergy, pregnancy and breastfeeding; take care in the elderly and in prostatic enlargement, gout and diabetes.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/uremide",
+          "title": "Uremide",
+          "quote": "Severe hypokalaemia (see Section 4.8 Adverse Effects (Undesirable Effects)), hyponatraemia, hypovolaemia, dehydration or hypotension must be regarded as contraindications"
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/urex-m-tablets",
+          "title": "Urex Forte",
+          "quote": "Patients allergic to sulfonamides (e.g. sulfonamide antibiotics or sulfonylureas) may show cross sensitivity to Urex."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/furosemide-aft",
+          "title": "Furosemide-AFT",
+          "quote": "Furosemide (frusemide) passes into the breast milk and inhibits lactation. Women must not breast feed if being treated with furosemide"
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "C",
+      "drug": "Furosemide",
+      "source_checked": true
+    },
+    {
+      "id": "furosemide--athletics-s",
+      "group": "Medicine",
+      "cluster": "Furosemide",
+      "kind": "medication",
+      "yield": "core",
+      "question": "ATHLETICS S · Supplementary advice: What supplementary advice do you give the patient?",
+      "items": [
+        {
+          "short": "Sick-day rules",
+          "detail": "If vomiting, having diarrhoea or fever, or not eating or drinking, withhold the dose and contact your doctor; restart when well.",
+          "accept": [
+            "Withhold when unwell",
+            "SADMANS"
+          ]
+        },
+        {
+          "short": "Don't stop without advice",
+          "detail": "Stopping suddenly lets fluid build up again, causing breathlessness and swelling.",
+          "accept": [
+            "Don't cease abruptly",
+            "Talk to doctor before stopping"
+          ]
+        },
+        {
+          "short": "Avoid OTC anti-inflammatories",
+          "detail": "Ask a pharmacist before buying any medicine. Paracetamol is preferred for pain.",
+          "accept": [
+            "No ibuprofen",
+            "Check with pharmacist"
+          ]
+        },
+        {
+          "short": "Keep a weight diary and action plan",
+          "detail": "Bring it to appointments; know when to call the GP about weight change.",
+          "accept": [
+            "Heart failure action plan",
+            "Record daily weights"
+          ]
+        },
+        {
+          "short": "Stand up slowly",
+          "detail": "Reduces dizziness and falls from postural hypotension.",
+          "accept": [
+            "Rise slowly",
+            "Avoid sudden standing"
+          ]
+        },
+        {
+          "short": "Don't drive if dizzy",
+          "detail": "Especially when starting or after a dose increase.",
+          "accept": [
+            "Avoid machinery if lightheaded"
+          ]
+        },
+        {
+          "short": "Take care in hot weather",
+          "detail": "Higher risk of dehydration; seek advice about the dose during heatwaves or heavy sweating.",
+          "accept": [
+            "Heat dehydration risk",
+            "Heatwaves"
+          ]
+        },
+        {
+          "short": "Limit salt",
+          "detail": "A high-salt diet counteracts the diuretic and worsens fluid retention.",
+          "accept": [
+            "Low sodium diet",
+            "Reduce salt"
+          ]
+        }
+      ],
+      "explanation": "Teach sick-day rules, standing slowly, salt and fluid limits, avoiding NSAIDs and a daily weight diary with an action plan.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/lasix-tablets",
+          "title": "Lasix and Lasix High Dose",
+          "quote": "If your skin becomes more sensitive to the sun, wear protective clothing, including a hat and sun block when you are outside."
+        },
+        {
+          "url": "https://www.nps.org.au/medicine-finder/frusemide-sandoz-tablets",
+          "title": "Frusemide Sandoz Tablets - Medicine",
+          "quote": "If you feel light-headed, dizzy or faint when getting out of bed or standing up, get up slowly."
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0030/993009/Medications-booklet-web-version.pdf",
+          "title": "Medications to manage heart failure",
+          "quote": "Keep a daily record of your symptoms and weight so your doctor or nurse can tailor the dose as needed."
+        },
+        {
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/noumed-furosemide",
+          "title": "Noumed Furosemide",
+          "quote": "The onset of diuresis following oral administration is within 1 hour."
+        }
+      ],
+      "reviewed": false,
+      "format": "athletics",
+      "letter": "S",
+      "drug": "Furosemide",
+      "source_checked": true
+    },
+    {
+      "id": "allopurinol--reverse",
+      "group": "Medicine",
+      "cluster": "Allopurinol",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Allopurinol: what is it used for?",
+      "items": [
+        {
+          "short": "Gout (urate-lowering)",
+          "detail": "Includes: Recurrent gout (urate-lowering); Tophaceous or erosive gout",
+          "accept": [
+            "Recurrent gout (urate-lowering)",
+            "Gout prevention",
+            "Chronic gout",
+            "Urate-lowering therapy",
+            "Tophaceous or erosive gout",
+            "Tophi"
+          ]
+        },
+        {
+          "short": "Recurrent kidney stones",
+          "detail": "Uric acid stones, or calcium oxalate stones with hyperuricosuria when fluid and diet measures fail.",
+          "accept": [
+            "Uric acid stones",
+            "Urate nephrolithiasis",
+            "Calcium oxalate stones with hyperuricosuria"
+          ]
+        },
+        {
+          "short": "Tumour lysis syndrome prevention",
+          "detail": "Started before chemotherapy for haematological malignancy to prevent hyperuricaemia.",
+          "accept": [
+            "TLS prophylaxis",
+            "Chemotherapy-induced hyperuricaemia"
+          ]
+        }
+      ],
+      "explanation": "Allopurinol is first-line long-term urate-lowering therapy for recurrent gout; start low, titrate to target urate, and stop immediately if a rash develops (risk of SJS/DRESS).",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.healthdirect.gov.au/medicines/brand/amt,1733471000168108/allopurinol-alphapharm",
+          "title": "Allopurinol (Alphapharm)",
+          "quote": "indicated for the management of recurrent mixed calcium oxalate renal stones in the presence of hyperuricosuria, when fluid, dietary and similar measures have failed."
+        },
+        {
+          "url": "https://www.racgp.org.au/check/check-issues/2024/gout",
+          "title": "RACGP - Gout",
+          "quote": "with a target of <0.36 mmol/L for non-tophaceous and <0.30 mmol/L for tophaceous gout."
+        },
+        {
+          "url": "https://www.tga.gov.au/sites/default/files/medicines-safety-update-volume-6-number-6-december-2015.pdf",
+          "title": "Medicines Safety Update Volume 6, Number 6, December 2015",
+          "quote": "used to treat gout, uric acid nephrolithiasis and states of hyperuricaemia, including the prevention of tumourlysis syndrome."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Allopurinol",
+      "source_checked": true
+    },
+    {
+      "id": "cefalexin--reverse",
+      "group": "Medicine",
+      "cluster": "Cefalexin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Cefalexin: what is it used for?",
+      "items": [
+        {
+          "short": "Acute cystitis",
+          "detail": "Includes: Cystitis in pregnancy; Acute cystitis",
+          "accept": [
+            "Cystitis in pregnancy",
+            "UTI in pregnancy",
+            "Asymptomatic bacteriuria in pregnancy",
+            "Pregnant UTI",
+            "Uncomplicated UTI",
+            "Lower urinary tract infection"
+          ]
+        },
+        {
+          "short": "Cellulitis",
+          "detail": "Oral option for non-severe cellulitis or skin infection. An alternative to flucloxacillin with fewer daily doses, and palatable for children.",
+          "accept": [
+            "Skin and soft tissue infection",
+            "Skin infection"
+          ]
+        },
+        {
+          "short": "Impetigo",
+          "detail": "Oral treatment for extensive impetigo or when topical treatment is unsuitable.",
+          "accept": [
+            "School sores"
+          ]
+        },
+        {
+          "short": "Non-severe penicillin allergy",
+          "detail": "Replaces penicillins (e.g. strep pharyngitis, mastitis) after a non-severe immediate or delayed reaction. Avoid after a severe reaction.",
+          "accept": [
+            "Penicillin allergy alternative",
+            "Low-risk penicillin allergy"
+          ]
+        }
+      ],
+      "explanation": "Cefalexin is first-line for cystitis in pregnancy and a convenient oral alternative to flucloxacillin for skin infections, and it can be used after a non-severe penicillin allergy.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.vic.gov.au/sites/default/files/2025-12/protocol-for-management-of-impetigo-december-2025.pdf",
+          "title": "OFFICIAL Protocol for Management of Impetigo",
+          "quote": "For patients who have had a non-severe (immediate or delayed) hypersensitivity reaction to a. penicillin, use the cefalexin regimen above."
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/cellulitis_and_skin_infections/",
+          "title": "Clinical Practice Guidelines : Cellulitis and other bacterial skin infections",
+          "quote": "Mild cellulitis (eg ASSET score 0-3)  Cefalexin 20 mg/kg (max 750 mg) oral tds 5-10 days"
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Infections-OG-Antibiotic-Treatment-Urinary-Tract-Infection-UTI.pdf?thn=0",
+          "title": "OFFICIAL OBSTETRICS AND GYNAECOLOGY CLINICAL PRACTICE GUIDELINE",
+          "quote": "Cefalexin 500mg orally,12 Considered safe in pregnancy at any"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Cefalexin",
+      "source_checked": true
+    },
+    {
+      "id": "iron--reverse",
+      "group": "Medicine",
+      "cluster": "Iron",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Iron: what is it used for?",
+      "items": [
+        {
+          "short": "Iron deficiency",
+          "detail": "Includes: Iron deficiency anaemia; Iron deficiency without anaemia; Iron deficiency in pregnancy; Oral iron failure or malabsorption",
+          "accept": [
+            "Iron deficiency anaemia",
+            "IDA",
+            "Low iron anaemia",
+            "Iron deficiency without anaemia",
+            "Low ferritin",
+            "Non-anaemic iron deficiency"
+          ]
+        },
+        {
+          "short": "Preoperative anaemia",
+          "detail": "IV iron before major surgery as part of patient blood management.",
+          "accept": [
+            "Patient blood management",
+            "Pre-op iron deficiency"
+          ]
+        },
+        {
+          "short": "Heart failure with iron deficiency",
+          "detail": "IV iron in HFrEF improves symptoms and exercise capacity.",
+          "accept": [
+            "HFrEF with iron deficiency",
+            "Iron deficiency in heart failure"
+          ]
+        }
+      ],
+      "explanation": "Iron treats iron deficiency with or without anaemia, orally first-line, with IV iron reserved for oral failure, malabsorption or urgent repletion, and the cause must always be investigated.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.tas.gov.au/hospitals/outpatients/refer-your-patient/ambulatory-care-centre-iron-and-zoledronic-acid-infusions/iron-ferric-carboxymaltose-ferinject",
+          "title": "Iron - Ferric Carboxymaltose (Ferinject)",
+          "quote": "In collaboration with cardiology team: Symptomatic heart failure (Ejection fraction less than 40%)"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/bc2434d8-2da5-4c69-80fb-28d2e9f7c211/Perinatal+Anaemia+and+Iron+Infusion+PPG+V_1.0.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-bc2434d8-2da5-4c69-80fb-28d2e9f7c211-p4cgNAh",
+          "title": "South Australian Perinatal Practice Guideline Perinatal Anaemia",
+          "quote": "Oral iron is recommended for mild anaemia and IV iron for moderate anaemia."
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/SESLHDPR%20753%20-%20Iron%20Infusions.pdf",
+          "title": "SESLHD PROCEDURE COVER SHEET COMPLIANCE WITH THIS DOCUMENT IS MANDATORY",
+          "quote": "Approved for pre-operative"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Iron",
+      "source_checked": true
+    },
+    {
+      "id": "nitrofurantoin--reverse",
+      "group": "Medicine",
+      "cluster": "Nitrofurantoin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Nitrofurantoin: what is it used for?",
+      "items": [
+        {
+          "short": "Cystitis",
+          "detail": "Includes: Uncomplicated cystitis in women; Cystitis in pregnancy; Cystitis in men",
+          "accept": [
+            "Uncomplicated cystitis in women",
+            "Uncomplicated UTI",
+            "Lower urinary tract infection",
+            "Bladder infection",
+            "Cystitis in pregnancy",
+            "UTI in pregnancy"
+          ]
+        },
+        {
+          "short": "Asymptomatic bacteriuria in pregnancy",
+          "detail": "Screened and treated in pregnancy to prevent pyelonephritis; guided by culture.",
+          "accept": [
+            "Bacteriuria in pregnancy"
+          ]
+        },
+        {
+          "short": "Recurrent UTI prophylaxis",
+          "detail": "Low-dose nightly or post-coital; monitor for lung and liver toxicity with long-term use.",
+          "accept": [
+            "UTI prevention",
+            "Prophylaxis of recurrent cystitis"
+          ]
+        }
+      ],
+      "explanation": "Nitrofurantoin reaches therapeutic levels only in urine, so it treats cystitis but not pyelonephritis or urosepsis, and works poorly in significant renal impairment.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/clinical-practice/guidelines-procedures/clinical-pathways/residential-aged-care-clinical-pathways/all-pathways/urinary-tract-infection-uti",
+          "title": "Urinary tract infection (UTI)",
+          "quote": "Nitrofurantoin 100mg orally with food or milk to reduce nausea, 6 hourly for 5 days in females or for 7 days in males"
+        },
+        {
+          "url": "https://www.wnhs.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Nitrofurantoin.pdf?thn=0",
+          "title": "ADULT MEDICATION GUIDELINE NITROFURANTOIN Scope (Staff): All WNHS Staff",
+          "quote": "In long term treatment, monitor pulmonary, renal and liver function"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/4bf52c004eee77c8bfa3bf6a7ac0d6e4/Urinary+Tract+Infection+in+Pregnancy_PPG_v4_0.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-4bf52c004eee77c8bfa3bf6a7ac0d6e4-nDEZfVn",
+          "title": "South Australian Perinatal Practice Guideline Urinary Tract Infection in",
+          "quote": "Nitrofurantoin should be avoided close to birth"
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Nitrofurantoin",
+      "source_checked": true
+    },
+    {
+      "id": "enoxaparin--reverse",
+      "group": "Medicine",
+      "cluster": "Enoxaparin",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Enoxaparin: what is it used for? (high-yield indications)",
+      "items": [
+        {
+          "short": "Inpatient VTE prophylaxis",
+          "detail": "For high-risk medical inpatients and after major surgery, e.g. 40 mg subcut daily with normal renal function.",
+          "accept": [
+            "DVT prophylaxis",
+            "Post-operative VTE prevention",
+            "Thromboprophylaxis"
+          ]
+        },
+        {
+          "short": "VTE treatment (DVT/PE)",
+          "detail": "Includes: DVT/PE treatment; VTE in pregnancy; Cancer-associated VTE",
+          "accept": [
+            "DVT/PE treatment",
+            "Treatment of VTE",
+            "Treating DVT",
+            "Treating pulmonary embolism",
+            "VTE in pregnancy",
+            "Pregnancy thromboprophylaxis"
+          ]
+        },
+        {
+          "short": "Acute coronary syndrome",
+          "detail": "Anticoagulation in NSTEACS and as an adjunct in STEMI.",
+          "accept": [
+            "ACS",
+            "NSTEMI",
+            "Unstable angina"
+          ]
+        },
+        {
+          "short": "Bridging anticoagulation",
+          "detail": "Covers warfarin interruption peri-procedurally in high thrombotic risk patients, e.g. mechanical mitral valve.",
+          "accept": [
+            "Peri-operative bridging",
+            "Warfarin bridging"
+          ]
+        }
+      ],
+      "explanation": "Enoxaparin is a LMWH used prophylactically (40 mg daily) or therapeutically (1 mg/kg twice daily); it needs dose adjustment in renal impairment.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.healthdirect.gov.au/medicines/brand/snomed/2391000168100/clexane",
+          "title": "Clexane",
+          "quote": "Treatment of established deep vein thrombosis. Treatment of unstable angina and non-Q-wave myocardial infarction, administered concurrently with aspirin."
+        },
+        {
+          "url": "https://www.health.qld.gov.au/__data/assets/pdf_file/0015/1152213/statewide-anticoagulant-guideline.pdf",
+          "title": "Anticoagulant Guideline for Hospitalised Adult Patients",
+          "quote": "Enoxaparin  50 mL/min or greater  1 mg/kg subcutaneous every 12 hours"
+        },
+        {
+          "url": "https://www.cec.health.nsw.gov.au/__data/assets/pdf_file/0006/458988/Guidelines-on-perioperative-management-of-anticoagulant-and-antiplatelet-agents.pdf",
+          "title": "Guidelines on Periprocedural Management of anticoagulant and antiplatelet agents",
+          "quote": "This guideline provides guidance on bridging with enoxaparin (a LMWH) or unfractionated heparin."
+        }
+      ],
+      "reviewed": false,
+      "format": "reverse",
+      "drug": "Enoxaparin",
+      "source_checked": true
+    }
+  ]
+}

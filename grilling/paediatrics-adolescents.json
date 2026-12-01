@@ -1,0 +1,3959 @@
+{
+  "group": "Paediatrics & adolescents",
+  "cards": [
+    {
+      "id": "childhood-immunisation-schedule--nip-2-4-6-months",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Childhood immunisation schedule",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which vaccines are given at 2, 4 and 6 months on the National Immunisation Program?",
+      "items": [
+        {
+          "short": "Hexavalent (6-in-1) vaccine",
+          "detail": "Hexavalent vaccine at 2, 4 and 6 months. The first dose can be given from 6 weeks.",
+          "accept": [
+            "DTPa-hepB-IPV-Hib",
+            "six-in-one vaccine",
+            "Infanrix hexa",
+            "diphtheria, tetanus, pertussis, hep B, polio and Hib vaccine",
+            "hexavalent"
+          ]
+        },
+        {
+          "short": "Pneumococcal conjugate vaccine",
+          "detail": "20vPCV at 2 and 4 months. A 6-month dose is added only for medically at-risk or eligible Aboriginal children.",
+          "accept": [
+            "PCV",
+            "20vPCV",
+            "Prevenar 20",
+            "pneumococcal vaccine"
+          ]
+        },
+        {
+          "short": "Oral rotavirus vaccine",
+          "detail": "Given at 2 and 4 months, with strict upper age limits for each dose. It is not given at 6 months.",
+          "accept": [
+            "rotavirus vaccine",
+            "Rotarix",
+            "rotavirus drops",
+            "rotavirus"
+          ]
+        },
+        {
+          "short": "MenB (Aboriginal and Torres Strait Islander infants)",
+          "detail": "Given at 2 and 4 months, with a 12-month booster. Give prophylactic paracetamol.",
+          "accept": [
+            "meningococcal B for Aboriginal and Torres Strait Islander infants",
+            "Bexsero for Indigenous babies",
+            "Men B for First Nations infants",
+            "meningococcal B vaccine for Aboriginal children"
+          ]
+        },
+        {
+          "short": "Influenza (from 6 months)",
+          "detail": "Free annually from 6 months to under 5 years. Two doses 4 weeks apart in the first year.",
+          "accept": [
+            "flu vaccine from 6 months",
+            "annual flu shot from 6 months",
+            "influenza vaccine from six months"
+          ]
+        }
+      ],
+      "explanation": "The 2, 4 and 6 month visits all include the hexavalent vaccine. Pneumococcal and rotavirus vaccines drop off after 4 months for most healthy children, and influenza starts at 6 months.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "childhood-immunisation-schedule--nip-12-months",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Childhood immunisation schedule",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which vaccines are given at 12 months on the National Immunisation Program?",
+      "items": [
+        {
+          "short": "MMR",
+          "detail": "First dose of measles-mumps-rubella. It is live attenuated, given subcutaneously or IM.",
+          "accept": [
+            "measles, mumps, rubella",
+            "measles-mumps-rubella vaccine",
+            "first MMR dose"
+          ]
+        },
+        {
+          "short": "MenACWY",
+          "detail": "Quadrivalent meningococcal conjugate vaccine.",
+          "accept": [
+            "meningococcal ACWY",
+            "quadrivalent meningococcal vaccine",
+            "Nimenrix",
+            "Men ACWY"
+          ]
+        },
+        {
+          "short": "Pneumococcal conjugate booster",
+          "detail": "Third (booster) dose of 20vPCV for healthy children.",
+          "accept": [
+            "PCV booster",
+            "third dose of 20vPCV",
+            "Prevenar 20 booster",
+            "pneumococcal booster"
+          ]
+        },
+        {
+          "short": "MenB booster (Aboriginal children)",
+          "detail": "Third dose for Aboriginal and Torres Strait Islander children.",
+          "accept": [
+            "Bexsero booster for Aboriginal children",
+            "third MenB dose for Indigenous children",
+            "meningococcal B booster for Aboriginal and Torres Strait Islander children"
+          ]
+        }
+      ],
+      "explanation": "Twelve months is when the first live injectable vaccine (MMR) is given. It is delayed until then because maternal antibodies blunt the response earlier. Oral rotavirus, also live, is given earlier.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "childhood-immunisation-schedule--nip-18-months",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Childhood immunisation schedule",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which vaccines are given at 18 months on the National Immunisation Program?",
+      "items": [
+        {
+          "short": "MMRV",
+          "detail": "Second MMR dose plus the single funded varicella dose. It should not be used as the first MMR dose.",
+          "accept": [
+            "measles, mumps, rubella and varicella",
+            "second MMR plus chickenpox",
+            "Priorix-tetra",
+            "ProQuad",
+            "MMR and varicella"
+          ]
+        },
+        {
+          "short": "DTPa booster",
+          "detail": "Diphtheria-tetanus-pertussis booster. A further DTPa-IPV is due at 4 years.",
+          "accept": [
+            "diphtheria, tetanus, pertussis booster",
+            "DTPa",
+            "triple antigen booster",
+            "Infanrix booster"
+          ]
+        },
+        {
+          "short": "Hib booster",
+          "detail": "Haemophilus influenzae type b booster dose.",
+          "accept": [
+            "Haemophilus influenzae type b booster",
+            "Hib vaccine",
+            "ActHIB"
+          ]
+        },
+        {
+          "short": "Hepatitis A (Aboriginal children)",
+          "detail": "For Aboriginal and Torres Strait Islander children in NT, Qld, SA and WA, with a second dose at 4 years.",
+          "accept": [
+            "hep A for Aboriginal children",
+            "hepatitis A vaccine for Indigenous children",
+            "hep A for Aboriginal and Torres Strait Islander kids",
+            "Vaqta"
+          ]
+        }
+      ],
+      "explanation": "At 18 months, remember MMRV, DTPa and Hib. MMRV is avoided as the first dose at 12 months because of the higher febrile seizure risk.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "childhood-immunisation-schedule--live-vaccine-contraindications",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Childhood immunisation schedule",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the contraindications to a live vaccine such as MMR or MMRV in a child?",
+      "items": [
+        {
+          "short": "Anaphylaxis to previous dose/component",
+          "detail": "For example to neomycin or gelatin. This is the only absolute contraindication shared by all vaccines.",
+          "accept": [
+            "previous anaphylaxis to the vaccine",
+            "anaphylaxis to a previous dose",
+            "anaphylaxis to a vaccine component like neomycin or gelatin",
+            "severe allergic reaction to a previous dose"
+          ]
+        },
+        {
+          "short": "Significant immunocompromise",
+          "detail": "Includes chemotherapy, SCID, HIV with low CD4, or high-dose steroids (prednisolone ≥2 mg/kg/day for >1 week).",
+          "accept": [
+            "immunosuppression",
+            "immunocompromised",
+            "significant immunodeficiency",
+            "immunosuppressed child"
+          ]
+        },
+        {
+          "short": "Pregnancy",
+          "detail": "Relevant for adolescents. Avoid pregnancy for 28 days after vaccination.",
+          "accept": [
+            "pregnant",
+            "being pregnant",
+            "pregnant adolescent"
+          ]
+        },
+        {
+          "short": "Recent immunoglobulin or blood products",
+          "detail": "These neutralise vaccine virus, so defer MMR/varicella by 3–11 months depending on product.",
+          "accept": [
+            "recent IVIG",
+            "recent blood transfusion",
+            "received blood products recently",
+            "recent immunoglobulin"
+          ]
+        }
+      ],
+      "explanation": "Live vaccines can cause disseminated infection in immunocompromised children, so screen for immunosuppression, pregnancy and recent blood products. Rotavirus has extra contraindications: previous intussusception and uncorrected GI malformation.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "childhood-immunisation-schedule--false-contraindications",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Childhood immunisation schedule",
+      "kind": "medication",
+      "yield": "core",
+      "question": "What are common false contraindications to childhood vaccination?",
+      "items": [
+        {
+          "short": "Egg allergy",
+          "detail": "MMR and influenza vaccines are safe even after egg anaphylaxis.",
+          "accept": [
+            "allergic to eggs",
+            "egg anaphylaxis",
+            "egg allergic"
+          ]
+        },
+        {
+          "short": "Mild illness or low-grade fever",
+          "detail": "Only defer if the child is acutely unwell with fever ≥38.5°C.",
+          "accept": [
+            "minor illness",
+            "a cold",
+            "mild fever",
+            "minor URTI",
+            "low-grade temperature"
+          ]
+        },
+        {
+          "short": "Prematurity",
+          "detail": "Vaccinate at chronological age, not corrected age.",
+          "accept": [
+            "premature baby",
+            "born preterm",
+            "being premmie",
+            "ex-prem"
+          ]
+        },
+        {
+          "short": "Current antibiotics",
+          "detail": "These do not affect vaccine response or safety.",
+          "accept": [
+            "on antibiotics",
+            "taking antibiotics"
+          ]
+        },
+        {
+          "short": "Family history of vaccine reaction",
+          "detail": "Includes a family history of adverse events or febrile seizures.",
+          "accept": [
+            "family history of adverse reaction",
+            "sibling had a vaccine reaction",
+            "family history of febrile seizures",
+            "family history of adverse events following immunisation"
+          ]
+        },
+        {
+          "short": "Breastfeeding or pregnant household contact",
+          "detail": "Neither is a reason to withhold the child's vaccines.",
+          "accept": [
+            "mother breastfeeding or pregnant",
+            "pregnant mother at home",
+            "breastfeeding",
+            "pregnant contact"
+          ]
+        },
+        {
+          "short": "Stable neurological condition",
+          "detail": "For example cerebral palsy. Only an evolving neurological disorder warrants deferral.",
+          "accept": [
+            "cerebral palsy",
+            "stable neurological disease",
+            "non-progressive neurological condition"
+          ]
+        }
+      ],
+      "explanation": "Missed opportunities are a major cause of under-immunisation. The main true contraindications are anaphylaxis, and immunocompromise or pregnancy for live vaccines.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bronchiolitis--bronchiolitis-risk-factors",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Bronchiolitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the risk factors for severe bronchiolitis?",
+      "items": [
+        {
+          "short": "Young age",
+          "detail": "Under 6 weeks corrected age (some guidelines use under 10 weeks). These infants are at risk of apnoea.",
+          "accept": [
+            "under 6 weeks",
+            "under 10 weeks",
+            "less than 6 weeks corrected age",
+            "very young infant"
+          ]
+        },
+        {
+          "short": "Prematurity",
+          "detail": "Born before 37 weeks gestation, especially very preterm infants.",
+          "accept": [
+            "preterm",
+            "born premature",
+            "ex-prem",
+            "born before 37 weeks"
+          ]
+        },
+        {
+          "short": "Chronic lung disease",
+          "detail": "Includes bronchopulmonary dysplasia.",
+          "accept": [
+            "bronchopulmonary dysplasia",
+            "BPD",
+            "CLD",
+            "chronic lung disease of prematurity"
+          ]
+        },
+        {
+          "short": "Haemodynamically significant congenital heart disease",
+          "detail": "Causes poor reserve and pulmonary hypertension risk.",
+          "accept": [
+            "significant congenital heart disease",
+            "haemodynamically significant CHD",
+            "significant CHD",
+            "congenital heart disease with pulmonary hypertension"
+          ]
+        },
+        {
+          "short": "Neuromuscular disease or immunodeficiency",
+          "detail": "These children have a weak cough or impaired viral clearance.",
+          "accept": [
+            "neuromuscular disorder or immunocompromise",
+            "neuromuscular weakness or immunosuppression",
+            "neuromuscular condition or immune deficiency"
+          ]
+        },
+        {
+          "short": "Aboriginal and Torres Strait Islander",
+          "detail": "Higher rates of severe disease and admission.",
+          "accept": [
+            "Indigenous",
+            "First Nations",
+            "Aboriginal"
+          ]
+        },
+        {
+          "short": "Tobacco smoke exposure",
+          "detail": "Household smoking or maternal smoking in pregnancy.",
+          "accept": [
+            "passive smoking",
+            "smoking at home",
+            "parental smoking",
+            "maternal smoking in pregnancy",
+            "second-hand smoke"
+          ]
+        }
+      ],
+      "explanation": "Bronchiolitis is usually caused by RSV in infants under 12 months. These risk factors predict deterioration and lower your threshold to admit or observe longer.",
+      "provenance": "generated",
+      "sources": [
+        "Bronchiolitis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bronchiolitis--bronchiolitis-admission-criteria",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Bronchiolitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the indications to admit an infant with bronchiolitis?",
+      "items": [
+        {
+          "short": "Persistent hypoxia",
+          "detail": "SpO2 persistently below 90% in room air.",
+          "accept": [
+            "sats below 90%",
+            "SpO2 under 90 in air",
+            "oxygen requirement",
+            "persistently low oxygen saturations",
+            "hypoxic"
+          ]
+        },
+        {
+          "short": "Inadequate feeding or dehydration",
+          "detail": "Taking less than 50% of usual feeds, or reduced wet nappies.",
+          "accept": [
+            "poor feeding",
+            "feeding less than half normal",
+            "dehydrated",
+            "fewer wet nappies"
+          ]
+        },
+        {
+          "short": "Apnoea",
+          "detail": "Any reported or observed apnoea or cyanotic episode.",
+          "accept": [
+            "apnoeas",
+            "pauses in breathing",
+            "cyanotic episodes",
+            "blue spells"
+          ]
+        },
+        {
+          "short": "Moderate–severe respiratory distress",
+          "detail": "Marked recession, tracheal tug, nasal flaring, grunting, or very high respiratory rate.",
+          "accept": [
+            "severe work of breathing",
+            "significantly increased work of breathing",
+            "moderate to severe respiratory distress",
+            "marked recession"
+          ]
+        },
+        {
+          "short": "Lethargy",
+          "detail": "Drowsiness or reduced responsiveness suggests exhaustion.",
+          "accept": [
+            "drowsy",
+            "lethargic",
+            "reduced responsiveness",
+            "drowsiness"
+          ]
+        },
+        {
+          "short": "High-risk features or social concerns",
+          "detail": "Includes young age, comorbidities, or carers unable to cope or living far from care.",
+          "accept": [
+            "risk factors or social concerns",
+            "high-risk infant or social issues",
+            "comorbidities or parents unable to cope",
+            "lives far from hospital"
+          ]
+        }
+      ],
+      "explanation": "Most infants can be managed at home. Admit for hypoxia, poor feeding, apnoea, significant distress or high risk. Illness typically peaks on days 2–3, so warn parents about worsening.",
+      "provenance": "generated",
+      "sources": [
+        "Bronchiolitis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bronchiolitis--bronchiolitis-supportive-care",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Bronchiolitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "For an infant admitted with bronchiolitis, what supportive management do you give (respiratory support, hydration, monitoring/handling), and how do you escalate respiratory support if the infant worsens?",
+      "items": [
+        {
+          "short": "Oxygen if SpO2 <90%",
+          "detail": "Give via nasal prongs and wean when SpO2 is persistently ≥90%.",
+          "accept": [
+            "supplemental oxygen if sats below 90",
+            "nasal prong oxygen if hypoxic",
+            "low-flow oxygen if sats under 90%"
+          ]
+        },
+        {
+          "short": "Hydration support",
+          "detail": "Nasogastric feeds preferred. Use IV isotonic fluids if NG is not tolerated or the infant is very distressed.",
+          "accept": [
+            "NG feeds",
+            "nasogastric feeding",
+            "NG or IV fluids",
+            "fluid support"
+          ]
+        },
+        {
+          "short": "High-flow nasal cannula",
+          "detail": "Use if hypoxia persists despite standard oxygen or distress is escalating. It is not a routine first-line treatment.",
+          "accept": [
+            "high flow",
+            "HFNC",
+            "Optiflow",
+            "high-flow oxygen"
+          ]
+        },
+        {
+          "short": "CPAP / ICU review",
+          "detail": "For worsening distress, apnoeas, or rising CO2 despite high flow.",
+          "accept": [
+            "CPAP",
+            "ICU referral",
+            "PICU review",
+            "escalate to ICU"
+          ]
+        },
+        {
+          "short": "Minimal handling and monitoring",
+          "detail": "Regular observations and oximetry, with gentle superficial nasal suction before feeds only if needed.",
+          "accept": [
+            "minimal handling",
+            "cluster cares",
+            "regular obs and oximetry",
+            "monitoring with sats"
+          ]
+        }
+      ],
+      "explanation": "Bronchiolitis management is purely supportive: oxygen, fluids and escalation of respiratory support. No drug alters the course.",
+      "provenance": "generated",
+      "sources": [
+        "Bronchiolitis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "bronchiolitis--bronchiolitis-what-not-to-give",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Bronchiolitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Which treatments and investigations should NOT be routinely used in bronchiolitis?",
+      "items": [
+        {
+          "short": "Salbutamol",
+          "detail": "Not effective in infants with bronchiolitis, and may cause tachycardia.",
+          "accept": [
+            "bronchodilators",
+            "Ventolin",
+            "beta-agonists"
+          ]
+        },
+        {
+          "short": "Corticosteroids",
+          "detail": "Oral, inhaled or systemic steroids provide no benefit.",
+          "accept": [
+            "steroids",
+            "prednisolone",
+            "dexamethasone",
+            "inhaled steroids"
+          ]
+        },
+        {
+          "short": "Nebulised adrenaline",
+          "detail": "Does not reduce admission or length of stay.",
+          "accept": [
+            "adrenaline nebs",
+            "nebulised epinephrine",
+            "neb adrenaline"
+          ]
+        },
+        {
+          "short": "Nebulised hypertonic saline",
+          "detail": "Not recommended in the emergency department or routinely on the ward.",
+          "accept": [
+            "hypertonic saline nebs",
+            "3% saline",
+            "hypertonic saline"
+          ]
+        },
+        {
+          "short": "Antibiotics",
+          "detail": "Bronchiolitis is viral. Reserve antibiotics for proven secondary bacterial infection.",
+          "accept": [
+            "abx",
+            "routine antibiotics"
+          ]
+        },
+        {
+          "short": "Chest physiotherapy",
+          "detail": "No benefit and causes distress.",
+          "accept": [
+            "chest physio",
+            "physio"
+          ]
+        },
+        {
+          "short": "Routine chest X-ray, bloods, viral swabs",
+          "detail": "They do not change management. CXR may falsely suggest pneumonia and prompt unneeded antibiotics.",
+          "accept": [
+            "routine investigations",
+            "no routine tests",
+            "chest X-ray, bloods or swabs",
+            "CXR, bloods, NPA"
+          ]
+        }
+      ],
+      "explanation": "Examiners love this list: bronchiolitis is not asthma, so no bronchodilators or steroids. Avoid unnecessary tests that lead to unnecessary antibiotics.",
+      "provenance": "generated",
+      "sources": [
+        "Bronchiolitis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "croup--croup-severe-features",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Croup",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What clinical features indicate severe croup?",
+      "items": [
+        {
+          "short": "Stridor at rest",
+          "detail": "Stridor that becomes softer as the child tires is ominous, not reassuring.",
+          "accept": [
+            "resting stridor",
+            "stridor when calm",
+            "stridor at rest"
+          ]
+        },
+        {
+          "short": "Marked chest wall recession",
+          "detail": "Sternal and subcostal recession with tracheal tug and accessory muscle use.",
+          "accept": [
+            "marked recession",
+            "sternal recession",
+            "significant indrawing",
+            "subcostal recession and tracheal tug"
+          ]
+        },
+        {
+          "short": "Agitation or lethargy",
+          "detail": "Restlessness reflects hypoxia, and drowsiness reflects exhaustion with impending respiratory failure.",
+          "accept": [
+            "restless or drowsy",
+            "agitated",
+            "altered conscious state",
+            "decreased level of consciousness"
+          ]
+        },
+        {
+          "short": "Tachycardia",
+          "detail": "Increasing heart rate with distress.",
+          "accept": [
+            "high heart rate",
+            "rising heart rate",
+            "fast heart rate"
+          ]
+        },
+        {
+          "short": "Hypoxia, pallor or cyanosis",
+          "detail": "A late sign. Normal SpO2 does not exclude severe obstruction.",
+          "accept": [
+            "cyanosis",
+            "low sats",
+            "pale",
+            "desaturation",
+            "blue"
+          ]
+        }
+      ],
+      "explanation": "Severity is graded clinically. Mild croup is a barking cough with no stridor at rest. Moderate croup has stridor at rest with some recession, and severe croup adds marked distress or altered behaviour.",
+      "provenance": "generated",
+      "sources": [
+        "Croup"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "croup--croup-steroid",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Croup",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What corticosteroid options are used to treat croup?",
+      "items": [
+        {
+          "short": "Oral dexamethasone",
+          "detail": "0.15 mg/kg single dose for mild–moderate croup. Higher doses (up to 0.6 mg/kg) are used for severe croup.",
+          "accept": [
+            "dexamethasone",
+            "oral dex",
+            "dex 0.15 mg/kg"
+          ]
+        },
+        {
+          "short": "Oral prednisolone",
+          "detail": "1 mg/kg alternative. A repeat dose may be needed the next evening.",
+          "accept": [
+            "pred",
+            "prednisolone 1 mg/kg",
+            "Redipred"
+          ]
+        },
+        {
+          "short": "Nebulised budesonide",
+          "detail": "2 mg nebulised if the child is vomiting or cannot take oral medication.",
+          "accept": [
+            "budesonide neb",
+            "Pulmicort",
+            "inhaled budesonide"
+          ]
+        },
+        {
+          "short": "IM/IV dexamethasone",
+          "detail": "If oral and nebulised routes are unsuitable, for example in severe croup with vomiting.",
+          "accept": [
+            "parenteral dexamethasone",
+            "intramuscular dexamethasone",
+            "IV dex",
+            "IM dex"
+          ]
+        }
+      ],
+      "explanation": "Every child with croup, including mild cases, should get a single dose of steroid. It reduces severity, return visits and admission, with an onset of about 1–2 hours.",
+      "provenance": "generated",
+      "sources": [
+        "Croup"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "croup--croup-severe-management",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Croup",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the immediate management of a child with severe croup, including how long to observe after treatment and when to escalate to senior, anaesthetic or ICU help?",
+      "items": [
+        {
+          "short": "Keep child calm with parent",
+          "detail": "Avoid upsetting procedures. Don't examine the throat, take bloods or force the mask.",
+          "accept": [
+            "keep the child calm",
+            "on parent's lap",
+            "avoid distressing the child",
+            "minimal handling"
+          ]
+        },
+        {
+          "short": "Nebulised adrenaline, observe after adrenaline",
+          "detail": "Includes: Nebulised adrenaline; Observe after adrenaline (Observe for at least 3–4 hours, because the effect wears off and symptoms may return.)",
+          "accept": [
+            "Nebulised adrenaline",
+            "adrenaline nebs",
+            "nebulised epinephrine",
+            "neb adrenaline 0.5 mL/kg",
+            "Observe after adrenaline",
+            "monitor for 3–4 hours after adrenaline"
+          ]
+        },
+        {
+          "short": "Oxygen if hypoxic",
+          "detail": "Deliver without distressing the child, for example wafting.",
+          "accept": [
+            "wafted oxygen",
+            "supplemental oxygen if sats low",
+            "blow-by oxygen"
+          ]
+        },
+        {
+          "short": "Dexamethasone",
+          "detail": "Give a high dose (0.6 mg/kg) once tolerated, orally, IM or IV.",
+          "accept": [
+            "high-dose dexamethasone",
+            "dex 0.6 mg/kg",
+            "dex"
+          ]
+        },
+        {
+          "short": "Senior, anaesthetic and ICU involvement",
+          "detail": "Call if repeated adrenaline is needed, response is poor, or the child tires. May need intubation.",
+          "accept": [
+            "call anaesthetics and ICU",
+            "escalate to PICU",
+            "get senior help",
+            "call the airway team"
+          ]
+        }
+      ],
+      "explanation": "Nebulised adrenaline buys time while the steroid takes effect. Plan for the airway early in any child needing repeated doses.",
+      "provenance": "generated",
+      "sources": [
+        "Croup"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "croup--croup-differentials",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Croup",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the important differential diagnoses of a child presenting with stridor that may mimic croup?",
+      "items": [
+        {
+          "short": "Epiglottitis",
+          "detail": "Toxic, drooling, tripod position, soft stridor, little cough. Rare since Hib vaccination.",
+          "accept": [
+            "acute epiglottitis",
+            "supraglottitis"
+          ]
+        },
+        {
+          "short": "Bacterial tracheitis",
+          "detail": "High fever, toxic appearance, poor response to adrenaline. Often follows viral croup.",
+          "accept": [
+            "tracheitis",
+            "pseudomembranous croup",
+            "membranous croup"
+          ]
+        },
+        {
+          "short": "Inhaled foreign body",
+          "detail": "Sudden onset choking episode without a viral prodrome.",
+          "accept": [
+            "foreign body aspiration",
+            "aspirated foreign body",
+            "airway foreign body",
+            "FB inhalation"
+          ]
+        },
+        {
+          "short": "Anaphylaxis / angioedema",
+          "detail": "Sudden onset with urticaria, facial swelling and an allergen exposure history.",
+          "accept": [
+            "anaphylaxis",
+            "angioedema",
+            "allergic airway swelling",
+            "angioneurotic oedema"
+          ]
+        },
+        {
+          "short": "Retropharyngeal or peritonsillar abscess",
+          "detail": "Fever, neck stiffness or pain, dysphagia, drooling, muffled voice.",
+          "accept": [
+            "retropharyngeal abscess",
+            "peritonsillar abscess",
+            "quinsy"
+          ]
+        }
+      ],
+      "explanation": "Typical croup is a barking cough, hoarse voice and stridor after a coryzal prodrome, with the child not toxic. A drooling, toxic, quiet child or abrupt onset suggests a more dangerous diagnosis.",
+      "provenance": "generated",
+      "sources": [
+        "Croup"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "croup--croup-what-not-to-do",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Croup",
+      "kind": "condition",
+      "yield": "core",
+      "question": "Which interventions are NOT recommended in croup?",
+      "items": [
+        {
+          "short": "Humidified air or steam",
+          "detail": "No proven benefit, and steam has caused scald injuries.",
+          "accept": [
+            "humidification",
+            "steam inhalation",
+            "mist therapy",
+            "mist tent"
+          ]
+        },
+        {
+          "short": "Examining the throat",
+          "detail": "Distressing the child can precipitate complete airway obstruction.",
+          "accept": [
+            "looking in the throat",
+            "throat examination",
+            "using a tongue depressor",
+            "examining the oropharynx"
+          ]
+        },
+        {
+          "short": "Routine neck X-ray",
+          "detail": "Croup is a clinical diagnosis. The steeple sign is not needed and imaging delays care.",
+          "accept": [
+            "neck X-ray",
+            "lateral neck X-ray",
+            "soft tissue neck X-ray",
+            "X-ray looking for steeple sign"
+          ]
+        },
+        {
+          "short": "Antibiotics",
+          "detail": "Croup is viral, usually parainfluenza virus.",
+          "accept": [
+            "antibiotic therapy",
+            "antimicrobials"
+          ]
+        },
+        {
+          "short": "Salbutamol",
+          "detail": "Not effective for upper airway obstruction.",
+          "accept": [
+            "Ventolin",
+            "nebulised salbutamol",
+            "inhaled beta-2 agonist"
+          ]
+        }
+      ],
+      "explanation": "Croup treatment is steroid for all and nebulised adrenaline for severe cases. Old remedies like steam and unnecessary tests or distress add risk without benefit.",
+      "provenance": "generated",
+      "sources": [
+        "Croup"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "nocturnal-enuresis--enuresis-red-flags",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Nocturnal enuresis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In a child with bedwetting, which features on history and examination should prompt further investigation?",
+      "items": [
+        {
+          "short": "Secondary enuresis",
+          "detail": "Wetting after ≥6 months dry; consider UTI, diabetes, constipation, psychosocial stress or abuse.",
+          "accept": [
+            "secondary bedwetting",
+            "started wetting again after being dry",
+            "new wetting after six months dry",
+            "onset after a dry period"
+          ]
+        },
+        {
+          "short": "Daytime wetting or urgency",
+          "detail": "Suggests bladder dysfunction (non-monosymptomatic enuresis); needs a different workup and treatment.",
+          "accept": [
+            "daytime incontinence",
+            "diurnal enuresis",
+            "daytime symptoms",
+            "non-monosymptomatic enuresis",
+            "urinary urgency"
+          ]
+        },
+        {
+          "short": "Polyuria, polydipsia, weight loss",
+          "detail": "Exclude type 1 diabetes, diabetes insipidus and chronic kidney disease.",
+          "accept": [
+            "excessive thirst and urination",
+            "drinking and peeing a lot with weight loss",
+            "osmotic symptoms"
+          ]
+        },
+        {
+          "short": "Abnormal stream or constant dribbling",
+          "detail": "Weak stream or straining suggests posterior urethral valves; constant wetness suggests ectopic ureter.",
+          "accept": [
+            "weak stream",
+            "poor urinary stream",
+            "straining to void",
+            "continuous wetting",
+            "constantly damp"
+          ]
+        },
+        {
+          "short": "Neurological or lumbosacral signs",
+          "detail": "Lower limb deficits or sacral dimple/hair tuft suggest spina bifida occulta or tethered cord.",
+          "accept": [
+            "sacral dimple or hair tuft",
+            "lower limb neurological signs",
+            "abnormal neurological exam",
+            "signs of spinal dysraphism"
+          ]
+        },
+        {
+          "short": "Constipation or soiling",
+          "detail": "Common, treatable cause; a loaded rectum compresses the bladder. Treat it before enuresis therapy.",
+          "accept": [
+            "encopresis",
+            "faecal soiling",
+            "loaded rectum",
+            "bowel dysfunction"
+          ]
+        },
+        {
+          "short": "Recurrent UTIs",
+          "detail": "Prompts urine culture and renal tract ultrasound.",
+          "accept": [
+            "recurrent urinary tract infections",
+            "repeated urine infections",
+            "history of UTIs"
+          ]
+        },
+        {
+          "short": "Hypertension or poor growth",
+          "detail": "Possible chronic kidney disease; check BP and plot growth in every child.",
+          "accept": [
+            "high blood pressure",
+            "raised BP",
+            "faltering growth",
+            "failure to thrive",
+            "growth failure"
+          ]
+        }
+      ],
+      "explanation": "Primary monosymptomatic enuresis in a well child with a normal examination needs no workup beyond urinalysis. Daytime symptoms, secondary onset, systemic features or abnormal neurology/stream change the diagnosis.",
+      "provenance": "generated",
+      "sources": [
+        "Nocturnal Enuresis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "nocturnal-enuresis--enuresis-initial-investigations",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Nocturnal enuresis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What investigations are appropriate for a 7-year-old with primary monosymptomatic nocturnal enuresis and a normal examination?",
+      "items": [
+        {
+          "short": "Urinalysis (dipstick)",
+          "detail": "Glucose (diabetes), leucocytes/nitrites (UTI), protein and specific gravity (renal concentrating defect).",
+          "accept": [
+            "urine dipstick",
+            "urinalysis",
+            "dip the urine",
+            "UA"
+          ]
+        },
+        {
+          "short": "Urine MCS if dipstick abnormal",
+          "detail": "Confirms UTI before treating; it is not routine if the dipstick is clean.",
+          "accept": [
+            "urine culture if dipstick positive",
+            "urine MC&S if dip abnormal",
+            "urine microscopy and culture if abnormal dipstick"
+          ]
+        },
+        {
+          "short": "Bladder diary",
+          "detail": "2–3 days of daytime voids and volumes plus fluid intake; identifies small bladder capacity or daytime dysfunction.",
+          "accept": [
+            "voiding diary",
+            "frequency-volume chart",
+            "micturition diary",
+            "fluid and voiding chart"
+          ]
+        },
+        {
+          "short": "Measure night-time urine output",
+          "detail": "Weigh nappies plus the first morning void to identify nocturnal polyuria, which predicts response to desmopressin.",
+          "accept": [
+            "weigh the nappies",
+            "measure nocturnal urine volume",
+            "overnight urine output",
+            "assess for nocturnal polyuria"
+          ]
+        },
+        {
+          "short": "No routine imaging or bloods",
+          "detail": "Renal ultrasound or blood tests only if red flags are present.",
+          "accept": [
+            "no ultrasound or blood tests needed",
+            "imaging and bloods not routinely required",
+            "no renal ultrasound or bloods unless red flags"
+          ]
+        }
+      ],
+      "explanation": "Workup is minimal: a urinalysis plus a bladder/frequency–volume diary. The diary distinguishes nocturnal polyuria (desmopressin-responsive) from reduced bladder capacity (more alarm-responsive).",
+      "provenance": "generated",
+      "sources": [
+        "Nocturnal Enuresis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "nocturnal-enuresis--enuresis-alarm-use",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Nocturnal enuresis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "When counselling a family about an enuresis (bell-and-pad) alarm, what would you say about who it suits, how it is used at night, how long to use it, its success rate, and how to reduce relapse?",
+      "items": [
+        {
+          "short": "First-line for motivated families",
+          "detail": "Use from about age 6; needs a committed child and parents willing to be woken.",
+          "accept": [
+            "first-line treatment if the family is motivated",
+            "best for committed families",
+            "first line when child and parents are motivated"
+          ]
+        },
+        {
+          "short": "Parent wakes child",
+          "detail": "The child must fully wake, stop voiding, go to the toilet, then reset the alarm. Most children don't wake initially.",
+          "accept": [
+            "parents need to wake the child",
+            "child must fully wake and go to the toilet",
+            "wake the child when the alarm goes off"
+          ]
+        },
+        {
+          "short": "Trial 6–8 weeks, continue until 14 dry nights",
+          "detail": "Includes: Trial 6–8 weeks (Stop if there is no improvement by then. Response is gradual.); Continue until 14 dry nights (Stop after 14 consecutive dry nights.)",
+          "accept": [
+            "Trial 6–8 weeks",
+            "give it 6 to 8 weeks",
+            "review at 6–8 weeks",
+            "stop if no response after about two months",
+            "Continue until 14 dry nights",
+            "use until two weeks dry"
+          ]
+        },
+        {
+          "short": "Around two-thirds success",
+          "detail": "Relapse is lower than with desmopressin because it produces lasting conditioning.",
+          "accept": [
+            "~2/3 success",
+            "about two thirds become dry",
+            "roughly 65% success rate",
+            "works in two out of three children"
+          ]
+        },
+        {
+          "short": "Overlearning reduces relapse",
+          "detail": "After 14 dry nights, give extra bedtime fluid and continue the alarm until 14 consecutive dry nights again.",
+          "accept": [
+            "overlearning",
+            "extra fluids at bedtime after becoming dry",
+            "give extra drinks and continue until dry again"
+          ]
+        }
+      ],
+      "explanation": "The alarm is the most durable treatment but is slow and labour-intensive. Success depends on family motivation and persistence for at least 6–8 weeks.",
+      "provenance": "generated",
+      "sources": [
+        "Nocturnal Enuresis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "nocturnal-enuresis--enuresis-desmopressin-when",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Nocturnal enuresis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "When would you choose desmopressin for nocturnal enuresis?",
+      "items": [
+        {
+          "short": "Alarm failed or unsuitable",
+          "detail": "Examples: family unable to manage the alarm, shared bedroom, or no response after an adequate trial.",
+          "accept": [
+            "alarm not working",
+            "alarm not appropriate",
+            "failed alarm therapy",
+            "family can't use the alarm"
+          ]
+        },
+        {
+          "short": "Short-term dryness needed",
+          "detail": "For camps and sleepovers; it works from the first night.",
+          "accept": [
+            "for school camps or sleepovers",
+            "short-term use for camps",
+            "when rapid effect is needed"
+          ]
+        },
+        {
+          "short": "Nocturnal polyuria",
+          "detail": "Night output above expected with normal bladder capacity predicts a good response.",
+          "accept": [
+            "large night-time urine volumes",
+            "making too much urine at night",
+            "high nocturnal urine output"
+          ]
+        },
+        {
+          "short": "Partial alarm response",
+          "detail": "Can be combined with the alarm.",
+          "accept": [
+            "combined with the alarm",
+            "add to alarm if partial response",
+            "alarm only partly effective"
+          ]
+        },
+        {
+          "short": "Aged 6 or over",
+          "detail": "Treatment is generally not offered under 6 years, as spontaneous resolution is high.",
+          "accept": [
+            "Child aged ≥6 years",
+            "over 6 years old",
+            "6 years and older",
+            "not used under 6"
+          ]
+        }
+      ],
+      "explanation": "Desmopressin acts quickly but mainly suppresses symptoms, so relapse on stopping is common. It suits rapid or short-term needs, nocturnal polyuria, or failure of the alarm.",
+      "provenance": "generated",
+      "sources": [
+        "Desmopressin",
+        "Nocturnal Enuresis"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "nocturnal-enuresis--enuresis-desmopressin-counselling",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Nocturnal enuresis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What counselling should a family receive when starting desmopressin for bedwetting?",
+      "items": [
+        {
+          "short": "Restrict evening fluids",
+          "detail": "Minimal fluid from 1 hour before the dose until 8 hours after, to prevent water intoxication.",
+          "accept": [
+            "fluid restriction",
+            "limit drinks from an hour before until 8 hours after",
+            "no drinks after the dose"
+          ]
+        },
+        {
+          "short": "Withhold if unwell",
+          "detail": "Skip doses with vomiting, diarrhoea, fever or high fluid intake, because of the hyponatraemia risk.",
+          "accept": [
+            "stop during vomiting or diarrhoea",
+            "skip the dose if sick",
+            "don't give with gastro or fever"
+          ]
+        },
+        {
+          "short": "Know hyponatraemia symptoms",
+          "detail": "Headache, nausea, vomiting, drowsiness or seizures: stop the drug and seek urgent review.",
+          "accept": [
+            "symptoms of low sodium",
+            "water intoxication symptoms",
+            "headache, vomiting or drowsiness means stop and seek help"
+          ]
+        },
+        {
+          "short": "Take at bedtime",
+          "detail": "Oral tablet or sublingual wafer, and void before sleep. The nasal spray is not used for enuresis.",
+          "accept": [
+            "give at night",
+            "take before bed",
+            "tablet or melt at bedtime"
+          ]
+        },
+        {
+          "short": "Relapse common on stopping",
+          "detail": "Trial off every ~3 months to see if it is still needed; structured withdrawal may reduce relapse.",
+          "accept": [
+            "often relapses when stopped",
+            "wetting returns when stopped",
+            "high relapse rate after stopping"
+          ]
+        }
+      ],
+      "explanation": "The key danger is hyponatraemic seizures from water retention, so fluid restriction and sick-day rules are the core counselling points. Hyponatraemia is a contraindication.",
+      "provenance": "generated",
+      "sources": [
+        "Desmopressin"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "febrile-seizures--simple-febrile-seizure-criteria",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Febrile seizures",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What features define a simple febrile seizure?",
+      "items": [
+        {
+          "short": "Generalised seizure",
+          "detail": "Usually generalised tonic-clonic, with no focal onset or focal features.",
+          "accept": [
+            "generalised tonic-clonic",
+            "GTC seizure",
+            "no focal features"
+          ]
+        },
+        {
+          "short": "Lasts under 15 minutes",
+          "detail": "Most stop within 5 minutes.",
+          "accept": [
+            "less than 15 minutes",
+            "shorter than 15 minutes",
+            "under quarter of an hour"
+          ]
+        },
+        {
+          "short": "Single seizure in 24 hours",
+          "detail": "Does not recur within the same febrile illness or within 24 hours.",
+          "accept": [
+            "doesn't recur within 24 hours",
+            "only one seizure in the illness",
+            "no recurrence in the same illness"
+          ]
+        },
+        {
+          "short": "Full recovery within 1 hour",
+          "detail": "Returns to neurological baseline with no persisting deficit.",
+          "accept": [
+            "back to baseline within an hour",
+            "complete recovery within an hour",
+            "no persisting neurological deficit"
+          ]
+        },
+        {
+          "short": "Age 6 months to 6 years",
+          "detail": "Peak 12-18 months. RCH uses 6 years as the upper limit; some sources say 5 years.",
+          "accept": [
+            "between 6 months and 6 years",
+            "6 months to 5 years"
+          ]
+        },
+        {
+          "short": "Fever without CNS infection",
+          "detail": "Temperature ≥38°C, with no meningitis or encephalitis and no prior afebrile seizures.",
+          "accept": [
+            "temperature over 38 without meningitis or encephalitis",
+            "febrile with no CNS infection",
+            "no intracranial infection"
+          ]
+        }
+      ],
+      "explanation": "A simple febrile seizure is brief, generalised, single and fully recovered from in a child aged 6 months to 6 years. Any deviation from this makes it complex.",
+      "provenance": "generated",
+      "sources": [
+        "Febrile Seizures"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "febrile-seizures--complex-febrile-seizure-features",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Febrile seizures",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What features make a febrile seizure 'complex'?",
+      "items": [
+        {
+          "short": "Focal features",
+          "detail": "Focal onset, or a postictal focal deficit such as Todd paresis.",
+          "accept": [
+            "focal seizure",
+            "focal onset",
+            "Todd's paresis",
+            "postictal focal deficit"
+          ]
+        },
+        {
+          "short": "Duration ≥15 minutes",
+          "detail": "Prolonged febrile seizures can progress to febrile status epilepticus.",
+          "accept": [
+            "prolonged seizure",
+            "lasting 15 minutes or more",
+            "over 15 minutes"
+          ]
+        },
+        {
+          "short": "Recurrence within 24 hours",
+          "detail": "More than one seizure within the same illness or within 24 hours.",
+          "accept": [
+            "multiple seizures in 24 hours",
+            "more than one seizure in the same illness",
+            "recurrent seizures"
+          ]
+        },
+        {
+          "short": "Incomplete recovery within 1 hour",
+          "detail": "Persisting drowsiness or deficit should prompt you to consider CNS infection.",
+          "accept": [
+            "not back to baseline within an hour",
+            "prolonged postictal drowsiness",
+            "slow recovery"
+          ]
+        }
+      ],
+      "explanation": "Remember FPRR: Focal, Prolonged, Recurrent, incomplete Recovery. Complex seizures carry a higher later epilepsy risk and lower your threshold to investigate for meningitis or encephalitis.",
+      "provenance": "generated",
+      "sources": [
+        "Febrile Seizures"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "febrile-seizures--febrile-seizure-parent-counselling",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Febrile seizures",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What key points do you counsel parents on after a child's first simple febrile seizure?",
+      "items": [
+        {
+          "short": "Common and benign",
+          "detail": "Affects about 3% of children. Causes no brain damage and does not affect development or intelligence.",
+          "accept": [
+            "harmless",
+            "no brain damage",
+            "affects about 3% of children",
+            "doesn't affect development"
+          ]
+        },
+        {
+          "short": "Not epilepsy",
+          "detail": "Epilepsy risk is only slightly above the general population (about 1-2% vs 1%).",
+          "accept": [
+            "doesn't mean epilepsy",
+            "epilepsy risk only slightly increased",
+            "small risk of epilepsy"
+          ]
+        },
+        {
+          "short": "Recurrence about 30%",
+          "detail": "Higher if first seizure is before 18 months, family history, seizure at lower temperature, or short fever duration.",
+          "accept": [
+            "one in three chance of another",
+            "a third have another seizure",
+            "30% recurrence risk"
+          ]
+        },
+        {
+          "short": "Antipyretics don't prevent seizures",
+          "detail": "Use paracetamol or ibuprofen for comfort only. No tepid sponging.",
+          "accept": [
+            "paracetamol won't prevent another seizure",
+            "treating the fever doesn't stop seizures",
+            "antipyretics for comfort only"
+          ]
+        },
+        {
+          "short": "Seizure first aid",
+          "detail": "Lie the child on their side, put nothing in the mouth, time the seizure, stay with the child.",
+          "accept": [
+            "first aid during a seizure",
+            "put them in the recovery position",
+            "lie them on their side and nothing in the mouth"
+          ]
+        },
+        {
+          "short": "Call ambulance if over 5 minutes",
+          "detail": "Also call if breathing is difficult, a second seizure occurs, or the child is not recovering.",
+          "accept": [
+            "call 000 if it lasts more than 5 minutes",
+            "call an ambulance after 5 minutes",
+            "emergency help if seizure over 5 minutes"
+          ]
+        }
+      ],
+      "explanation": "Parents often think their child was dying, so reassure clearly. The key messages are benign, not epilepsy, a 1 in 3 chance of recurrence, and fever control won't prevent it. Give them a written first-aid plan.",
+      "provenance": "generated",
+      "sources": [
+        "Febrile Seizures"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "febrile-seizures--febrile-seizure-investigations-simple",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Febrile seizures",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What investigations are required after a simple febrile seizure in a well child who has fully recovered?",
+      "items": [
+        {
+          "short": "Find the source of fever",
+          "detail": "Investigate only as for any febrile child of that age, e.g. urine MCS if no clear focus.",
+          "accept": [
+            "look for a focus of infection",
+            "investigate the fever as for any febrile child",
+            "find the cause of the fever"
+          ]
+        },
+        {
+          "short": "No EEG",
+          "detail": "EEG does not predict recurrence or epilepsy after a simple febrile seizure.",
+          "accept": [
+            "EEG not needed",
+            "don't need an EEG"
+          ]
+        },
+        {
+          "short": "No neuroimaging",
+          "detail": "CT or MRI is not indicated without focal signs or failure to recover.",
+          "accept": [
+            "no CT or MRI",
+            "no brain scan",
+            "brain imaging not needed"
+          ]
+        },
+        {
+          "short": "No routine bloods",
+          "detail": "Electrolytes and FBC are not needed unless clinically indicated. Check BSL if the seizure is ongoing or recovery is slow.",
+          "accept": [
+            "bloods not needed",
+            "no FBC or electrolytes",
+            "no routine blood tests"
+          ]
+        }
+      ],
+      "explanation": "A simple febrile seizure is a clinical diagnosis. Workup is aimed at the cause of the fever, not the seizure.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "febrile-seizures--febrile-seizure-lp-indications",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Febrile seizures",
+      "kind": "condition",
+      "yield": "core",
+      "question": "When should a lumbar puncture be considered in a child presenting with a febrile seizure?",
+      "items": [
+        {
+          "short": "Signs of meningism",
+          "detail": "Neck stiffness, bulging fontanelle, Kernig or Brudzinski signs.",
+          "accept": [
+            "meningism",
+            "meningeal signs",
+            "signs of meningitis",
+            "neck stiffness"
+          ]
+        },
+        {
+          "short": "Slow or incomplete recovery",
+          "detail": "Persisting drowsiness or irritability beyond the expected postictal period.",
+          "accept": [
+            "not back to baseline",
+            "persistent drowsiness",
+            "prolonged postictal period",
+            "slow to recover"
+          ]
+        },
+        {
+          "short": "Complex seizure features",
+          "detail": "Focal, prolonged or recurrent seizures should raise suspicion of CNS infection or encephalitis.",
+          "accept": [
+            "complex febrile seizure",
+            "focal, prolonged or recurrent seizure",
+            "complex seizure"
+          ]
+        },
+        {
+          "short": "Pretreated with antibiotics",
+          "detail": "Prior oral antibiotics can mask the signs of meningitis.",
+          "accept": [
+            "already on antibiotics",
+            "prior antibiotics",
+            "recent oral antibiotics"
+          ]
+        },
+        {
+          "short": "Young infant",
+          "detail": "Infants have unreliable meningeal signs, so keep a lower threshold, especially under 12 months.",
+          "accept": [
+            "under 12 months",
+            "infant",
+            "less than 1 year old",
+            "young baby"
+          ]
+        }
+      ],
+      "explanation": "The main differential to exclude is CNS infection. Do an LP when the clinical picture suggests meningitis or encephalitis, not routinely. Defer it if the child is unstable or has signs of raised ICP.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "paediatric-dehydration-and-fluids--paeds-dehydration-signs",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Paediatric dehydration and fluids",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What clinical signs indicate significant dehydration in a child?",
+      "items": [
+        {
+          "short": "Prolonged capillary refill",
+          "detail": "Over 2 seconds centrally. One of the three most reliable signs.",
+          "accept": [
+            "cap refill over 2 seconds",
+            "delayed capillary refill",
+            "prolonged CRT",
+            "slow cap refill"
+          ]
+        },
+        {
+          "short": "Reduced skin turgor",
+          "detail": "Skin tents or recoils slowly. A reliable sign.",
+          "accept": [
+            "skin tenting",
+            "decreased skin turgor",
+            "skin recoils slowly",
+            "poor turgor"
+          ]
+        },
+        {
+          "short": "Deep acidotic breathing",
+          "detail": "Abnormal respiratory pattern from metabolic acidosis. A reliable sign.",
+          "accept": [
+            "Kussmaul breathing",
+            "acidotic breathing",
+            "deep sighing respirations",
+            "abnormal breathing pattern from acidosis"
+          ]
+        },
+        {
+          "short": "Dry mucous membranes",
+          "detail": "Supportive but less specific.",
+          "accept": [
+            "dry mouth",
+            "dry tongue",
+            "dry lips",
+            "dry mucosa"
+          ]
+        },
+        {
+          "short": "Sunken eyes or fontanelle",
+          "detail": "Look for absent tears too. Supportive signs.",
+          "accept": [
+            "sunken eyes",
+            "sunken fontanelle",
+            "depressed fontanelle"
+          ]
+        },
+        {
+          "short": "Tachycardia",
+          "detail": "An early haemodynamic sign. Hypotension is late and indicates shock.",
+          "accept": [
+            "fast heart rate",
+            "raised heart rate",
+            "high heart rate"
+          ]
+        },
+        {
+          "short": "Altered conscious state",
+          "detail": "Lethargy or irritability suggests severe dehydration (≥7%).",
+          "accept": [
+            "lethargy",
+            "drowsiness",
+            "irritability",
+            "reduced level of consciousness",
+            "decreased GCS"
+          ]
+        },
+        {
+          "short": "Reduced urine output",
+          "detail": "Ask about the number of wet nappies.",
+          "accept": [
+            "fewer wet nappies",
+            "oliguria",
+            "decreased urine output",
+            "not passing much urine"
+          ]
+        }
+      ],
+      "explanation": "The three best signs are prolonged CRT, reduced turgor and abnormal breathing. RCH grades dehydration as mild (<4%, no signs), moderate (4-6%) or severe (≥7%, shock or altered consciousness). Weight loss from a recent known weight is the gold standard.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "paediatric-dehydration-and-fluids--paeds-oral-rehydration",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Paediatric dehydration and fluids",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How do you manage mild to moderate dehydration from gastroenteritis in a child?",
+      "items": [
+        {
+          "short": "Oral rehydration solution",
+          "detail": "E.g. Gastrolyte or Hydralyte, given in small frequent sips such as 0.5-1 mL/kg every 5-15 minutes.",
+          "accept": [
+            "ORS",
+            "oral rehydration",
+            "Gastrolyte",
+            "Hydralyte",
+            "small frequent sips of rehydration fluid"
+          ]
+        },
+        {
+          "short": "Single-dose ondansetron",
+          "detail": "For vomiting in children over 6 months, to enable oral rehydration.",
+          "accept": [
+            "a single dose of ondansetron",
+            "one dose of Zofran",
+            "ondansetron once",
+            "stat ondansetron"
+          ]
+        },
+        {
+          "short": "Nasogastric rehydration",
+          "detail": "Use if the child refuses or fails oral intake. Preferred over IV for moderate dehydration.",
+          "accept": [
+            "NG rehydration",
+            "NG tube fluids",
+            "nasogastric tube fluids",
+            "NG fluids"
+          ]
+        },
+        {
+          "short": "Continue breastfeeding and normal diet",
+          "detail": "Restart food early. There is no need to dilute formula.",
+          "accept": [
+            "keep feeding",
+            "early refeeding",
+            "continue normal feeds",
+            "don't stop breastfeeding",
+            "keep eating normally"
+          ]
+        },
+        {
+          "short": "Avoid juice and soft drinks",
+          "detail": "High sugar and low sodium worsen diarrhoea and risk hyponatraemia.",
+          "accept": [
+            "no sugary drinks",
+            "avoid fruit juice",
+            "no soft drinks",
+            "avoid high-sugar drinks"
+          ]
+        },
+        {
+          "short": "Safety-net advice",
+          "detail": "Return if the child is lethargic, has fewer wet nappies, has persistent vomiting, or has blood or bile in vomit or stool.",
+          "accept": [
+            "safety netting",
+            "return precautions",
+            "red flags to come back",
+            "advice on when to return"
+          ]
+        }
+      ],
+      "explanation": "Enteral rehydration (oral or NG) is first-line for mild to moderate dehydration. IV fluids are reserved for severe dehydration, shock, or failed enteral rehydration.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "paediatric-dehydration-and-fluids--paeds-maintenance-fluid-rate",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Paediatric dehydration and fluids",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Using the hourly method for a child beyond the neonatal period, what maintenance fluid rate applies to the first 10 kg, to the next 10 kg, and to each kg above 20 kg?",
+      "items": [
+        {
+          "short": "4 mL/kg/hr for first 10 kg",
+          "detail": "Equivalent to 100 mL/kg/day.",
+          "accept": [
+            "4 mL per kg per hour for the first 10 kilos",
+            "100 mL/kg/day for the first 10 kg",
+            "4 mils per kilo per hour up to 10 kg"
+          ]
+        },
+        {
+          "short": "2 mL/kg/hr for next 10 kg",
+          "detail": "Equivalent to 50 mL/kg/day for weight 10-20 kg.",
+          "accept": [
+            "2 mL per kg per hour for the next 10 kilos",
+            "50 mL/kg/day for 10 to 20 kg",
+            "2 mL/kg/hr from 10 to 20 kg"
+          ]
+        },
+        {
+          "short": "1 mL/kg/hr above 20 kg",
+          "detail": "Equivalent to 20 mL/kg/day for each kg over 20, capped at adult maintenance.",
+          "accept": [
+            "1 mL per kg per hour for every kg over 20",
+            "20 mL/kg/day above 20 kg",
+            "1 mL/kg/hr for each kilo above 20"
+          ]
+        }
+      ],
+      "explanation": "This is the Holliday-Segar 4-2-1 rule. For example, a 25 kg child gets 40 + 20 + 5 = 65 mL/hr. Add deficit replacement on top if dehydrated, and give two-thirds of maintenance if at risk of SIADH.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "paediatric-dehydration-and-fluids--paeds-maintenance-fluid-choice",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Paediatric dehydration and fluids",
+      "kind": "condition",
+      "yield": "core",
+      "question": "Which IV fluids are used for maintenance in children, what are the two reasons for their composition, and what additive may be needed?",
+      "items": [
+        {
+          "short": "0.9% NaCl + 5% glucose",
+          "detail": "Standard isotonic maintenance fluid in RCH guidance.",
+          "accept": [
+            "normal saline with 5% glucose",
+            "0.9% saline and 5% dextrose",
+            "0.9% sodium chloride with 5% dextrose",
+            "normal saline 5% dex"
+          ]
+        },
+        {
+          "short": "Plasma-Lyte 148 + 5% glucose",
+          "detail": "Isotonic balanced crystalloid alternative.",
+          "accept": [
+            "Plasma-Lyte with 5% glucose",
+            "Plasma-Lyte and 5% dextrose",
+            "Plasmalyte 5% dex"
+          ]
+        },
+        {
+          "short": "Isotonic to prevent hyponatraemia",
+          "detail": "Illness-related ADH release with hypotonic fluids risks hyponatraemia, cerebral oedema and death.",
+          "accept": [
+            "avoid hypotonic fluids because of hyponatraemia",
+            "isotonic because ADH release causes hyponatraemia",
+            "to prevent low sodium",
+            "hypotonic fluids risk hyponatraemia"
+          ]
+        },
+        {
+          "short": "Glucose to prevent hypoglycaemia",
+          "detail": "Children have limited glycogen stores when fasting.",
+          "accept": [
+            "dextrose to avoid hypoglycaemia",
+            "glucose to prevent low blood sugar",
+            "glucose because of limited glycogen stores"
+          ]
+        },
+        {
+          "short": "Potassium added as indicated",
+          "detail": "E.g. KCl 20 mmol/L once passing urine and serum potassium known.",
+          "accept": [
+            "add KCl",
+            "add potassium once passing urine",
+            "potassium chloride 20 mmol/L",
+            "potassium supplementation as needed"
+          ]
+        }
+      ],
+      "explanation": "RCH and Australian practice moved from hypotonic to isotonic maintenance fluids because of deaths from hyponatraemic encephalopathy. Neonates follow different protocols.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "paediatric-dehydration-and-fluids--paeds-severe-dehydration-shock",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Paediatric dehydration and fluids",
+      "kind": "condition",
+      "yield": "core",
+      "question": "In a child in shock from severe dehydration, what is your management? Cover access, the fluid bolus, how you reassess and when you escalate, the bloods you check, and what fluids you give after resuscitation.",
+      "items": [
+        {
+          "short": "IV or IO access",
+          "detail": "Use intraosseous access if IV access isn't obtained rapidly.",
+          "accept": [
+            "intravenous or intraosseous access",
+            "IV access, IO if difficult",
+            "intraosseous needle if no IV",
+            "get a cannula or IO"
+          ]
+        },
+        {
+          "short": "0.9% saline bolus",
+          "detail": "10-20 mL/kg isotonic crystalloid given rapidly.",
+          "accept": [
+            "normal saline bolus",
+            "10-20 mL/kg fluid bolus",
+            "isotonic crystalloid bolus",
+            "20 mL/kg bolus"
+          ]
+        },
+        {
+          "short": "Reassess and repeat",
+          "detail": "Re-check perfusion, HR and conscious state after each bolus. Escalate if more than 40-60 mL/kg is needed.",
+          "accept": [
+            "reassess after each bolus",
+            "repeat boluses as needed",
+            "recheck perfusion and heart rate after the bolus",
+            "reassess and give further boluses"
+          ]
+        },
+        {
+          "short": "Check BSL and electrolytes",
+          "detail": "Look for hypoglycaemia and sodium derangement, and get a blood gas.",
+          "accept": [
+            "check blood sugar and electrolytes",
+            "BGL and UECs",
+            "glucose, sodium and a blood gas",
+            "check sugar and sodium"
+          ]
+        },
+        {
+          "short": "Replace deficit plus maintenance",
+          "detail": "After resuscitation, replace the remaining deficit over hours, slower if sodium is abnormal.",
+          "accept": [
+            "deficit and maintenance fluids",
+            "replace the remaining deficit over hours plus maintenance",
+            "calculate deficit and add maintenance"
+          ]
+        }
+      ],
+      "explanation": "Resuscitate first with isotonic boluses, then rehydrate. Do not count resuscitation boluses toward the replacement plan. Correct sodium abnormalities slowly.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-otitis-media--aom-antibiotic-indications",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Acute otitis media",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In which children with acute otitis media are antibiotics indicated at presentation rather than watchful waiting?",
+      "items": [
+        {
+          "short": "Age under 6 months",
+          "detail": "Higher complication risk and less reliable assessment.",
+          "accept": [
+            "infants younger than 6 months",
+            "less than 6 months old",
+            "under 6 months"
+          ]
+        },
+        {
+          "short": "Under 2 years with bilateral AOM",
+          "detail": "Bilateral disease in young children benefits more from antibiotics.",
+          "accept": [
+            "bilateral otitis media in under 2s",
+            "both ears affected in a child under 2",
+            "bilateral AOM in children younger than 2"
+          ]
+        },
+        {
+          "short": "Otorrhoea",
+          "detail": "Discharge suggests tympanic membrane perforation.",
+          "accept": [
+            "ear discharge",
+            "discharging ear",
+            "otorrhea",
+            "pus coming from the ear"
+          ]
+        },
+        {
+          "short": "Systemically unwell",
+          "detail": "High fever, toxic appearance, or suspected complication.",
+          "accept": [
+            "toxic appearance",
+            "systemically unwell child",
+            "unwell with high fever",
+            "suspected complication"
+          ]
+        },
+        {
+          "short": "Aboriginal or Torres Strait Islander",
+          "detail": "High risk of perforation, chronic suppurative otitis media and hearing loss.",
+          "accept": [
+            "Indigenous children",
+            "First Nations children",
+            "Aboriginal children",
+            "ATSI"
+          ]
+        },
+        {
+          "short": "High-risk conditions",
+          "detail": "Immunocompromise, cochlear implant, or craniofacial abnormality.",
+          "accept": [
+            "immunocompromised",
+            "cochlear implant",
+            "craniofacial abnormality",
+            "high-risk comorbidities"
+          ]
+        }
+      ],
+      "explanation": "Most AOM resolves spontaneously within 2-3 days, so eTG recommends analgesia and watchful waiting in most children over 6 months. Antibiotics are for high-risk groups or those not improving after 48 hours.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-otitis-media--aom-antibiotic-choice",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Acute otitis media",
+      "kind": "condition",
+      "yield": "high",
+      "question": "When antibiotics are indicated for paediatric acute otitis media, what does eTG recommend first-line, for non-severe (non-immediate) penicillin hypersensitivity, for severe or immediate penicillin hypersensitivity, and for treatment failure or recent amoxicillin use?",
+      "items": [
+        {
+          "short": "Amoxicillin for 5 days",
+          "detail": "First-line, 15 mg/kg (max 500 mg) orally 8-hourly.",
+          "accept": [
+            "5-day course of amoxicillin",
+            "amoxycillin for five days",
+            "amoxicillin 15 mg/kg TDS for 5 days"
+          ]
+        },
+        {
+          "short": "Cefuroxime",
+          "detail": "For non-severe (non-immediate) penicillin hypersensitivity.",
+          "accept": [
+            "cefuroxime for non-severe penicillin allergy",
+            "Zinnat"
+          ]
+        },
+        {
+          "short": "Trimethoprim-sulfamethoxazole",
+          "detail": "For severe or immediate penicillin hypersensitivity.",
+          "accept": [
+            "Bactrim",
+            "co-trimoxazole",
+            "Septrin",
+            "trimethoprim with sulfamethoxazole"
+          ]
+        },
+        {
+          "short": "Amoxicillin-clavulanate",
+          "detail": "For treatment failure or recent amoxicillin use, to cover beta-lactamase-producing H. influenzae and M. catarrhalis.",
+          "accept": [
+            "Augmentin",
+            "co-amoxiclav",
+            "amoxicillin with clavulanic acid",
+            "amox-clav"
+          ]
+        }
+      ],
+      "explanation": "Amoxicillin covers the most important pathogen, S. pneumoniae. Five days is enough for uncomplicated AOM. Escalate to amoxicillin-clavulanate only if there is no response.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-otitis-media--aom-watchful-waiting",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Acute otitis media",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What does watchful waiting involve for a well child over 6 months with uncomplicated acute otitis media?",
+      "items": [
+        {
+          "short": "Regular analgesia",
+          "detail": "Paracetamol or ibuprofen. Pain control is the mainstay of treatment.",
+          "accept": [
+            "paracetamol or ibuprofen",
+            "regular pain relief",
+            "simple analgesia",
+            "regular painkillers"
+          ]
+        },
+        {
+          "short": "Review at 48 hours",
+          "detail": "Start antibiotics if there is no improvement or the child worsens. A delayed script is an option.",
+          "accept": [
+            "review in 2 days",
+            "reassess after 48 hours",
+            "follow up in 48 hours"
+          ]
+        },
+        {
+          "short": "No decongestants or antihistamines",
+          "detail": "They give no benefit in AOM and carry a risk of adverse effects.",
+          "accept": [
+            "avoid decongestants and antihistamines",
+            "decongestants and antihistamines don't help",
+            "no antihistamines or decongestants"
+          ]
+        },
+        {
+          "short": "Safety-net advice",
+          "detail": "Return for high fever, lethargy, ear discharge, swelling behind the ear, or neurological symptoms.",
+          "accept": [
+            "safety netting",
+            "return precautions",
+            "red flags to come back",
+            "advice on when to return"
+          ]
+        }
+      ],
+      "explanation": "Antibiotics only modestly reduce pain at 2-3 days and cause diarrhoea and rash. Analgesia plus planned review is evidence-based and limits resistance.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "acute-otitis-media--aom-complications",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Acute otitis media",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the complications of acute otitis media?",
+      "items": [
+        {
+          "short": "Tympanic membrane perforation",
+          "detail": "Presents as otorrhoea with relief of pain. Usually heals spontaneously.",
+          "accept": [
+            "perforated eardrum",
+            "ruptured eardrum",
+            "TM perforation",
+            "burst eardrum"
+          ]
+        },
+        {
+          "short": "Otitis media with effusion",
+          "detail": "Persistent middle ear fluid causing conductive hearing loss and speech delay.",
+          "accept": [
+            "glue ear",
+            "OME",
+            "persistent middle ear effusion",
+            "serous otitis media"
+          ]
+        },
+        {
+          "short": "Chronic suppurative otitis media",
+          "detail": "Persistent discharge through a perforation. Common in Aboriginal children; causes hearing loss.",
+          "accept": [
+            "CSOM",
+            "chronic discharging ear through a perforation",
+            "chronic suppurative OM"
+          ]
+        },
+        {
+          "short": "Acute mastoiditis",
+          "detail": "Postauricular swelling, erythema and tenderness, with a protruding pinna. Needs IV antibiotics.",
+          "accept": [
+            "mastoiditis",
+            "infection of the mastoid"
+          ]
+        },
+        {
+          "short": "Intracranial infection",
+          "detail": "Meningitis, brain abscess, or venous sinus thrombosis.",
+          "accept": [
+            "meningitis",
+            "brain abscess",
+            "venous sinus thrombosis",
+            "intracranial complications"
+          ]
+        },
+        {
+          "short": "Facial nerve palsy",
+          "detail": "From inflammation of the facial nerve canal in the middle ear.",
+          "accept": [
+            "facial palsy",
+            "CN VII palsy",
+            "seventh nerve palsy",
+            "facial nerve weakness"
+          ]
+        },
+        {
+          "short": "Labyrinthitis",
+          "detail": "Vertigo and sensorineural hearing loss.",
+          "accept": [
+            "inner ear infection",
+            "inner ear inflammation",
+            "vertigo with sensorineural hearing loss"
+          ]
+        }
+      ],
+      "explanation": "Most AOM settles without sequelae. Mastoiditis and intracranial spread are the dangerous complications to safety-net for. Hearing loss from effusion or CSOM is the commonest long-term harm.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pyloric-stenosis--pyloric-stenosis-presentation",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Pyloric stenosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the classic clinical presentation of pyloric stenosis?",
+      "items": [
+        {
+          "short": "Age 2–8 weeks",
+          "detail": "Peak onset 3–6 weeks of age; rare after 3 months.",
+          "accept": [
+            "2 to 8 weeks old",
+            "peaks at 3 to 6 weeks",
+            "around 3 to 6 weeks of age"
+          ]
+        },
+        {
+          "short": "Projectile non-bilious vomiting",
+          "detail": "Forceful vomiting soon after feeds, progressively worsening; obstruction is proximal to the ampulla, so no bile.",
+          "accept": [
+            "forceful vomiting without bile",
+            "projectile vomiting that isn't green",
+            "non-bilious projectile vomiting",
+            "projectile vomits with no bile"
+          ]
+        },
+        {
+          "short": "Hungry after vomiting",
+          "detail": "The 'hungry vomiter' feeds eagerly immediately afterwards, unlike a septic or unwell infant.",
+          "accept": [
+            "hungry vomiter",
+            "wants to feed straight after vomiting",
+            "feeds eagerly after vomiting"
+          ]
+        },
+        {
+          "short": "Palpable olive mass",
+          "detail": "Firm mobile mass in the epigastrium/RUQ, best felt during a test feed with a relaxed abdomen.",
+          "accept": [
+            "olive-shaped mass",
+            "palpable pyloric mass",
+            "olive felt in the epigastrium",
+            "mass felt on test feed"
+          ]
+        },
+        {
+          "short": "Visible gastric peristalsis",
+          "detail": "Waves move left to right across the upper abdomen after a feed.",
+          "accept": [
+            "visible peristaltic waves",
+            "peristalsis seen across the abdomen",
+            "visible peristalsis left to right"
+          ]
+        },
+        {
+          "short": "Dehydration and weight loss",
+          "detail": "Reduced wet nappies, lethargy, sunken fontanelle and faltering weight in late presentations.",
+          "accept": [
+            "dehydrated and losing weight",
+            "dehydration with faltering weight",
+            "weight loss and dehydration"
+          ]
+        }
+      ],
+      "explanation": "Picture a 4-week-old first-born boy with worsening projectile non-bilious vomiting who is ravenous afterwards. Bilious vomiting suggests malrotation with volvulus, which is a surgical emergency, so always ask about vomit colour.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pyloric-stenosis--pyloric-stenosis-metabolic",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Pyloric stenosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What metabolic derangement is classically seen on blood gas and electrolytes in pyloric stenosis?",
+      "items": [
+        {
+          "short": "Metabolic alkalosis",
+          "detail": "Loss of gastric HCl in vomit leaves bicarbonate unopposed; raised pH and HCO3.",
+          "accept": [
+            "metabolically alkalotic",
+            "raised pH and bicarbonate",
+            "high bicarb alkalosis"
+          ]
+        },
+        {
+          "short": "Hypochloraemia",
+          "detail": "Chloride is lost in gastric acid; it is the key marker of severity and readiness for surgery.",
+          "accept": [
+            "low chloride",
+            "hypochloremia",
+            "chloride depletion"
+          ]
+        },
+        {
+          "short": "Hypokalaemia",
+          "detail": "Renal potassium loss from secondary hyperaldosteronism and kidneys conserving H+ at the expense of K+.",
+          "accept": [
+            "low potassium",
+            "hypokalemia",
+            "low K"
+          ]
+        },
+        {
+          "short": "Paradoxical aciduria",
+          "detail": "Late sign: the kidney excretes H+ to retain Na+ and K+ despite systemic alkalosis.",
+          "accept": [
+            "acidic urine despite alkalosis",
+            "paradoxical acidic urine",
+            "paradoxically acid urine"
+          ]
+        },
+        {
+          "short": "Raised urea",
+          "detail": "Reflects dehydration; sodium may be low or normal.",
+          "accept": [
+            "high urea",
+            "elevated urea",
+            "raised BUN"
+          ]
+        }
+      ],
+      "explanation": "The classic picture is a hypochloraemic, hypokalaemic metabolic alkalosis. Late, an acidic urine appears despite the alkalosis. Many infants now present early, so normal electrolytes do not exclude the diagnosis.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pyloric-stenosis--pyloric-stenosis-investigations",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Pyloric stenosis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What investigations would you order in suspected pyloric stenosis?",
+      "items": [
+        {
+          "short": "Pyloric ultrasound",
+          "detail": "Investigation of choice: muscle thickness ≥3 mm and channel length ≥15 mm confirm the diagnosis.",
+          "accept": [
+            "abdominal ultrasound",
+            "ultrasound of the pylorus",
+            "pyloric USS"
+          ]
+        },
+        {
+          "short": "Blood gas (VBG)",
+          "detail": "Quantifies the alkalosis (pH, bicarbonate) and guides correction before surgery.",
+          "accept": [
+            "venous blood gas",
+            "VBG",
+            "blood gas",
+            "capillary gas"
+          ]
+        },
+        {
+          "short": "Electrolytes, urea, creatinine",
+          "detail": "Chloride, potassium and sodium status, plus degree of dehydration.",
+          "accept": [
+            "UEC",
+            "UECs",
+            "U&Es",
+            "EUC",
+            "electrolytes and renal function"
+          ]
+        },
+        {
+          "short": "Blood glucose",
+          "detail": "Dehydrated infants with poor intake can be hypoglycaemic.",
+          "accept": [
+            "BSL",
+            "BGL",
+            "blood sugar",
+            "glucose level"
+          ]
+        }
+      ],
+      "explanation": "Ultrasound has replaced barium meal for diagnosis. The bloods are not diagnostic, but they determine how long resuscitation is needed before the infant is safe for anaesthesia.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pyloric-stenosis--pyloric-stenosis-management",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Pyloric stenosis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "Outline the step-by-step management of an infant with pyloric stenosis: initial resuscitation, feeding and gastric decompression, IV fluids, pre-operative electrolyte targets, and definitive surgery.",
+      "items": [
+        {
+          "short": "Resuscitate if shocked",
+          "detail": "0.9% sodium chloride bolus 10–20 mL/kg, then reassess.",
+          "accept": [
+            "fluid bolus if shocked",
+            "saline bolus if in shock",
+            "treat shock with a fluid bolus",
+            "fluid resuscitation if shocked"
+          ]
+        },
+        {
+          "short": "Nil by mouth ± NG tube",
+          "detail": "Stop feeds and decompress the stomach; replace NG losses.",
+          "accept": [
+            "NBM",
+            "stop feeds",
+            "nasogastric tube",
+            "NG decompression",
+            "keep nil by mouth"
+          ]
+        },
+        {
+          "short": "IV 0.9% saline + 5% glucose",
+          "detail": "Rehydrate and correct chloride; add potassium chloride once passing urine.",
+          "accept": [
+            "IV rehydration with saline and dextrose",
+            "normal saline with 5% dextrose",
+            "maintenance fluids with saline and glucose",
+            "0.9% saline plus dextrose"
+          ]
+        },
+        {
+          "short": "Correct electrolytes before surgery",
+          "detail": "Typically chloride ≥100 and bicarbonate <28 mmol/L with normal K+; surgery is not an emergency.",
+          "accept": [
+            "correct the alkalosis before surgery",
+            "correct the hypochloraemic metabolic alkalosis first",
+            "fix electrolytes before theatre",
+            "normalise chloride and bicarbonate before operating"
+          ]
+        },
+        {
+          "short": "Pyloromyotomy",
+          "detail": "Ramstedt pyloromyotomy, laparoscopic or open, by paediatric surgeons; feeds resume within hours.",
+          "accept": [
+            "Ramstedt's procedure",
+            "Ramstedt pyloromyotomy",
+            "laparoscopic pyloromyotomy",
+            "surgery to split the pyloric muscle"
+          ]
+        }
+      ],
+      "explanation": "Pyloric stenosis is a medical emergency but not a surgical one. Uncorrected alkalosis risks postoperative apnoea, so electrolytes are normalised first, then pyloromyotomy is curative.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "pyloric-stenosis--pyloric-stenosis-risk-factors",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Pyloric stenosis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the risk factors for pyloric stenosis?",
+      "items": [
+        {
+          "short": "Male sex",
+          "detail": "About 4–5 times more common in boys.",
+          "accept": [
+            "boys",
+            "being male",
+            "male infants"
+          ]
+        },
+        {
+          "short": "First-born child",
+          "detail": "Classically described in first-born infants.",
+          "accept": [
+            "first child",
+            "firstborn",
+            "firstborn baby"
+          ]
+        },
+        {
+          "short": "Family history",
+          "detail": "Higher risk with an affected parent, especially the mother, or sibling.",
+          "accept": [
+            "positive family history",
+            "affected parent or sibling",
+            "mother had it",
+            "FHx"
+          ]
+        },
+        {
+          "short": "Early macrolide exposure",
+          "detail": "Erythromycin or azithromycin in the first 2 weeks of life, including via breastmilk.",
+          "accept": [
+            "erythromycin in early infancy",
+            "azithromycin in the first two weeks",
+            "macrolide antibiotics in the newborn period",
+            "macrolides via breastmilk"
+          ]
+        }
+      ],
+      "explanation": "The textbook patient is a first-born boy with a positive family history. Neonatal macrolide exposure, for example for pertussis, is a recognised and examinable iatrogenic risk factor.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "developmental-milestones--milestones-red-flags-any-age",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Developmental milestones",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What developmental red flags warrant referral at any age?",
+      "items": [
+        {
+          "short": "Loss of skills",
+          "detail": "Developmental regression always needs urgent assessment (e.g. neurodegenerative, Rett, autism, epilepsy).",
+          "accept": [
+            "regression",
+            "developmental regression",
+            "losing milestones",
+            "losing skills they already had"
+          ]
+        },
+        {
+          "short": "Parental concern",
+          "detail": "Parents are usually right; take concern seriously even if screening looks normal.",
+          "accept": [
+            "parents are worried",
+            "parental worry",
+            "concerned parents"
+          ]
+        },
+        {
+          "short": "Asymmetry of movement",
+          "detail": "Includes hand preference before 12–18 months, which suggests hemiplegia/cerebral palsy.",
+          "accept": [
+            "asymmetric movements",
+            "early hand preference",
+            "early handedness",
+            "one side moving less than the other"
+          ]
+        },
+        {
+          "short": "Abnormal tone",
+          "detail": "Floppy (hypotonia) or stiff (hypertonia/spasticity).",
+          "accept": [
+            "hypotonia or hypertonia",
+            "floppy or stiff",
+            "floppiness",
+            "stiffness or spasticity"
+          ]
+        },
+        {
+          "short": "No response to sound or vision",
+          "detail": "Not startling, turning to sound or fixing and following; needs formal hearing and vision testing.",
+          "accept": [
+            "concerns about hearing or vision",
+            "not fixing and following",
+            "not startling or turning to sound",
+            "possible hearing or visual impairment"
+          ]
+        },
+        {
+          "short": "Poor social interaction",
+          "detail": "Reduced eye contact, smiling or engagement suggests autism or sensory impairment.",
+          "accept": [
+            "poor eye contact",
+            "not smiling or engaging",
+            "reduced social engagement",
+            "lack of social interaction"
+          ]
+        }
+      ],
+      "explanation": "These flags override age-specific milestones. Regression is the most important, and any concern about speech or social skills should prompt an audiology referral.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "developmental-milestones--milestones-red-flags-6-months",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Developmental milestones",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the developmental red flags at 6 months?",
+      "items": [
+        {
+          "short": "No social smile",
+          "detail": "Social smile is expected by 6–8 weeks.",
+          "accept": [
+            "not smiling",
+            "no smile",
+            "not smiling at people"
+          ]
+        },
+        {
+          "short": "Poor head control",
+          "detail": "Persisting head lag suggests hypotonia or neuromuscular disease.",
+          "accept": [
+            "head lag",
+            "persistent head lag",
+            "can't hold their head up"
+          ]
+        },
+        {
+          "short": "Not reaching for objects",
+          "detail": "Reaching and grasping are expected by 4–6 months.",
+          "accept": [
+            "not reaching and grasping",
+            "not grasping objects",
+            "no reaching"
+          ]
+        },
+        {
+          "short": "Not turning to sound",
+          "detail": "Consider hearing impairment.",
+          "accept": [
+            "not responding to sounds",
+            "no response to noise",
+            "not localising sound"
+          ]
+        },
+        {
+          "short": "Not vocalising",
+          "detail": "Cooing, squealing and early babble are expected.",
+          "accept": [
+            "not cooing or babbling",
+            "no vocalisation",
+            "not making sounds",
+            "no babbling"
+          ]
+        },
+        {
+          "short": "Persistent primitive reflexes",
+          "detail": "For example, Moro or ATNR persisting beyond 6 months suggests cerebral palsy.",
+          "accept": [
+            "retained primitive reflexes",
+            "persistent Moro reflex",
+            "persistent ATNR"
+          ]
+        }
+      ],
+      "explanation": "At 6 months, expect a socially smiling, vocalising baby with good head control who reaches for toys. Absent skills or persisting primitive reflexes point to a neuromotor or sensory problem.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "developmental-milestones--milestones-red-flags-12-months",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Developmental milestones",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the developmental red flags at 12 months?",
+      "items": [
+        {
+          "short": "Not sitting unsupported",
+          "detail": "Independent sitting is expected by about 9 months.",
+          "accept": [
+            "not sitting",
+            "can't sit without support",
+            "not sitting independently"
+          ]
+        },
+        {
+          "short": "Not weight-bearing or pulling to stand",
+          "detail": "Most pull to stand and cruise furniture by 12 months.",
+          "accept": [
+            "not pulling to stand",
+            "not cruising",
+            "not standing",
+            "not bearing weight on legs"
+          ]
+        },
+        {
+          "short": "No consonant babble",
+          "detail": "Expect 'mama/dada'-type babble.",
+          "accept": [
+            "no babbling",
+            "not saying mama or dada",
+            "no babble"
+          ]
+        },
+        {
+          "short": "No gestures",
+          "detail": "Not pointing or waving bye-bye is an early autism flag.",
+          "accept": [
+            "not pointing",
+            "not waving",
+            "not waving bye-bye",
+            "no pointing or waving"
+          ]
+        },
+        {
+          "short": "Not responding to name",
+          "detail": "Consider hearing impairment or autism.",
+          "accept": [
+            "no response to name",
+            "doesn't turn to their name"
+          ]
+        },
+        {
+          "short": "Not picking up small objects",
+          "detail": "Pincer grip is expected by around 10–12 months.",
+          "accept": [
+            "no pincer grip",
+            "no pincer grasp",
+            "can't pick up small things"
+          ]
+        }
+      ],
+      "explanation": "At 12 months, a child should sit, pull to stand, babble, gesture and respond to their name. Missing gestures or name response are early social-communication flags for autism.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "developmental-milestones--milestones-red-flags-18-months",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Developmental milestones",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the developmental red flags at 18 months?",
+      "items": [
+        {
+          "short": "Not walking independently",
+          "detail": "Check CK in boys to look for Duchenne muscular dystrophy.",
+          "accept": [
+            "not walking",
+            "unable to walk",
+            "not walking alone"
+          ]
+        },
+        {
+          "short": "Fewer than 6 words",
+          "detail": "Most have several meaningful single words by 18 months.",
+          "accept": [
+            "less than six words",
+            "under six words",
+            "fewer than six meaningful words"
+          ]
+        },
+        {
+          "short": "Not pointing to show interest",
+          "detail": "Lack of joint attention is a key autism flag.",
+          "accept": [
+            "not pointing",
+            "no pointing",
+            "lack of joint attention",
+            "no protodeclarative pointing"
+          ]
+        },
+        {
+          "short": "Not understanding simple words",
+          "detail": "Not responding to simple instructions or familiar words; check hearing.",
+          "accept": [
+            "poor understanding",
+            "not following simple instructions",
+            "poor receptive language",
+            "not responding to familiar words"
+          ]
+        }
+      ],
+      "explanation": "Not walking by 18 months is the classic gross motor red flag, and in a boy it should prompt a CK. Absent words and pointing raise concern for hearing loss or autism.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "developmental-milestones--milestones-red-flags-2-years",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Developmental milestones",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the developmental red flags at 2 years?",
+      "items": [
+        {
+          "short": "No two-word phrases",
+          "detail": "For example, 'more milk' or 'daddy go'; this is the classic speech flag at 2 years.",
+          "accept": [
+            "not joining two words",
+            "no two-word sentences",
+            "not combining words"
+          ]
+        },
+        {
+          "short": "Fewer than 50 words",
+          "detail": "Vocabulary typically expands rapidly to around 50 words by age 2.",
+          "accept": [
+            "less than 50 words",
+            "vocabulary under 50 words"
+          ]
+        },
+        {
+          "short": "Not following simple instructions",
+          "detail": "For example, 'get your shoes'; suggests receptive language delay or hearing loss.",
+          "accept": [
+            "not following simple commands",
+            "doesn't follow simple requests",
+            "poor receptive language"
+          ]
+        },
+        {
+          "short": "No pretend play",
+          "detail": "Lack of imitative or symbolic play suggests autism.",
+          "accept": [
+            "no imaginative play",
+            "no symbolic play",
+            "lack of pretend play",
+            "no imitative play"
+          ]
+        },
+        {
+          "short": "Not running",
+          "detail": "Persistent unsteady gait or not running suggests a motor disorder.",
+          "accept": [
+            "can't run",
+            "unable to run"
+          ]
+        }
+      ],
+      "explanation": "By 2 years, expect two-word phrases, simple instruction-following and pretend play. Isolated speech delay always warrants formal audiology before labelling it as language delay.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "faltering-growth--faltering-growth-definition",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Faltering growth",
+      "kind": "condition",
+      "yield": "core",
+      "question": "How is faltering growth defined?",
+      "items": [
+        {
+          "short": "Crossing ≥2 major centiles",
+          "detail": "Weight falling downward across two or more major centile lines on serial plots.",
+          "accept": [
+            "falling across two centile lines",
+            "dropping two major centiles",
+            "weight crossing two or more centiles",
+            "crossing two or more percentile lines"
+          ]
+        },
+        {
+          "short": "Weight below 3rd centile",
+          "detail": "Persistently low weight for age (2nd in UK charts); interpret against parental size and corrected gestational age.",
+          "accept": [
+            "weight below the 2nd centile",
+            "weight less than the 3rd percentile",
+            "persistently low weight below the 2nd or 3rd centile"
+          ]
+        }
+      ],
+      "explanation": "Faltering growth is a pattern on serial measurements plotted on WHO (0–2 years) or CDC charts, not a single reading. Weight usually falls first; length and then head circumference follow if the cause persists.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "faltering-growth--faltering-growth-causes",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Faltering growth",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the causes of faltering growth in a child?",
+      "items": [
+        {
+          "short": "Inadequate intake",
+          "detail": "Most common: feeding difficulties, poor breastfeeding, incorrect formula preparation, poverty, neglect.",
+          "accept": [
+            "poor intake",
+            "not getting enough calories",
+            "insufficient calorie intake",
+            "underfeeding"
+          ]
+        },
+        {
+          "short": "Malabsorption",
+          "detail": "Coeliac disease, cystic fibrosis, cow's milk protein allergy.",
+          "accept": [
+            "impaired absorption",
+            "poor absorption",
+            "malabsorption syndromes"
+          ]
+        },
+        {
+          "short": "Excessive losses",
+          "detail": "Persistent vomiting (GORD, pyloric stenosis) or chronic diarrhoea.",
+          "accept": [
+            "excess losses",
+            "losses through vomiting or diarrhoea",
+            "vomiting or chronic diarrhoea"
+          ]
+        },
+        {
+          "short": "Increased requirements",
+          "detail": "Congenital heart disease, chronic lung disease, chronic infection, hyperthyroidism, malignancy.",
+          "accept": [
+            "increased energy demands",
+            "increased metabolic demand",
+            "high calorie needs",
+            "increased energy expenditure"
+          ]
+        },
+        {
+          "short": "Renal disease",
+          "detail": "Chronic kidney disease, renal tubular acidosis, recurrent UTI.",
+          "accept": [
+            "kidney disease",
+            "renal causes",
+            "kidney problems"
+          ]
+        },
+        {
+          "short": "Genetic/metabolic",
+          "detail": "Chromosomal syndromes (Down, Turner), inborn errors of metabolism.",
+          "accept": [
+            "genetic or metabolic causes",
+            "genetic syndromes",
+            "chromosomal abnormalities",
+            "inborn errors of metabolism",
+            "metabolic disorders"
+          ]
+        }
+      ],
+      "explanation": "Most faltering growth is due to inadequate intake, often with psychosocial factors. Organic causes are framed as poor absorption, excess losses, increased needs or impaired utilisation.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "faltering-growth--faltering-growth-investigations",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Faltering growth",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What first-line investigations would you consider in a child with faltering growth?",
+      "items": [
+        {
+          "short": "FBC and iron studies",
+          "detail": "Anaemia and iron deficiency from poor intake, malabsorption or chronic disease.",
+          "accept": [
+            "full blood count and ferritin",
+            "full blood count and iron studies",
+            "CBC and iron studies"
+          ]
+        },
+        {
+          "short": "UEC and VBG",
+          "detail": "Chronic kidney disease and renal tubular acidosis (normal anion gap acidosis).",
+          "accept": [
+            "electrolytes and blood gas",
+            "U&Es and venous gas",
+            "EUC and VBG",
+            "urea, electrolytes, creatinine and venous blood gas",
+            "renal function and blood gas"
+          ]
+        },
+        {
+          "short": "LFTs and albumin",
+          "detail": "Liver disease and nutritional status.",
+          "accept": [
+            "liver function tests and albumin",
+            "liver function and albumin"
+          ]
+        },
+        {
+          "short": "Thyroid function tests",
+          "detail": "Hypo- or hyperthyroidism.",
+          "accept": [
+            "TFTs",
+            "TSH and T4",
+            "thyroid function"
+          ]
+        },
+        {
+          "short": "Coeliac serology",
+          "detail": "tTG-IgA with total IgA.",
+          "accept": [
+            "coeliac screen",
+            "tTG with total IgA",
+            "tissue transglutaminase antibodies",
+            "anti-tTG"
+          ]
+        },
+        {
+          "short": "Urine MCS",
+          "detail": "Occult urinary tract infection.",
+          "accept": [
+            "urine culture",
+            "urine microscopy and culture",
+            "urinalysis and culture"
+          ]
+        },
+        {
+          "short": "Stool tests",
+          "detail": "If diarrhoea: MCS, parasites, faecal elastase for pancreatic insufficiency.",
+          "accept": [
+            "stool culture",
+            "stool MCS",
+            "faecal elastase",
+            "stool for ova, cysts and parasites"
+          ]
+        }
+      ],
+      "explanation": "A detailed feeding history, observed feed, food diary and serial growth plots are more useful than blanket tests. Investigations are targeted and low-yield without clinical pointers.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "faltering-growth--faltering-growth-coeliac-screening",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Faltering growth",
+      "kind": "condition",
+      "yield": "high",
+      "question": "In a child with faltering growth, which tests do you use to screen for and confirm coeliac disease, what dietary prerequisite applies before testing, and which test is useful only to exclude it?",
+      "items": [
+        {
+          "short": "tTG-IgA",
+          "detail": "First-line serology; highly sensitive and specific.",
+          "accept": [
+            "anti-tissue transglutaminase IgA",
+            "tTG antibodies",
+            "transglutaminase antibody",
+            "anti-tTG"
+          ]
+        },
+        {
+          "short": "Total IgA level",
+          "detail": "IgA deficiency causes false negatives; if deficient, use DGP-IgG.",
+          "accept": [
+            "serum IgA",
+            "check total IgA",
+            "IgA level",
+            "exclude IgA deficiency"
+          ]
+        },
+        {
+          "short": "Must be eating gluten",
+          "detail": "Child should have regular gluten for at least 6 weeks before testing.",
+          "accept": [
+            "on a gluten-containing diet",
+            "eating gluten for six weeks before testing",
+            "don't stop gluten before testing",
+            "gluten challenge"
+          ]
+        },
+        {
+          "short": "Duodenal biopsy",
+          "detail": "Gastroscopy biopsies confirm the diagnosis; a no-biopsy pathway is reserved for paediatric gastroenterologists.",
+          "accept": [
+            "small bowel biopsy",
+            "endoscopy with biopsy",
+            "gastroscopy and biopsies",
+            "OGD with duodenal biopsies"
+          ]
+        },
+        {
+          "short": "HLA-DQ2/DQ8",
+          "detail": "Useful to exclude coeliac disease (high negative predictive value), not to diagnose it.",
+          "accept": [
+            "HLA typing",
+            "HLA DQ2 and DQ8",
+            "HLA genotyping",
+            "HLA gene testing"
+          ]
+        }
+      ],
+      "explanation": "Always pair tTG-IgA with total IgA, and test before any gluten restriction. Serology screens and histology confirms. A paediatric gastroenterologist may use the no-biopsy pathway (tTG >10× ULN plus positive EMA on a second sample).",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "faltering-growth--faltering-growth-cf-testing",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Faltering growth",
+      "kind": "condition",
+      "yield": "high",
+      "question": "How is cystic fibrosis screened for and diagnosed in Australia?",
+      "items": [
+        {
+          "short": "Newborn bloodspot screening",
+          "detail": "Heel-prick immunoreactive trypsinogen, with CFTR mutation analysis if elevated.",
+          "accept": [
+            "heel prick test",
+            "newborn screening",
+            "Guthrie test",
+            "immunoreactive trypsinogen",
+            "IRT on the newborn screen"
+          ]
+        },
+        {
+          "short": "Sweat chloride test",
+          "detail": "Diagnostic test: ≥60 mmol/L confirms; 30–59 is intermediate and needs further evaluation.",
+          "accept": [
+            "sweat test",
+            "sweat chloride",
+            "pilocarpine iontophoresis"
+          ]
+        },
+        {
+          "short": "CFTR genetic testing",
+          "detail": "Identifies two disease-causing mutations; guides CFTR modulator eligibility.",
+          "accept": [
+            "CFTR mutation analysis",
+            "CF gene testing",
+            "CFTR gene mutation testing",
+            "genetic testing for CF"
+          ]
+        }
+      ],
+      "explanation": "Newborn screening identifies most cases but can miss some, so a sweat test is still needed in a child with faltering growth, steatorrhoea or recurrent chest infections. The sweat chloride test remains the gold standard; faecal elastase then assesses pancreatic insufficiency once CF is diagnosed.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "paediatric-anaphylaxis--adrenaline-autoinjector-dose-by-weight",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Paediatric anaphylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Which adrenaline autoinjector dose should be prescribed for a child weighing under 7.5 kg, 7.5–20 kg, over 20 kg, and over 50 kg?",
+      "items": [
+        {
+          "short": "150 microgram device for 7.5–20 kg",
+          "detail": "EpiPen Jr or Anapen Junior 150. Standard paediatric device for toddlers and young children.",
+          "accept": [
+            "EpiPen Jr for 7.5 to 20 kg",
+            "0.15 mg autoinjector for 7.5 to 20 kilos",
+            "junior device for 7.5 to 20 kg",
+            "150 mcg for 7.5 to 20 kg"
+          ]
+        },
+        {
+          "short": "300 microgram device for >20 kg",
+          "detail": "EpiPen or Anapen 300. ASCIA recommends switching to this device once the child exceeds 20 kg.",
+          "accept": [
+            "standard EpiPen for over 20 kg",
+            "0.3 mg autoinjector over 20 kilos",
+            "300 mcg for more than 20 kg",
+            "switch to the 300 device above 20 kg"
+          ]
+        },
+        {
+          "short": "500 microgram device for >50 kg",
+          "detail": "Anapen 500 is an option for larger adolescents and adults over 50 kg.",
+          "accept": [
+            "Anapen 500 for over 50 kg",
+            "0.5 mg autoinjector over 50 kilos",
+            "500 mcg for more than 50 kg"
+          ]
+        },
+        {
+          "short": "Under 7.5 kg: specialist decision",
+          "detail": "Autoinjectors are not generally recommended. Specialist advice is needed; drawn-up ampoule dosing is used in medical settings.",
+          "accept": [
+            "under 7.5 kg seek specialist advice",
+            "below 7.5 kilos ask a specialist",
+            "under 7.5 kg discuss with an allergy specialist"
+          ]
+        }
+      ],
+      "explanation": "ASCIA weight bands are 7.5–20 kg for 150 microgram, over 20 kg for 300 microgram, and over 50 kg optionally for 500 microgram. Reassess the device as the child grows, and always carry it with the ASCIA Action Plan.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "paediatric-anaphylaxis--im-adrenaline-dose-hospital",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Paediatric anaphylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "For IM adrenaline in paediatric anaphylaxis in a hospital setting, what is the dose, the maximum dose, the injection site, and when do you repeat it?",
+      "items": [
+        {
+          "short": "0.01 mg/kg (10 microgram/kg)",
+          "detail": "This is 0.01 mL/kg of 1 mg/mL (1:1000) adrenaline.",
+          "accept": [
+            "10 micrograms per kilo",
+            "0.01 mL per kg of 1 in 1000",
+            "point zero one mg per kg",
+            "10 mcg/kg"
+          ]
+        },
+        {
+          "short": "Maximum 0.5 mg per dose",
+          "detail": "This is the adult dose ceiling of 0.5 mL of 1:1000.",
+          "accept": [
+            "max 500 micrograms",
+            "no more than 0.5 mg",
+            "up to 0.5 mL of 1 in 1000",
+            "capped at the adult dose of 0.5 mg"
+          ]
+        },
+        {
+          "short": "Anterolateral thigh IM",
+          "detail": "Middle third of the outer thigh gives the fastest absorption. Avoid the deltoid and SC routes.",
+          "accept": [
+            "IM into the outer thigh",
+            "intramuscular into the lateral thigh",
+            "mid outer thigh",
+            "vastus lateralis"
+          ]
+        },
+        {
+          "short": "Repeat every 5 minutes",
+          "detail": "Repeat if there is no improvement. If several doses are needed, start an IV adrenaline infusion with senior or critical care input.",
+          "accept": [
+            "repeat after 5 minutes if no improvement",
+            "give again every five minutes",
+            "redose at 5 minute intervals"
+          ]
+        }
+      ],
+      "explanation": "IM adrenaline 0.01 mg/kg of 1:1000 (maximum 0.5 mg) into the lateral thigh is first-line and should never be delayed. Antihistamines and steroids are adjuncts only and do not treat airway or circulatory compromise.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "paediatric-anaphylaxis--ascia-action-plan-steps",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Paediatric anaphylaxis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "What are the steps on the ASCIA Action Plan when a child shows signs of anaphylaxis?",
+      "items": [
+        {
+          "short": "Lay flat, don't stand",
+          "detail": "Do not allow to stand or walk. If unconscious or vomiting, place in recovery position. If breathing is difficult, allow to sit with legs out.",
+          "accept": [
+            "lie the child flat",
+            "keep them lying down",
+            "don't let them stand or walk",
+            "lie flat"
+          ]
+        },
+        {
+          "short": "Give adrenaline injector",
+          "detail": "Give into the outer mid-thigh. If in doubt, give adrenaline.",
+          "accept": [
+            "give the EpiPen",
+            "use the adrenaline autoinjector",
+            "inject adrenaline into the thigh",
+            "give adrenaline"
+          ]
+        },
+        {
+          "short": "Call ambulance (000)",
+          "detail": "Phone an ambulance immediately after the adrenaline is given.",
+          "accept": [
+            "call triple zero",
+            "phone 000",
+            "call an ambulance",
+            "ring emergency services"
+          ]
+        },
+        {
+          "short": "Phone family/emergency contact",
+          "detail": "Do this after the ambulance has been called.",
+          "accept": [
+            "call the parents",
+            "contact next of kin",
+            "notify the emergency contact",
+            "phone the family"
+          ]
+        },
+        {
+          "short": "Repeat adrenaline after 5 minutes",
+          "detail": "Give further adrenaline if there is no response after 5 minutes, using a second device if available.",
+          "accept": [
+            "second dose after 5 minutes if no response",
+            "give another EpiPen after 5 minutes",
+            "further adrenaline at 5 minutes"
+          ]
+        },
+        {
+          "short": "Transfer to hospital, observe ≥4 hours",
+          "detail": "Biphasic reactions can occur, so observe in hospital for at least 4 hours after the last adrenaline dose.",
+          "accept": [
+            "observe in hospital for at least 4 hours",
+            "go to hospital for 4 hours of observation",
+            "monitor in hospital at least 4 hours after the last dose"
+          ]
+        }
+      ],
+      "explanation": "The plan's order is lay flat, adrenaline, 000, contact family, repeat at 5 minutes, then hospital. In a child with asthma and sudden breathing difficulty, give adrenaline first, then the reliever.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "paediatric-anaphylaxis--ascia-signs-of-anaphylaxis",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Paediatric anaphylaxis",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What signs of anaphylaxis listed on the ASCIA Action Plan should prompt immediate adrenaline in a child?",
+      "items": [
+        {
+          "short": "Difficult or noisy breathing",
+          "detail": "Stridor or respiratory distress indicates airway or respiratory involvement.",
+          "accept": [
+            "stridor",
+            "respiratory distress",
+            "difficulty breathing",
+            "laboured breathing"
+          ]
+        },
+        {
+          "short": "Tongue or throat swelling/tightness",
+          "detail": "This is upper airway angioedema.",
+          "accept": [
+            "swollen tongue",
+            "throat tightness",
+            "swelling of the tongue or throat",
+            "upper airway angioedema"
+          ]
+        },
+        {
+          "short": "Wheeze or persistent cough",
+          "detail": "This is lower airway involvement. Do not mistake it for simple asthma.",
+          "accept": [
+            "wheezing",
+            "ongoing cough",
+            "persistent coughing",
+            "bronchospasm"
+          ]
+        },
+        {
+          "short": "Difficulty talking or hoarse voice",
+          "detail": "This suggests laryngeal oedema.",
+          "accept": [
+            "hoarseness",
+            "change in voice",
+            "trouble speaking",
+            "dysphonia"
+          ]
+        },
+        {
+          "short": "Persistent dizziness or collapse",
+          "detail": "These indicate hypotension or cardiovascular involvement.",
+          "accept": [
+            "dizziness that doesn't settle",
+            "collapse",
+            "fainting",
+            "passing out"
+          ]
+        },
+        {
+          "short": "Pale and floppy (young children)",
+          "detail": "This is a key sign of shock in infants and toddlers, who cannot report symptoms.",
+          "accept": [
+            "pale floppy infant",
+            "floppy and pale toddler",
+            "pallor and floppiness",
+            "pale and hypotonic"
+          ]
+        }
+      ],
+      "explanation": "Any respiratory or cardiovascular sign means anaphylaxis, and adrenaline should be given. Hives or facial swelling alone is a mild–moderate reaction, but the child must be watched closely for progression.",
+      "provenance": "generated",
+      "sources": [],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "testicular-torsion--torsion-history-presentation",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Testicular torsion",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the typical history of a boy presenting with testicular torsion?",
+      "items": [
+        {
+          "short": "Sudden severe unilateral scrotal pain",
+          "detail": "Abrupt onset, often waking from sleep or during activity.",
+          "accept": [
+            "sudden onset one-sided testicular pain",
+            "acute severe testicular pain",
+            "abrupt severe pain in one testis",
+            "sudden scrotal pain on one side"
+          ]
+        },
+        {
+          "short": "Nausea and vomiting",
+          "detail": "Common, reflecting visceral ischaemic pain.",
+          "accept": [
+            "vomiting",
+            "feeling sick and vomiting",
+            "N and V"
+          ]
+        },
+        {
+          "short": "Adolescent or neonate",
+          "detail": "Bimodal: peak around puberty (12–18 years), plus neonatal extravaginal torsion.",
+          "accept": [
+            "teenage boy or newborn",
+            "peaks at puberty and in neonates",
+            "bimodal age peak",
+            "around puberty or in the newborn period"
+          ]
+        },
+        {
+          "short": "Previous intermittent episodes",
+          "detail": "Brief self-resolving pain suggests intermittent torsion and detorsion.",
+          "accept": [
+            "previous similar episodes",
+            "prior self-resolving pain",
+            "history of intermittent torsion",
+            "past episodes that settled on their own"
+          ]
+        },
+        {
+          "short": "Lower abdominal or groin pain",
+          "detail": "Pain may be referred. Always examine the scrotum in boys with abdominal pain.",
+          "accept": [
+            "referred abdominal pain",
+            "inguinal pain",
+            "pain in the groin",
+            "iliac fossa pain"
+          ]
+        }
+      ],
+      "explanation": "Acute scrotal pain in a boy is torsion until proven otherwise. Missing it because the pain is reported as abdominal is a classic pitfall.",
+      "provenance": "generated",
+      "sources": [
+        "Testicular Torsion"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "testicular-torsion--torsion-examination-findings",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Testicular torsion",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What examination findings support testicular torsion?",
+      "items": [
+        {
+          "short": "High-riding testis",
+          "detail": "The testis is pulled up by the shortened, twisted cord.",
+          "accept": [
+            "elevated testis",
+            "testis sitting high",
+            "high-riding testicle",
+            "retracted testis"
+          ]
+        },
+        {
+          "short": "Horizontal lie",
+          "detail": "Seen with bell-clapper deformity. Check the contralateral side too.",
+          "accept": [
+            "transverse lie",
+            "testis lying horizontally",
+            "horizontally lying testicle"
+          ]
+        },
+        {
+          "short": "Absent cremasteric reflex",
+          "detail": "Highly sensitive. A present reflex makes torsion less likely but does not exclude it.",
+          "accept": [
+            "loss of cremasteric reflex",
+            "no cremasteric reflex",
+            "cremasteric reflex absent"
+          ]
+        },
+        {
+          "short": "Exquisitely tender, swollen testis",
+          "detail": "Diffusely tender, with scrotal oedema and erythema developing over hours.",
+          "accept": [
+            "very tender swollen testicle",
+            "severely tender and swollen testis",
+            "extremely tender swollen testis"
+          ]
+        },
+        {
+          "short": "Negative Prehn's sign",
+          "detail": "Elevation does not relieve pain. Unreliable, so never use it alone to exclude torsion.",
+          "accept": [
+            "lifting the testis doesn't relieve pain",
+            "pain not relieved by elevation",
+            "Prehn's negative"
+          ]
+        }
+      ],
+      "explanation": "A high-riding, horizontal, tender testis with an absent cremasteric reflex strongly suggests torsion. No single sign reliably excludes it, so clinical suspicion drives surgical exploration.",
+      "provenance": "generated",
+      "sources": [
+        "Testicular Torsion"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "testicular-torsion--torsion-management",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Testicular torsion",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the management of suspected testicular torsion?",
+      "items": [
+        {
+          "short": "Urgent surgical exploration",
+          "detail": "Immediate urology or paediatric surgical referral. Salvage is about 90% within 6 hours and falls sharply after 12 hours.",
+          "accept": [
+            "emergency scrotal exploration",
+            "straight to theatre for exploration",
+            "urgent surgical referral for exploration",
+            "explore in theatre urgently"
+          ]
+        },
+        {
+          "short": "Don't delay for ultrasound",
+          "detail": "Doppler only if equivocal and it will not delay theatre. A normal ultrasound does not exclude torsion.",
+          "accept": [
+            "don't wait for imaging",
+            "ultrasound shouldn't delay surgery",
+            "don't wait for a Doppler",
+            "imaging must not delay theatre"
+          ]
+        },
+        {
+          "short": "Detorsion and bilateral orchidopexy",
+          "detail": "Fix both sides, because bell-clapper deformity is usually bilateral.",
+          "accept": [
+            "untwist and fix both testes",
+            "detorse and fix both sides",
+            "detorsion and fixation of both testes",
+            "bilateral orchiopexy"
+          ]
+        },
+        {
+          "short": "Orchidectomy if non-viable",
+          "detail": "Remove a necrotic testis to reduce the risk of infection and later complications.",
+          "accept": [
+            "remove the testis if it's dead",
+            "orchiectomy if necrotic",
+            "remove a non-salvageable testis"
+          ]
+        },
+        {
+          "short": "Analgesia and fasting",
+          "detail": "IV opioid analgesia and keep nil by mouth in preparation for theatre.",
+          "accept": [
+            "pain relief and nil by mouth",
+            "IV opioids and NBM",
+            "analgesia and keep NBM",
+            "IV morphine and fast"
+          ]
+        },
+        {
+          "short": "Manual detorsion as temporising only",
+          "detail": "Rotate outward ('open the book') if surgery is unavoidably delayed. Exploration is still required.",
+          "accept": [
+            "manual untwisting if theatre is delayed",
+            "open the book manoeuvre while awaiting surgery",
+            "bedside detorsion as a temporary measure"
+          ]
+        }
+      ],
+      "explanation": "Torsion is a clinical diagnosis and a time-critical surgical emergency, so the clock starts at pain onset. Explore within 6 hours and fix both testes.",
+      "provenance": "generated",
+      "sources": [
+        "Testicular Torsion"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "testicular-torsion--torsion-differentials",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Testicular torsion",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What are the main differential diagnoses of an acute scrotum in a child?",
+      "items": [
+        {
+          "short": "Torsion of appendix testis",
+          "detail": "Prepubertal boys, gradual onset, focal upper-pole tenderness, 'blue dot' sign, cremasteric reflex present.",
+          "accept": [
+            "torsion of the hydatid of Morgagni",
+            "twisted appendix testis",
+            "torsion of a testicular appendage"
+          ]
+        },
+        {
+          "short": "Epididymo-orchitis",
+          "detail": "Gradual onset, fever, dysuria or pyuria. Consider urinary tract anomaly in young boys and STI in sexually active adolescents.",
+          "accept": [
+            "epididymitis",
+            "infection of the epididymis and testis",
+            "epididymo-orchitis infection"
+          ]
+        },
+        {
+          "short": "Incarcerated inguinal hernia",
+          "detail": "Irreducible groin or scrotal swelling, possibly with features of bowel obstruction.",
+          "accept": [
+            "irreducible inguinal hernia",
+            "obstructed inguinal hernia",
+            "trapped inguinal hernia"
+          ]
+        },
+        {
+          "short": "Trauma",
+          "detail": "Clear history of injury, haematoma, or testicular rupture.",
+          "accept": [
+            "testicular injury",
+            "scrotal trauma",
+            "injury to the testis"
+          ]
+        },
+        {
+          "short": "IgA vasculitis (HSP)",
+          "detail": "Palpable purpura on the legs and buttocks, arthralgia, abdominal pain, haematuria.",
+          "accept": [
+            "Henoch-Schönlein purpura",
+            "HSP",
+            "IgA vasculitis"
+          ]
+        }
+      ],
+      "explanation": "Appendix testis torsion is the most common cause of acute scrotum in prepubertal boys. When torsion cannot be confidently excluded, surgical exploration wins.",
+      "provenance": "generated",
+      "sources": [
+        "Testicular Torsion"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "kawasaki-disease--kawasaki-diagnostic-criteria",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Kawasaki disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the diagnostic criteria for complete Kawasaki disease?",
+      "items": [
+        {
+          "short": "Fever ≥5 days",
+          "detail": "Mandatory criterion. Typically high and unresponsive to antipyretics.",
+          "accept": [
+            "fever for at least five days",
+            "five or more days of fever",
+            "fever lasting 5 days or longer"
+          ]
+        },
+        {
+          "short": "Bilateral non-exudative conjunctivitis",
+          "detail": "Limbal sparing, painless, no discharge.",
+          "accept": [
+            "both eyes red with no discharge",
+            "bilateral conjunctival injection",
+            "bilateral conjunctivitis without pus",
+            "limbal-sparing conjunctivitis"
+          ]
+        },
+        {
+          "short": "Oral mucosal changes",
+          "detail": "Red cracked lips, strawberry tongue, diffuse oropharyngeal erythema.",
+          "accept": [
+            "mouth changes",
+            "red cracked lips or strawberry tongue",
+            "lip and oral changes",
+            "oral changes"
+          ]
+        },
+        {
+          "short": "Polymorphous rash",
+          "detail": "Non-vesicular, often truncal and perineal.",
+          "accept": [
+            "polymorphic rash",
+            "rash",
+            "non-vesicular rash",
+            "truncal rash"
+          ]
+        },
+        {
+          "short": "Extremity changes",
+          "detail": "Erythema and oedema of palms and soles acutely, then periungual desquamation in weeks 2–3.",
+          "accept": [
+            "red swollen hands and feet",
+            "hand and foot changes",
+            "peripheral changes",
+            "peeling fingers and toes"
+          ]
+        },
+        {
+          "short": "Cervical lymphadenopathy",
+          "detail": "Usually unilateral, at least 1.5 cm. The least frequently present criterion.",
+          "accept": [
+            "swollen neck glands",
+            "enlarged neck lymph node",
+            "cervical node over 1.5 cm",
+            "neck lymphadenopathy"
+          ]
+        }
+      ],
+      "explanation": "Diagnosis requires fever for at least 5 days plus 4 of 5 features (mnemonic CRASH and burn). Incomplete Kawasaki disease is common in infants, so use raised CRP/ESR and echo, and note that erythema at the BCG site is a clue.",
+      "provenance": "generated",
+      "sources": [
+        "Kawasaki Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "kawasaki-disease--kawasaki-first-line-treatment",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Kawasaki disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What is the first-line treatment combination for Kawasaki disease, and what is added in high-risk children?",
+      "items": [
+        {
+          "short": "IV immunoglobulin + Aspirin",
+          "detail": "Includes: IV immunoglobulin; Aspirin",
+          "accept": [
+            "IV immunoglobulin",
+            "IVIG",
+            "intravenous immunoglobulin",
+            "IVIg 2 g/kg",
+            "Aspirin",
+            "low-dose aspirin"
+          ]
+        },
+        {
+          "short": "Corticosteroids if high risk",
+          "detail": "Added for coronary changes at diagnosis, infants, or shock.",
+          "accept": [
+            "steroids for high-risk patients",
+            "add steroids if high risk",
+            "steroids in infants, shock or coronary changes"
+          ]
+        }
+      ],
+      "explanation": "IVIG plus aspirin, given early, is the standard of care, and the aim is to prevent coronary aneurysms. Treat even after day 10 if fever or inflammation persists. Persistent fever 36 hours after IVIG means IVIG resistance, managed by specialists with repeat IVIG or infliximab.",
+      "provenance": "generated",
+      "sources": [
+        "Kawasaki Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "kawasaki-disease--kawasaki-complications",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Kawasaki disease",
+      "kind": "condition",
+      "yield": "high",
+      "question": "What are the complications of Kawasaki disease?",
+      "items": [
+        {
+          "short": "Coronary artery aneurysms",
+          "detail": "About 25% if untreated. Giant aneurysms risk thrombosis, stenosis and myocardial infarction.",
+          "accept": [
+            "coronary aneurysms",
+            "aneurysms of the coronary arteries",
+            "CAA"
+          ]
+        },
+        {
+          "short": "Myocardial infarction",
+          "detail": "Leading cause of death, from aneurysm thrombosis or stenosis, sometimes years later.",
+          "accept": [
+            "heart attack",
+            "MI"
+          ]
+        },
+        {
+          "short": "Myocarditis and pericarditis",
+          "detail": "Common in the acute phase. May cause heart failure or effusion.",
+          "accept": [
+            "myopericarditis",
+            "inflammation of the heart muscle and pericardium"
+          ]
+        },
+        {
+          "short": "Valvular regurgitation",
+          "detail": "Mitral regurgitation most commonly.",
+          "accept": [
+            "mitral regurgitation",
+            "valve regurgitation",
+            "leaky heart valves",
+            "MR"
+          ]
+        },
+        {
+          "short": "Kawasaki shock syndrome",
+          "detail": "Hypotension requiring intensive care. Associated with IVIG resistance and aneurysms.",
+          "accept": [
+            "KDSS",
+            "shock",
+            "hypotension needing ICU"
+          ]
+        },
+        {
+          "short": "Macrophage activation syndrome",
+          "detail": "Rare but life-threatening. Suspect with cytopenias, very high ferritin and falling ESR.",
+          "accept": [
+            "MAS",
+            "secondary HLH",
+            "haemophagocytic lymphohistiocytosis"
+          ]
+        }
+      ],
+      "explanation": "Kawasaki disease is the leading cause of acquired heart disease in children in developed countries. Echo is done at diagnosis and repeated at about 2 and 6–8 weeks.",
+      "provenance": "generated",
+      "sources": [
+        "Kawasaki Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    },
+    {
+      "id": "kawasaki-disease--kawasaki-counselling-after-ivig-aspirin",
+      "group": "Paediatrics & adolescents",
+      "cluster": "Kawasaki disease",
+      "kind": "condition",
+      "yield": "core",
+      "question": "What should parents be counselled about after their child receives IVIG and aspirin for Kawasaki disease?",
+      "items": [
+        {
+          "short": "Defer live vaccines 11 months",
+          "detail": "MMR and varicella vaccines are less effective after high-dose IVIG. Other vaccines continue on schedule.",
+          "accept": [
+            "delay MMR and varicella for 11 months",
+            "postpone live vaccines for 11 months after IVIG",
+            "no live vaccines for 11 months"
+          ]
+        },
+        {
+          "short": "Annual influenza vaccination",
+          "detail": "Reduces the Reye syndrome risk while on aspirin. Use the inactivated vaccine.",
+          "accept": [
+            "yearly flu shot",
+            "annual flu vaccine",
+            "inactivated flu vaccine every year"
+          ]
+        },
+        {
+          "short": "Reye syndrome warning",
+          "detail": "Seek review if exposed to or unwell with influenza or varicella while taking aspirin.",
+          "accept": [
+            "warn about Reye's syndrome",
+            "risk of Reye's with flu or chickenpox on aspirin",
+            "seek review if they get flu or chickenpox on aspirin"
+          ]
+        },
+        {
+          "short": "Avoid ibuprofen",
+          "detail": "Antagonises aspirin's antiplatelet effect. Use paracetamol for fever or pain.",
+          "accept": [
+            "don't give ibuprofen",
+            "no Nurofen",
+            "use paracetamol instead of ibuprofen"
+          ]
+        },
+        {
+          "short": "Follow-up echocardiography",
+          "detail": "Aspirin is usually stopped if the 6–8 week echo shows normal coronaries.",
+          "accept": [
+            "repeat echo",
+            "follow-up echo at 6 to 8 weeks",
+            "follow-up cardiac ultrasound",
+            "serial echocardiograms"
+          ]
+        }
+      ],
+      "explanation": "Counselling centres on vaccine timing after IVIG and aspirin safety (Reye syndrome, ibuprofen interaction). Coronary follow-up determines how long aspirin continues.",
+      "provenance": "generated",
+      "sources": [
+        "Kawasaki Disease"
+      ],
+      "reviewed": false,
+      "tidied": true,
+      "lessons_v": 1
+    }
+  ]
+}

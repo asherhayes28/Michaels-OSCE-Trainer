@@ -1,0 +1,128 @@
+{
+  "id": "emergency_anaphylaxis",
+  "key": "anaphylaxis",
+  "name": "Anaphylaxis",
+  "type": "structured",
+  "group": "Cardiorespiratory",
+  "stems": [
+    "A 24-year-old man comes to ED 20 minutes after eating satay chicken at a restaurant. He is known to have a peanut allergy and asthma. He has swollen lips, a hoarse voice, wheeze and widespread hives. HR 125, BP 82/50, RR 28, SpO2 91% on room air, GCS 15. Assess and manage him using an A–E approach.",
+    "A 45-year-old woman is brought to ED after a bee sting while gardening. She feels dizzy and nauseated, has generalised urticaria and is now vomiting. She takes metoprolol. HR 110, BP 75/40, RR 24, SpO2 95% on room air, GCS 14, BGL 6.2. Assess and manage her using an A–E approach."
+  ],
+  "items": [
+    {
+      "label": "Call for help",
+      "items": [
+        "This is anaphylaxis, a medical emergency",
+        "Remove the trigger if still present",
+        "Lay patient flat, don't let them stand or walk",
+        "IM adrenaline 0.5 mg (0.5 mL of 1:1000), outer mid-thigh",
+        "MET call and senior help",
+        "Monitoring: SpO2, ECG, BP every 5 minutes"
+      ]
+    },
+    {
+      "label": "Airway",
+      "items": [
+        "Assess for stridor, hoarse voice, tongue swelling",
+        "Stridor: nebulised adrenaline 5 mL of 1:1000",
+        "Early anaesthetics call if airway compromised"
+      ]
+    },
+    {
+      "label": "Breathing",
+      "items": [
+        "Assess wheeze, work of breathing and SpO2",
+        "High-flow oxygen",
+        "If breathing difficult, sit with legs outstretched",
+        "Wheeze after adrenaline: salbutamol 12 puffs via spacer or 5 mg nebulised"
+      ]
+    },
+    {
+      "label": "Circulation",
+      "items": [
+        "Assess HR, BP and perfusion",
+        "Two large-bore IV cannulas",
+        "Hypotension: 0.9% saline 20 mL/kg rapid bolus",
+        "Serum tryptase 30 minutes to 6 hours after onset",
+        "If cardiac arrest: CPR and ALS algorithm"
+      ]
+    },
+    {
+      "label": "Disability",
+      "items": [
+        "Assess conscious state with GCS",
+        "Unconscious or vomiting: left lateral position"
+      ]
+    },
+    {
+      "label": "Exposure",
+      "items": [
+        "Look for urticaria, angioedema and flushing",
+        "Look for the trigger: sting, food or drug"
+      ]
+    },
+    {
+      "label": "Specific management",
+      "items": [
+        "Repeat IM adrenaline every 5 minutes if needed",
+        "Refractory after 2 IM doses: IV adrenaline infusion",
+        "Repeat saline boluses for persistent hypotension",
+        "On a beta-blocker: consider IV glucagon",
+        "Non-sedating antihistamine for skin symptoms only",
+        "No standing until stable: at least 1 h, 4 h if >1 dose"
+      ]
+    },
+    {
+      "label": "Disposition",
+      "items": [
+        "Observe at least 4 hours after last adrenaline",
+        "Overnight admission if severe or repeated doses needed",
+        "Prescribe adrenaline injector and teach its use",
+        "Give completed ASCIA Action Plan for Anaphylaxis",
+        "Refer to clinical immunology/allergy specialist",
+        "Allergy alert in records and avoid the trigger"
+      ]
+    }
+  ],
+  "pearls": [
+    "Give IM adrenaline first, before finishing A–E and before salbutamol, even if there's no rash.",
+    "Standing or walking can kill within minutes. Keep them flat and move them on a trolley or wheelchair, even if they seem better.",
+    "Antihistamines and steroids never replace adrenaline. Don't give promethazine. Still unwell after 2 IM doses means refractory: start an IV adrenaline infusion.",
+    "Before discharge: watch at least 4 h after the last dose, then give an adrenaline injector, an ASCIA Action Plan and an allergist referral (injectors usually aren't indicated for drug allergy)."
+  ],
+  "sources": [
+    {
+      "url": "https://www.allergy.org.au/hp/anaphylaxis/acute-management-guidelines",
+      "title": "ASCIA Guidelines - Acute Management of Anaphylaxis",
+      "quote": "Fatality can occur within minutes if a patient stands or walks"
+    },
+    {
+      "url": "https://www.allergy.org.au/images/ASCIA_HP_Guidelines_Acute_Management_Anaphylaxis_2026_v2.pdf",
+      "title": "ASCIA Guidelines: Acute Management of Anaphylaxis (2026)",
+      "quote": "Observation of patients for at least 4 hours is recommended after the last dose of adrenaline"
+    },
+    {
+      "url": "https://www.anzcor.org/assets/ANZCOR-Guidelines-/2024-08-08_Anaphylaxis_Flowchart_CS.pdf",
+      "title": "ANZCOR Anaphylaxis Flowchart (reviewed July 2024)",
+      "quote": "Repeat every 5 minutes as needed"
+    },
+    {
+      "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/anaphylaxis",
+      "title": "NSW ACI Anaphylaxis clinical tool",
+      "quote": "Give adrenaline IM into outer mid-thigh without delay"
+    },
+    {
+      "url": "https://www.rch.org.au/clinicalguide/guideline_index/anaphylaxis/",
+      "title": "RCH Clinical Practice Guidelines: Anaphylaxis",
+      "quote": "despite 2 appropriate doses of IM adrenaline"
+    },
+    {
+      "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/services/outpatients/cpc/specialities/allergy+and+immunology/anaphylaxis+adult+cpc",
+      "title": "SA Health Anaphylaxis - Adult CPC",
+      "quote": "serum tryptase taken between 30 minutes and six hours after onset of anaphylaxis"
+    }
+  ],
+  "version_note": "Main source: ASCIA Guidelines for Acute Management of Anaphylaxis, 2026 update (the web page and the 2026 v2 PDF). Also used: ANZCOR Anaphylaxis Flowchart (reviewed July 2024), NSW ACI ECAT adult anaphylaxis protocol and clinical tool (salbutamol dosing), SA Health Anaphylaxis Adult CPC (tryptase timing, allergist referral) and RCH CPG (refractory = 2 IM doses). The infusion recipe and glucagon come from the ASCIA 2019 PDF, because the retrieved 2026 text only lists the refractory flowchart headings. Where sources differ: the IV fluid volume follows ASCIA (20 mL/kg; ANZCOR says 1 L for adults), and adjuncts (non-sedating antihistamine for skin only, steroids unproven) follow ASCIA over ANZCOR.",
+  "searches": 11,
+  "dropped_citations": []
+}

@@ -1,0 +1,176 @@
+{
+  "id": "systems_review",
+  "name": "Systems review (Talley Questions Box 1.1)",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "history",
+    "systems review",
+    "review of systems"
+  ],
+  "items": [
+    {
+      "letter": "Gen",
+      "label": "General system review",
+      "items": [
+        "Tiredness — \"Have you had problems with tiredness?\" (many physical and psychological causes)",
+        "Sleep — \"Do you sleep well?\" (insomnia, poor sleep hygiene, sleep apnoea)"
+      ]
+    },
+    {
+      "letter": "CVS",
+      "label": "Cardiovascular system review",
+      "items": [
+        "Chest pain — \"Any pain or pressure in your chest, neck or arm?\" (myocardial ischaemia)",
+        "Exertional dyspnoea — \"Are you short of breath on exertion? How much exertion is necessary?\"",
+        "PND — \"Have you ever woken up at night short of breath?\" (cardiac failure)",
+        "Orthopnoea — \"Can you lie flat without feeling breathless?\" (cardiac failure)",
+        "Ankle swelling — \"Have you had swelling of your ankles?\" (cardiac failure, venous disease)",
+        "Palpitations — \"Have you noticed your heart racing or beating irregularly?\"",
+        "Syncope without warning — \"Have you had blackouts without warning?\" ⚠ alarm: Stokes–Adams attacks",
+        "Exertional syncope — \"Have you felt dizzy or blacked out when exercising?\" ⚠ alarm: severe aortic stenosis or HCM",
+        "Claudication — \"Do you have pain in your legs on exercise?\" (peripheral arterial disease)",
+        "Cold or blue peripheries — \"Do you have cold or blue hands or feet?\" (peripheral vascular disease)",
+        "Past cardiac history — \"Ever had rheumatic fever, a heart attack or high blood pressure?\""
+      ]
+    },
+    {
+      "letter": "Resp",
+      "label": "Respiratory system review",
+      "items": [
+        "Dyspnoea — \"Are you ever short of breath? Has it come on suddenly?\" (pulmonary embolism)",
+        "Cough — \"Have you had any cough?\" (and is it productive, how long, when)",
+        "Rigors — \"Is the cough associated with shivers and shakes, breathlessness, chest pain?\" (pneumonia)",
+        "Sputum — \"Do you cough anything up?\" (colour, volume — infection, bronchiectasis)",
+        "Haemoptysis — \"Have you coughed up blood?\" ⚠ alarm: bronchial carcinoma",
+        "Occupational history — \"What type of work have you done?\" (occupational lung disease)",
+        "Snoring / daytime sleepiness — \"Do you snore loudly? Fall asleep in the day, or while driving?\" (sleep apnoea)",
+        "Wheeze — \"Do you ever wheeze when you are short of breath?\" (asthma, COPD)",
+        "Fevers — \"Have you had fevers?\" (infection, including tuberculosis)",
+        "Night sweats — \"Do you have night sweats?\" (tuberculosis, lymphoma, malignancy)",
+        "Past pneumonia or TB — \"Have you ever had pneumonia or tuberculosis?\"",
+        "Recent chest X-ray — \"Have you had a recent chest X-ray?\" (comparison with old films)"
+      ]
+    },
+    {
+      "letter": "GI",
+      "label": "Gastrointestinal system review",
+      "items": [
+        "Indigestion — \"Are you troubled by indigestion? What do you mean by indigestion?\"",
+        "Heartburn — \"Do you have heartburn?\" (gastro-oesophageal reflux disease)",
+        "Dysphagia — \"Have you had any difficulty swallowing?\" ⚠ alarm: oesophageal cancer",
+        "Vomiting / haematemesis — \"Have you had vomiting, or vomited blood?\" ⚠ alarm: GI bleeding",
+        "Abdominal pain — \"Have you had pain or discomfort in your abdomen?\"",
+        "Bloating / distension — \"Have you had any abdominal bloating or distension?\"",
+        "Change in bowel habit — \"Has your bowel habit changed recently? How many motions a week do you usually pass?\" (colon carcinoma)",
+        "Faecal incontinence — \"Have you lost control of your bowels or had accidents?\"",
+        "PR bleeding — \"Have you seen blood in your motions?\" ⚠ alarm: GI bleeding",
+        "Melaena — \"Have your bowel motions been black?\" ⚠ alarm: GI bleeding",
+        "Weight loss — \"Have you lost weight recently without dieting?\" ⚠ alarm: malignancy",
+        "Jaundice — \"Have your eyes or skin ever been yellow?\" (liver or biliary disease)",
+        "Past GI history — \"Have you ever had hepatitis, peptic ulceration, colitis or bowel cancer?\"",
+        "Diet — \"Tell me (briefly) about your diet recently.\" (intake, change, deficiency)"
+      ]
+    },
+    {
+      "letter": "GU",
+      "label": "Genitourinary system review",
+      "items": [
+        "Dysuria — \"Do you have difficulty or pain on passing urine?\" (UTI, urethritis)",
+        "Poor stream — \"Is your urine stream as good as it used to be?\" (prostatic obstruction)",
+        "Hesitancy — \"Is there a delay before you start to pass urine?\" (mostly men — prostate)",
+        "Terminal dribbling — \"Is there dribbling at the end?\" (prostatic obstruction)",
+        "Nocturia — \"Do you have to get up at night to pass urine?\"",
+        "Change in urine volume — \"Are you passing larger or smaller amounts of urine?\" (polyuria, oliguria)",
+        "Change in urine colour — \"Has the colour of your urine changed?\" (bilirubin, blood, concentration)",
+        "Haematuria — \"Have you seen blood in your urine?\" ⚠ alarm: urinary tract malignancy",
+        "Sexual dysfunction — \"Any problems with your sex life? Difficulty obtaining or maintaining an erection?\"",
+        "Genital rash or lumps — \"Have you noticed any rashes or lumps on your genitals?\"",
+        "Past STI — \"Have you ever had a sexually transmitted infection?\"",
+        "Past UTI or kidney stones — \"Have you ever had a urinary tract infection or kidney stone?\""
+      ]
+    },
+    {
+      "letter": "Haem",
+      "label": "Haematological system review",
+      "items": [
+        "Easy bruising — \"Do you bruise easily?\" (platelet or clotting disorder)",
+        "Fevers / rigors — \"Have you had fevers, or shivers and shakes?\" (neutropenia, lymphoma)",
+        "Prolonged bleeding — \"Do you have difficulty stopping a small cut from bleeding?\" ⚠ alarm: bleeding disorder",
+        "Lymphadenopathy — \"Any lumps under your arms, or in your neck or groin?\" ⚠ alarm: haematological malignancy",
+        "Past VTE — \"Have you ever had blood clots in your legs or in the lungs?\""
+      ]
+    },
+    {
+      "letter": "MSK",
+      "label": "Musculoskeletal system review",
+      "items": [
+        "Joint pain / stiffness — \"Do you have painful or stiff joints?\" (osteoarthritis, inflammatory arthritis)",
+        "Red, hot, swollen joints — \"Are any of your joints red, swollen and painful?\" (gout, septic or inflammatory arthritis)",
+        "Rash — \"Have you had a skin rash recently?\" (psoriasis, SLE, vasculitis)",
+        "Back or neck pain — \"Do you have any back or neck pain?\" (spondyloarthropathy, mechanical)",
+        "Dry or red eyes — \"Have your eyes been dry or red?\" (Sjögren's, uveitis, scleritis)",
+        "Dry mouth / mouth ulcers — \"Have you ever had a dry mouth or mouth ulcers?\" (Sjögren's, SLE, Behçet's)",
+        "Past RA or gout — \"Have you been diagnosed with rheumatoid arthritis or gout?\"",
+        "Raynaud's — \"Do your fingers become painful, white and blue in the cold?\" (Raynaud's)"
+      ]
+    },
+    {
+      "letter": "Endo",
+      "label": "Endocrine system review",
+      "items": [
+        "Neck swelling — \"Have you noticed any swelling in your neck?\" (goitre, thyroid nodule)",
+        "Tremor — \"Do your hands tremble?\" (hyperthyroidism)",
+        "Heat / cold intolerance — \"Do you prefer hot or cold weather?\" (hyper- or hypothyroidism)",
+        "Past thyroid or diabetes — \"Have you had a thyroid problem or diabetes?\"",
+        "Sweating — \"Have you noticed increased sweating?\" (hyperthyroidism, phaeochromocytoma)",
+        "Fatigue — \"Have you been troubled by fatigue?\" (hypothyroidism, Addison's, diabetes)",
+        "Change in appearance — \"Any change in your appearance, hair, skin or voice?\" (thyroid, Cushing's, acromegaly)",
+        "Polydipsia / weight loss — \"Have you been unusually thirsty lately? Or lost weight?\" (new-onset diabetes)"
+      ]
+    },
+    {
+      "letter": "Repro",
+      "label": "Reproductive and breast system review (women)",
+      "items": [
+        "Cycle regularity — \"Are your periods regular?\" (LMP, cycle length)",
+        "Dysmenorrhoea / menorrhagia — \"Do you have excessive pain or bleeding with your periods?\"",
+        "Pregnancies — \"How many pregnancies have you had?\" (gravidity and parity)",
+        "Miscarriages — \"Have you had any miscarriages?\" (and terminations)",
+        "Hypertension or diabetes in pregnancy — \"Have you had high blood pressure or diabetes in pregnancy?\"",
+        "Pregnancy / delivery complications — \"Were there any other complications during your pregnancies or deliveries?\"",
+        "Caesarean section — \"Have you had a Caesarean section?\" (mode of delivery)",
+        "Breast lump / nipple discharge — \"Any bleeding or discharge from your breasts, or felt any lumps?\" ⚠ alarm: breast carcinoma"
+      ]
+    },
+    {
+      "letter": "Neuro",
+      "label": "Neurological system and mental state review",
+      "items": [
+        "Headache — \"Do you get headaches?\" (character, timing, triggers)",
+        "Thunderclap headache — \"Is your headache very severe and did it begin very suddenly?\" ⚠ alarm: subarachnoid haemorrhage",
+        "Fits, faints or blackouts — \"Have you had fainting episodes, fits or blackouts?\" (seizure vs syncope)",
+        "Vision or hearing problems — \"Do you have trouble seeing or hearing?\"",
+        "Dizziness — \"Are you dizzy?\" (vertigo vs presyncope vs imbalance)",
+        "Weakness, numbness or clumsiness — \"Have you had weakness, numbness or clumsiness in your arms or legs?\"",
+        "Past stroke or head injury — \"Have you ever had a stroke or head injury?\"",
+        "Mood — \"Do you feel sad or depressed, or have problems with your 'nerves'?\"",
+        "Abuse history — \"Have you ever been sexually or physically abused?\""
+      ]
+    },
+    {
+      "letter": "Elderly",
+      "label": "Elderly patient system review",
+      "items": [
+        "Falls — \"Have you had problems with falls or loss of balance?\" (high fracture risk)",
+        "Walking aid — \"Do you walk with a frame or stick?\" (mobility)",
+        "Sedatives — \"Do you take sleeping tablets or sedatives?\" (falls risk)",
+        "Antihypertensives — \"Do you take blood pressure tablets?\" (postural hypotension, falls risk)",
+        "Osteoporosis testing — \"Have you been tested for osteoporosis?\" (bone density scan)",
+        "Coping at home — \"Can you manage at home without help?\" (function, supports)",
+        "Arthritis — \"Are you affected by arthritis?\" (mobility, pain, function)",
+        "Memory / managing affairs — \"Problems with your memory, or managing things like paying bills?\" (cognitive decline)",
+        "Managing medications — \"How do you manage your various tablets?\" (polypharmacy, dose confusion)"
+      ]
+    }
+  ]
+}

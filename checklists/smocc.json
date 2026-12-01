@@ -1,0 +1,38 @@
+{
+  "id": "smocc",
+  "name": "GSMOCC — ObsGyne history",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "obgyn",
+    "obstetric",
+    "gynaecology",
+    "antenatal",
+    "booking"
+  ],
+  "items": [
+    {
+      "letter": "G",
+      "label": "Gynaecological history"
+    },
+    {
+      "letter": "S",
+      "label": "Symptoms / Sexual History: Clarify the exact details of the presenting complaint (e.g., pain, discharge, bleeding). Inquire about current sexual activity, contraception methods, and risk of sexually transmitted infections (STIs)."
+    },
+    {
+      "letter": "M",
+      "label": "Menstrual History: Establish the Last Menstrual Period (LMP), cycle length, regularity, and any abnormalities such as menorrhagia (heavy bleeding) or dysmenorrhoea (painful periods)."
+    },
+    {
+      "letter": "O",
+      "label": "Obstetric History: Document gravidity (number of pregnancies) and parity (number of births). Ask about past pregnancy complications, miscarriages, terminations, or delivery methods (e.g., C-sections)."
+    },
+    {
+      "letter": "C",
+      "label": "Cervical Screening: Ask about the patient's cervical screening history, including the date of their last Pap smear / HPV test and whether they have ever had any abnormal results or follow-up procedures (like a LLETZ/LEEP)."
+    },
+    {
+      "letter": "C",
+      "label": "Co-morbidities / Contraception: Review the patient's general medical and surgical history, current medications, family history of gynaecological conditions (e.g., BRCA genes, endometriosis), and current or past contraceptive usage."
+    }
+  ]
+}

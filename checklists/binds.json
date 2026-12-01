@@ -1,0 +1,86 @@
+{
+  "id": "binds",
+  "name": "PDFBINDS — paediatric history",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "paediatric history",
+    "child health",
+    "infant",
+    "newborn",
+    "baby",
+    "developmental history",
+    "growth",
+    "milestones",
+    "paediatrics"
+  ],
+  "items": [
+    {
+      "letter": "P",
+      "label": "Past medical & surgical history",
+      "items": [
+        "Previous illnesses or hospital admissions?",
+        "Any operations?",
+        "Any ongoing conditions (asthma, eczema, epilepsy)?"
+      ]
+    },
+    {
+      "letter": "D",
+      "label": "Drugs & allergies",
+      "items": [
+        "Any regular or recent medicines (incl. over-the-counter, herbal)?",
+        "Any allergies — and what happens?"
+      ]
+    },
+    {
+      "letter": "F",
+      "label": "Family history",
+      "items": [
+        "Any conditions that run in the family?",
+        "Anyone else at home unwell with the same thing?",
+        "Any family history of early deaths or genetic conditions?"
+      ]
+    },
+    {
+      "letter": "B",
+      "label": "Birth",
+      "items": [
+        "How many weeks were they born at?",
+        "What kind of delivery?",
+        "Any complications?",
+        "Anything picked up during antenatal scans?",
+        "Did baby need any extra support when born?"
+      ]
+    },
+    {
+      "letter": "I",
+      "label": "Immunisations",
+      "items": [
+        "Up to date?"
+      ]
+    },
+    {
+      "letter": "N",
+      "label": "Nutrition",
+      "items": [
+        "Breast fed or bottle fed?",
+        "Are they eating/drinking more or less than normal?",
+        "Any concerns about their growth (weight & height)?"
+      ]
+    },
+    {
+      "letter": "D",
+      "label": "Development",
+      "items": [
+        "Check for milestones (depending on age)",
+        "Anyone at school/daycare expressed any concerns?"
+      ]
+    },
+    {
+      "letter": "S",
+      "label": "Social Services",
+      "items": [
+        "Do you receive any support from social services?"
+      ]
+    }
+  ]
+}

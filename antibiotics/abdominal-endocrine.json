@@ -1,0 +1,1032 @@
+{
+  "group": "Abdominal & endocrine",
+  "cards": [
+    {
+      "id": "urinary--cystitis-nonpregnant-woman",
+      "group": "Abdominal & endocrine",
+      "cluster": "Cystitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 28-year-old non-pregnant woman has 2 days of dysuria and frequency, no fever or flank pain, no allergies: empirical antibiotic?",
+      "items": [
+        {
+          "short": "Nitrofurantoin",
+          "detail": "100 mg orally 6-hourly for 5 days; avoid with urinary alkalinisers.",
+          "accept": [
+            "Nitrofurantoin macrocrystals",
+            "Macrocrystalline nitrofurantoin"
+          ],
+          "dose": {
+            "text": "100 mg orally 6-hourly for 5 days",
+            "quote": "100 mg orally 6-hourly for 5 days",
+            "accept": [
+              "100 mg PO four times daily for 5 days",
+              "100 mg oral QID for 5 days",
+              "100 mg orally every 6 hours for 5 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "The trap is still saying trimethoprim: E. coli resistance to it is high, so it is now third-line after fosfomycin 3 g as a single dose (second-line), and cefalexin is used only if none of these can be given.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/newsgp/clinical/unprecedented-update-to-antibiotic-guidelines",
+          "title": "newsGP - 'Unprecedented' update to antibiotic guidelines",
+          "quote": "Nitrofurantoin is now recommended as the first-line treatment of acute cystitis in nonpregnant adults because of high trimethoprim resistance"
+        },
+        {
+          "url": "https://www.health.nsw.gov.au/pharmaceutical/pharmacists/Documents/practice-standards-uti.pdf",
+          "title": "NSW Pharmacist Practice Standards for Management of Uncomplicated Urinary Tract Infections",
+          "quote": "First line - Nitrofurantoin 100mg orally, every 6 hours for 5 days"
+        },
+        {
+          "url": "https://www.health.vic.gov.au/sites/default/files/2026-02/protocol-for-management-of-urinary-tract-infections.pdf",
+          "title": "OFFICIAL Protocol for Management of Urinary Tract Infections",
+          "quote": "trimethoprim is no longer the first-line empirical recommendation for acute cystitis"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "urinary",
+      "format": "scenario"
+    },
+    {
+      "id": "urinary--cystitis-pregnancy",
+      "group": "Abdominal & endocrine",
+      "cluster": "Cystitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A woman at 20 weeks' gestation has dysuria and frequency, afebrile, no loin pain, no penicillin allergy: empirical antibiotic?",
+      "items": [
+        {
+          "short": "Cefalexin",
+          "detail": "500 mg orally 12-hourly for 5 days; send urine culture first and repeat it after treatment (test of cure).",
+          "accept": [
+            "Cephalexin"
+          ],
+          "dose": {
+            "text": "500 mg orally 12-hourly for 5 days",
+            "quote": "500 mg orally 12-hourly for 5 days",
+            "accept": [
+              "500 mg PO twice daily for 5 days",
+              "500 mg oral BD for 5 days",
+              "500 mg orally every 12 hours for 5 days"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Nitrofurantoin",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "The trap is giving trimethoprim in the first trimester (folate antagonist) or nitrofurantoin near term (neonatal haemolysis); fever or loin pain means pyelonephritis and admission.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/4bf52c004eee77c8bfa3bf6a7ac0d6e4/Urinary+Tract+Infection+in+Pregnancy_PPG_v4_0.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-4bf52c004eee77c8bfa3bf6a7ac0d6e4-nDEZfVn",
+          "title": "South Australian Perinatal Practice Guideline Urinary Tract Infection in Pregnancy",
+          "quote": "Acute cystitis (empiric therapy) ... Cefalexin 500 mg oral twice daily for 5 days"
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Infections-OG-Antibiotic-Treatment-Urinary-Tract-Infection-UTI.pdf?thn=0",
+          "title": "KEMH Obstetrics and Gynaecology Clinical Practice Guideline: Urinary Tract Infection",
+          "quote": "Perform a test of cure midstream urine 7 days (or at least 48 hours) after cessation of antibiotics."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "urinary",
+      "format": "scenario"
+    },
+    {
+      "id": "urinary--asymptomatic-bacteriuria-pregnancy",
+      "group": "Abdominal & endocrine",
+      "cluster": "Asymptomatic bacteriuria",
+      "kind": "medication",
+      "yield": "high",
+      "question": "Routine antenatal urine culture at 16 weeks grows E. coli susceptible to all oral options; she has no symptoms and no penicillin allergy: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Cefalexin",
+          "detail": "500 mg orally 12-hourly for 5 days, guided by susceptibility; repeat culture after treatment.",
+          "accept": [
+            "Cephalexin"
+          ],
+          "dose": {
+            "text": "500 mg orally 12-hourly for 5 days",
+            "quote": "500 mg orally 12-hourly for 5 days",
+            "accept": [
+              "500 mg PO twice daily for 5 days",
+              "500 mg oral BD for 5 days",
+              "500 mg orally every 12 hours for 5 days"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Nitrofurantoin",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Asymptomatic bacteriuria is treated in pregnancy because it raises the risk of pyelonephritis and preterm birth, but the classic trap is treating it in non-pregnant adults or catheterised patients, where it should be left alone.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/4bf52c004eee77c8bfa3bf6a7ac0d6e4/Urinary+Tract+Infection+in+Pregnancy_PPG_v4_0.pdf?MOD=AJPERES&CACHEID=ROOTWORKSPACE-4bf52c004eee77c8bfa3bf6a7ac0d6e4-nDEZfVn",
+          "title": "South Australian Perinatal Practice Guideline Urinary Tract Infection in Pregnancy",
+          "quote": "Asymptomatic bacteriuria is diagnosed using screening MSSU ... Cefalexin 500 mg oral twice daily for 5 days"
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Cefalexin---Cephalexin.pdf?thn=0",
+          "title": "KEMH Adult Medication Guideline Cefalexin (Cephalexin)",
+          "quote": "Asymptomatic bacteriuria Oral: 500 mg 12 hourly for 5 days."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "urinary",
+      "format": "scenario"
+    },
+    {
+      "id": "urinary--cystitis-adult-man",
+      "group": "Abdominal & endocrine",
+      "cluster": "Urinary tract infection in men",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 55-year-old man has dysuria and frequency, afebrile, no perineal pain or tender prostate, no allergies: empirical antibiotic?",
+      "items": [
+        {
+          "short": "Nitrofurantoin",
+          "detail": "100 mg orally 6-hourly for 7 days; always send a urine culture first.",
+          "accept": [
+            "Nitrofurantoin macrocrystals",
+            "Macrocrystalline nitrofurantoin"
+          ],
+          "dose": {
+            "text": "100 mg orally 6-hourly for 7 days",
+            "quote": "100 mg orally 6-hourly for 7 days",
+            "accept": [
+              "100 mg PO four times daily for 7 days",
+              "100 mg oral QID for 7 days",
+              "100 mg orally every 6 hours for 7 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Men need 7 days, not the 5-day course used for women; fever, perineal pain or a tender prostate means prostatitis, which needs a different, longer regimen and investigation for an underlying cause.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/newsgp/clinical/unprecedented-update-to-antibiotic-guidelines",
+          "title": "newsGP - 'Unprecedented' update to antibiotic guidelines",
+          "quote": "Nitrofurantoin is now recommended as the first-line treatment of acute cystitis in nonpregnant adults"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/clinical-practice/guidelines-procedures/clinical-pathways/residential-aged-care-clinical-pathways/all-pathways/urinary-tract-infection-uti",
+          "title": "Urinary tract infection (UTI) - Queensland Health",
+          "quote": "Nitrofurantoin 100mg orally with food or milk to reduce nausea, 6 hourly for 5 days in females or for 7 days in males"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "urinary",
+      "format": "scenario"
+    },
+    {
+      "id": "urinary--pyelonephritis-oral-home",
+      "group": "Abdominal & endocrine",
+      "cluster": "Pyelonephritis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 30-year-old non-pregnant woman has fever and loin pain, is not systemically unwell, can take oral medication and will be managed at home, no penicillin allergy: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Amoxicillin-clavulanate",
+          "detail": "875+125 mg orally 12-hourly with food for 10–14 days; send urine culture before the first dose.",
+          "accept": [
+            "Amoxicillin+clavulanate",
+            "Augmentin",
+            "Co-amoxiclav",
+            "Amoxicillin-clavulanic acid"
+          ],
+          "dose": {
+            "text": "875+125 mg orally 12-hourly with food for 10–14 days",
+            "quote": "875+125 mg orally 12-hourly with food for 10–14 days",
+            "accept": [
+              "875/125 mg PO twice daily for 10 to 14 days",
+              "875/125 mg oral BD with food for 10–14 days",
+              "875+125 mg orally every 12 hours for 10–14 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "With penicillin hypersensitivity, use ciprofloxacin 500 mg 12-hourly for 7 days; if she becomes septic or cannot tolerate oral medication, admit her for IV amoxicillin plus gentamicin.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/c7a3f980432af25ca680f68cd21c605e/Empirical+treatment+of+Bacterial+UTI+(Adults)_v1.0_30102017.pdf?MOD=AJPERES",
+          "title": "SA Health Urinary Tract Infections (adult): Empirical Treatment",
+          "quote": "Amoxicillin 875mg + clavulanic acid 125mg PO twice daily for 10-14 days"
+        },
+        {
+          "url": "https://www.health.qld.gov.au/clinical-practice/guidelines-procedures/clinical-pathways/residential-aged-care-clinical-pathways/all-pathways/urinary-tract-infection-uti",
+          "title": "Urinary tract infection (UTI)",
+          "quote": "Ciprofloxacin 500mg orally every 12 hours for 7 days"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "urinary",
+      "format": "scenario"
+    },
+    {
+      "id": "urinary--pyelonephritis-sepsis-iv",
+      "group": "Abdominal & endocrine",
+      "cluster": "Pyelonephritis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 70-year-old woman with pyelonephritis is febrile, hypotensive and tachycardic and is admitted with sepsis, no penicillin allergy, normal renal function: empirical IV antibiotics?",
+      "items": [
+        {
+          "short": "Gentamicin",
+          "detail": "4–7 mg/kg IV single dose (7 mg/kg in severe sepsis or septic shock); base further doses on renal function.",
+          "accept": [
+            "Aminoglycoside gentamicin",
+            "IV gentamicin"
+          ],
+          "dose": {
+            "text": "4–7 mg/kg IV single dose (7 mg/kg in severe sepsis or septic shock)",
+            "quote": "4–7 mg/kg IV single dose (7 mg/kg in severe sepsis or septic shock)",
+            "accept": [
+              "7 mg/kg IV once in septic shock",
+              "4 to 7 mg/kg IV once",
+              "single IV dose of 4–7 mg/kg"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Amoxicillin IV",
+          "detail": "2 g IV 6-hourly; switch to oral per susceptibility once improving, total 10–14 days.",
+          "accept": [
+            "IV amoxicillin",
+            "Amoxicillin"
+          ],
+          "dose": {
+            "text": "2 g IV 6-hourly",
+            "quote": "2 g IV 6-hourly",
+            "accept": [
+              "2 g IV every 6 hours",
+              "2 g IV four times daily",
+              "2 g IV QID"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Ampicillin",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "If gentamicin is contraindicated (significant renal impairment), use ceftriaxone 1 g IV daily instead; take blood and urine cultures before the first dose.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/c7a3f980432af25ca680f68cd21c605e/Empirical+treatment+of+Bacterial+UTI+(Adults)_v1.0_30102017.pdf?MOD=AJPERES",
+          "title": "SA Health Urinary Tract Infections (adult): Empirical Treatment",
+          "quote": "Amoxicillin 2g IV SIX hourly"
+        },
+        {
+          "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/documents/Adult-sepsis-intravenous-antibiotic-guideline-adult-inpatient.pdf",
+          "title": "Adult-sepsis-intravenous-antibiotic-guideline- ...",
+          "quote": "gentamicin 4 to 6 mg/kg IV, for 1 dose (severe sepsis 7 mg/kg)"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "urinary",
+      "format": "scenario"
+    },
+    {
+      "id": "urinary--acute-bacterial-prostatitis-oral",
+      "group": "Abdominal & endocrine",
+      "cluster": "Acute bacterial prostatitis",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 60-year-old man has fever, dysuria, perineal pain and a tender boggy prostate; he is not septic and is suitable for oral treatment, no allergies: empirical antibiotic?",
+      "items": [
+        {
+          "short": "Trimethoprim",
+          "detail": "300 mg orally daily for 14 days; adjust to urine culture susceptibility.",
+          "accept": [
+            "TMP"
+          ],
+          "dose": {
+            "text": "300 mg orally daily for 14 days",
+            "quote": "300 mg orally daily for 14 days",
+            "accept": [
+              "300 mg PO once daily for 14 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If he is systemically unwell, treat as severe pyelonephritis with IV gentamicin plus amoxicillin; avoid prostatic massage, and remember the course is 14 days, not 7.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.health.qld.gov.au/clinical-practice/guidelines-procedures/clinical-pathways/residential-aged-care-clinical-pathways/all-pathways/urinary-tract-infection-uti",
+          "title": "Urinary tract infection (UTI)",
+          "quote": "Trimethoprim 300mg orally daily for 14 days"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2013/april/prostatitis",
+          "title": "RACGP - Prostatitis",
+          "quote": "Mild or moderate disease while awaiting culture Trimethoprim 300 mg orally daily for 14 days"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "urinary",
+      "format": "scenario"
+    },
+    {
+      "id": "urinary--epididymo-orchitis-sti",
+      "group": "Abdominal & endocrine",
+      "cluster": "Epididymo-orchitis",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A sexually active 25-year-old man has a tender swollen epididymis, with testicular torsion excluded and a sexually acquired cause likely: empirical antibiotics?",
+      "items": [
+        {
+          "short": "Ceftriaxone",
+          "detail": "500 mg IM (in 2 mL 1% lidocaine) or IV, single dose.",
+          "accept": [
+            "Ceftriaxone IM"
+          ],
+          "dose": {
+            "text": "500 mg IM or IV, single dose",
+            "quote": "500 mg IM (in 2 mL 1% lidocaine) or IV, single dose",
+            "accept": [
+              "500 mg IM once",
+              "500 mg IV stat",
+              "500 mg IM in lidocaine, single dose"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Doxycycline",
+          "detail": "100 mg orally 12-hourly for 14 days.",
+          "accept": [
+            "Doxycycline oral"
+          ],
+          "dose": {
+            "text": "100 mg orally 12-hourly for 14 days",
+            "quote": "100 mg orally 12-hourly for 14 days",
+            "accept": [
+              "100 mg PO twice daily for 14 days",
+              "100 mg orally every 12 hours for 14 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "In older men or those with urinary tract abnormalities, enteric organisms are likely, so treat as a UTI (e.g. amoxicillin-clavulanate); always exclude torsion first and arrange STI testing and contact tracing.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://sti.guidelines.org.au/syndromes/epididymo-orchitis/",
+          "title": "Epididymo-orchitis",
+          "quote": "Ceftriaxone 500mg in 2 mL of 1% lignocaine IMI, stat PLUS EITHER Doxycycline 100mg PO, BD for 14 days"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "urinary",
+      "format": "scenario"
+    },
+    {
+      "id": "urinary--paeds-febrile-uti-oral",
+      "group": "Abdominal & endocrine",
+      "cluster": "Paediatric pyelonephritis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 2-year-old with fever and a positive urine dipstick (febrile UTI), alert, drinking well and tolerating oral intake, no penicillin allergy. Urine culture sent: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Oral cefalexin",
+          "detail": "45 mg/kg (max 1.5 g) orally 8-hourly (age ≥12 months); 7–10 days total; adjust to culture results.",
+          "accept": [
+            "Cefalexin",
+            "Cephalexin"
+          ],
+          "dose": {
+            "text": "45 mg/kg (max 1.5 g) orally 8-hourly for 7–10 days",
+            "quote": "45 mg/kg (max 1.5 g) orally 8-hourly (age ≥12 months); 7–10 days total",
+            "accept": [
+              "45 mg/kg PO three times daily, max 1.5 g, 7 to 10 days",
+              "45 mg/kg orally every 8 hours, maximum 1.5 g per dose",
+              "45 mg/kg PO 8-hourly for 7–10 days"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Amoxicillin–clavulanate",
+              "accept": [
+                "Amoxicillin–clavulanate",
+                "Amoxicillin + clavulanic acid"
+              ],
+              "dose": {
+                "text": "25 mg/kg/dose (max 875 mg amoxicillin component) orally 12-hourly",
+                "quote": "Oral amoxicillin/clavulanic acid  25 mg/kg/dose (to a maximum  875 mg amoxicillin component) 12  hourly",
+                "accept": []
+              }
+            }
+          ]
+        }
+      ],
+      "explanation": "Infants under 3 months, or children who are septic or not tolerating oral intake, need admission for IV antibiotics (e.g. gentamicin plus amoxicillin). Always obtain a clean-catch or catheter urine culture before starting the antibiotic.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/Urinary_tract_infection/",
+          "title": "Clinical Practice Guidelines : Urinary tract infection",
+          "quote": "≥12 months Cefalexin 45 mg/kg (max 1.5 g) oral tds"
+        },
+        {
+          "url": "https://www.rch.org.au/clinicalguide/guideline_index/antibiotics/",
+          "title": "Clinical Practice Guidelines : Antimicrobial guidelines",
+          "quote": "7–10 days for pyelonephritis. Consider early switch to Cefalexin: <12 months: 25 mg/kg (max 1 g) oral qid ≥12 months: 45 mg/kg (max 1.5 g) oral tds"
+        },
+        {
+          "url": "https://pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/ChAMP-Guidelines/Urinary-Tract-Infection.pdf?sc_lang=en",
+          "title": "Urinary Tract Infection",
+          "quote": "Oral amoxicillin/clavulanic acid  25 mg/kg/dose (to a maximum  875 mg amoxicillin component) 12  hourly"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "urinary",
+      "format": "scenario"
+    },
+    {
+      "id": "abdominal--appendicectomy-preop-prophylaxis",
+      "group": "Abdominal & endocrine",
+      "cluster": "Acute appendicitis",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 24-year-old man with uncomplicated acute appendicitis is booked for laparoscopic appendicectomy, no penicillin allergy: preoperative antibiotic prophylaxis?",
+      "items": [
+        {
+          "short": "Cefazolin",
+          "detail": "2 g IV as a single dose within 60 minutes before incision.",
+          "accept": [
+            "IV cefazolin",
+            "Cephazolin"
+          ],
+          "dose": {
+            "text": "2 g IV, single dose within 60 minutes before incision",
+            "quote": "2 g IV as a single dose within 60 minutes before incision",
+            "accept": [
+              "2 grams IV once, within an hour before incision",
+              "2 g IV single dose pre-incision"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Metronidazole",
+          "detail": "500 mg IV infusion as a single dose, fully administered within 120 minutes before incision.",
+          "accept": [
+            "IV metronidazole"
+          ],
+          "dose": {
+            "text": "500 mg IV infusion, single dose, completed within 120 minutes before incision",
+            "quote": "500 mg IV infusion as a single dose, fully administered within 120 minutes before incision",
+            "accept": [
+              "500 mg IV single dose within 120 minutes before incision"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If perforated or complicated, treat as an intra-abdominal infection (amoxicillin + gentamicin + metronidazole) rather than a single prophylactic dose.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/6bb523804358edbd883b9ef2cadc00ab/Surgical+Antimicrobial+Prophylaxis+Clinical+Guideline_v2.0_14112017.pdf?MOD=AJPERES",
+          "title": "Surgical Antimicrobial Prophylaxis Prescribing Guideline Version No: 3.0",
+          "quote": "Appendicectomy (including laparoscopic procedures), cefazolin 2g IV ... ADD metronidazole 500mg IV infusion"
+        },
+        {
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/6bb523804358edbd883b9ef2cadc00ab/Surgical+Antimicrobial+Prophylaxis_v2.0+July+2020.pdf?MOD=AJPERES&amp=&amp=&CACHEID=ROOTWORKSPACE-6bb523804358edbd883b9ef2cadc00ab-niPZ5oi",
+          "title": "Surgical Antimicrobial Prophylaxis Prescribing Guideline Version No: 3.0",
+          "quote": "IV metronidazole infusion can be given over 20 minutes and should be fully administered within 120 minutes of surgical incision."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "abdominal",
+      "format": "scenario"
+    },
+    {
+      "id": "abdominal--complicated-diverticulitis-iv",
+      "group": "Abdominal & endocrine",
+      "cluster": "Acute diverticulitis",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 65-year-old with CT-confirmed diverticulitis and a small pericolic abscess is febrile and not tolerating oral intake, no allergies: empirical IV antibiotics?",
+      "items": [
+        {
+          "short": "Amoxicillin",
+          "detail": "2 g IV 6-hourly.",
+          "accept": [
+            "IV amoxicillin"
+          ],
+          "dose": {
+            "text": "2 g IV 6-hourly",
+            "quote": "2 g IV 6-hourly",
+            "accept": [
+              "2 grams IV every 6 hours",
+              "2 g IV four times daily",
+              "2 g IV QDS"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Ampicillin",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        },
+        {
+          "short": "Gentamicin",
+          "detail": "Once-daily IV, weight-based dosing; avoid where possible in elderly, renal impairment or pre-existing hearing loss.",
+          "accept": [
+            "IV gentamicin",
+            "Aminoglycoside"
+          ],
+          "dose": {
+            "text": "Once-daily IV, weight-based dosing",
+            "quote": "Once-daily IV, weight-based dosing",
+            "accept": [
+              "weight-based IV once daily",
+              "IV once a day, dosed by weight",
+              "once daily IV dosed per kg"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Metronidazole",
+          "detail": "500 mg IV 12-hourly.",
+          "accept": [
+            "IV metronidazole"
+          ],
+          "dose": {
+            "text": "500 mg IV 12-hourly",
+            "quote": "500 mg IV 12-hourly",
+            "accept": [
+              "500 mg IV every 12 hours",
+              "500 mg IV twice daily",
+              "500 mg IV BD"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "If gentamicin is contraindicated, use ceftriaxone + metronidazole. Uncomplicated diverticulitis often needs no antibiotics at all.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.wacountry.health.wa.gov.au/~/media/WACHS/Documents/About-us/Policies/Empirical-Antibiotics-for-Common-Conditions-in-Adult-Patients-Guideline---Goldfields.pdf?thn=0",
+          "title": "Empirical Antibiotics for Common Conditions in Adult Patients ...",
+          "quote": "Amoxicillin 2g IV QID plus Metronidazole 500mg IV BD plus Gentamicin dosed according to ideal body weight"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "abdominal",
+      "format": "scenario"
+    },
+    {
+      "id": "abdominal--variceal-bleed-prophylaxis",
+      "group": "Abdominal & endocrine",
+      "cluster": "Variceal haemorrhage",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A patient with cirrhosis presents with haematemesis from suspected oesophageal varices, no infection identified: prophylactic antibiotic?",
+      "items": [
+        {
+          "short": "Ceftriaxone",
+          "detail": "IV, started early in every suspected variceal bleed, alongside vasoactive therapy and urgent endoscopy.",
+          "accept": [
+            "IV ceftriaxone"
+          ],
+          "dose": null,
+          "alternatives": []
+        }
+      ],
+      "explanation": "Antibiotic prophylaxis reduces infection, rebleeding and mortality, so give it alongside terlipressin and urgent endoscopy even without signs of infection.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://aci.health.nsw.gov.au/networks/eci/clinical/tools/upper-gastrointestinal-bleeding",
+          "title": "Upper gastrointestinal bleeding clinical tool",
+          "quote": "may require antibiotics (ceftriaxone) if variceal bleed. Recent evidence suggests that all variceal bleeds should get antibiotics."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "abdominal",
+      "format": "scenario"
+    },
+    {
+      "id": "abdominal--cdi-first-nonsevere",
+      "group": "Abdominal & endocrine",
+      "cluster": "Clostridioides difficile infection",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 70-year-old on the ward develops diarrhoea after cefalosporin therapy and C. difficile toxin is positive. First episode, non-severe (WCC and creatinine normal): first-line antibiotic?",
+      "items": [
+        {
+          "short": "Oral vancomycin",
+          "detail": "125 mg orally 6-hourly for 10 days; stop the precipitating antibiotic if possible.",
+          "accept": [
+            "Vancomycin orally"
+          ],
+          "dose": {
+            "text": "125 mg orally 6-hourly for 10 days",
+            "quote": "125 mg orally 6-hourly for 10 days",
+            "accept": [
+              "125 mg PO every 6 hours for 10 days",
+              "125 mg oral QDS for 10 days",
+              "125 mg four times daily by mouth for 10 days"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Fidaxomicin",
+              "accept": [],
+              "dose": null
+            }
+          ]
+        }
+      ],
+      "explanation": "Metronidazole is now only a fallback if oral vancomycin is unavailable. IV vancomycin does not reach the colon, so it is useless here.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Vancomycin-Oral.pdf?thn=0",
+          "title": "Vancomycin Oral",
+          "quote": "Clostridioides difficile infection. Oral: 125mg every 6 hours for 10 days."
+        },
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2013-7052.pdf",
+          "title": "Clostridium Difficile Infection",
+          "quote": "Current guidelines suggest using either oral metronidazole or oral vancomycin with an initial episode or first recurrence of non-severe CDI."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "abdominal",
+      "format": "scenario"
+    },
+    {
+      "id": "abdominal--cdi-severe",
+      "group": "Abdominal & endocrine",
+      "cluster": "Clostridioides difficile infection",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A patient with C. difficile infection has WCC 18 and a creatinine rise above baseline, but no hypotension, ileus or megacolon. Severe disease: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Oral vancomycin",
+          "detail": "125 mg orally 6-hourly for 10 days.",
+          "accept": [
+            "Vancomycin orally"
+          ],
+          "dose": {
+            "text": "125 mg orally 6-hourly for 10 days",
+            "quote": "125 mg orally 6-hourly for 10 days",
+            "accept": [
+              "125 mg PO every 6 hours for 10 days",
+              "125 mg oral QDS for 10 days",
+              "125 mg four times daily by mouth for 10 days"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Fidaxomicin",
+              "accept": [],
+              "dose": {
+                "text": "16 mg/kg orally twice daily, max 200 mg per dose",
+                "quote": "Fidaxomicin oral (16mg/kg/dose twice daily; maximum 200mg/dose)",
+                "accept": []
+              }
+            }
+          ]
+        }
+      ],
+      "explanation": "If fulminant (shock, ileus, megacolon), escalate to vancomycin 500 mg oral/NG 6-hourly plus IV metronidazole and get an urgent surgical review.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://resources.schn.health.nsw.gov.au/policies/policies/pdf/2013-7052.pdf",
+          "title": "Clostridium Difficile Infection",
+          "quote": "Oral vancomycin is the preferred choice for severe CDI."
+        },
+        {
+          "url": "https://www.kemh.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-MPs/Vancomycin-Oral.pdf?thn=0",
+          "title": "Vancomycin Oral",
+          "quote": "Clostridioides difficile infection. Oral: 125mg every 6 hours for 10 days."
+        },
+        {
+          "url": "https://www.childrens.health.qld.gov.au/__data/assets/pdf_file/0025/176911/CHQ-GDL-01058.pdf",
+          "title": "Paediatric Clostridium (Clostridioides) Difficile Infection",
+          "quote": "Fidaxomicin oral (16mg/kg/dose twice daily; maximum 200mg/dose) or Vancomycin oral"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "abdominal",
+      "format": "scenario"
+    },
+    {
+      "id": "abdominal--h-pylori-first-line-ubt",
+      "group": "Abdominal & endocrine",
+      "cluster": "Helicobacter pylori infection",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 45-year-old with dyspepsia has a positive urea breath test, never previously treated, no penicillin allergy: first-line eradication therapy?",
+      "items": [
+        {
+          "short": "Proton pump inhibitor",
+          "detail": "e.g. esomeprazole 20 mg (or omeprazole 20 mg) orally 12-hourly, given with both antibiotics.",
+          "accept": [
+            "PPI",
+            "Esomeprazole",
+            "Omeprazole",
+            "Pantoprazole",
+            "Rabeprazole"
+          ],
+          "dose": {
+            "text": "Esomeprazole 20 mg (or omeprazole 20 mg) orally 12-hourly",
+            "quote": "esomeprazole 20 mg (or omeprazole 20 mg) orally 12-hourly",
+            "accept": [
+              "omeprazole 20 mg orally twice daily",
+              "esomeprazole 20 mg PO every 12 hours",
+              "20 mg PPI orally BD",
+              "omeprazole 20 mg PO 12-hourly"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Amoxicillin",
+          "detail": "1 g orally 12-hourly.",
+          "accept": [
+            "Oral amoxicillin"
+          ],
+          "dose": {
+            "text": "1 g orally 12-hourly",
+            "quote": "1 g orally 12-hourly",
+            "accept": [
+              "1 gram PO every 12 hours",
+              "1 g orally twice daily"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Clarithromycin",
+          "detail": "500 mg orally 12-hourly.",
+          "accept": [
+            "Oral clarithromycin"
+          ],
+          "dose": {
+            "text": "500 mg orally 12-hourly",
+            "quote": "500 mg orally 12-hourly",
+            "accept": [
+              "500 mg PO every 12 hours",
+              "500 mg orally twice daily",
+              "500 mg PO BD"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "With penicillin allergy, swap amoxicillin for metronidazole. Confirm eradication with a breath test ≥4 weeks after treatment, off PPI for 2 weeks.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.racgp.org.au/afp/2014/may/helicobacter-pylori-eradication/",
+          "title": "RACGP - Helicobacter pylori eradication",
+          "quote": "Esomeprazole 20 mg twice daily, OR omeprazole 20 mg twice daily Amoxicillin 1 g twice daily Clarithromycin 500 mg twice daily"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "abdominal",
+      "format": "scenario"
+    },
+    {
+      "id": "abdominal--h-pylori-penicillin-allergy",
+      "group": "Abdominal & endocrine",
+      "cluster": "Helicobacter pylori",
+      "kind": "medication",
+      "yield": "high",
+      "question": "A 45-year-old woman with a duodenal ulcer, positive urea breath test, and anaphylaxis to amoxicillin: H. pylori eradication regimen?",
+      "items": [
+        {
+          "short": "Proton pump inhibitor",
+          "detail": "Esomeprazole 20 mg orally twice daily for 14 days (or equivalent PPI dose)",
+          "accept": [
+            "PPI",
+            "Esomeprazole",
+            "Omeprazole",
+            "Pantoprazole",
+            "Rabeprazole"
+          ],
+          "dose": {
+            "text": "Esomeprazole 20 mg orally twice daily for 14 days",
+            "quote": "Esomeprazole 20 mg orally twice daily for 14 days",
+            "accept": [
+              "esomeprazole 20 mg PO BD for 14 days",
+              "20 mg esomeprazole twice a day for two weeks",
+              "esomeprazole 20 mg oral bd 14 days"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Clarithromycin",
+          "detail": "500 mg orally twice daily for 14 days",
+          "accept": [
+            "Clarithro"
+          ],
+          "dose": {
+            "text": "500 mg orally twice daily for 14 days",
+            "quote": "500 mg orally twice daily for 14 days",
+            "accept": [
+              "500 mg PO BD for 14 days",
+              "500 mg twice a day for two weeks",
+              "500 mg oral bd 14 days"
+            ]
+          },
+          "alternatives": []
+        },
+        {
+          "short": "Metronidazole",
+          "detail": "400 mg orally twice daily for 14 days",
+          "accept": [
+            "Metro"
+          ],
+          "dose": {
+            "text": "400 mg orally twice daily for 14 days",
+            "quote": "400 mg orally twice daily for 14 days",
+            "accept": [
+              "400 mg PO BD for 14 days",
+              "400 mg twice a day for two weeks",
+              "400 mg oral bd 14 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Metronidazole replaces amoxicillin in penicillin allergy. Confirm eradication with a urea breath test at least 4 weeks after treatment, off PPI for 2 weeks. If it fails, use a different regimen and avoid repeating clarithromycin.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www1.racgp.org.au/ajgp/2025/october/helicobacter-pylori-rise-of-the-resistance",
+          "title": "RACGP - AJGP (Australian Journal of General Practice)",
+          "quote": "First-line therapy for patients with a penicillin allergy (dose and duration)  - Esomeprazole · 20 mg twice daily · 14 days"
+        },
+        {
+          "url": "https://www1.racgp.org.au/getattachment/ec84a867-8db9-4184-8759-1eeaf1e08a09/Helicobacter-pylori-Rise-of-the-resistance.aspx",
+          "title": "Helicobacter pylori: Rise of the resistance",
+          "quote": "Clarithromycin 500 mg twice daily  Metronidazole 400 mg twice daily"
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "abdominal",
+      "format": "scenario"
+    },
+    {
+      "id": "abdominal--campylobacter-shigella-azithro",
+      "group": "Abdominal & endocrine",
+      "cluster": "Bacterial gastroenteritis",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A 30-year-old man with stool PCR-confirmed Campylobacter enteritis, severe and persisting symptoms so antibiotics are indicated: first-line antibiotic?",
+      "items": [
+        {
+          "short": "Azithromycin",
+          "detail": "500 mg orally daily for 3 days (child 10 mg/kg, max 500 mg)",
+          "accept": [
+            "Oral azithromycin"
+          ],
+          "dose": {
+            "text": "500 mg orally daily for 3 days",
+            "quote": "500 mg orally daily for 3 days",
+            "accept": [
+              "500 mg PO once daily for 3 days",
+              "500 mg once a day for three days",
+              "500 mg oral daily 3 days"
+            ]
+          },
+          "alternatives": []
+        }
+      ],
+      "explanation": "Most Campylobacter enteritis settles on its own with rehydration alone. Ciprofloxacin is the alternative, but fluoroquinolone resistance is common, especially in infections picked up in South or South-East Asia.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/ChAMP-Guidelines/Enteral-Infections.pdf?sc_lang=en",
+          "title": "Perth Children’s Hospital Children’s Antimicrobial Management Program (ChAMP)",
+          "quote": "Oral azithromycin 10 mg/kg/dose (to a maximum of 500 mg) once"
+        },
+        {
+          "url": "https://www.racgp.org.au/afp/2015/januaryfebruary/advising-travellers-about-management-of-travellers%E2%80%99-diarrhoea/",
+          "title": "RACGP - Advising travellers about management of travellers’ diarrhoea",
+          "quote": "Therefore, azithromycin is preferred for travellers to this region."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "abdominal",
+      "format": "scenario"
+    },
+    {
+      "id": "abdominal--giardiasis-tinidazole",
+      "group": "Abdominal & endocrine",
+      "cluster": "Giardiasis",
+      "kind": "medication",
+      "yield": "core",
+      "question": "A non-pregnant adult with greasy diarrhoea and bloating after a bushwalking trip, stool PCR positive for Giardia: first-line drug?",
+      "items": [
+        {
+          "short": "Metronidazole",
+          "detail": "2 g orally daily for 3 days (child 30 mg/kg, max 2 g)",
+          "accept": [],
+          "dose": {
+            "text": "2 g orally daily for 3 days",
+            "quote": "2 g orally daily for 3 days",
+            "accept": [
+              "2 g PO once daily for 3 days",
+              "2 grams once a day for three days"
+            ]
+          },
+          "alternatives": [
+            {
+              "name": "Tinidazole",
+              "accept": [],
+              "dose": {
+                "text": "2 g orally as a single dose",
+                "quote": "tinidazole 2 g orally as a single dose",
+                "accept": []
+              }
+            }
+          ]
+        }
+      ],
+      "explanation": "Tinidazole 2 g as a single dose works equally well, but it is no longer marketed in Australia. Warn about the disulfiram-like reaction with alcohol. Post-infective lactose intolerance can look like treatment failure.",
+      "provenance": "generated",
+      "sources": [
+        {
+          "url": "https://www.rch.org.au/immigranthealth/clinical/Palestinian_refugees_-_key_issues/",
+          "title": "Immigrant Health Service : Palestinian refugees - key issues",
+          "quote": "Tinidazole was discontinued in Australia in 2020"
+        },
+        {
+          "url": "https://gplearning.racgp.org.au/Content/check/2014/PDF/May.pdf",
+          "title": "www.racgp.org.au/check Independent learning program for GPs Gastroenterology",
+          "quote": "tinidazole 2 g orally as a single dose or metronidazole 2 g orally,"
+        },
+        {
+          "url": "https://pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General%20documents/Health%20professionals/ChAMP%20Monographs/Metronidazole.pdf",
+          "title": "Perth Children’s Hospital Children’s Antimicrobial Management Program (ChAMP)",
+          "quote": "Giardiasis: 30 mg/kg/dose (to a maximum of 2000 mg) once daily for three days."
+        }
+      ],
+      "reviewed": false,
+      "source_checked": true,
+      "scenario_group": "abdominal",
+      "format": "scenario"
+    }
+  ]
+}

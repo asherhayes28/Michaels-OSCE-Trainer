@@ -1,0 +1,1009 @@
+{
+  "tab": "wh",
+  "cards": [
+    {
+      "id": "ectopic-us",
+      "group": "Women's health",
+      "tab": "wh",
+      "cluster": "Ectopic pregnancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 29-year-old woman presents to ED with 6 weeks of amenorrhoea, left iliac fossa pain and light vaginal bleeding. Urine β-hCG is positive; HR 98, BP 112/70. A transvaginal ultrasound is performed. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Ectopic (tubal) pregnancy",
+          "detail": "No intrauterine gestational sac, with an adnexal mass separate from the ovary in a woman with a positive pregnancy test.",
+          "accept": [
+            "ectopic pregnancy",
+            "tubal ectopic",
+            "tubal pregnancy",
+            "extrauterine pregnancy",
+            "pregnancy of unknown location suspicious for ectopic"
+          ]
+        },
+        {
+          "short": "Exclude rupture / haemoperitoneum",
+          "detail": "Look for haemodynamic instability, peritonism or echogenic free fluid in the pouch of Douglas or Morison's pouch. If present, resuscitate (2 large-bore IVs, crossmatch, activate massive transfusion protocol as needed) and take the patient straight to theatre.",
+          "accept": [
+            "ruptured ectopic",
+            "haemoperitoneum",
+            "hypovolaemic shock",
+            "free fluid"
+          ]
+        },
+        {
+          "short": "Serum quantitative β-hCG, group and hold",
+          "detail": "Serial β-hCG 48 h apart: a normal IUP usually rises by ≥63% in 48 h. Above the discriminatory zone (~1500–3500 IU/L) an intrauterine sac should be seen on TVUS. Also check FBC, blood group and antibody screen (Rh-negative: anti-D 250 IU), and LFTs/renal function if considering methotrexate.",
+          "accept": [
+            "serum beta hCG",
+            "serial hCG",
+            "quantitative hCG",
+            "blood group and antibody screen"
+          ]
+        },
+        {
+          "short": "Laparoscopic salpingectomy or methotrexate",
+          "detail": "Unstable or ruptured: emergency laparoscopy or laparotomy with salpingectomy. Stable, unruptured, β-hCG <5000 IU/L (ideally <1500), mass <35 mm, no fetal heartbeat and able to follow up: IM methotrexate 50 mg/m², with β-hCG on days 4 and 7 (expect ≥15% fall). Expectant management only if β-hCG is low and falling. Involve the gynaecology team early (RANZCOG/state early pregnancy guidelines).",
+          "accept": [
+            "salpingectomy",
+            "laparoscopy",
+            "methotrexate",
+            "surgical management",
+            "medical management"
+          ]
+        }
+      ],
+      "explanation": "The clincher is an empty uterine cavity (no gestational sac or decidual reaction) beside an adnexal ring or mass separate from the ovary, in a woman with a positive pregnancy test. Echogenic fluid in the pouch of Douglas suggests rupture. Trap 1: a pseudo-gestational sac (central fluid collection within the endometrium) mistaken for an intrauterine pregnancy. Trap 2: the corpus luteum mistaken for the ectopic; a corpus luteum lies within the ovary and moves with it. A pregnancy of unknown location is an ectopic until proven otherwise.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "01329f701928dbae.jpg",
+        "credit": {
+          "title": "Ectopic pregnancy.JPG",
+          "page": "https://commons.wikimedia.org/wiki/File:Ectopic_pregnancy.JPG",
+          "author": "X.Compagnion",
+          "licence": "Public domain"
+        },
+        "finding": "Ectopic pregnancy on ultrasound (adnexal mass / empty uterus / free fluid)"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "ectopic-us"
+    },
+    {
+      "id": "molar-us",
+      "group": "Women's health",
+      "tab": "wh",
+      "cluster": "Complete hydatidiform mole",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 19-year-old woman presents to the early pregnancy assessment service at 10 weeks by dates with painless dark vaginal bleeding and severe nausea and vomiting. Her uterus feels larger than dates, BP is 145/90, and serum beta-hCG is 280,000 IU/L. This is her transvaginal ultrasound. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Complete hydatidiform mole",
+          "detail": "Molar pregnancy (gestational trophoblastic disease). The uterus contains an echogenic mass with multiple small cystic spaces ('snowstorm' or 'cluster of grapes') and there is no fetus.",
+          "accept": [
+            "complete mole",
+            "hydatidiform mole",
+            "molar pregnancy",
+            "gestational trophoblastic disease",
+            "GTD"
+          ]
+        },
+        {
+          "short": "Exclude partial mole or missed miscarriage",
+          "detail": "A partial mole (triploid) may show fetal parts and focal cystic placenta. Also screen for complications: hyperthyroidism, early pre-eclampsia, hyperemesis, theca lutein cysts and anaemia.",
+          "accept": [
+            "partial mole",
+            "missed miscarriage",
+            "incomplete miscarriage",
+            "hyperthyroidism",
+            "pre-eclampsia"
+          ]
+        },
+        {
+          "short": "Quantitative hCG, TFTs, FBC, group and hold, CXR",
+          "detail": "Get a baseline serum hCG. Check TFTs, FBC, U&E/LFTs, and blood group and antibodies. Do a CXR as a baseline for lung metastases.",
+          "accept": [
+            "serum hCG",
+            "beta-hCG",
+            "quantitative hCG",
+            "chest x-ray",
+            "TFTs"
+          ]
+        },
+        {
+          "short": "Suction curettage, then serial hCG",
+          "detail": "Uterine evacuation by suction curettage with histology. Avoid medical evacuation where possible, and give anti-D if the woman is RhD negative. Register with the state trophoblastic disease registry. Follow up with serial hCG (fortnightly to weekly) until normal, then monthly per protocol. Use reliable contraception (not an IUD until hCG is normal) and avoid pregnancy during follow-up.",
+          "accept": [
+            "suction curettage",
+            "suction evacuation",
+            "D&C",
+            "uterine evacuation",
+            "hCG surveillance"
+          ]
+        },
+        {
+          "short": "Watch for persistent GTN",
+          "detail": "A plateaued or rising hCG after evacuation suggests post-molar gestational trophoblastic neoplasia. Refer to gynae-oncology; methotrexate is first-line for low-risk disease.",
+          "accept": [
+            "gestational trophoblastic neoplasia",
+            "GTN",
+            "invasive mole",
+            "choriocarcinoma",
+            "methotrexate"
+          ]
+        }
+      ],
+      "explanation": "The clincher is an enlarged uterus filled with heterogeneous echogenic tissue speckled with many small cystic spaces and no fetal pole. Together with a very high hCG, hyperemesis and early hypertension, this points to a complete mole. The classic trap is calling it a missed or incomplete miscarriage and managing it expectantly, or forgetting hCG follow-up and registry referral. Persistent GTN is then missed. A partial mole usually shows a fetus or fetal parts and lower hCG.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "a389957e17737f01.jpg",
+        "credit": {
+          "title": "Your notes (Hydatidiform Mole)",
+          "licence": "personal"
+        },
+        "finding": "Complete hydatidiform mole: 'snowstorm' ultrasound"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "molar-us"
+    },
+    {
+      "id": "strawberry-cervix",
+      "group": "Women's health",
+      "tab": "wh",
+      "cluster": "Trichomoniasis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 24-year-old woman presents to a sexual health clinic with 1 week of copious malodorous vaginal discharge, vulval itch and dyspareunia after a new sexual partner. This is the appearance of her cervix on speculum examination. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Trichomoniasis (Trichomonas vaginalis)",
+          "detail": "This is a strawberry cervix (colpitis macularis). Punctate haemorrhages on the ectocervix are caused by the flagellated protozoan T. vaginalis, a sexually transmitted infection.",
+          "accept": [
+            "trichomoniasis",
+            "Trichomonas vaginalis",
+            "T. vaginalis",
+            "trich",
+            "TV"
+          ]
+        },
+        {
+          "short": "Exclude co-existing STIs",
+          "detail": "Do a full STI screen: chlamydia and gonorrhoea NAAT, plus HIV and syphilis serology. Chlamydial or gonococcal cervicitis can coexist with trichomoniasis or mimic it. Bacterial vaginosis also causes malodorous discharge with pH >4.5, but it does not cause cervical inflammation.",
+          "accept": [
+            "STI screen",
+            "chlamydia",
+            "gonorrhoea",
+            "HIV and syphilis serology",
+            "bacterial vaginosis"
+          ]
+        },
+        {
+          "short": "Vaginal swab for T. vaginalis NAAT",
+          "detail": "Nucleic acid amplification testing (PCR) on a vaginal swab, clinician- or self-collected, is the test of choice. Wet mount microscopy for motile flagellated trichomonads is quick but misses up to half of cases. Vaginal pH is usually >4.5.",
+          "accept": [
+            "NAAT",
+            "PCR",
+            "T. vaginalis PCR",
+            "vaginal swab NAAT",
+            "wet mount"
+          ]
+        },
+        {
+          "short": "Oral metronidazole, treat partners",
+          "detail": "Australian STI Management Guidelines and eTG: metronidazole 2 g orally as a single dose, or 400 mg orally twice daily for 7 days. The 7-day course is more effective in women. Tinidazole 2 g as a single dose is an alternative. Advise abstinence until both partners have been treated and are symptom-free, and offer contact tracing. Metronidazole is safe in pregnancy and breastfeeding. Retest in about 3 months because reinfection is common.",
+          "accept": [
+            "metronidazole",
+            "metronidazole 2 g stat",
+            "metronidazole 400 mg BD 7 days",
+            "tinidazole",
+            "treat sexual partners"
+          ]
+        },
+        {
+          "short": "Pregnancy risk: preterm birth",
+          "detail": "In pregnancy, trichomoniasis is associated with preterm prelabour rupture of membranes, preterm birth and low birth weight. It also increases the risk of HIV acquisition and transmission.",
+          "accept": [
+            "preterm birth",
+            "PPROM",
+            "low birth weight",
+            "increased HIV transmission"
+          ]
+        }
+      ],
+      "explanation": "The clincher is diffuse fine punctate red haemorrhagic spots across an inflamed ectocervix, giving it a strawberry look. With frothy yellow-green discharge, this is near-pathognomonic for trichomoniasis, although it is visible to the naked eye in only a minority of cases. Trap 1: calling it bacterial vaginosis because both cause fishy discharge and raised pH. BV has no cervical or vaginal inflammation and is not sexually transmitted in the same way, so partners are not routinely treated. Trap 2: relying on a negative wet mount, which misses many cases; use NAAT. Also remember to treat partners and screen for other STIs. (Do not confuse strawberry cervix with strawberry tongue, which is seen in Kawasaki disease and scarlet fever.)",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "46b9582c5fac67e9.jpg",
+        "credit": {
+          "title": "Your notes (Trichomoniasis)",
+          "licence": "personal"
+        },
+        "finding": "Trichomoniasis: 'strawberry' cervix"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "strawberry-cervix"
+    },
+    {
+      "id": "ectropion",
+      "group": "Women's health",
+      "tab": "wh",
+      "cluster": "Cervical ectropion",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 23-year-old woman taking the combined oral contraceptive pill presents to her GP with 3 months of intermittent light postcoital spotting and increased clear vaginal discharge. She is otherwise well, and her last cervical screening test 2 years ago was normal. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Cervical ectropion",
+          "detail": "Glandular columnar epithelium from the endocervix lies everted onto the ectocervix. It is physiological and oestrogen-driven, seen with the COCP, pregnancy and adolescence.",
+          "accept": [
+            "cervical ectropion",
+            "cervical ectropy",
+            "cervical erosion",
+            "eversion of the cervix",
+            "columnar epithelium eversion"
+          ]
+        },
+        {
+          "short": "Exclude cervical cancer or CIN",
+          "detail": "Postcoital bleeding is cervical cancer until proven otherwise. Also consider cervicitis (chlamydia, gonorrhoea), cervical polyp and CIN.",
+          "accept": [
+            "cervical cancer",
+            "cervical malignancy",
+            "CIN",
+            "cervical intraepithelial neoplasia",
+            "cervicitis"
+          ]
+        },
+        {
+          "short": "Co-test plus STI NAAT",
+          "detail": "Under the NCSP guidelines, symptomatic women (postcoital bleeding) get a clinician-collected co-test: HPV plus liquid-based cytology, regardless of screening due date. Add an endocervical or vaginal NAAT for chlamydia and gonorrhoea, and consider a pregnancy test. Refer for colposcopy if the cervix looks suspicious, the result is abnormal, or bleeding persists unexplained.",
+          "accept": [
+            "cervical screening co-test",
+            "HPV and LBC co-test",
+            "Pap smear",
+            "STI screen",
+            "chlamydia gonorrhoea PCR"
+          ]
+        },
+        {
+          "short": "Reassure; treat only if troublesome",
+          "detail": "Once malignancy and infection are excluded, no treatment is needed if she is asymptomatic. If bleeding or discharge is bothersome, consider switching from an oestrogen-containing method. Persistent symptoms warrant gynaecology referral for ablation: cryotherapy, diathermy or silver nitrate cautery.",
+          "accept": [
+            "reassurance",
+            "conservative management",
+            "stop the COCP",
+            "cryotherapy",
+            "cautery"
+          ]
+        }
+      ],
+      "explanation": "The clue is a symmetrical, well-demarcated, red velvety area encircling the external os with a smooth regular edge and clear mucus. This is everted columnar epithelium, not an ulcer. The classic trap is calling it a harmless 'erosion' and reassuring her without excluding cervical cancer, which can look similar. Any postcoital bleeding needs a co-test and STI testing, and an irregular, friable or raised lesion needs colposcopy.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "20c62c93e92f83ad.jpg",
+        "credit": {
+          "title": "Your notes (Cervical Ectropion)",
+          "licence": "personal"
+        },
+        "finding": "Cervical ectropion on speculum examination"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "ectropion"
+    },
+    {
+      "id": "chancre",
+      "group": "Women's health",
+      "tab": "wh",
+      "cluster": "Primary syphilis (chancre)",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 26-year-old man who has sex with men presents to a sexual health clinic with a sore on his tongue that has been present for about 2 weeks. It does not hurt. He reports unprotected oral sex with several casual partners over the past month and is otherwise well. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Primary syphilis – oral chancre",
+          "detail": "A solitary painless, indurated, clean-based ulcer at the site of inoculation, about 3 weeks (range 10–90 days) after exposure, caused by Treponema pallidum.",
+          "accept": [
+            "primary syphilis",
+            "syphilitic chancre",
+            "chancre",
+            "hard chancre",
+            "Hunterian chancre"
+          ]
+        },
+        {
+          "short": "Exclude HSV and oral malignancy",
+          "detail": "HSV causes multiple painful vesicles or shallow ulcers. A persistent indurated tongue ulcer that does not heal needs biopsy to exclude squamous cell carcinoma. Also screen for HIV co-infection.",
+          "accept": [
+            "herpes simplex",
+            "HSV",
+            "squamous cell carcinoma",
+            "oral cancer",
+            "HIV coinfection"
+          ]
+        },
+        {
+          "short": "Lesion PCR plus syphilis serology",
+          "detail": "Swab the ulcer for T. pallidum PCR. Send serology: treponemal test (EIA/CLIA, TPPA) plus non-treponemal RPR titre. Serology may be negative early, so repeat it if negative. Do a full STI screen including HIV, hepatitis B/C, and gonorrhoea/chlamydia NAAT from throat, rectum and urine.",
+          "accept": [
+            "T pallidum PCR",
+            "syphilis serology",
+            "RPR",
+            "TPPA",
+            "treponemal EIA"
+          ]
+        },
+        {
+          "short": "Benzathine penicillin IM, single dose",
+          "detail": "Per eTG/ASHM guidance: benzathine benzylpenicillin 2.4 million units (1.8 g) IM as a single dose, split between both buttocks. Warn about the Jarisch–Herxheimer reaction.",
+          "accept": [
+            "benzathine penicillin",
+            "Bicillin L-A",
+            "benzathine benzylpenicillin 2.4 million units IM",
+            "penicillin"
+          ]
+        },
+        {
+          "short": "Notify, contact trace, RPR follow-up",
+          "detail": "Syphilis is notifiable. Trace partners from the last 3 months plus the duration of symptoms and treat them presumptively. Repeat RPR at 3, 6 and 12 months, expecting a fourfold fall. Abstain from sex until 7 days after treatment and the lesion has healed. Offer PrEP and HIV testing.",
+          "accept": [
+            "contact tracing",
+            "partner notification",
+            "notifiable disease",
+            "follow-up RPR",
+            "PrEP"
+          ]
+        }
+      ],
+      "explanation": "The clue is a single round ulcer with a raised, indurated rolled edge and a clean, glistening base, which is painless and occurs after oral sex. Extragenital chancres (tongue, lip, finger) are often missed. The classic trap is calling a painless oral ulcer aphthous or traumatic, or relying on negative early serology. Serology can be non-reactive in early primary syphilis, so PCR the lesion and treat empirically when suspicion is high.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "53f59543974c8a26.jpg",
+        "credit": {
+          "title": "Primary stage syphilis sore (chancre) on the surface of a tongue-CDC.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Primary_stage_syphilis_sore_(chancre)_on_the_surface_of_a_tongue-CDC.jpg",
+          "author": "Centers for Disease Control and Prevention (CDC)",
+          "licence": "Public domain"
+        },
+        "finding": "Primary syphilis: painless chancre"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "chancre"
+    },
+    {
+      "id": "genital-warts",
+      "group": "Women's health",
+      "tab": "wh",
+      "cluster": "Anogenital warts",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 24-year-old man attends a sexual health clinic with painless lumps on his foreskin that he noticed 6 weeks ago. He has had two new female partners in the past 6 months and uses condoms inconsistently. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Anogenital warts (condylomata acuminata)",
+          "detail": "Caused by HPV, mostly the low-risk types 6 and 11.",
+          "accept": [
+            "genital warts",
+            "condylomata acuminata",
+            "condyloma acuminatum",
+            "HPV warts",
+            "venereal warts"
+          ]
+        },
+        {
+          "short": "Exclude condylomata lata (secondary syphilis)",
+          "detail": "These are flat, moist, smooth plaques. Also consider penile intraepithelial neoplasia or SCC if lesions are pigmented, ulcerated, bleeding or atypical. Normal variants to distinguish are pearly penile papules and molluscum.",
+          "accept": [
+            "condylomata lata",
+            "secondary syphilis",
+            "syphilis",
+            "penile intraepithelial neoplasia",
+            "squamous cell carcinoma"
+          ]
+        },
+        {
+          "short": "Clinical diagnosis plus full STI screen",
+          "detail": "Request first-pass urine NAAT for chlamydia and gonorrhoea, and serology for syphilis, HIV and hepatitis B. Biopsy if the lesion is atypical, pigmented, indurated, ulcerated, refractory to treatment, or the patient is immunocompromised.",
+          "accept": [
+            "STI screen",
+            "sexual health screen",
+            "syphilis serology",
+            "HIV test",
+            "biopsy if atypical"
+          ]
+        },
+        {
+          "short": "Topical podophyllotoxin or imiquimod, or cryotherapy",
+          "detail": "Podophyllotoxin 0.5% paint: apply twice daily for 3 days, then 4 days off, for up to 4 weekly cycles. Imiquimod 5% cream: apply three times weekly at night and wash off after 6–10 hours, for up to 16 weeks. Cryotherapy is an alternative. Podophyllotoxin is contraindicated in pregnancy. Treatment is cosmetic and recurrence is common. HPV vaccine (Gardasil 9) is given free under the school program, with catch-up until age 25. Partner notification is not required for warts alone.",
+          "accept": [
+            "podophyllotoxin",
+            "imiquimod",
+            "cryotherapy",
+            "liquid nitrogen",
+            "topical treatment"
+          ]
+        }
+      ],
+      "explanation": "The clincher is multiple clustered, skin-coloured, papillomatous 'cauliflower' papules on the moist inner foreskin of a sexually active young man. The classic trap is calling every genital papule a wart. Pearly penile papules are uniform dome-shaped papules in rows around the corona and are a normal variant. Condylomata lata of secondary syphilis are flat, moist and smooth, so always check syphilis serology. Atypical, pigmented or ulcerated lesions need biopsy to exclude penile intraepithelial neoplasia or SCC.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "9f6f4fe74e18b717.jpg",
+        "credit": {
+          "title": "Penile warts.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Penile_warts.jpg",
+          "author": "Jmarchn",
+          "licence": "CC BY-SA 3.0"
+        },
+        "finding": "Anogenital warts (condylomata acuminata)"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "genital-warts"
+    },
+    {
+      "id": "peau-dorange",
+      "group": "Women's health",
+      "tab": "wh",
+      "cluster": "Inflammatory breast cancer",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 52-year-old woman sees her GP with 6 weeks of a rapidly enlarging, heavy, warm, pink left breast. A 10-day course of oral antibiotics for presumed mastitis made no difference. She is not breastfeeding and is afebrile. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Inflammatory breast cancer",
+          "detail": "Peau d'orange with erythema and oedema over at least one-third of the breast, developing over less than 3 months. This is cT4d, locally advanced breast cancer, caused by tumour emboli blocking dermal lymphatics.",
+          "accept": [
+            "inflammatory breast carcinoma",
+            "IBC",
+            "locally advanced breast cancer",
+            "T4d breast cancer",
+            "breast cancer with peau d'orange"
+          ]
+        },
+        {
+          "short": "Exclude mastitis or breast abscess",
+          "detail": "Infective mastitis is the classic mimic. In a non-lactating woman, a red breast that does not respond to one course of antibiotics is cancer until proven otherwise. Do not keep re-treating with antibiotics.",
+          "accept": [
+            "mastitis",
+            "breast abscess",
+            "non-lactational mastitis",
+            "cellulitis of breast"
+          ]
+        },
+        {
+          "short": "Triple assessment with core and skin biopsy",
+          "detail": "Clinical exam including the axilla. Bilateral diagnostic mammogram plus ultrasound of the breast and axilla. Core biopsy for histology, ER/PR/HER2 and grade. Add a skin punch biopsy (dermal lymphatic invasion) and FNA or core of any abnormal axillary node.",
+          "accept": [
+            "triple test",
+            "mammogram and ultrasound",
+            "core needle biopsy",
+            "punch biopsy of skin"
+          ]
+        },
+        {
+          "short": "Full staging before treatment",
+          "detail": "Assume metastatic disease until excluded. Stage with CT chest/abdomen/pelvis plus bone scan, or with FDG-PET/CT. Check FBC, LFTs and calcium.",
+          "accept": [
+            "staging CT",
+            "PET-CT",
+            "bone scan",
+            "CT chest abdomen pelvis"
+          ]
+        },
+        {
+          "short": "Urgent breast MDT: trimodality treatment",
+          "detail": "Urgent referral to a breast surgeon and multidisciplinary team. Treatment order:\n1. Neoadjuvant chemotherapy (anthracycline/taxane), plus trastuzumab ± pertuzumab if HER2-positive.\n2. Modified radical mastectomy with axillary clearance. Sentinel node biopsy and immediate reconstruction are not used.\n3. Post-mastectomy chest wall and nodal radiotherapy.\n4. Then endocrine therapy if ER-positive.",
+          "accept": [
+            "neoadjuvant chemotherapy then mastectomy and radiotherapy",
+            "trimodality therapy",
+            "refer breast surgeon",
+            "multidisciplinary team referral"
+          ]
+        }
+      ],
+      "explanation": "The clincher is diffuse orange-peel pitting: oedematous skin tethered at the hair follicles, over a swollen, pink breast, often with no discrete lump. The classic trap is labelling it mastitis or cellulitis in a non-lactating woman and cycling antibiotics, which delays diagnosis of an aggressive cancer. Mammogram may show only skin thickening, so skin biopsy matters. Primary surgery is contraindicated; give chemotherapy first.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "b90eedd8da7a983e.jpg",
+        "credit": {
+          "title": "Your notes (Inflammatory Breast Cancer)",
+          "licence": "personal"
+        },
+        "finding": "Peau d'orange of the breast (inflammatory / locally advanced breast cancer)"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "peau-dorange"
+    },
+    {
+      "id": "paget-nipple",
+      "group": "Women's health",
+      "tab": "wh",
+      "cluster": "Paget's disease of the nipple",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 58-year-old woman sees her GP with a 4-month history of an itchy, occasionally bleeding rash on her left nipple. Two courses of topical corticosteroid have not helped. She has no history of eczema elsewhere. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Paget's disease of the nipple",
+          "detail": "Mammary Paget's disease: intraepidermal adenocarcinoma cells (Paget cells) in the nipple epidermis. It is almost always associated with underlying DCIS or invasive breast cancer.",
+          "accept": [
+            "Paget's disease of the breast",
+            "mammary Paget's disease",
+            "Paget disease of the nipple",
+            "nipple Paget's",
+            "Paget's disease of the nipple-areola complex"
+          ]
+        },
+        {
+          "short": "Exclude underlying breast carcinoma",
+          "detail": "Over 90% of cases have an underlying DCIS or invasive carcinoma, which may be clinically and mammographically occult. Distinguish from nipple eczema, which is usually bilateral, starts on the areola, spares the nipple and responds to steroids.",
+          "accept": [
+            "underlying DCIS",
+            "underlying invasive ductal carcinoma",
+            "nipple eczema differential",
+            "atopic/contact dermatitis of nipple"
+          ]
+        },
+        {
+          "short": "Triple test plus nipple punch biopsy",
+          "detail": "Clinical breast and axillary examination, then bilateral diagnostic mammography and breast ultrasound (MRI if imaging is negative or extent is unclear). Take a full-thickness punch or wedge biopsy of the nipple: histology shows Paget cells, which are CK7 and HER2 positive.",
+          "accept": [
+            "triple assessment",
+            "mammogram and ultrasound",
+            "punch biopsy of nipple",
+            "nipple biopsy"
+          ]
+        },
+        {
+          "short": "Urgent breast surgical referral, MDT management",
+          "detail": "Refer urgently to a breast surgeon and the breast MDT (Cancer Australia guidance). Do not keep prescribing steroids for a unilateral nipple rash that persists beyond 2–4 weeks. Surgical options are breast-conserving central excision of the nipple–areola complex with whole-breast radiotherapy, or mastectomy. Add sentinel lymph node biopsy if invasive disease is present or a mastectomy is performed. Adjuvant therapy is guided by tumour receptors.",
+          "accept": [
+            "refer to breast surgeon",
+            "central lumpectomy plus radiotherapy",
+            "mastectomy",
+            "sentinel node biopsy"
+          ]
+        }
+      ],
+      "explanation": "The clinching clue is a unilateral, well-demarcated, scaly, crusted red plaque that begins on the nipple itself and spreads outward to the areola. It persists despite topical steroids. The classic trap is labelling it nipple eczema and repeating steroid creams. Eczema is typically bilateral, spares the nipple and responds to steroids. Paget's destroys the nipple and signals an underlying cancer even when no lump is palpable. Partial or transient improvement with steroids does not exclude Paget's.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "f772a72e78efb546.jpg",
+        "credit": {
+          "title": "Paget Disese of the Nipple.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Paget_Disese_of_the_Nipple.jpg",
+          "author": "Lily Chu, National Naval Medical Center Bethesda",
+          "licence": "Public domain"
+        },
+        "finding": "Paget's disease of the nipple"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "paget-nipple"
+    },
+    {
+      "id": "lichen-sclerosus",
+      "group": "Women's health",
+      "tab": "wh",
+      "cluster": "Vulval lichen sclerosus",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 62-year-old postmenopausal woman sees her GP with 18 months of intense vulval itch that is worse at night, plus painful intercourse. Several courses of topical antifungal cream have not helped. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Vulval lichen sclerosus",
+          "detail": "A chronic inflammatory, lymphocyte-mediated skin disease, with possible autoimmune associations (e.g. thyroid disease). It typically affects postmenopausal women and prepubertal girls.",
+          "accept": [
+            "lichen sclerosus",
+            "lichen sclerosus et atrophicus",
+            "LS",
+            "vulval LS",
+            "kraurosis vulvae"
+          ]
+        },
+        {
+          "short": "Exclude vulval squamous cell carcinoma",
+          "detail": "Lifetime SCC risk is about 2-5%. Any ulcer, thickened (hyperkeratotic) area, nodule or lesion that does not respond to treatment needs a biopsy. Also consider lichen planus and VIN (dVIN).",
+          "accept": [
+            "vulval cancer",
+            "SCC",
+            "squamous cell carcinoma",
+            "differentiated VIN",
+            "malignancy"
+          ]
+        },
+        {
+          "short": "Vulval punch biopsy",
+          "detail": "Biopsy if the diagnosis is uncertain, the appearance is atypical, or there is failure to respond to treatment or a suspicious area. Biopsy shows a thinned epidermis with band-like dermal hyalinisation and a lymphocytic infiltrate beneath it. Consider checking thyroid function.",
+          "accept": [
+            "biopsy",
+            "punch biopsy",
+            "histology"
+          ]
+        },
+        {
+          "short": "Ultrapotent topical corticosteroid, then maintenance",
+          "detail": "Clobetasol propionate 0.05% (or betamethasone dipropionate 0.05%) ointment as per eTG: once nightly until symptoms settle (about 4-12 weeks), then taper to the lowest frequency that maintains control (e.g. 1-2 times a week). Add soap substitutes and emollients, and avoid irritants.",
+          "accept": [
+            "clobetasol",
+            "potent topical steroid",
+            "betamethasone dipropionate",
+            "topical corticosteroid"
+          ]
+        },
+        {
+          "short": "Lifelong follow-up",
+          "detail": "Review at about 3 months, then every 6-12 months for life to monitor for scarring and malignancy. Teach self-examination.",
+          "accept": [
+            "long-term surveillance",
+            "annual review",
+            "follow-up for malignancy"
+          ]
+        }
+      ],
+      "explanation": "The clinching clue is shiny, porcelain-white, crinkled (atrophic) plaques on the labia and perineum, which can spread to the perianal skin in a figure-of-eight. Look for architectural change: resorption of the labia minora, burying of the clitoris and narrowing of the introitus. The classic trap is labelling chronic vulval itch as recurrent thrush and repeating antifungals, which delays diagnosis and risks scarring and missed SCC. In prepubertal girls, LS bruising or fissuring can be mistaken for sexual abuse.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "4eaeadcf747f6c65.jpg",
+        "credit": {
+          "title": "Your notes (Lichen Sclerosus)",
+          "licence": "personal"
+        },
+        "finding": "Vulval lichen sclerosus"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "lichen-sclerosus"
+    },
+    {
+      "id": "acanthosis",
+      "group": "Women's health",
+      "tab": "wh",
+      "cluster": "Acanthosis nigricans (insulin resistance / PCOS)",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 17-year-old girl sees her GP with irregular periods (cycles every 2–4 months), acne and increasing facial hair over 2 years. Her BMI is 34 and BP is 128/80; her mother has type 2 diabetes. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Acanthosis nigricans from insulin resistance, likely PCOS",
+          "detail": "Velvety hyperpigmented thickening of the neck skin is a marker of hyperinsulinaemia. With oligomenorrhoea and clinical hyperandrogenism, PCOS is likely. In adolescents, diagnosis needs both irregular cycles and hyperandrogenism, with symptoms more than 2 years after menarche.",
+          "accept": [
+            "acanthosis nigricans",
+            "insulin resistance",
+            "PCOS",
+            "polycystic ovary syndrome",
+            "hyperinsulinaemia"
+          ]
+        },
+        {
+          "short": "Exclude type 2 diabetes / prediabetes",
+          "detail": "Screen for dysglycaemia, as insulin resistance often progresses to IGT/T2DM, especially with obesity and a family history. Malignant acanthosis nigricans (gastric adenocarcinoma) is the classic exclusion in a thin older adult with rapid onset, mucosal or palmar involvement ('tripe palms').",
+          "accept": [
+            "type 2 diabetes",
+            "diabetes",
+            "impaired glucose tolerance",
+            "prediabetes",
+            "malignant acanthosis nigricans"
+          ]
+        },
+        {
+          "short": "OGTT/HbA1c, androgens and exclusion tests",
+          "detail": "Order a 75 g OGTT, which is preferred in PCOS; fasting glucose or HbA1c are alternatives. Add a fasting lipid profile. Order total and free testosterone (SHBG, free androgen index). Exclude mimics with hCG, TSH, prolactin and 17-OH progesterone (non-classic CAH). Pelvic ultrasound is not recommended for diagnosis within 8 years of menarche.",
+          "accept": [
+            "OGTT",
+            "oral glucose tolerance test",
+            "HbA1c",
+            "fasting glucose",
+            "testosterone"
+          ]
+        },
+        {
+          "short": "Lifestyle weight loss ± metformin, COCP",
+          "detail": "Lifestyle change (diet and exercise) is first line. A 5–10% weight loss improves insulin resistance, cycles and skin. Metformin can be added for metabolic features, e.g. 500 mg daily titrated to 1.5–2 g/day. A combined oral contraceptive pill treats irregular cycles and hirsutism. The skin lesion improves as insulin resistance improves; topical retinoids are optional for cosmesis.",
+          "accept": [
+            "lifestyle modification",
+            "weight loss",
+            "diet and exercise",
+            "metformin",
+            "COCP"
+          ]
+        }
+      ],
+      "explanation": "The clue is symmetrical, velvety, grey-brown thickening of the neck skin with exaggerated skin markings, in a young obese patient with hyperandrogenism. It is a cutaneous marker of hyperinsulinaemia. Trap 1: dismissing it as 'dirty skin' or poor hygiene, since it does not wash off. Trap 2: missing the metabolic workup (OGTT). Reserve the malignancy search for sudden, extensive, mucosal or palmar acanthosis nigricans in a non-obese older adult.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "bce9ae19e619ab38.jpg",
+        "credit": {
+          "title": "Acanthious nigricans new photo for diagnosis, pigmentation appears in neck ,arm,elbow,it be related often to insulin it related to obesity and some times called pseudonigricans.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Acanthious_nigricans_new_photo_for_diagnosis,_pigmentation_appears_in_neck_,arm,elbow,it_be_related_often_to_insulin_it_related_to_obesity_and_some_times_called_pseudonigricans.jpg",
+          "author": "Masryyy",
+          "licence": "CC BY-SA 4.0"
+        },
+        "finding": "Acanthosis nigricans (insulin resistance, PCOS)"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "acanthosis"
+    },
+    {
+      "id": "melasma",
+      "group": "Women's health",
+      "tab": "wh",
+      "cluster": "Melasma in pregnancy",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 29-year-old woman at 26 weeks' gestation in her first pregnancy presents to a GP antenatal visit. Over the past 2 months she has noticed gradually darkening, non-itchy, painless patches on both cheeks, worse after a summer beach holiday. She is otherwise well. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Melasma (chloasma) of pregnancy",
+          "detail": "Acquired symmetric light-to-dark brown macular hyperpigmentation on sun-exposed face (malar, centrofacial, mandibular). It is driven by oestrogen/progesterone and UV exposure.",
+          "accept": [
+            "melasma",
+            "chloasma",
+            "mask of pregnancy",
+            "chloasma gravidarum"
+          ]
+        },
+        {
+          "short": "Exclude other causes of facial hyperpigmentation",
+          "detail": "Consider post-inflammatory hyperpigmentation, solar lentigines and drug-induced pigmentation (e.g. phenytoin, minocycline). Consider Addison disease if pigmentation is generalised or involves mucosa, creases or scars, with fatigue or hypotension. Also consider the malar rash of SLE (erythematous, not brown).",
+          "accept": [
+            "post-inflammatory hyperpigmentation",
+            "Addison disease",
+            "lentigines",
+            "drug-induced pigmentation"
+          ]
+        },
+        {
+          "short": "Clinical diagnosis; consider TSH",
+          "detail": "Diagnosis is clinical, with Wood's lamp or dermoscopy to judge pigment depth (epidermal vs dermal). Check TSH and thyroid function, given the association with autoimmune thyroid disease. Biopsy is only needed if atypical.",
+          "accept": [
+            "clinical diagnosis",
+            "Wood's lamp",
+            "thyroid function tests",
+            "TSH"
+          ]
+        },
+        {
+          "short": "Strict sun protection and reassurance",
+          "detail": "Use broad-spectrum SPF 50+ sunscreen daily, reapplied every 2 h; tinted or iron-oxide sunscreens also block visible light. Add a broad-brimmed hat and shade. Reassure that it often fades within months postpartum, though it may recur with future pregnancies or the COCP. Azelaic acid 15–20% is acceptable in pregnancy. Avoid hydroquinone and topical retinoids in pregnancy; hydroquinone 2–4% or triple-combination cream can be used postpartum. Advise a non-oestrogen contraceptive postpartum.",
+          "accept": [
+            "sunscreen",
+            "sun protection",
+            "SPF 50",
+            "reassurance",
+            "azelaic acid"
+          ]
+        }
+      ],
+      "explanation": "The clincher is ill-defined, irregular, mottled brown macular patches on sun-exposed cheeks in a pregnant woman. There is no scale, erythema or preceding inflammation, and the patches are usually bilateral and symmetric. The trap is reaching for hydroquinone or retinoids during pregnancy, or missing Addison disease: Addison pigmentation is generalised and affects palmar creases, buccal mucosa and scars, with systemic features.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "e3743630fe1db58f.jpg",
+        "credit": {
+          "title": "Melasmablemish.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Melasmablemish.jpg",
+          "author": "User:Elord from Wikidocs",
+          "licence": "CC BY-SA 3.0"
+        },
+        "finding": "Melasma (chloasma) in pregnancy"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "melasma"
+    },
+    {
+      "id": "mastitis",
+      "group": "Women's health",
+      "tab": "wh",
+      "cluster": "Lactational mastitis",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 29-year-old woman, 3 weeks postpartum and exclusively breastfeeding, presents to her GP with 2 days of a painful left breast, fever of 38.6°C, chills and myalgia. She has been feeding less often on that side because of pain. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Lactational mastitis",
+          "detail": "An inflamed segment of the lactating breast, usually from milk stasis, often with secondary Staphylococcus aureus infection. It typically appears in the first 6 weeks postpartum.",
+          "accept": [
+            "mastitis",
+            "puerperal mastitis",
+            "infective mastitis",
+            "lactational mastitis"
+          ]
+        },
+        {
+          "short": "Exclude breast abscess",
+          "detail": "Suspect an abscess if there is a fluctuant or tender lump, or no improvement after 48 h of antibiotics. Get a breast ultrasound; treat with ultrasound-guided needle aspiration or incision and drainage. If the area does not resolve, consider inflammatory breast cancer.",
+          "accept": [
+            "breast abscess",
+            "abscess",
+            "inflammatory breast cancer"
+          ]
+        },
+        {
+          "short": "Breast milk culture; ultrasound if mass",
+          "detail": "Send milk for culture and sensitivity if the infection is severe, recurrent, hospital-acquired or not responding (to look for MRSA). Request ultrasound if a lump is present or there is no response. Check vitals for sepsis.",
+          "accept": [
+            "milk culture",
+            "breast ultrasound",
+            "MCS of breast milk"
+          ]
+        },
+        {
+          "short": "Keep breastfeeding/emptying the breast, plus flucloxacillin",
+          "detail": "Continue feeding or expressing from the affected side; this is safe for the baby. Give analgesia (paracetamol or ibuprofen) and cold compresses. eTG: dicloxacillin or flucloxacillin 500 mg orally 6-hourly for 5 days. If there is non-severe penicillin allergy, use cefalexin 500 mg 6-hourly. If severe or septic, give IV flucloxacillin 2 g 6-hourly.",
+          "accept": [
+            "flucloxacillin",
+            "dicloxacillin",
+            "continue breastfeeding",
+            "express milk"
+          ]
+        }
+      ],
+      "explanation": "The clue is a wedge-shaped, segmental area of erythema on a full lactating breast in a febrile postpartum woman. The classic trap is advising her to stop breastfeeding on the affected side. That worsens milk stasis and raises the risk of abscess; emptying the breast is central to treatment. A second trap is missing an abscess or inflammatory carcinoma when the area does not resolve.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "9fb2df487d8b93b5.jpg",
+        "credit": {
+          "title": "Mastitis in breast.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Mastitis_in_breast.jpg",
+          "author": "XXXANONXXX3245",
+          "licence": "CC BY-SA 4.0"
+        },
+        "finding": "Lactational mastitis / breast abscess"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "mastitis"
+    },
+    {
+      "id": "hirsutism",
+      "group": "Women's health",
+      "tab": "wh",
+      "cluster": "Polycystic ovary syndrome (hirsutism)",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 24-year-old woman sees her GP about excess hair that has gradually worsened since her late teens. She has periods every 6–12 weeks, acne and recent weight gain, and her BMI is 31. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Polycystic ovary syndrome",
+          "detail": "Hirsutism (clinical hyperandrogenism) with oligomenorrhoea, gradual onset from adolescence. Rotterdam criteria require 2 of 3: oligo/anovulation, clinical or biochemical hyperandrogenism, polycystic ovarian morphology on ultrasound or raised AMH (ovarian criteria not for use within 8 years of menarche). Other causes must be excluded first.",
+          "accept": [
+            "PCOS",
+            "polycystic ovarian syndrome",
+            "Stein-Leventhal syndrome",
+            "hyperandrogenism due to PCOS"
+          ]
+        },
+        {
+          "short": "Exclude androgen-secreting tumour and NCCAH",
+          "detail": "Red flags for an ovarian or adrenal androgen-secreting tumour: rapid onset, virilisation (clitoromegaly, deepening voice, frontal balding), or markedly raised testosterone/DHEAS. Also exclude non-classic congenital adrenal hyperplasia (21-hydroxylase deficiency), Cushing's syndrome, hyperprolactinaemia and thyroid disease.",
+          "accept": [
+            "androgen-secreting tumour",
+            "ovarian tumour",
+            "adrenal tumour",
+            "non-classic CAH",
+            "congenital adrenal hyperplasia"
+          ]
+        },
+        {
+          "short": "Androgens, hormone panel, metabolic screen",
+          "detail": "Order total and free testosterone (free androgen index with SHBG), DHEAS, early-morning follicular-phase 17-OH-progesterone, prolactin, TSH and β-hCG. Pelvic ultrasound is optional if criteria are already met. Screen for metabolic risk with OGTT or HbA1c and a fasting lipid profile, plus BP and weight. Assess mood and screen for OSA.",
+          "accept": [
+            "testosterone",
+            "free androgen index",
+            "SHBG",
+            "17-hydroxyprogesterone",
+            "DHEAS"
+          ]
+        },
+        {
+          "short": "Lifestyle plus combined oral contraceptive",
+          "detail": "First line per the International Evidence-based PCOS Guideline (2023, Monash-led, endorsed by RANZCOG): weight loss of 5–10%, diet and exercise, and the COCP for hirsutism and cycle control. Prefer low-dose ethinylestradiol 20–30 mcg preparations. Add cosmetic hair removal (laser, electrolysis). If response is inadequate after ≥6 months, add an anti-androgen such as spironolactone 50–200 mg daily, with reliable contraception because it is teratogenic. Metformin helps metabolic features and weight.",
+          "accept": [
+            "COCP",
+            "combined pill",
+            "oral contraceptive",
+            "lifestyle modification",
+            "weight loss"
+          ]
+        }
+      ],
+      "explanation": "The clincher is coarse, pigmented terminal hair in a male-pattern distribution (chin, jawline, neck), which signals androgen excess. The classic trap is confusing this with hypertrichosis, which is diffuse, non-androgen-dependent vellus or lanugo hair, often drug-induced or congenital. A second trap is labelling it PCOS without excluding tumour (rapid onset, virilisation) and non-classic CAH (check 17-OHP). The COCP works by suppressing ovarian androgens and raising SHBG, but hair response takes at least 6 months.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "37d76f748ed3da04.jpg",
+        "credit": {
+          "title": "Your notes (Hirsutism)",
+          "licence": "personal"
+        },
+        "finding": "Hirsutism in a woman (hyperandrogenism)"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "hirsutism"
+    },
+    {
+      "id": "bartholin",
+      "group": "Women's health",
+      "tab": "wh",
+      "cluster": "Bartholin's cyst",
+      "kind": "condition",
+      "yield": "high",
+      "question": "A 32-year-old woman presents to her GP with a vulval lump on one side. It has been enlarging over several weeks and causes discomfort when sitting and during intercourse. She is afebrile and otherwise well. What is the most likely diagnosis, and what are your next steps?",
+      "items": [
+        {
+          "short": "Bartholin's cyst",
+          "detail": "Obstruction of the Bartholin's duct causes a fluid-filled swelling in the posterior third of the labium majus, at the 4 or 8 o'clock position of the introitus. It is usually unilateral.",
+          "accept": [
+            "Bartholin cyst",
+            "Bartholin's duct cyst",
+            "Bartholin gland cyst",
+            "greater vestibular gland cyst"
+          ]
+        },
+        {
+          "short": "Exclude abscess, and carcinoma if over 40",
+          "detail": "Severe pain, erythema, fluctuance or fever suggest a Bartholin's abscess. A new mass in a woman over 40, a recurrent lesion, or a solid or irregular mass needs a biopsy to exclude Bartholin's gland carcinoma.",
+          "accept": [
+            "Bartholin's abscess",
+            "Bartholin gland carcinoma",
+            "vulval cancer"
+          ]
+        },
+        {
+          "short": "STI screen and swab",
+          "detail": "Take an NAAT for chlamydia and gonorrhoea. If the lesion is drained, send the fluid or pus for MCS. Usually no imaging is needed.",
+          "accept": [
+            "chlamydia/gonorrhoea NAAT",
+            "swab MCS",
+            "STI testing"
+          ]
+        },
+        {
+          "short": "Conservative care if asymptomatic; drain if symptomatic",
+          "detail": "For a small asymptomatic cyst: watch and use warm sitz baths. For a symptomatic cyst or an abscess: Word catheter insertion for about 4 weeks, or marsupialisation. Avoid simple incision and drainage alone because recurrence is high. Give antibiotics per eTG only if there is surrounding cellulitis or an STI is present.",
+          "accept": [
+            "Word catheter",
+            "marsupialisation",
+            "sitz baths"
+          ]
+        }
+      ],
+      "explanation": "The clinching clue is the site. There is a smooth, tense, rounded swelling in the posterior (lower) part of one labium majus, at the 4–5 o'clock position, pushing the introitus across. A cyst like this is non-tender or only mildly tender. A red, hot, exquisitely tender lump suggests an abscess. A common trap is to incise and drain alone, which leads to recurrence; a Word catheter or marsupialisation is preferred. The other trap is failing to biopsy a new Bartholin mass in a woman over 40, which can miss carcinoma.",
+      "provenance": "generated",
+      "format": "image",
+      "image": {
+        "file": "7d729b9692365879.jpg",
+        "credit": {
+          "title": "Barthonlincyst2011.png",
+          "page": "https://commons.wikimedia.org/wiki/File:Barthonlincyst2011.png",
+          "author": "Medimage",
+          "licence": "CC BY-SA 3.0"
+        },
+        "finding": "Bartholin's cyst / abscess"
+      },
+      "source_checked": true,
+      "reviewed": false,
+      "target": "bartholin"
+    }
+  ]
+}

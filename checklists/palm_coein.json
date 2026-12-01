@@ -1,0 +1,51 @@
+{
+  "id": "palm_coein",
+  "name": "PALM-COEIN — causes of abnormal uterine bleeding",
+  "type": "mnemonic",
+  "trigger_keywords": [
+    "abnormal uterine bleeding",
+    "aub",
+    "heavy menstrual bleeding",
+    "menorrhagia",
+    "intermenstrual bleeding",
+    "postmenopausal bleeding"
+  ],
+  "items": [
+    {
+      "letter": "P",
+      "label": "Polyp"
+    },
+    {
+      "letter": "A",
+      "label": "Adenomyosis"
+    },
+    {
+      "letter": "L",
+      "label": "Leiomyoma (fibroids)"
+    },
+    {
+      "letter": "M",
+      "label": "Malignancy and hyperplasia"
+    },
+    {
+      "letter": "C",
+      "label": "Coagulopathy"
+    },
+    {
+      "letter": "O",
+      "label": "Ovulatory dysfunction"
+    },
+    {
+      "letter": "E",
+      "label": "Endometrial"
+    },
+    {
+      "letter": "I",
+      "label": "Iatrogenic"
+    },
+    {
+      "letter": "N",
+      "label": "Not yet classified"
+    }
+  ]
+}

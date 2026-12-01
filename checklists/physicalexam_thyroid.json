@@ -1,0 +1,115 @@
+{
+  "id": "physicalexam_thyroid",
+  "name": "Physical Examination — Thyroid (VERIFY/EDIT — draft, please review)",
+  "type": "structured",
+  "trigger_keywords": [
+    "thyroid exam",
+    "thyroid examination",
+    "goitre",
+    "goiter",
+    "hyperthyroidism",
+    "hypothyroidism",
+    "graves",
+    "neck swelling",
+    "neck lump",
+    "thyroid nodule",
+    "thyrotoxicosis"
+  ],
+  "items": [
+    {
+      "label": "Initiation",
+      "items": [
+        "Introduction",
+        "Obtains consent",
+        "Hand hygiene",
+        "Positions patient sitting, seated forward, neck adequately exposed",
+        "General inspection of the patient from the end of the bed — general well-being, weight, temperature tolerance (rugged up vs fanning self)"
+      ]
+    },
+    {
+      "label": "Hands and pulse",
+      "items": [
+        "Tremor — outstretched hands, paper-on-hand technique",
+        "Sweaty or warm/dry palms",
+        "Thyroid acropachy (clubbing-like changes)",
+        "Palmar erythema",
+        "Pulse — rate and rhythm (tachycardia/irregularly irregular suggests hyperthyroid/AF; bradycardia suggests hypothyroid)"
+      ]
+    },
+    {
+      "label": "Eyes",
+      "items": [
+        "Exophthalmos/proptosis — inspect from front and from above/behind",
+        "Lid retraction (sclera visible above iris)",
+        "Lid lag on downward gaze",
+        "Ophthalmoplegia / extraocular movements",
+        "Chemosis or conjunctival injection",
+        "Periorbital oedema"
+      ]
+    },
+    {
+      "label": "Face and general",
+      "items": [
+        "Facial expression / affect",
+        "Skin — dry and coarse (hypothyroid) vs warm and moist (hyperthyroid)",
+        "Hair — thinning, loss of lateral eyebrows",
+        "Voice — hoarseness"
+      ]
+    },
+    {
+      "label": "Neck inspection",
+      "items": [
+        "Visible swelling — site, symmetry, size",
+        "Skin changes, scars",
+        "Visible pulsations",
+        "Asks patient to swallow a sip of water — swelling moves up with swallowing (thyroid)",
+        "Asks patient to protrude tongue — swelling moves up (thyroglossal cyst, not thyroid)"
+      ]
+    },
+    {
+      "label": "Neck palpation",
+      "items": [
+        "Stands behind the patient to palpate",
+        "Palpates thyroid gland systematically — size, symmetry, surface, consistency, tenderness",
+        "Identifies any discrete nodule(s) — site, size, mobility",
+        "Confirms gland moves up with swallowing on palpation",
+        "Palpates trachea for central position / deviation",
+        "Palpates cervical lymph node chains (submental, submandibular, jugular chain, posterior triangle, supraclavicular)"
+      ]
+    },
+    {
+      "label": "Percussion",
+      "items": [
+        "Percusses over the manubrium for retrosternal dullness (suggests retrosternal extension of goitre)"
+      ]
+    },
+    {
+      "label": "Auscultation",
+      "items": [
+        "Auscultates over each thyroid lobe for a bruit (increased vascularity in hyperthyroidism/Graves')"
+      ]
+    },
+    {
+      "label": "Special tests",
+      "items": [
+        "Pemberton's sign — patient raises both arms above head, observe for facial plethora/congestion or stridor (retrosternal goitre with thoracic inlet obstruction)"
+      ]
+    },
+    {
+      "label": "Lower limbs and reflexes",
+      "items": [
+        "Pretibial myxoedema (Graves' disease)",
+        "Deep tendon reflexes — brisk in hyperthyroidism, slow-relaxing in hypothyroidism"
+      ]
+    },
+    {
+      "label": "To complete the examination",
+      "items": [
+        "Thanks patient",
+        "Hand hygiene",
+        "Offers/states would perform further assessment: thyroid function tests, thyroid autoantibodies, thyroid ultrasound if indicated",
+        "Summarises findings"
+      ]
+    }
+  ]
+}
